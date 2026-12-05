@@ -65,7 +65,7 @@
     <link rel="shortcut icon" href="../../gitbook/images/favicon.ico" type="image/x-icon">
 
     
-    <link rel="next" href="7-elf-sections.html" />
+    <link rel="next" href="7-debug-sections.html" />
     
     
     <link rel="prev" href="5-varlen-data.html" />
@@ -1025,12 +1025,12 @@
             
         </li>
     
-        <li class="chapter " data-level="1.8.5.7" data-path="7-elf-sections.html">
+        <li class="chapter " data-level="1.8.5.7" data-path="7-debug-sections.html">
             
-                <a href="7-elf-sections.html">
+                <a href="7-debug-sections.html">
             
                     
-                    8.5.7 ELF Sections
+                    8.5.7 ELF调试相关的节
             
                 </a>
             
@@ -2400,7 +2400,7 @@ $ objcopy --strip-debug hello.default hello.stripped
                 </a>
                 
                 
-                <a href="7-elf-sections.html" class="navigation navigation-next " aria-label="Next page: 8.5.7 ELF Sections">
+                <a href="7-debug-sections.html" class="navigation navigation-next " aria-label="Next page: 8.5.7 ELF调试相关的节">
                     <i class="fa fa-angle-right"></i>
                 </a>
                 
@@ -2411,7 +2411,7 @@ $ objcopy --strip-debug hello.default hello.stripped
     <script>
         var gitbook = gitbook || [];
         gitbook.push(function() {
-            gitbook.page.hasChanged({"page":{"title":"8.5.6 减少DWARF数据量","level":"1.8.5.6","depth":3,"next":{"title":"8.5.7 ELF Sections","level":"1.8.5.7","depth":3,"path":"8-dwarf/5-other/7-elf-sections.md","ref":"8-dwarf/5-other/7-elf-sections.md","articles":[]},"previous":{"title":"8.5.5 变长数据","level":"1.8.5.5","depth":3,"path":"8-dwarf/5-other/5-varlen-data.md","ref":"8-dwarf/5-other/5-varlen-data.md","articles":[]},"dir":"ltr"},"config":{"gitbook":"*","theme":"default","variables":{},"plugins":["numbered-headings","github","intopic-toc","splitter","-lunr","-search","search-pro"],"pluginsConfig":{"disqus":{"shortName":"gitbookuse"},"github":{"url":"https://github.com/hitzhangjie/golang-debugger-book"},"intopic-toc":{"isCollapsed":false,"isScrollspyActive":false,"label":"本文目录","maxDepth":6,"mode":"nested","selector":".markdown-section h1, .markdown-section h2, .markdown-section h3, .markdown-section h4, .markdown-section h5, .markdown-section h6","visible":true},"splitter":{},"search-pro":{},"fontsettings":{"theme":"white","family":"sans","size":2},"highlight":{},"numbered-headings":{},"sharing":{"facebook":true,"twitter":true,"google":false,"weibo":false,"instapaper":false,"vk":false,"all":["facebook","google","twitter","weibo","instapaper"]},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56}},"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"}},"file":{"path":"8-dwarf/5-other/6-shrink-data.md","mtime":"2026-12-05T07:53:03.258Z","type":"markdown"},"gitbook":{"version":"3.2.3","time":"2026-12-05T07:53:29.705Z"},"basePath":"../..","book":{"language":""}});
+            gitbook.page.hasChanged({"page":{"title":"8.5.6 减少DWARF数据量","level":"1.8.5.6","depth":3,"next":{"title":"8.5.7 ELF调试相关的节","level":"1.8.5.7","depth":3,"path":"8-dwarf/5-other/7-debug-sections.md","ref":"8-dwarf/5-other/7-debug-sections.md","articles":[]},"previous":{"title":"8.5.5 变长数据","level":"1.8.5.5","depth":3,"path":"8-dwarf/5-other/5-varlen-data.md","ref":"8-dwarf/5-other/5-varlen-data.md","articles":[]},"dir":"ltr"},"config":{"gitbook":"*","theme":"default","variables":{},"plugins":["numbered-headings","github","intopic-toc","splitter","-lunr","-search","search-pro"],"pluginsConfig":{"disqus":{"shortName":"gitbookuse"},"github":{"url":"https://github.com/hitzhangjie/golang-debugger-book"},"intopic-toc":{"isCollapsed":false,"isScrollspyActive":false,"label":"本文目录","maxDepth":6,"mode":"nested","selector":".markdown-section h1, .markdown-section h2, .markdown-section h3, .markdown-section h4, .markdown-section h5, .markdown-section h6","visible":true},"splitter":{},"search-pro":{},"fontsettings":{"theme":"white","family":"sans","size":2},"highlight":{},"numbered-headings":{},"sharing":{"facebook":true,"twitter":true,"google":false,"weibo":false,"instapaper":false,"vk":false,"all":["facebook","google","twitter","weibo","instapaper"]},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56}},"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"}},"file":{"path":"8-dwarf/5-other/6-shrink-data.md","mtime":"2026-12-05T08:34:37.976Z","type":"markdown"},"gitbook":{"version":"3.2.3","time":"2026-12-05T08:35:03.464Z"},"basePath":"../..","book":{"language":""}});
         });
     </script>
 </div>

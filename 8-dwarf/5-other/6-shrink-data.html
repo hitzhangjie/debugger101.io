@@ -4,7 +4,7 @@
     <head>
         <meta charset="UTF-8">
         <meta content="text/html; charset=utf-8" http-equiv="Content-Type">
-        <title>8.5.6 压缩DWARF数据 · GitBook</title>
+        <title>8.5.6 减少DWARF数据量 · GitBook</title>
         <meta http-equiv="X-UA-Compatible" content="IE=edge" />
         <meta name="description" content="">
         <meta name="generator" content="GitBook 3.2.3">
@@ -1017,7 +1017,7 @@
                 <a href="6-shrink-data.html">
             
                     
-                    8.5.6 压缩DWARF数据
+                    8.5.6 减少DWARF数据量
             
                 </a>
             
@@ -2316,7 +2316,7 @@
     <!-- Title -->
     <h1>
         <i class="fa fa-circle-o-notch fa-spin"></i>
-        <a href="../.." >8.5.6 压缩DWARF数据</a>
+        <a href="../.." >8.5.6 减少DWARF数据量</a>
     </h1>
 </div>
 
@@ -2336,44 +2336,33 @@ body {
   counter-reset: h1 66;
 }
 </style></p>
-<h2 id="&#x538B;&#x7F29;dwarf&#x6570;&#x636E;">&#x538B;&#x7F29;DWARF&#x6570;&#x636E;</h2>
-<p>&#x4E0E;DWARF v1&#x76F8;&#x6BD4;&#xFF0C;DWARF v2&#x8D77;&#x4F7F;&#x7528;&#x7684;&#x7F16;&#x7801;&#x65B9;&#x6848;&#x5927;&#x5927;&#x51CF;&#x5C11;&#x4E86;&#x8C03;&#x8BD5;&#x4FE1;&#x606F;&#x7684;&#x5927;&#x5C0F;&#x3002;&#x5C3D;&#x7BA1;&#x5982;&#x6B64;&#xFF0C;&#x7F16;&#x8BD1;&#x5668;&#x751F;&#x6210;&#x7684;&#x8C03;&#x8BD5;&#x4FE1;&#x606F;&#x4ECD;&#x7136;&#x5F88;&#x5927;&#xFF0C;&#x901A;&#x5E38;&#x5927;&#x4E8E;&#x53EF;&#x6267;&#x884C;&#x4EE3;&#x7801;&#x548C;&#x6570;&#x636E;&#x7684;&#x5B58;&#x50A8;&#x5360;&#x7528;&#x3002;&#x5728;DWARF&#x6807;&#x51C6;&#x7684;&#x7F16;&#x7801;&#x65B9;&#x6848;&#x4E4B;&#x5916;&#xFF0C;&#x8FD8;&#x53EF;&#x4EE5;&#x5728;&#x76EE;&#x6807;&#x6587;&#x4EF6;&#x5C42;&#x9762;&#x5BF9;&#x8C03;&#x8BD5;&#x8282;&#x505A;&#x538B;&#x7F29;&#xFF0C;&#x4F8B;&#x5982;&#x4F7F;&#x7528;zlib&#x3002;</p>
-<p>&#x4E0B;&#x9762;&#x662F;&#x4E00;&#x4E2A;&#x751F;&#x4EA7;&#x73AF;&#x5883;&#x670D;&#x52A1;&#xFF08;&#x7F16;&#x8BD1;&#x540E;&#x5927;&#x7EA6;147MB&#xFF09;&#xFF0C;&#x5373;&#x4F7F;&#x91C7;&#x7528;&#x4E86;DWARF v4&#x5E76;&#x4E14;&#x5F00;&#x542F;&#x4E86;DWARF&#x6570;&#x636E;&#x538B;&#x7F29;&#x4E4B;&#x540E; (Flags==C&#xFF09;&#xFF0C;&#x7F16;&#x8BD1;&#x5B8C;&#x4E5F;&#x6709;147MB&#x3002;&#x6784;&#x5EFA;&#x540E;&#x6587;&#x4EF6;&#x5C3A;&#x5BF8;&#x5927;&#xFF0C;&#x662F;&#x591A;&#x65B9;&#x9762;&#x539F;&#x56E0;&#xFF0C;&#x6BD4;&#x5982;&#x8FD9;&#x91CC;&#x7684;Go&#x7A0B;&#x5E8F;&#x4F7F;&#x7528;&#x9759;&#x6001;&#x94FE;&#x63A5;&#xFF0C;&#x7B26;&#x53F7;&#x8868;&#x4FE1;&#x606F;&#xFF0C;&#x8C03;&#x8BD5;&#x4FE1;&#x606F;&#x4E5F;&#x90FD;&#x6709;&#x4FDD;&#x7559;&#x3002;</p>
-<pre><code class="lang-bash">root&#x1F980; bin $ readelf -S grpc_admin_svr
-There are 36 section headers, starting at offset 0x238:
+<h2 id="&#x51CF;&#x5C11;dwarf&#x6570;&#x636E;&#x91CF;">&#x51CF;&#x5C11;DWARF&#x6570;&#x636E;&#x91CF;</h2>
+<h3 id="&#x6807;&#x51C6;&#x5C42;&#x9762;&#x7684;&#x65B9;&#x6CD5;">&#x6807;&#x51C6;&#x5C42;&#x9762;&#x7684;&#x65B9;&#x6CD5;</h3>
+<p>&#x672C;&#x4E66;&#x524D;&#x9762;&#x5DF2;&#x7ECF;&#x5199;&#x8FC7; LEB128&#xFF08;&#x542B; ULEB128 &#x4E0E; SLEB128&#xFF09;&#x3001;&#x7F29;&#x5199;&#x8868;&#x548C;&#x884C;&#x53F7;&#x8868;&#x7684;&#x64CD;&#x4F5C;&#x7801;&#x3002;&#x5C5E;&#x6027;&#x5F62;&#x5F0F;&#x4E0D;&#x518D;&#x5C55;&#x5F00;&#x3002;</p>
+<p>&#x4E0E; DWARF v1 &#x76F8;&#x6BD4;&#xFF0C;&#x4ECE; v2 &#x8D77;&#xFF0C;&#x6807;&#x51C6;&#x81EA;&#x8EAB;&#x7684;&#x7F16;&#x7801;&#x5DF2;&#x7ECF;&#x660E;&#x663E;&#x51CF;&#x5C0F;&#x4E86;&#x8C03;&#x8BD5;&#x4FE1;&#x606F;&#x7684;&#x4F53;&#x79EF;&#x3002;&#x90A3;&#x4E9B;&#x88AB;&#x66FF;&#x4EE3;&#x7684;&#x65E7;&#x683C;&#x5F0F;&#x8FD9;&#x91CC;&#x4E0D;&#x518D;&#x7F57;&#x5217;&#x3002;&#x5373;&#x4FBF;&#x5982;&#x6B64;&#xFF0C;&#x7F16;&#x8BD1;&#x5668;&#x548C;&#x94FE;&#x63A5;&#x5668;&#x751F;&#x6210;&#x7684;&#x8C03;&#x8BD5;&#x4FE1;&#x606F;&#x5F80;&#x5F80;&#x4ECD;&#x7136;&#x5F88;&#x5927;&#xFF0C;&#x5E38;&#x5E38;&#x5927;&#x4E8E;&#x53EF;&#x6267;&#x884C;&#x4EE3;&#x7801;&#x548C;&#x6570;&#x636E;&#x672C;&#x8EAB;&#x3002;&#x56E0;&#x6B64;&#x672C;&#x8282;&#x63A5;&#x7740;&#x4ECB;&#x7ECD;&#x53E6;&#x5916;&#x4E24;&#x79CD;&#x51CF;&#x5C11;&#x6570;&#x636E;&#x91CF;&#x7684;&#x63AA;&#x65BD;&#xFF1A;&#x538B;&#x7F29;&#x51CF;&#x5C11;&#x6570;&#x636E;&#x91CF;&#xFF0C;&#x4EE5;&#x53CA;&#x5265;&#x79BB;&#x4E0E;&#x5206;&#x79BB;&#x5B58;&#x50A8;&#x3002;</p>
+<h3 id="&#x538B;&#x7F29;&#x51CF;&#x5C11;&#x6570;&#x636E;&#x91CF;">&#x538B;&#x7F29;&#x51CF;&#x5C11;&#x6570;&#x636E;&#x91CF;</h3>
+<p>&#x538B;&#x7F29;&#x7531;&#x94FE;&#x63A5;&#x5668;&#x5728;&#x5199;&#x51FA;&#x76EE;&#x6807;&#x6587;&#x4EF6;&#x65F6;&#x5B8C;&#x6210;&#x3002;&#x5B83;&#x628A;&#x5DF2;&#x7ECF;&#x751F;&#x6210;&#x7684; <code>.debug_*</code> section &#x7528; zlib &#x538B;&#x7F29;&#xFF0C;&#x518D;&#x5199;&#x56DE;&#x6587;&#x4EF6;&#x3002;DWARF &#x89C4;&#x8303;&#x89C4;&#x5B9A;&#x7684;&#x662F; section &#x91CC;&#x9762;&#x7684;&#x8C03;&#x8BD5;&#x4FE1;&#x606F;&#x600E;&#x4E48;&#x7F16;&#x7801;&#xFF0C;&#x8FD9;&#x4E00;&#x6B65;&#x662F;&#x94FE;&#x63A5;&#x5668;&#x5BF9;&#x6574;&#x4E2A; section &#x518D;&#x505A;&#x7684;&#x5904;&#x7406;&#x3002;</p>
+<p>Go 1.24 &#x5728; ELF &#x4E0A;&#x7531;&#x94FE;&#x63A5;&#x5668;&#x9ED8;&#x8BA4;&#x538B;&#x7F29;&#xFF0C;&#x9009;&#x9879; <code>-compressdwarf</code> &#x7684;&#x9ED8;&#x8BA4;&#x503C;&#x662F; true&#x3002;&#x4E0D;&#x9700;&#x8981;&#x538B;&#x7F29;&#x65F6;&#xFF0C;&#x4F7F;&#x7528; <code>go build -ldflags=-compressdwarf=false</code>&#x3002;</p>
+<p>&#x538B;&#x7F29;&#x4E4B;&#x540E; section &#x540D;&#x4ECD;&#x662F; <code>.debug_*</code>&#x3002;Go &#x4ECE; 1.19 &#x8D77;&#xFF0C;&#x5728; ELF &#x4E0A;&#x4E0D;&#x518D;&#x751F;&#x6210;&#x65E7;&#x5F0F;&#x7684; <code>.zdebug_*</code> &#x8C03;&#x8BD5; section&#xFF0C;&#x6539;&#x7528;&#x6807;&#x51C6; gABI &#x538B;&#x7F29;&#x683C;&#x5F0F; <code>SHF_COMPRESSED</code>&#x3002;</p>
+<h3 id="&#x5265;&#x79BB;&#x4E0E;&#x5206;&#x79BB;&#x5B58;&#x50A8;">&#x5265;&#x79BB;&#x4E0E;&#x5206;&#x79BB;&#x5B58;&#x50A8;</h3>
+<p><code>objcopy --strip-debug</code> &#x53BB;&#x6389;&#x5168;&#x90E8;&#x8C03;&#x8BD5; section&#x3002;&#x8C03;&#x8BD5;&#x4FE1;&#x606F;&#x4E5F;&#x53EF;&#x4EE5;&#x4E0E;&#x53EF;&#x6267;&#x884C;&#x6587;&#x4EF6;&#x5206;&#x5F00;&#x5B58;&#x653E;&#x3002;&#x4E0B;&#x9762;&#x7528;&#x540C;&#x4E00;&#x4E2A;&#x7A0B;&#x5E8F;&#x770B;&#x4E0D;&#x538B;&#x7F29;&#x3001;&#x9ED8;&#x8BA4;&#x538B;&#x7F29;&#xFF0C;&#x4EE5;&#x53CA;&#x5265;&#x79BB;&#x5168;&#x90E8;&#x8C03;&#x8BD5; section &#x4E4B;&#x540E;&#x7684;&#x6587;&#x4EF6;&#x5927;&#x5C0F;&#x3002;</p>
+<p>&#x6E90;&#x6587;&#x4EF6;&#x5982;&#x4E0B;&#xFF0C;&#x7528; go1.24.13 &#x5728; linux/amd64 &#x4E0A;&#x6784;&#x5EFA;&#x3002;</p>
+<pre><code class="lang-go"><span class="hljs-keyword">package</span> main
 
-Section Headers:
-  [Nr] Name              Type             Address           Offset
-       Size              EntSize          Flags  Link  Info  Align
-       ...
-  [24] .debug_abbrev     PROGBITS         0000000000000000  0688d000
-       0000000000000135  0000000000000000   C       0     0     1
-  [25] .debug_line       PROGBITS         0000000000000000  0688d135
-       00000000006538d5  0000000000000000   C       0     0     1
-  [26] .debug_frame      PROGBITS         0000000000000000  06ee0a0a
-       000000000012ada4  0000000000000000   C       0     0     1
-  [27] .debug_gdb_script PROGBITS         0000000000000000  0700b7ae
-       0000000000000030  0000000000000000           0     0     1
-  [28] .debug_info       PROGBITS         0000000000000000  0700b7de
-       0000000000ace1cb  0000000000000000   C       0     0     1
-  [29] .debug_loc        PROGBITS         0000000000000000  07ad99a9
-       0000000000881add  0000000000000000   C       0     0     1
-  [30] .debug_ranges     PROGBITS         0000000000000000  0835b486
-       00000000004836ee  0000000000000000   C       0     0     1
-  ...
+<span class="hljs-keyword">import</span> <span class="hljs-string">&quot;fmt&quot;</span>
+
+<span class="hljs-keyword">func</span> main() {
+    fmt.Println(<span class="hljs-string">&quot;hello, dwarf&quot;</span>)
+}
 </code></pre>
-<p>&#x90A3;&#x6211;&#x4EEC;&#x53BB;&#x6389;DWARF&#x6570;&#x636E;&#x770B;&#x770B;&#x80FD;&#x8282;&#x7701;&#x591A;&#x5C11;&#x5B58;&#x50A8;&#x5360;&#x7528;&#xFF0C;&#x4F7F;&#x7528;objcopy&#x53BB;&#x6389;&#x6240;&#x6709;&#x7684;DWARF debug sections&#xFF0C;&#x7136;&#x540E;&#x67E5;&#x770B;&#x6587;&#x4EF6;&#x5927;&#x5C0F;&#xFF0C;32MB!!!</p>
-<pre><code class="lang-bash">root&#x1F980; bin $ objcopy --strip-debug grpc_admin_svr grpc_admin_svr.stripped
-root&#x1F980; bin $ ll -h
-total 262M
-drwxr-xr-x 2 root root 4.0K May 18 11:34 ./
-drwxr-xr-x 4 root root 4.0K Apr 28 16:05 ../
--rwxr-xr-x 1 root root 147M May 12 13:01 grpc_admin_svr
--rwxr-xr-x 1 root root 115M May 18 11:34 grpc_admin_svr.stripped
+<pre><code>module shrinkdemo
+
+go 1.24.0
+</code></pre><pre><code class="lang-bash">$ GOAMD64=v1 go build -trimpath -buildvcs=<span class="hljs-literal">false</span> -ldflags=-compressdwarf=<span class="hljs-literal">false</span> -o hello.nocompress .
+$ GOAMD64=v1 go build -trimpath -buildvcs=<span class="hljs-literal">false</span> -o hello.default .
+$ objcopy --strip-debug hello.default hello.stripped
 </code></pre>
-<p>32MB&#x8FD8;&#x662F;&#x6709;&#x70B9;&#x5927;&#x7684;&#xFF0C;&#x5927;&#x591A;&#x6570;&#x7F16;&#x7A0B;&#x8BED;&#x8A00;&#x662F;&#x9ED8;&#x8BA4;&#x4E0D;&#x751F;&#x6210;&#x8C03;&#x8BD5;&#x4FE1;&#x606F;&#x7684;&#xFF0C;Go&#x8BED;&#x8A00;&#x662F;&#x4E2A;&#x4F8B;&#x5916;&#x3002;</p>
-<p>golang/go issues&#x4E5F;&#x6709;&#x8BA8;&#x8BBA;&#x662F;&#x5426;&#x5E94;&#x8BE5;&#x9ED8;&#x8BA4;&#x5173;&#x95ED;DWARF&#x6570;&#x636E;&#x751F;&#x6210;&#x3002;&#x81F3;&#x4E8E;Go&#x65B0;&#x7248;&#x672C;&#x662F;&#x5426;&#x4F1A;&#x9ED8;&#x8BA4;&#x5173;&#x95ED;DWARF&#x751F;&#x6210;&#xFF0C;&#x5F88;&#x53EF;&#x80FD;&#x4E0D;&#x4F1A;&#xFF0C;&#x56E0;&#x4E3A;&#x8FD9;&#x4E5F;&#x4F1A;&#x589E;&#x52A0;&#x8C03;&#x8BD5;&#x7684;&#x6210;&#x672C;&#xFF0C;&#x5236;&#x54C1;&#x5E93;&#x3001;&#x4EE3;&#x7801;&#x7248;&#x672C;&#x3001;&#x8C03;&#x8BD5;&#x7B26;&#x53F7;&#x4FE1;&#x606F;&#x4E00;&#x4E00;&#x5BF9;&#x5E94;&#x7684;&#x7BA1;&#x7406;&#x6210;&#x672C;&#x3002;&#x5728;&#x5B58;&#x50A8;&#x6210;&#x672C;&#x4F4E;&#x5EC9;&#x7684;&#x4ECA;&#x5929;&#xFF0C;&#x9ED8;&#x8BA4;&#x5173;&#x95ED;DWARF&#x8C03;&#x8BD5;&#x4FE1;&#x606F;&#x751F;&#x6210;&#x7684;&#x7B56;&#x7565;&#xFF0C;&#x53EF;&#x80FD;&#x662F;&#x4E00;&#x4E2A;&#x6309;&#x4E0B;&#x846B;&#x82A6;&#x8D77;&#x4E86;&#x74E2;&#x7684;&#x505A;&#x6CD5;&#xFF0C;&#x5BF9;&#x5B9E;&#x8DF5;&#x5E76;&#x4E0D;&#x89C1;&#x7684;&#x7279;&#x522B;&#x6709;&#x4EF7;&#x503C;&#x3002;</p>
-<p>&#x5F53;&#x7136;&#x5982;&#x679C;&#x4F60;&#x60F3;&#x663E;&#x793A;&#x5173;&#x95ED;DWARF&#x8C03;&#x8BD5;&#x4FE1;&#x606F;&#x751F;&#x6210;&#xFF0C;&#x53EF;&#x4EE5;&#x901A;&#x8FC7; <code>go build -ldflags=&apos;-w&apos;</code> &#x6765;&#x5173;&#x95ED;&#x8C03;&#x8BD5;&#x4FE1;&#x606F;&#x751F;&#x6210;&#x3002;</p>
+<p>&#x4E0D;&#x538B;&#x7F29;&#x65F6; <code>hello.nocompress</code> &#x7EA6;&#x4E3A; 3.56MB&#xFF0C;&#x9ED8;&#x8BA4;&#x538B;&#x7F29;&#x540E; <code>hello.default</code> &#x7EA6;&#x4E3A; 2.11MB&#xFF0C;&#x5927;&#x7EA6;&#x5C11;&#x4E86; 41%&#x3002;&#x53BB;&#x6389;&#x5168;&#x90E8;&#x8C03;&#x8BD5; section &#x540E; <code>hello.stripped</code> &#x7EA6;&#x4E3A; 1.47MB&#xFF0C;&#x6BD4;&#x9ED8;&#x8BA4;&#x538B;&#x7F29;&#x518D;&#x5C11;&#x7EA6; 30%&#x3002;&#x8FD9;&#x4E2A;&#x7A0B;&#x5E8F;&#x6E90;&#x4EE3;&#x7801;&#x5F88;&#x5C11;&#xFF0C;&#x7EDD;&#x5BF9;&#x5927;&#x5C0F;&#x53EA;&#x5DEE;&#x4E00;&#x4E24;&#x5146;&#xFF0C;&#x8981;&#x770B;&#x7684;&#x662F;&#x51CF;&#x5C11;&#x7684;&#x767E;&#x5206;&#x6BD4;&#x3002;&#x6E90;&#x4EE3;&#x7801;&#x8D8A;&#x591A;&#xFF0C;&#x5265;&#x79BB; DWARF &#x6570;&#x636E;&#x524D;&#x6587;&#x4EF6;&#x53EF;&#x80FD;&#x8FBE;&#x5230;&#x51E0;&#x767E;&#x5146;&#xFF0C;&#x5265;&#x79BB;&#x540E;&#x53EF;&#x80FD;&#x53EA;&#x6709;&#x51E0;&#x5341;&#x5146;&#x3002;</p>
 
                                 
                                 </section>
@@ -2417,7 +2406,7 @@ drwxr-xr-x 4 root root 4.0K Apr 28 16:05 ../
     <script>
         var gitbook = gitbook || [];
         gitbook.push(function() {
-            gitbook.page.hasChanged({"page":{"title":"8.5.6 压缩DWARF数据","level":"1.8.5.6","depth":3,"next":{"title":"8.5.7 ELF Sections","level":"1.8.5.7","depth":3,"path":"8-dwarf/5-other/7-elf-sections.md","ref":"8-dwarf/5-other/7-elf-sections.md","articles":[]},"previous":{"title":"8.5.5 变长数据","level":"1.8.5.5","depth":3,"path":"8-dwarf/5-other/5-varlen-data.md","ref":"8-dwarf/5-other/5-varlen-data.md","articles":[]},"dir":"ltr"},"config":{"gitbook":"*","theme":"default","variables":{},"plugins":["numbered-headings","github","intopic-toc","splitter","-lunr","-search","search-pro"],"pluginsConfig":{"disqus":{"shortName":"gitbookuse"},"github":{"url":"https://github.com/hitzhangjie/golang-debugger-book"},"intopic-toc":{"isCollapsed":false,"isScrollspyActive":false,"label":"本文目录","maxDepth":6,"mode":"nested","selector":".markdown-section h1, .markdown-section h2, .markdown-section h3, .markdown-section h4, .markdown-section h5, .markdown-section h6","visible":true},"splitter":{},"search-pro":{},"fontsettings":{"theme":"white","family":"sans","size":2},"highlight":{},"numbered-headings":{},"sharing":{"facebook":true,"twitter":true,"google":false,"weibo":false,"instapaper":false,"vk":false,"all":["facebook","google","twitter","weibo","instapaper"]},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56}},"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"}},"file":{"path":"8-dwarf/5-other/6-shrink-data.md","mtime":"2026-12-05T07:10:59.835Z","type":"markdown"},"gitbook":{"version":"3.2.3","time":"2026-12-05T07:11:21.639Z"},"basePath":"../..","book":{"language":""}});
+            gitbook.page.hasChanged({"page":{"title":"8.5.6 减少DWARF数据量","level":"1.8.5.6","depth":3,"next":{"title":"8.5.7 ELF Sections","level":"1.8.5.7","depth":3,"path":"8-dwarf/5-other/7-elf-sections.md","ref":"8-dwarf/5-other/7-elf-sections.md","articles":[]},"previous":{"title":"8.5.5 变长数据","level":"1.8.5.5","depth":3,"path":"8-dwarf/5-other/5-varlen-data.md","ref":"8-dwarf/5-other/5-varlen-data.md","articles":[]},"dir":"ltr"},"config":{"gitbook":"*","theme":"default","variables":{},"plugins":["numbered-headings","github","intopic-toc","splitter","-lunr","-search","search-pro"],"pluginsConfig":{"disqus":{"shortName":"gitbookuse"},"github":{"url":"https://github.com/hitzhangjie/golang-debugger-book"},"intopic-toc":{"isCollapsed":false,"isScrollspyActive":false,"label":"本文目录","maxDepth":6,"mode":"nested","selector":".markdown-section h1, .markdown-section h2, .markdown-section h3, .markdown-section h4, .markdown-section h5, .markdown-section h6","visible":true},"splitter":{},"search-pro":{},"fontsettings":{"theme":"white","family":"sans","size":2},"highlight":{},"numbered-headings":{},"sharing":{"facebook":true,"twitter":true,"google":false,"weibo":false,"instapaper":false,"vk":false,"all":["facebook","google","twitter","weibo","instapaper"]},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56}},"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"}},"file":{"path":"8-dwarf/5-other/6-shrink-data.md","mtime":"2026-12-05T07:15:04.526Z","type":"markdown"},"gitbook":{"version":"3.2.3","time":"2026-12-05T07:15:34.793Z"},"basePath":"../..","book":{"language":""}});
         });
     </script>
 </div>

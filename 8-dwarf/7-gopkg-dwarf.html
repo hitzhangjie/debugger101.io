@@ -2377,7 +2377,7 @@ body {
     fmt.Println(<span class="hljs-string">&quot;read dwarf ok&quot;</span>)
 }
 </code></pre>
-<p>&#x8FD0;&#x884C;&#x6D4B;&#x8BD5; <code>go run main.go ../testdata/loop2</code>&#xFF0C;&#x7A0B;&#x5E8F;&#x53EA;&#x662F;&#x7B80;&#x5355;&#x5730;&#x6253;&#x5370;&#x4E00;&#x884C;&#x8BFB;&#x53D6;&#x6210;&#x529F;&#x7684;&#x4FE1;&#x606F;&#xFF0C;&#x5728;&#x6B64;&#x57FA;&#x7840;&#x4E0A;&#x6211;&#x4EEC;&#x5C06;&#x5B9E;&#x73B0;DWARF&#x6570;&#x636E;&#x4E2D;&#x5404;&#x7C7B;&#x4FE1;&#x606F;&#x7684;&#x8BFB;&#x53D6;&#x3002;</p>
+<p>&#x8FD0;&#x884C;&#x6D4B;&#x8BD5; <code>go run main.go ../testdata/demo</code>&#xFF0C;&#x7A0B;&#x5E8F;&#x53EA;&#x662F;&#x7B80;&#x5355;&#x5730;&#x6253;&#x5370;&#x4E00;&#x884C;&#x8BFB;&#x53D6;&#x6210;&#x529F;&#x7684;&#x4FE1;&#x606F;&#xFF0C;&#x5728;&#x6B64;&#x57FA;&#x7840;&#x4E0A;&#x6211;&#x4EEC;&#x5C06;&#x5B9E;&#x73B0;DWARF&#x6570;&#x636E;&#x4E2D;&#x5404;&#x7C7B;&#x4FE1;&#x606F;&#x7684;&#x8BFB;&#x53D6;&#x3002;</p>
 <h4 id="&#x8BFB;&#x53D6;&#x7F16;&#x8BD1;&#x5355;&#x5143;&#x4FE1;&#x606F;">&#x8BFB;&#x53D6;&#x7F16;&#x8BD1;&#x5355;&#x5143;&#x4FE1;&#x606F;</h4>
 <p>&#x5F53;&#x4ECE; ELF &#x6587;&#x4EF6;&#x62FF;&#x5230; <code>dwarf.Data</code> &#x4E4B;&#x540E;&#xFF0C;&#x5C31;&#x53EF;&#x4EE5;&#x4ECE;&#x4E2D;&#x8BFB;&#x53D6;&#x611F;&#x5174;&#x8DA3;&#x7684;&#x6570;&#x636E;&#x3002;&#x5728;&#x8BFB;&#x53D6;&#x4E4B;&#x524D;&#xFF0C;&#x9700;&#x8981;&#x5148;&#x7406;&#x89E3; DWARF &#x6570;&#x636E;&#x7684;&#x7EC4;&#x7EC7;&#x65B9;&#x5F0F;&#xFF0C;&#x4EE5;&#x53CA; Go &#x5DE5;&#x5177;&#x94FE;&#x5728;&#x7F16;&#x8BD1;&#x5355;&#x5143;&#x5212;&#x5206;&#x4E0A;&#x7684;&#x7279;&#x70B9;&#x3002;</p>
 <p>C/C++ &#x901A;&#x5E38;&#x6BCF;&#x4E2A;&#x6E90;&#x6587;&#x4EF6;&#x5BF9;&#x5E94;&#x4E00;&#x4E2A;&#x7F16;&#x8BD1;&#x5355;&#x5143;&#x3002;Go &#x5219;&#x4EE5; package &#x4E3A;&#x5355;&#x4F4D;&#x7EC4;&#x7EC7;&#x7F16;&#x8BD1;&#x5355;&#x5143;&#xFF1A;&#x4E00;&#x4E2A;&#x5305;&#x5185;&#x7684; Go &#x6E90;&#x6587;&#x4EF6;&#x5408;&#x5E76;&#x4E3A;&#x4E00;&#x4E2A;&#x7F16;&#x8BD1;&#x5355;&#x5143;&#xFF0C;&#x6BCF;&#x4E2A;&#x6C47;&#x7F16;&#x6587;&#x4EF6;&#x5355;&#x72EC;&#x4F5C;&#x4E3A;&#x4E00;&#x4E2A;&#x7F16;&#x8BD1;&#x5355;&#x5143;&#x3002;&#x751F;&#x6210;&#x8C03;&#x8BD5;&#x4FE1;&#x606F;&#x65F6;&#xFF0C;&#x6BCF;&#x4E2A;&#x7F16;&#x8BD1;&#x5355;&#x5143;&#x5BF9;&#x5E94;&#x4E00;&#x4E2A; <code>DW_TAG_compile_unit</code> &#x7C7B;&#x578B;&#x7684; DIE&#xFF0C;&#x5176;&#x5B50; DIE &#x5305;&#x542B;&#x51FD;&#x6570;&#x3001;&#x53D8;&#x91CF;&#x7B49;&#x4FE1;&#x606F;&#x3002;</p>
@@ -2431,8 +2431,8 @@ body {
     }
 }
 </code></pre>
-<p>&#x6267;&#x884C;&#x6D4B;&#x8BD5; <code>go run main.go ../testdata/loop2</code>&#xFF0C;&#x7A0B;&#x5E8F;&#x8F93;&#x51FA;&#x4E86;&#x5982;&#x4E0B;&#x4FE1;&#x606F;&#xFF1A;</p>
-<pre><code class="lang-bash"> $ go run main.go ../testdata/loop2
+<p>&#x6267;&#x884C;&#x6D4B;&#x8BD5; <code>go run main.go ../testdata/demo</code>&#xFF0C;&#x7A0B;&#x5E8F;&#x8F93;&#x51FA;&#x4E86;&#x5982;&#x4E0B;&#x4FE1;&#x606F;&#xFF1A;</p>
+<pre><code class="lang-bash"> $ go run main.go ../testdata/demo
 
 Tag           Name                      Language   StmtList   LowPC     Ranges   Others
 CompileUnit   sync                      22         0          4724928   0
@@ -2589,7 +2589,7 @@ CompileUnit   reflect                   22         195725     4855840   1376
 }
 </code></pre>
 <p>&#x5728;&#x6267;&#x884C;&#x6D4B;&#x8BD5;&#x4E4B;&#x524D;&#xFF0C;&#x6211;&#x4EEC;&#x4E5F;&#x8BF4;&#x4E00;&#x4E0B;&#x7528;&#x6765;&#x6D4B;&#x8BD5;&#x7684;&#x6E90;&#x7A0B;&#x5E8F;&#xFF0C;&#x6CE8;&#x610F;&#x6211;&#x4EEC;&#x5728;main.main&#x4E2D;&#x5B9A;&#x4E49;&#x4E86;&#x4E00;&#x4E2A;&#x53D8;&#x91CF;pid&#x3002;</p>
-<p><strong>testdata/loop2.go</strong></p>
+<p><strong>testdata/demo.go</strong></p>
 <pre><code class="lang-go"> <span class="hljs-number">1</span>  <span class="hljs-keyword">package</span> main
  <span class="hljs-number">2</span>  
  <span class="hljs-number">3</span>  <span class="hljs-keyword">import</span> <span class="hljs-string">&quot;fmt&quot;</span>
@@ -2607,8 +2607,8 @@ CompileUnit   reflect                   22         195725     4855840   1376
 <span class="hljs-number">20</span>      }
 <span class="hljs-number">21</span>  }
 </code></pre>
-<p>&#x6267;&#x884C;&#x6D4B;&#x8BD5; <code>go run main.go ../testdata/loop2</code>&#xFF0C;&#x7A0B;&#x5E8F;&#x8F93;&#x51FA;&#x5982;&#x4E0B;&#x4FE1;&#x606F;&#xFF1A;</p>
-<pre><code class="lang-bash">$ go run main.go ../testdata/loop2 
+<p>&#x6267;&#x884C;&#x6D4B;&#x8BD5; <code>go run main.go ../testdata/demo</code>&#xFF0C;&#x7A0B;&#x5E8F;&#x8F93;&#x51FA;&#x5982;&#x4E0B;&#x4FE1;&#x606F;&#xFF1A;</p>
+<pre><code class="lang-bash">$ go run main.go ../testdata/demo 
 children: <span class="hljs-literal">true</span>
 offset: 324423
 tag: Subprogram
@@ -2619,7 +2619,7 @@ attr: FrameBase [156] ClassExprLoc
 attr: DeclFile 2 ClassConstant
 attr: External <span class="hljs-literal">true</span> ClassFlag
 
-main.main is defined <span class="hljs-keyword">in</span> /root/debugger101/testdata/loop2.go
+main.main is defined <span class="hljs-keyword">in</span> /root/debugger101/testdata/demo.go
 
 children: <span class="hljs-literal">false</span>
 offset: 324457
@@ -2629,7 +2629,7 @@ attr: DeclLine 16 ClassConstant
 attr: Type 221723 ClassReference
 attr: Location [145 160 127] ClassExprLoc
 </code></pre>
-<p>&#x4E0A;&#x9762;&#x7A0B;&#x5E8F;&#x4E2D;&#x6253;&#x5370;&#x4E86;main.main&#x5BF9;&#x5E94;&#x7684;subprogram&#x7684;&#x8BE6;&#x7EC6;&#x4FE1;&#x606F;&#xFF0C;&#x5E76;&#x5C55;&#x793A;&#x4E86;main.main&#x662F;&#x5B9A;&#x4E49;&#x5728;testdata/loop2.go&#x8FD9;&#x4E2A;&#x6E90;&#x6587;&#x4EF6;&#x4E2D;&#xFF08;&#x884C;&#x4FE1;&#x606F;&#x4F9D;&#x8D56;&#x884C;&#x8868;&#xFF0C;&#x7A0D;&#x540E;&#x4ECB;&#x7ECD;&#xFF09;&#xFF0C;&#x8FD8;&#x5C55;&#x793A;&#x4E86;main.main&#x4E2D;&#x5B9A;&#x4E49;&#x7684;&#x5C40;&#x90E8;&#x53D8;&#x91CF;pid&#x3002;</p>
+<p>&#x4E0A;&#x9762;&#x7A0B;&#x5E8F;&#x4E2D;&#x6253;&#x5370;&#x4E86;main.main&#x5BF9;&#x5E94;&#x7684;subprogram&#x7684;&#x8BE6;&#x7EC6;&#x4FE1;&#x606F;&#xFF0C;&#x5E76;&#x5C55;&#x793A;&#x4E86;main.main&#x662F;&#x5B9A;&#x4E49;&#x5728;testdata/demo.go&#x8FD9;&#x4E2A;&#x6E90;&#x6587;&#x4EF6;&#x4E2D;&#xFF08;&#x884C;&#x4FE1;&#x606F;&#x4F9D;&#x8D56;&#x884C;&#x8868;&#xFF0C;&#x7A0D;&#x540E;&#x4ECB;&#x7ECD;&#xFF09;&#xFF0C;&#x8FD8;&#x5C55;&#x793A;&#x4E86;main.main&#x4E2D;&#x5B9A;&#x4E49;&#x7684;&#x5C40;&#x90E8;&#x53D8;&#x91CF;pid&#x3002;</p>
 <p>&#x904D;&#x5386;&#x7F16;&#x8BD1;&#x5355;&#x5143;CompileUnit&#xFF0C;&#x5E76;&#x4ECE;&#x7F16;&#x8BD1;&#x5355;&#x5143;&#x4E2D;&#x4F9D;&#x6B21;&#x8BFB;&#x53D6;&#x5404;&#x4E2A;&#x51FD;&#x6570;Subprogram&#xFF0C;&#x4EE5;&#x53CA;&#x51FD;&#x6570;&#x4E2D;&#x5B9A;&#x4E49;&#x7684;&#x4E00;&#x7CFB;&#x5217;&#x53D8;&#x91CF;Variable&#x7684;&#x8FC7;&#x7A0B;&#xFF0C;&#x5927;&#x81F4;&#x53EF;&#x4EE5;&#x7531;&#x4E0A;&#x8FF0;&#x793A;&#x4F8B;&#x6240;&#x8986;&#x76D6;&#x3002;&#x5F53;&#x7136;&#x6211;&#x4EEC;&#x8FD8;&#x8981;&#x63D0;&#x53D6;&#x66F4;&#x591A;&#x4FE1;&#x606F;&#xFF0C;&#x6BD4;&#x5982;&#x51FD;&#x6570;&#x5B9A;&#x4E49;&#x5728;&#x6E90;&#x6587;&#x4EF6;&#x4E2D;&#x7684;&#x884C;&#x53F7;&#x4FE1;&#x606F;&#x3001;&#x53D8;&#x91CF;&#x5728;&#x6E90;&#x6587;&#x4EF6;&#x4E2D;&#x7684;&#x884C;&#x53F7;&#x3001;&#x5217;&#x53F7;&#x4FE1;&#x606F;&#x7B49;&#x7B49;&#x3002;</p>
 <h4 id="&#x8BFB;&#x53D6;&#x884C;&#x53F7;&#x8868;&#x4FE1;&#x606F;">&#x8BFB;&#x53D6;&#x884C;&#x53F7;&#x8868;&#x4FE1;&#x606F;</h4>
 <p>&#x6BCF;&#x4E2A;&#x7F16;&#x8BD1;&#x5355;&#x5143;CompileUnit&#x90FD;&#x6709;&#x81EA;&#x5DF1;&#x7684;&#x884C;&#x53F7;&#x8868;&#x4FE1;&#x606F;&#xFF0C;&#x5F53;&#x6211;&#x4EEC;&#x4ECE;DWARF&#x6570;&#x636E;&#x4E2D;&#x8BFB;&#x53D6;&#x51FA;&#x4E00;&#x4E2A;tag&#x7C7B;&#x578B;&#x4E3A;DW_TAG_compile_unit&#x7684;DIE&#x65F6;&#xFF0C;&#x5C31;&#x53EF;&#x4EE5;&#x5C1D;&#x8BD5;&#x53BB;&#x884C;&#x8868;.[z]debug_line&#x4E2D;&#x8BFB;&#x53D6;&#x884C;&#x53F7;&#x8868;&#x4FE1;&#x606F;&#x4E86;&#x3002;&#x8FD9;&#x91CC;debug/dwarf&#x4E5F;&#x63D0;&#x4F9B;&#x4E86;&#x5BF9;&#x5E94;&#x7684;&#x5B9E;&#x73B0;&#xFF0C;dwarf.LineReader&#x6BCF;&#x6B21;&#x4ECE;&#x6307;&#x5B9A;&#x7F16;&#x8BD1;&#x5355;&#x5143;&#x4E2D;&#x8BFB;&#x53D6;&#x4E00;&#x884C;&#x884C;&#x8868;&#x4FE1;&#x606F;dwarf.LineEntry&#x3002;</p>
@@ -2639,7 +2639,7 @@ attr: Location [145 160 127] ClassExprLoc
     ...
     err = parseDwarf(dw)
     ...
-    pc, err := find(<span class="hljs-string">&quot;/root/debugger101/testdata/loop2.go&quot;</span>, <span class="hljs-number">16</span>)
+    pc, err := find(<span class="hljs-string">&quot;/root/debugger101/testdata/demo.go&quot;</span>, <span class="hljs-number">16</span>)
     <span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> {
         <span class="hljs-built_in">panic</span>(err)
     }
@@ -2696,8 +2696,8 @@ attr: Location [145 160 127] ClassExprLoc
     <span class="hljs-keyword">return</span> <span class="hljs-number">0</span>, errors.New(<span class="hljs-string">&quot;not found&quot;</span>)
 }
 </code></pre>
-<p>&#x6211;&#x4EEC;&#x67E5;&#x627E;&#x4E0B;&#x6E90;&#x6587;&#x4EF6;&#x4F4D;&#x7F6E; <code>testdata/loop2.go:16</code>&#x5BF9;&#x5E94;&#x7684;&#x865A;&#x62DF;&#x5730;&#x5740;&#xFF08;&#x5F53;&#x524D;&#x6211;&#x4EEC;&#x662F;&#x786C;&#x7F16;&#x7801;&#x7684;&#x6B64;&#x4F4D;&#x7F6E;&#xFF09;&#xFF0C;&#x6267;&#x884C;&#x6D4B;&#x8BD5; <code>go run main.go ../testdata/loop2</code>&#xFF1A;</p>
-<pre><code class="lang-bash">$ go run main.go ../testdata/loop2
+<p>&#x6211;&#x4EEC;&#x67E5;&#x627E;&#x4E0B;&#x6E90;&#x6587;&#x4EF6;&#x4F4D;&#x7F6E; <code>testdata/demo.go:16</code>&#x5BF9;&#x5E94;&#x7684;&#x865A;&#x62DF;&#x5730;&#x5740;&#xFF08;&#x5F53;&#x524D;&#x6211;&#x4EEC;&#x662F;&#x786C;&#x7F16;&#x7801;&#x7684;&#x6B64;&#x4F4D;&#x7F6E;&#xFF09;&#xFF0C;&#x6267;&#x884C;&#x6D4B;&#x8BD5; <code>go run main.go ../testdata/demo</code>&#xFF1A;</p>
+<pre><code class="lang-bash">$ go run main.go ../testdata/demo
 
 found pc: 0x4b85af
 </code></pre>
@@ -2759,7 +2759,7 @@ found pc: 0x4b85af
     <script>
         var gitbook = gitbook || [];
         gitbook.push(function() {
-            gitbook.page.hasChanged({"page":{"title":"8.7 用Go标准库读取DWARF","level":"1.8.7","depth":2,"next":{"title":"8.8 从标准库到自研：Go DWARF实现参考","level":"1.8.8","depth":2,"path":"8-dwarf/8-gopkg-dwarf-support.md","ref":"8-dwarf/8-gopkg-dwarf-support.md","articles":[]},"previous":{"title":"8.6.3 链接器生成DWARF数据","level":"1.8.6.3","depth":3,"path":"8-dwarf/6-dwarf-generation/3-linker.md","ref":"8-dwarf/6-dwarf-generation/3-linker.md","articles":[]},"dir":"ltr"},"config":{"gitbook":"*","theme":"default","variables":{},"plugins":["numbered-headings","github","intopic-toc","splitter","-lunr","-search","search-pro"],"pluginsConfig":{"disqus":{"shortName":"gitbookuse"},"github":{"url":"https://github.com/hitzhangjie/golang-debugger-book"},"intopic-toc":{"isCollapsed":false,"isScrollspyActive":false,"label":"本文目录","maxDepth":6,"mode":"nested","selector":".markdown-section h1, .markdown-section h2, .markdown-section h3, .markdown-section h4, .markdown-section h5, .markdown-section h6","visible":true},"splitter":{},"search-pro":{},"fontsettings":{"theme":"white","family":"sans","size":2},"highlight":{},"numbered-headings":{},"sharing":{"facebook":true,"twitter":true,"google":false,"weibo":false,"instapaper":false,"vk":false,"all":["facebook","google","twitter","weibo","instapaper"]},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56}},"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"}},"file":{"path":"8-dwarf/7-gopkg-dwarf.md","mtime":"2026-12-25T08:13:12.673Z","type":"markdown"},"gitbook":{"version":"3.2.3","time":"2026-12-25T08:13:39.962Z"},"basePath":"..","book":{"language":""}});
+            gitbook.page.hasChanged({"page":{"title":"8.7 用Go标准库读取DWARF","level":"1.8.7","depth":2,"next":{"title":"8.8 从标准库到自研：Go DWARF实现参考","level":"1.8.8","depth":2,"path":"8-dwarf/8-gopkg-dwarf-support.md","ref":"8-dwarf/8-gopkg-dwarf-support.md","articles":[]},"previous":{"title":"8.6.3 链接器生成DWARF数据","level":"1.8.6.3","depth":3,"path":"8-dwarf/6-dwarf-generation/3-linker.md","ref":"8-dwarf/6-dwarf-generation/3-linker.md","articles":[]},"dir":"ltr"},"config":{"gitbook":"*","theme":"default","variables":{},"plugins":["numbered-headings","github","intopic-toc","splitter","-lunr","-search","search-pro"],"pluginsConfig":{"disqus":{"shortName":"gitbookuse"},"github":{"url":"https://github.com/hitzhangjie/golang-debugger-book"},"intopic-toc":{"isCollapsed":false,"isScrollspyActive":false,"label":"本文目录","maxDepth":6,"mode":"nested","selector":".markdown-section h1, .markdown-section h2, .markdown-section h3, .markdown-section h4, .markdown-section h5, .markdown-section h6","visible":true},"splitter":{},"search-pro":{},"fontsettings":{"theme":"white","family":"sans","size":2},"highlight":{},"numbered-headings":{},"sharing":{"facebook":true,"twitter":true,"google":false,"weibo":false,"instapaper":false,"vk":false,"all":["facebook","google","twitter","weibo","instapaper"]},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56}},"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"}},"file":{"path":"8-dwarf/7-gopkg-dwarf.md","mtime":"2026-12-25T08:18:59.546Z","type":"markdown"},"gitbook":{"version":"3.2.3","time":"2026-12-25T08:19:26.089Z"},"basePath":"..","book":{"language":""}});
         });
     </script>
 </div>

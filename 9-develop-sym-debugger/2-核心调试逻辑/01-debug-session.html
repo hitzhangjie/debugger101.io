@@ -1366,7 +1366,7 @@
                 <a href="15-tinydbg_core.html">
             
                     
-                    9.2.15 godbg core
+                    9.2.15 godbg core（文件解析）
             
                 </a>
             
@@ -1392,7 +1392,7 @@
                 <a href="17-tinydbg_trace.html">
             
                     
-                    9.2.17 godbg trace
+                    9.2.17 godbg trace（后端）
             
                 </a>
             
@@ -1517,72 +1517,7 @@
             
         </li>
     
-        <li class="chapter " data-level="1.9.2.19" data-path="27-debug_continue.html">
-            
-                <a href="27-debug_continue.html">
-            
-                    
-                    9.2.27 godbg> continue
-            
-                </a>
-            
-
-            
-        </li>
-    
-        <li class="chapter " data-level="1.9.2.20" data-path="28-debug_next.html">
-            
-                <a href="28-debug_next.html">
-            
-                    
-                    9.2.28 godbg> next
-            
-                </a>
-            
-
-            
-        </li>
-    
-        <li class="chapter " data-level="1.9.2.21" data-path="29-debug_step.html">
-            
-                <a href="29-debug_step.html">
-            
-                    
-                    9.2.29 godbg> step
-            
-                </a>
-            
-
-            
-        </li>
-    
-        <li class="chapter " data-level="1.9.2.22" data-path="30-debug_pmem.html">
-            
-                <a href="30-debug_pmem.html">
-            
-                    
-                    9.2.30 godbg> pmem
-            
-                </a>
-            
-
-            
-        </li>
-    
-        <li class="chapter " data-level="1.9.2.23" data-path="31-debug_regs.html">
-            
-                <a href="31-debug_regs.html">
-            
-                    
-                    9.2.31 godbg> regs
-            
-                </a>
-            
-
-            
-        </li>
-    
-        <li class="chapter " data-level="1.9.2.24" data-path="32-debug_funcs.html">
+        <li class="chapter " data-level="1.9.2.19" data-path="32-debug_funcs.html">
             
                 <a href="32-debug_funcs.html">
             
@@ -1595,12 +1530,12 @@
             
         </li>
     
-        <li class="chapter " data-level="1.9.2.25" data-path="33-debug_vars.html">
+        <li class="chapter " data-level="1.9.2.20" data-path="33-debug_vars.html">
             
                 <a href="33-debug_vars.html">
             
                     
-                    9.2.33 godbg> vars
+                    9.2.33 godbg> print（一）变量定位
             
                 </a>
             
@@ -1608,7 +1543,7 @@
             
         </li>
     
-        <li class="chapter " data-level="1.9.2.26" data-path="34-debug_bt.html">
+        <li class="chapter " data-level="1.9.2.21" data-path="34-debug_bt.html">
             
                 <a href="34-debug_bt.html">
             
@@ -1621,12 +1556,51 @@
             
         </li>
     
-        <li class="chapter " data-level="1.9.2.27" data-path="100-debug_goroutines.html">
+        <li class="chapter " data-level="1.9.2.22" data-path="35-debug_list.html">
+            
+                <a href="35-debug_list.html">
+            
+                    
+                    9.2.35 godbg> list
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.23" data-path="36-debug_print.html">
+            
+                <a href="36-debug_print.html">
+            
+                    
+                    9.2.36 godbg> print（二）表达式求值
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.24" data-path="37-debug_set.html">
+            
+                <a href="37-debug_set.html">
+            
+                    
+                    9.2.37 godbg> set
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.25" data-path="100-debug_goroutines.html">
             
                 <a href="100-debug_goroutines.html">
             
                     
-                    9.2.38 goroutines：列举全部 goroutine
+                    9.2.38 godbg> goroutines
             
                 </a>
             
@@ -1634,12 +1608,25 @@
             
         </li>
     
-        <li class="chapter " data-level="1.9.2.28" data-path="100-multi-threads.html">
+        <li class="chapter " data-level="1.9.2.26" data-path="39-debug_stepout.html">
+            
+                <a href="39-debug_stepout.html">
+            
+                    
+                    9.2.39 godbg> stepout
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.27" data-path="100-multi-threads.html">
             
                 <a href="100-multi-threads.html">
             
                     
-                    9.2.40 goroutine 逻辑切换与多线程调试
+                    9.2.40 godbg> goroutine 逻辑切换
             
                 </a>
             
@@ -1647,12 +1634,311 @@
             
         </li>
     
-        <li class="chapter " data-level="1.9.2.29" data-path="100-how_listfunctions_work.html">
+        <li class="chapter " data-level="1.9.2.28" data-path="41-debug_threads.html">
             
-                <a href="100-how_listfunctions_work.html">
+                <a href="41-debug_threads.html">
             
                     
-                    9.2.100 how ListFunctions work
+                    9.2.41 godbg> threads/thread
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.29" data-path="42-debug_call.html">
+            
+                <a href="42-debug_call.html">
+            
+                    
+                    9.2.42 godbg> call
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.30" data-path="43-debug_next.html">
+            
+                <a href="43-debug_next.html">
+            
+                    
+                    9.2.43 godbg> next（源码级）
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.31" data-path="44-debug_step.html">
+            
+                <a href="44-debug_step.html">
+            
+                    
+                    9.2.44 godbg> step（源码级）
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.32" data-path="45-debug_step_instruction.html">
+            
+                <a href="45-debug_step_instruction.html">
+            
+                    
+                    9.2.45 godbg> step-instruction
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.33" data-path="46-debug_next_instruction.html">
+            
+                <a href="46-debug_next_instruction.html">
+            
+                    
+                    9.2.46 godbg> next-instruction
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.34" data-path="47-debug_core_command.html">
+            
+                <a href="47-debug_core_command.html">
+            
+                    
+                    9.2.47 godbg core：命令与只读会话
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.35" data-path="48-debug_args.html">
+            
+                <a href="48-debug_args.html">
+            
+                    
+                    9.2.48 godbg> args
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.36" data-path="49-debug_locals.html">
+            
+                <a href="49-debug_locals.html">
+            
+                    
+                    9.2.49 godbg> locals
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.37" data-path="50-debug_vars.html">
+            
+                <a href="50-debug_vars.html">
+            
+                    
+                    9.2.50 godbg> vars
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.38" data-path="51-debug_whatis.html">
+            
+                <a href="51-debug_whatis.html">
+            
+                    
+                    9.2.51 godbg> whatis
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.39" data-path="52-debug_ptype.html">
+            
+                <a href="52-debug_ptype.html">
+            
+                    
+                    9.2.52 godbg> ptype
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.40" data-path="53-debug_types.html">
+            
+                <a href="53-debug_types.html">
+            
+                    
+                    9.2.53 godbg> types
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.41" data-path="54-debug_frame.html">
+            
+                <a href="54-debug_frame.html">
+            
+                    
+                    9.2.54 godbg> frame
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.42" data-path="55-debug_up.html">
+            
+                <a href="55-debug_up.html">
+            
+                    
+                    9.2.55 godbg> up
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.43" data-path="56-debug_down.html">
+            
+                <a href="56-debug_down.html">
+            
+                    
+                    9.2.56 godbg> down
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.44" data-path="57-debug_deferred.html">
+            
+                <a href="57-debug_deferred.html">
+            
+                    
+                    9.2.57 godbg> deferred
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.45" data-path="58-debug_display.html">
+            
+                <a href="58-debug_display.html">
+            
+                    
+                    9.2.58 godbg> display
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.46" data-path="59-debug_config.html">
+            
+                <a href="59-debug_config.html">
+            
+                    
+                    9.2.59 godbg> config
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.47" data-path="60-debug_dump.html">
+            
+                <a href="60-debug_dump.html">
+            
+                    
+                    9.2.60 godbg> dump
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.48" data-path="61-debug_rebuild.html">
+            
+                <a href="61-debug_rebuild.html">
+            
+                    
+                    9.2.61 godbg> rebuild
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.49" data-path="62-debug_pmem_alias.html">
+            
+                <a href="62-debug_pmem_alias.html">
+            
+                    
+                    9.2.62 godbg> examinemem / x
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.50" data-path="63-debug_regs_alias.html">
+            
+                <a href="63-debug_regs_alias.html">
+            
+                    
+                    9.2.63 godbg> regs
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.51" data-path="65-summary.html">
+            
+                <a href="65-summary.html">
+            
+                    
+                    9.2.65 9.2 能力收口
             
                 </a>
             
@@ -1815,6 +2101,19 @@
             
                     
                     9.3.110 如何实现确定性调试
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.3.12" data-path="../3-高级功能扩展/111-howto_smoke_testing.html">
+            
+                <a href="../3-高级功能扩展/111-howto_smoke_testing.html">
+            
+                    
+                    9.3.111 冒烟测试机制
             
                 </a>
             
@@ -2338,636 +2637,660 @@ body {
 </style></p>
 <h2 id="debug-session">Debug Session</h2>
 <h3 id="&#x5B9E;&#x73B0;&#x76EE;&#x6807;">&#x5B9E;&#x73B0;&#x76EE;&#x6807;</h3>
-<p>&#x540E;&#x9762;&#x7684;attach&#x3001;exec&#x3001;debug&#x3001;core&#x3001;connect&#xFF0C;&#x8FD9;&#x51E0;&#x4E2A;&#x547D;&#x4EE4;&#x672C;&#x8D28;&#x4E0A;&#x90FD;&#x662F;&#x542F;&#x52A8;&#x4E00;&#x4E2A;debugger backend&#xFF0C;&#x7136;&#x540E;&#x8BA9;debugger frontend&#x548C;debugger backend&#x5EFA;&#x7ACB;&#x8FDE;&#x63A5;&#x7684;&#x64CD;&#x4F5C;&#x3002;</p>
-<p>&#x5728;&#x5EFA;&#x7ACB;&#x8FDE;&#x63A5;&#x4E4B;&#x540E;&#xFF0C;debugger frontend&#x5C31;&#x9700;&#x8981;&#x5EFA;&#x7ACB;&#x4E00;&#x4E2A;&#x8C03;&#x8BD5;&#x4F1A;&#x8BDD;&#x4E86;&#xFF0C;&#x8C03;&#x8BD5;&#x4F1A;&#x8BDD;&#x4E2D;&#x6211;&#x4EEC;&#x53EF;&#x4EE5;&#x952E;&#x5165;&#x8C03;&#x8BD5;&#x547D;&#x4EE4; <code>godbg&gt; COMMAND [flags] [args]</code> &#x8FDB;&#x884C;&#x8C03;&#x8BD5;&#x3002;</p>
-<p>&#x5728;&#x7B2C;5.7&#x8282;&#x642D;&#x5EFA;&#x8C03;&#x8BD5;&#x5668;&#x9AA8;&#x67B6;&#x65F6;&#xFF0C;&#x6211;&#x4EEC;&#x5DF2;&#x7ECF;&#x4ECB;&#x7ECD;&#x8FC7;&#x5982;&#x4F55;&#x5B9E;&#x73B0;&#x4E00;&#x4E2A;&#x4EA4;&#x4E92;&#x5F0F;&#x8C03;&#x8BD5;&#x4F1A;&#x8BDD;&#x4E86;&#xFF08;&#x7B2C;6.5&#x8282;&#x5728;&#x6B64;&#x57FA;&#x7840;&#x4E0A;&#x8865;&#x5145;&#x4E86; --init &#x811A;&#x672C;&#x56DE;&#x653E;&#x80FD;&#x529B;&#xFF09;&#x3002;&#x8FD9;&#x91CC;&#xFF0C;&#x5176;&#x5B9E;&#x5927;&#x540C;&#x5C0F;&#x5F02;&#xFF0C;&#x5C24;&#x5176;&#x662F;&#x6211;&#x4EEC;&#x5BF9; go-delve/delve &#x8FDB;&#x884C;&#x4E86;&#x5927;&#x5E45;&#x7B80;&#x5316;&#x4E4B;&#x540E;&#xFF1A;</p>
-<ul>
-<li>&#x79FB;&#x9664;&#x4E86;&#x5206;&#x9875;&#x8F93;&#x51FA;&#x64CD;&#x4F5C;&#xFF0C;&#x5C3D;&#x7BA1;&#x5B83;&#x5728;&#x8F93;&#x51FA;&#x5927;&#x91CF;&#x6570;&#x636E;&#x65F6;&#x6BD4;&#x8F83;&#x6709;&#x7528;&#xFF08;&#x6BD4;&#x5982;print&#x4E00;&#x4E2A;&#x6570;&#x636E;&#x6BD4;&#x8F83;&#x591A;&#x7684;&#x53D8;&#x91CF;&#x3001;bt&#x6253;&#x5370;&#x4E00;&#x4E2A;&#x6BD4;&#x8F83;&#x6DF1;&#x7684;&#x8C03;&#x7528;&#x6808;&#x3001;goroutines&#x663E;&#x793A;&#x6240;&#x6709;goroutines&#x5217;&#x8868;&#x7B49;&#xFF09;&#xFF1B;</li>
-<li>&#x79FB;&#x9664;&#x4E86;starlark&#x652F;&#x6301;&#xFF0C;&#x5C3D;&#x7BA1;repl&#x7684;&#x65B9;&#x5F0F;&#x4EA4;&#x4E92;&#x5F0F;&#x6267;&#x884C;starlark&#x547D;&#x4EE4;&#x3001;&#x6216;&#x8005;source&#x6267;&#x884C;starlark&#x811A;&#x672C;&#x5F88;&#x9177;&#x3001;&#x80FD;&#x8FDB;&#x4E00;&#x6B65;&#x589E;&#x5F3A;&#x8C03;&#x8BD5;&#x5668;&#x80FD;&#x529B;&#xFF1B;</li>
-<li>&#x79FB;&#x9664;&#x4E86;&#x8BED;&#x6CD5;&#x9AD8;&#x4EAE;&#x652F;&#x6301;&#xFF0C;&#x5C3D;&#x7BA1;list&#x5C55;&#x793A;&#x6E90;&#x7801;&#x65F6;&#x3001;bt&#x6253;&#x5370;&#x5806;&#x6808;&#x65F6;&#x3001;whatis&#x67E5;&#x770B;&#x7C7B;&#x578B;&#x5B9A;&#x4E49;&#x65F6;&#x53EF;&#x4EE5;&#x8BA9;&#x53EF;&#x8BFB;&#x6027;&#x66F4;&#x597D;&#xFF1B;</li>
-</ul>
-<p>OK&#xFF0C;&#x4F60;&#x4EEC;&#x80AF;&#x5B9A;&#x77E5;&#x9053;&#x6211;&#x4EEC;&#x79FB;&#x9664;&#x7684;&#x539F;&#x56E0;&#xFF0C;&#x6211;&#x4EEC;&#x60F3;&#x6700;&#x5927;&#x7A0B;&#x5EA6;&#x7B80;&#x5316;&#x6211;&#x4EEC;&#x7684;demo tinydbg&#x3002;&#x5176;&#x5B9E;&#x5BF9;&#x4E8E;&#x4E0A;&#x8FF0;&#x6BCF;&#x4E2A;&#x7279;&#x6027;&#xFF0C;&#x6211;&#x4EEC;&#x90FD;&#x5728; &#x201C;9.3 &#x9AD8;&#x7EA7;&#x529F;&#x80FD;&#x6269;&#x5C55;&#x4E2D;&#x201D; &#x7AE0;&#x8282;&#x8FDB;&#x884C;&#x4E86;&#x4ECB;&#x7ECD;&#xFF0C;&#x4F46;&#x662F;&#x4E0D;&#x5E0C;&#x671B;tinydbg&#x4E2D;&#x4FDD;&#x7559;&#x76F8;&#x5173;&#x7684;&#x4EE3;&#x7801;&#xFF0C;&#x56E0;&#x4E3A;&#x4EE3;&#x7801;&#x5F88;&#x590D;&#x6742;&#x3001;&#x8BFB;&#x8005;&#x5BB9;&#x6613;&#x6DF9;&#x6CA1;&#x5728;&#x4EE3;&#x7801;&#x6D2A;&#x6D41;&#x4E2D;&#x3002;</p>
-<p>&#x8FD9;&#x91CC;&#x7B80;&#x5316;&#x540E;&#x7684;&#x8C03;&#x8BD5;&#x4F1A;&#x8BDD;&#xFF0C;&#x4E0E;&#x7B2C;6&#x7AE0;&#x4E2D;&#x7684;&#x8C03;&#x8BD5;&#x4F1A;&#x8BDD;&#x5BF9;&#x6BD4;&#xFF0C;&#x6709;&#x54EA;&#x4E9B;&#x533A;&#x522B;&#x5462;&#xFF1F;&#x4E3B;&#x8981;&#x662F;&#x5B9E;&#x73B0;&#x4E86;&#x524D;&#x540E;&#x7AEF;&#x5206;&#x79BB;&#x5F0F;&#x67B6;&#x6784;&#xFF0C;&#x7136;&#x540E;&#x524D;&#x540E;&#x7AEF;&#x57FA;&#x4E8E;JSON-RPC&#x8FDB;&#x884C;&#x901A;&#x4FE1;&#xFF0C;&#x5F53;&#x6211;&#x4EEC;&#x5728;&#x8C03;&#x8BD5;&#x4F1A;&#x8BDD;&#x4E2D;&#x6267;&#x884C;&#x4E00;&#x4E2A;&#x8C03;&#x8BD5;&#x547D;&#x4EE4;&#x65F6;&#xFF0C;&#x8C03;&#x8BD5;&#x4F1A;&#x8BDD;&#x4F1A;&#x89E3;&#x6790;&#x8C03;&#x8BD5;&#x547D;&#x4EE4;&#x3001;&#x9009;&#x9879;&#x3001;&#x53C2;&#x6570;&#xFF0C;&#x7136;&#x540E;&#x4F1A;&#x8F6C;&#x6362;&#x4E3A;&#x5BF9;&#x5E94;&#x7684;client&#x65B9;&#x6CD5;&#x8C03;&#x7528;&#xFF0C;client&#x672C;&#x5730;&#x65B9;&#x6CD5;&#x6869;&#x4EE3;&#x7801;&#x4F1A;&#x8F6C;&#x5316;&#x4E3A;&#x5BF9;debugger backend&#x7684;&#x63A5;&#x53E3;&#x65B9;&#x6CD5;&#x8C03;&#x7528;&#xFF0C;debugger backend&#x518D;&#x6267;&#x884C;&#x5BF9;tracee&#x7684;&#x63A7;&#x5236;&#x3002;&#x6211;&#x4EEC;&#x4E3B;&#x8981;&#x662F;&#x4ECB;&#x7ECD;&#x8FD9;&#x4E2A;&#x90E8;&#x5206;&#x7684;&#x5B9E;&#x73B0;&#x7EC6;&#x8282;&#x3002;</p>
-<h3 id="&#x57FA;&#x7840;&#x77E5;&#x8BC6;">&#x57FA;&#x7840;&#x77E5;&#x8BC6;</h3>
-<p>&#x4E0B;&#x56FE;&#x5C55;&#x793A;&#x4E86; <code>godbg attach &lt;pid&gt;</code> &#x542F;&#x52A8;&#x4E00;&#x4E2A;&#x4E00;&#x4E2A;&#x8C03;&#x8BD5;&#x5668;backend&#xFF0C;&#x4EE5;&#x53CA;&#x5728;&#x8C03;&#x8BD5;&#x4F1A;&#x8BDD;&#x4E2D;&#x6267;&#x884C;&#x547D;&#x4EE4; <code>godbg&gt; COMMAND [flags] [args]</code> &#x8FC7;&#x7A0B;&#x4E2D;&#x7684;&#x8BE6;&#x7EC6;&#x4EA4;&#x4E92;&#x8FC7;&#x7A0B;&#x3001;&#x5173;&#x952E;&#x5904;&#x7406;&#x903B;&#x8F91;&#x3002;</p>
-<p><img alt="how debugsession works" src="assets/how_debugsession_works.png" width="720px"></p>
-<p>&#x8FD9;&#x4E2A;&#x65F6;&#x5E8F;&#x56FE;&#x4ECB;&#x7ECD;&#x4E86;&#x8C03;&#x8BD5;&#x671F;&#x95F4;&#x7684;&#x4E24;&#x4E2A;&#x91CD;&#x8981;&#x6B65;&#x9AA4;&#xFF1A;</p>
-<ul>
-<li>&#x7B2C;1&#x90E8;&#x5206;&#x542F;&#x52A8;&#x4E00;&#x4E2A;&#x8C03;&#x8BD5;&#x5668;backend&#x7684;&#x64CD;&#x4F5C;&#xFF0C;&#x8FD9;&#x90E8;&#x5206;&#x5C06;&#x5728;&#x4ECB;&#x7ECD;attach&#x64CD;&#x4F5C;&#x7684;&#x5B9E;&#x73B0;&#x65F6;&#x8FDB;&#x884C;&#x4ECB;&#x7ECD;&#xFF0C;&#x672C;&#x8282;&#x5148;&#x4E0D;&#x5C55;&#x5F00;&#xFF1B;</li>
-<li>&#x7B2C;2&#x90E8;&#x5206;&#x8C03;&#x8BD5;&#x4F1A;&#x8BDD;&#x4E2D;&#x6267;&#x884C;&#x8C03;&#x8BD5;&#x547D;&#x4EE4;&#x7684;&#x64CD;&#x4F5C;&#xFF0C;&#x8FD9;&#x662F;&#x672C;&#x5C0F;&#x8282;&#x6211;&#x4EEC;&#x8981;&#x4ECB;&#x7ECD;&#x7684;&#x91CD;&#x70B9;&#x5185;&#x5BB9;&#xFF1B;</li>
-</ul>
-<p>&#x7B80;&#x5355;&#x8BB2;&#x8C03;&#x8BD5;&#x4F1A;&#x8BDD;&#x5C31;&#x662F;&#x4E00;&#x4E2A;&#x4EA4;&#x4E92;&#x5F0F;&#x8C03;&#x8BD5;&#x7A97;&#x53E3;&#xFF0C;&#x5141;&#x8BB8;&#x4F60;&#x8F93;&#x5165;&#x8C03;&#x8BD5;&#x547D;&#x4EE4;&#xFF0C;&#x5E76;&#x5C55;&#x793A;&#x8C03;&#x8BD5;&#x7ED3;&#x679C;&#xFF0C;&#x5982;&#x6B64;&#x53CD;&#x590D;&#x76F4;&#x5230;&#x7ED3;&#x675F;&#x8C03;&#x8BD5;&#x3002;&#x9ED8;&#x8BA4;&#x60C5;&#x51B5;&#x4E0B;&#x8C03;&#x8BD5;&#x4F1A;&#x8BDD;&#x5C31;&#x662F;&#x4E00;&#x4E2A;&#x4EA4;&#x4E92;&#x5F0F;&#x7684;&#x547D;&#x4EE4;&#x884C;&#x7A97;&#x53E3;&#xFF0C;&#x4ECE;stdin&#x8BFB;&#x53D6;&#x8C03;&#x8BD5;&#x547D;&#x4EE4;&#xFF0C;&#x7136;&#x540E;&#x5728;stdout&#x3001;stderr&#x8F93;&#x51FA;&#x8C03;&#x8BD5;&#x7ED3;&#x679C;&#x3002;&#x9664;&#x975E;&#x4F60;&#x60F3;&#x4EE5;&#x975E;&#x4EA4;&#x4E92;&#x5F0F;&#x7684;&#x65B9;&#x5F0F;&#x8FDB;&#x884C;&#x8C03;&#x8BD5;&#xFF0C;&#x5982; <code>tinydbg debug --allow-non-terminal-interactive</code> &#x663E;&#x793A;&#x58F0;&#x660E;&#x975E;&#x4EA4;&#x4E92;&#x5F0F;&#x65B9;&#x5F0F;&#x5E76;&#x8BBE;&#x7F6E;&#x6B63;&#x786E;&#x7684;IO&#x91CD;&#x5B9A;&#x5411;&#x3002;</p>
-<pre><code class="lang-bash">tinydbg <span class="hljs-built_in">help</span> debug
-Compiles your program with optimizations disabled, starts and attaches to it.
-
-By default, with no arguments, Delve will compile the <span class="hljs-string">&apos;main&apos;</span> package <span class="hljs-keyword">in</span> the
-current directory, and begin to debug it. Alternatively you can specify a
-package name and Delve will compile that package instead, and begin a new debug
-session.
-
-Usage:
-  tinydbg debug [package] [flags]
-...
-
-Global Flags:
-    --allow-non-terminal-interactive   Allows interactive sessions of Delve that don<span class="hljs-string">&apos;t have a terminal as stdin, stdout and stderr
--r, --redirect stringArray             Specifies redirect rules for target process (see &apos;</span>dlv <span class="hljs-built_in">help</span> redirect<span class="hljs-string">&apos;)
-    ...
-</span></code></pre>
-<p>OK&#xFF0C;&#x4E0B;&#x9762;&#x6211;&#x4EEC;&#x4ECB;&#x7ECD;&#x4E0B;&#x8FD9;&#x5757;&#x7684;&#x8C03;&#x8BD5;&#x4F1A;&#x8BDD;&#x521D;&#x59CB;&#x5316;&#x3001;&#x8F93;&#x5165;&#x8C03;&#x8BD5;&#x547D;&#x4EE4;&#x8FDB;&#x884C;&#x8C03;&#x8BD5;&#x7684;&#x4E3B;&#x6D41;&#x7A0B;&#x3002;</p>
-<h3 id="&#x4EE3;&#x7801;&#x5B9E;&#x73B0;">&#x4EE3;&#x7801;&#x5B9E;&#x73B0;</h3>
-<h4 id="&#x8C03;&#x8BD5;&#x5668;&#x524D;&#x7AEF;&#x521D;&#x59CB;&#x5316;&#x8C03;&#x8BD5;&#x4F1A;&#x8BDD;">&#x8C03;&#x8BD5;&#x5668;&#x524D;&#x7AEF;&#x521D;&#x59CB;&#x5316;&#x8C03;&#x8BD5;&#x4F1A;&#x8BDD;</h4>
-<p>&#x4EC0;&#x4E48;&#x60C5;&#x51B5;&#x4E0B;&#x4F1A;&#x542F;&#x52A8;&#x4E00;&#x4E2A;&#x8C03;&#x8BD5;&#x4F1A;&#x8BDD;&#x5462;&#xFF1F;</p>
-<ul>
-<li>&#x672C;&#x5730;&#x8C03;&#x8BD5;&#x65F6;&#x603B;&#x662F;&#x4F1A;&#x521B;&#x5EFA;&#x4E00;&#x4E2A;&#x8C03;&#x8BD5;&#x4F1A;&#x8BDD;&#xFF0C;&#x4E0D;&#x7BA1;&#x662F;&#x6267;&#x884C;attach&#x3001;debug&#x3001;exec&#x3001;core&#xFF0C;&#x6B64;&#x65F6;&#x8C03;&#x8BD5;&#x5668;&#x524D;&#x7AEF;&#x3001;&#x540E;&#x7AEF;&#x4F4D;&#x4E8E;&#x540C;&#x4E00;&#x4E2A;&#x8C03;&#x8BD5;&#x5668;&#x8FDB;&#x7A0B;&#x4E2D;&#xFF0C;&#x5B83;&#x4EEC;&#x901A;&#x8FC7;net.Pipe&#x8FDB;&#x884C;&#x901A;&#x4FE1;&#xFF1B;</li>
-<li>&#x8FDC;&#x7A0B;&#x8C03;&#x8BD5;&#x65F6;&#x8C03;&#x8BD5;&#x5668;&#x524D;&#x540E;&#x7AEF;&#x5206;&#x79BB;&#xFF0C;&#x540E;&#x7AEF;&#x5355;&#x72EC;&#x4E00;&#x4E2A;&#x8FDB;&#x7A0B;&#x4E14;&#x6CA1;&#x6709;&#x63A7;&#x5236;&#x7EC8;&#x7AEF;&#xFF0C;&#x8C03;&#x8BD5;&#x5668;&#x524D;&#x7AEF;&#x901A;&#x8FC7;connect&#x547D;&#x4EE4;&#x8FDE;&#x63A5;&#x5230;&#x8C03;&#x8BD5;&#x5668;&#x540E;&#x7AEF;&#xFF0C;&#x524D;&#x540E;&#x7AEF;&#x901A;&#x8FC7;net.TCPConn&#x6216;&#x8005;net.UnixConn&#x8FDB;&#x884C;&#x901A;&#x4FE1;&#x3002;&#x8C03;&#x8BD5;&#x5668;&#x524D;&#x7AEF;&#x4F1A;&#x521D;&#x59CB;&#x5316;&#x4E00;&#x4E2A;&#x8C03;&#x8BD5;&#x4F1A;&#x8BDD;&#xFF0C;&#x7528;&#x6237;&#x901A;&#x8FC7;&#x8FD9;&#x4E2A;&#x8C03;&#x8BD5;&#x4F1A;&#x8BDD;&#x8FDB;&#x884C;&#x4EA4;&#x4E92;&#x3002;</li>
-</ul>
-<p>&#x5982;&#x679C;&#x54B1;&#x4EEC;&#x662F;&#x672C;&#x5730;&#x8C03;&#x8BD5;&#xFF0C;&#x6267;&#x884C;&#x7684;&#x662F;attach&#x547D;&#x4EE4;&#xFF0C;&#x90A3;&#x4E48;&#x5EFA;&#x7ACB;&#x8C03;&#x8BD5;&#x4F1A;&#x8BDD;&#x7684;&#x4EE3;&#x7801;&#x8DEF;&#x5F84;&#x662F;&#xFF1A;</p>
-<pre><code class="lang-bash">main.go:main.main
-    \--&gt; cmds.New(<span class="hljs-literal">false</span>).Execute()
-            \--&gt; attachCommand.Run()
-                    \--&gt; attachCmd(...)
-                            \--&gt; execute(pid, args, conf, <span class="hljs-string">&quot;&quot;</span>, debugger.ExecutingOther, args, buildFlags)
-</code></pre>
-<p>&#x5728;execute&#x51FD;&#x6570;&#x4E2D;&#xFF0C;&#x4F1A;&#x6839;&#x636E;&#x662F;&#x672C;&#x5730;&#x8C03;&#x8BD5;&#x8FD8;&#x662F;&#x8FDC;&#x7A0B;&#x8C03;&#x8BD5;&#xFF0C;&#x6765;&#x7528;&#x4E0D;&#x540C;&#x7684;&#x65B9;&#x6CD5;&#x521D;&#x59CB;&#x5316;RPC&#x670D;&#x52A1;&#x5C42;&#xFF1A;</p>
-<ul>
-<li>&#x672C;&#x5730;&#x8C03;&#x8BD5;(&#x672A;&#x6307;&#x5B9A;--headless)&#xFF1A;setup client/server communicate via preConnectedListener+net.Pipe</li>
-<li>&#x8FDC;&#x7A0B;&#x8C03;&#x8BD5;(&#x6307;&#x5B9A;&#x4E86;--headless): setup client/server communicate via net.TCPListener+net.TCPConn or net.UnixListener+net.UnixConn</li>
-</ul>
-<p>&#x5982;&#x679C;&#x6267;&#x884C;&#x7684;&#x662F;exec&#x547D;&#x4EE4;&#xFF0C;&#x90A3;&#x4E48;&#x5EFA;&#x7ACB;&#x8C03;&#x8BD5;&#x4F1A;&#x8BDD;&#x7684;&#x4EE3;&#x7801;&#x8DEF;&#x5F84;&#x662F;&#xFF1A;</p>
-<pre><code class="lang-bash">main.go:main.main
-    \--&gt; cmds.New(<span class="hljs-literal">false</span>).Execute()
-            \--&gt; <span class="hljs-built_in">exec</span>Command.Run()
-                    \--&gt; execute(0, args, conf, <span class="hljs-string">&quot;&quot;</span>, debugger.ExecutingExistingFile, args, buildFlags)
-</code></pre>
-<p>&#x5982;&#x679C;&#x6267;&#x884C;&#x7684;&#x662F;debug&#x547D;&#x4EE4;&#xFF0C;&#x90A3;&#x4E48;&#x5EFA;&#x7ACB;&#x8C03;&#x8BD5;&#x4F1A;&#x8BDD;&#x7684;&#x4EE3;&#x7801;&#x8DEF;&#x5F84;&#x662F;&#xFF1A;</p>
-<pre><code class="lang-bash">main.go:main.main
-    \--&gt; cmds.New(<span class="hljs-literal">false</span>).Execute()
-            \--&gt; debugCommand.Run()
-                    \--&gt; debugCmd(...)
-                            \--&gt; execute(0, processArgs, conf, <span class="hljs-string">&quot;&quot;</span>, debugger.ExecutingGeneratedFile, dlvArgs, buildFlags)
-</code></pre>
-<p>&#x5982;&#x679C;&#x6267;&#x884C;&#x7684;&#x662F;core&#x547D;&#x4EE4;&#xFF0C;&#x90A3;&#x4E48;&#x5EFA;&#x7ACB;&#x8C03;&#x8BD5;&#x4F1A;&#x8BDD;&#x7684;&#x4EE3;&#x7801;&#x8DEF;&#x5F84;&#x662F;&#xFF1A;</p>
-<pre><code class="lang-bash">main.go:main.main
-    \--&gt; cmds.New(<span class="hljs-literal">false</span>).Execute()
-            \--&gt; coreCommand.Run()
-                    \--&gt; coreCmd(...)
-                            \--&gt; execute(0, []string{args[0]}, conf, args[1], debugger.ExecutingOther, args, buildFlags)
-</code></pre>
-<p>&#x5982;&#x679C;&#x54B1;&#x4EEC;&#x5F88;&#x660E;&#x786E;&#x5C31;&#x662F;&#x8FDC;&#x7A0B;&#x8C03;&#x8BD5;&#xFF0C;&#x6267;&#x884C;&#x7684;&#x662F;connect&#x547D;&#x4EE4;&#xFF0C;&#x90A3;&#x4E48;&#x5EFA;&#x7ACB;&#x8C03;&#x8BD5;&#x4F1A;&#x8BDD;&#x7684;&#x4EE3;&#x7801;&#x8DEF;&#x5F84;&#x662F;&#xFF1A;</p>
-<pre><code class="lang-bash">main.go:main.main
-    \--&gt; cmds.New(<span class="hljs-literal">false</span>).Execute()
-            \--&gt; connectCommand.Run()
-                    \--&gt; connectCmd(...)
-                            \--&gt; connect(addr, nil, conf)
-</code></pre>
-<p>&#x8FD9;&#x91CC;&#x8BB2;&#x7684;&#x662F;&#x8C03;&#x8BD5;&#x5668;&#x524D;&#x540E;&#x7AEF;&#x5982;&#x4F55;&#x8FDE;&#x63A5;&#x8D77;&#x6765;&#xFF0C;&#x6211;&#x4EEC;&#x8FD8;&#x9700;&#x8981;&#x770B;&#x770B;&#x8C03;&#x8BD5;&#x524D;&#x7AEF;&#x5982;&#x4F55;&#x8F93;&#x51FA; &quot;godbg&gt; &quot; &#x4EE5;&#x53CA;&#x5982;&#x4F55;&#x89E3;&#x6790;&#x547D;&#x4EE4;&#x3001;&#x89E3;&#x6790;&#x4E3A;&#x672C;&#x5730;client&#x65B9;&#x6CD5;&#x8C03;&#x7528;&#x3002;</p>
-<p>&#x672C;&#x5730;&#x8C03;&#x8BD5;&#x8FC7;&#x7A0B;&#x4E2D;&#x7684;execute&#x65B9;&#x6CD5;&#xFF0C;&#x548C;&#x8FD9;&#x91CC;&#x8FDC;&#x7A0B;&#x8C03;&#x8BD5;&#x4E2D;&#x7684;connect&#x65B9;&#x6CD5;&#xFF0C;&#x90FD;&#x6D89;&#x53CA;&#x5230;&#x521D;&#x59CB;&#x5316;&#x8C03;&#x8BD5;&#x4F1A;&#x8BDD;&#x7684;&#x52A8;&#x4F5C;&#x3002;</p>
-<p>&#x672C;&#x5730;&#x8C03;&#x8BD5;&#x4E2D;execute&#x65B9;&#x6CD5;&#x6700;&#x7EC8;&#x4F1A;&#x8C03;&#x7528;connect&#x65B9;&#x6CD5;&#xFF0C;&#x53EA;&#x4E0D;&#x8FC7; <code>listener.Addr().String()==&quot;&quot; &amp;&amp; clientConn != nil</code>&#xFF0C;&#x6B64;&#x65F6;client&#x5C31;&#x4F7F;&#x7528;clientConn&#x4E0E;net.Pipe&#x53E6;&#x4E00;&#x7AEF;&#x7684;server&#x8FDB;&#x884C;&#x901A;&#x4FE1;&#x3002;&#x800C;&#x8FDC;&#x7A0B;&#x6A21;&#x5F0F;&#x65F6;, <code>listener.Addr().String() != &quot;&quot; &amp;&amp; clientConn == nil</code>&#xFF0C;&#x6B64;&#x65F6;client&#x5C31;&#x4F1A;&#x4F7F;&#x7528;netDial(listener.Addr().String())&#x65B0;&#x5EFA;&#x8FDE;&#x63A5;&#x5E76;&#x4E0E;server&#x7AEF;&#x901A;&#x4FE1;&#x3002;&#x6700;&#x540E;&#x5728;connect&#x6700;&#x540E;&#xFF0C;&#x4F1A;&#x5B8C;&#x6210;&#x8C03;&#x8BD5;&#x4F1A;&#x8BDD;&#x7684;&#x5EFA;&#x7ACB;&#xFF0C;&#x5E76;&#x8FD0;&#x884C;&#x8C03;&#x8BD5;&#x4F1A;&#x8BDD;&#x3002;</p>
-<pre><code class="lang-go"><span class="hljs-keyword">func</span> execute(attachPid <span class="hljs-keyword">int</span>, processArgs []<span class="hljs-keyword">string</span>, ...) <span class="hljs-keyword">int</span> {
-    ...
-
-    <span class="hljs-keyword">var</span> listener net.Listener
-    <span class="hljs-keyword">var</span> clientConn net.Conn
-
-    <span class="hljs-comment">// Make a TCP listener</span>
-    <span class="hljs-keyword">if</span> headless {
-        listener, _ = netListen(addr)
-    } <span class="hljs-keyword">else</span> {
-        listener, clientConn = service.ListenerPipe()
-    }
-    <span class="hljs-keyword">defer</span> listener.Close()
-
-    ...
-
-    <span class="hljs-keyword">return</span> connect(listener.Addr().String(), clientConn, conf)
-}
-
-<span class="hljs-comment">// &#x5982;&#x679C;&#x8FDC;&#x7A0B;&#x8C03;&#x8BD5;&#x6A21;&#x5F0F;&#xFF0C;&#x5219;addr&#x6709;&#x6548;&#x3001;clientConn&#x65E0;&#x6548;&#xFF0C;net.Dial&#x5373;&#x53EF;</span>
-<span class="hljs-comment">// &#x5982;&#x679C;&#x672C;&#x5730;&#x8C03;&#x8BD5;&#x6A21;&#x5F0F;&#xFF0C;&#x5219;addr&#x65E0;&#x6548;&#x3001;clientConn&#x6709;&#x6548;&#xFF0C;&#x76F4;&#x63A5;&#x4F7F;&#x7528;net.Pipe&#x7684;&#x4E00;&#x7AEF;clientConn&#x5373;&#x53EF;</span>
-<span class="hljs-keyword">func</span> connect(addr <span class="hljs-keyword">string</span>, clientConn net.Conn, conf *config.Config) <span class="hljs-keyword">int</span> {
-    <span class="hljs-comment">// Create and start a terminal - attach to running instance</span>
-    <span class="hljs-keyword">var</span> client *rpc2.RPCClient
-    <span class="hljs-keyword">if</span> clientConn == <span class="hljs-literal">nil</span> {
-        <span class="hljs-keyword">if</span> clientConn = netDial(addr); clientConn == <span class="hljs-literal">nil</span> {
-            <span class="hljs-keyword">return</span> <span class="hljs-number">1</span> <span class="hljs-comment">// already logged</span>
-        }
-    }
-    client = rpc2.NewClientFromConn(clientConn)
-    ...
-
-    <span class="hljs-comment">// &#x521D;&#x59CB;&#x5316;&#x8C03;&#x8BD5;&#x4F1A;&#x8BDD;</span>
-    session := debug.New(client, conf)
-    session.InitFile = initFile
-    status, err := session.Run()
-    <span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> {
-        fmt.Println(err)
-    }
-    <span class="hljs-keyword">return</span> status
-}
-</code></pre>
-<p>&#x53EF;&#x4EE5;&#x770B;&#x5230;&#xFF0C;&#x5728;connect&#x6700;&#x540E;&#x5B8C;&#x6210;&#x4E86;&#x8C03;&#x8BD5;&#x4F1A;&#x8BDD;&#x7684;&#x521B;&#x5EFA;&#x3001;&#x8FD0;&#x884C;&#xFF1A;</p>
-<pre><code class="lang-go">session := debug.New(client, conf)
-status, err := session.Run()
-</code></pre>
-<p>&#x90A3;&#x8C03;&#x8BD5;&#x4F1A;&#x8BDD;&#x662F;&#x5982;&#x4F55;Run&#x7684;&#x5462;&#xFF1F;&#x6211;&#x4EEC;&#x6765;&#x770B;&#x770B;session.Run()&#x7684;&#x66F4;&#x591A;&#x7EC6;&#x8282;&#x3002;</p>
-<p>ps: &#x7BC7;&#x5E45;&#x539F;&#x56E0;&#xFF0C;&#x8FD9;&#x91CC;&#x4E0D;&#x4ECB;&#x7ECD;trace&#x547D;&#x4EE4;&#x7684;&#x6267;&#x884C;&#x6D41;&#x7A0B;&#xFF0C;&#x5B9E;&#x9645;&#x4E0A;&#x8DDF;&#x5176;&#x4ED6;&#x51E0;&#x4E2A;&#x4E5F;&#x6CA1;&#x591A;&#x5927;&#x533A;&#x522B;&#xFF0C;&#x540E;&#x9762;&#x4E13;&#x95E8;&#x4ECB;&#x7ECD;trace&#x547D;&#x4EE4;&#x65F6;&#x518D;&#x4ECB;&#x7ECD;&#x3002;</p>
-<h4 id="&#x8C03;&#x8BD5;&#x4F1A;&#x8BDD;&#x5982;&#x4F55;&#x8FD0;&#x884C;&#x7684;">&#x8C03;&#x8BD5;&#x4F1A;&#x8BDD;&#x5982;&#x4F55;&#x8FD0;&#x884C;&#x7684;</h4>
-<p>&#x8FD9;&#x4E2A;&#x65B9;&#x6CD5; <code>debug.(*Session).Run()</code> &#x51FD;&#x6570;&#x6709;&#x70B9;&#x957F;&#xFF0C;&#x4F46;&#x662F;&#x903B;&#x8F91;&#x76F8;&#x5BF9;&#x6BD4;&#x8F83;&#x6E05;&#x6670;&#xFF1A;</p>
-<ul>
-<li>&#x8BB0;&#x5F55;target&#x5B9A;&#x4E49;&#x7684;&#x51FD;&#x6570;&#x5217;&#x8868;&#xFF0C;&#x65B9;&#x4FBF;&#x540E;&#x7EED;&#x5728;&#x51FD;&#x6570;&#x4F4D;&#x7F6E;&#x6DFB;&#x52A0;&#x65AD;&#x70B9;&#x3001;&#x6267;&#x884C;&#x5230;&#x51FD;&#x6570;&#x3001;&#x521B;&#x5EFA;tracepoint&#x65F6;&#xFF0C;&#x80FD;&#x591F;&#x81EA;&#x52A8;&#x8865;&#x5168;&#x51FD;&#x6570;&#x540D;&#xFF1B;</li>
-<li>&#x8BB0;&#x5F55;&#x5F53;&#x524D;&#x8C03;&#x8BD5;&#x5668;&#x652F;&#x6301;&#x7684;&#x8C03;&#x8BD5;&#x547D;&#x4EE4;&#x548C;&#x522B;&#x540D;&#xFF0C;&#x65B9;&#x4FBF;&#x540E;&#x7EED;&#x5728;&#x8F93;&#x5165;&#x547D;&#x4EE4;&#x65F6;&#x81EA;&#x52A8;&#x8865;&#x5168;&#xFF0C;&#x5E76;&#x4E14;&#x8F93;&#x5165;&#x547D;&#x4EE4;&#x53C2;&#x6570;&#x65F6;&#xFF0C;&#x80FD;&#x591F;&#x505A;&#x5230;&#x81EA;&#x52A8;&#x8865;&#x5168;&#x53C2;&#x6570;<ul>
-<li>&#x5982;&#x679C;&#x8F93;&#x5165;&#x547D;&#x4EE4;&#x662F;break&#x3001;continue&#x3001;trace&#xFF0C;&#x5219;&#x81EA;&#x52A8;&#x8865;&#x5168;&#x51FD;&#x6570;&#x540D;</li>
-<li>&#x5982;&#x679C;&#x8F93;&#x5165;&#x547D;&#x4EE4;&#x662F;nullcmd&#x3001;nocmd&#xFF0C;&#x65E0;&#x7279;&#x6B8A;&#x64CD;&#x4F5C;&#xFF0C;&#x6B64;&#x65F6;&#x662F;&#x590D;&#x7528;&#x4E0A;&#x4E00;&#x6761;&#x8C03;&#x8BD5;&#x547D;&#x4EE4;&#xFF1B;</li>
-<li>&#x5982;&#x679C;&#x8F93;&#x5165;&#x662F;print&#x3001;whatis&#xFF0C;&#x5219;&#x81EA;&#x52A8;&#x8865;&#x5168;&#x5C40;&#x90E8;&#x53D8;&#x91CF;&#x540D;&#xFF1B;</li>
-</ul>
-</li>
-<li>&#x8BB0;&#x5F55;&#x4E0A;&#x4E00;&#x6761;&#x6267;&#x884C;&#x7684;&#x547D;&#x4EE4;lastCmd&#xFF1B;</li>
-<li>&#x8FDB;&#x5165;&#x8C03;&#x8BD5;&#x4F1A;&#x8BDD;&#x4E3B;&#x5FAA;&#x73AF;&#xFF0C;&#x8F93;&#x5165;&#x8C03;&#x8BD5;&#x547D;&#x4EE4;&#x3001;&#x6267;&#x884C;&#x8C03;&#x8BD5;&#x547D;&#x4EE4;&#xFF0C;&#x91CD;&#x70B9;&#x5173;&#x6CE8;&#x6267;&#x884C;&#x8C03;&#x8BD5;&#x547D;&#x4EE4; <code>t.cmds.Call(cmdstr, t)</code>&#xFF1B;</li>
-</ul>
-<p>&#x5148;&#x6765;&#x770B;&#x770B;&#x4E0A;&#x8FF0;&#x8C03;&#x8BD5;&#x4F1A;&#x8BDD;&#x7684;&#x51FD;&#x6570;&#xFF1A;</p>
-<pre><code class="lang-go"><span class="hljs-comment">// Run begins running the debugging session in the terminal.</span>
-<span class="hljs-keyword">func</span> (t *Session) Run() (<span class="hljs-keyword">int</span>, error) {
-    <span class="hljs-keyword">defer</span> t.Close()
-
-    multiClient := t.client.IsMulticlient()
-
-    <span class="hljs-comment">// Send the debugger a halt command on SIGINT</span>
-    ch := <span class="hljs-built_in">make</span>(<span class="hljs-keyword">chan</span> os.Signal, <span class="hljs-number">1</span>)
-    signal.Notify(ch, syscall.SIGINT)
-    <span class="hljs-keyword">go</span> t.sigintGuard(ch, multiClient)
-
-    <span class="hljs-comment">// Record which functions are defined in the target</span>
-    fns := trie.New()
-    <span class="hljs-comment">// Record which debug commands and command aliases are supported by the current debugger</span>
-    cmds := trie.New()
-
-    funcs, _ := t.client.ListFunctions(<span class="hljs-string">&quot;&quot;</span>, <span class="hljs-number">0</span>)
-    <span class="hljs-keyword">for</span> _, fn := <span class="hljs-keyword">range</span> funcs {
-        fns.Add(fn, <span class="hljs-literal">nil</span>)
-    }
-    <span class="hljs-keyword">for</span> _, cmd := <span class="hljs-keyword">range</span> t.cmds.cmds {
-        <span class="hljs-keyword">for</span> _, alias := <span class="hljs-keyword">range</span> cmd.aliases {
-            cmds.Add(alias, <span class="hljs-literal">nil</span>)
-        }
-    }
-
-    <span class="hljs-keyword">var</span> locs *trie.Trie
-
-    <span class="hljs-comment">// Read current input, auto-complete command parameters based on input debug commands and incomplete command parameters</span>
-    t.line.SetCompleter(<span class="hljs-keyword">func</span>(line <span class="hljs-keyword">string</span>) (c []<span class="hljs-keyword">string</span>) {
-        cmd := t.cmds.Find(strings.Split(line, <span class="hljs-string">&quot; &quot;</span>)[<span class="hljs-number">0</span>], noPrefix)
-        <span class="hljs-keyword">switch</span> cmd.aliases[<span class="hljs-number">0</span>] {
-        <span class="hljs-comment">// For breakpoint-related operations, complete function names</span>
-        <span class="hljs-keyword">case</span> <span class="hljs-string">&quot;break&quot;</span>, <span class="hljs-string">&quot;trace&quot;</span>, <span class="hljs-string">&quot;continue&quot;</span>:
-            <span class="hljs-keyword">if</span> spc := strings.LastIndex(line, <span class="hljs-string">&quot; &quot;</span>); spc &gt; <span class="hljs-number">0</span> {
-                prefix := line[:spc] + <span class="hljs-string">&quot; &quot;</span>
-                funcs := fns.FuzzySearch(line[spc+<span class="hljs-number">1</span>:])
-                <span class="hljs-keyword">for</span> _, f := <span class="hljs-keyword">range</span> funcs {
-                    c = <span class="hljs-built_in">append</span>(c, prefix+f)
-                }
-            }
-        <span class="hljs-comment">// If no command is entered</span>
-        <span class="hljs-keyword">case</span> <span class="hljs-string">&quot;nullcmd&quot;</span>, <span class="hljs-string">&quot;nocmd&quot;</span>:
-            commands := cmds.FuzzySearch(strings.ToLower(line))
-            c = <span class="hljs-built_in">append</span>(c, commands...)
-        <span class="hljs-comment">// If it&apos;s print or whatis, complete variable names</span>
-        <span class="hljs-keyword">case</span> <span class="hljs-string">&quot;print&quot;</span>, <span class="hljs-string">&quot;whatis&quot;</span>:
-            <span class="hljs-keyword">if</span> locs == <span class="hljs-literal">nil</span> {
-                localVars, err := t.client.ListLocalVariables(
-                    api.EvalScope{GoroutineID: <span class="hljs-number">-1</span>, Frame: t.cmds.frame, DeferredCall: <span class="hljs-number">0</span>},
-                    api.LoadConfig{},
-                )
-                <span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> {
-                    fmt.Fprintf(os.Stderr, <span class="hljs-string">&quot;Unable to get local variables: %s\n&quot;</span>, err)
-                    <span class="hljs-keyword">break</span>
-                }
-
-                locs = trie.New()
-                <span class="hljs-keyword">for</span> _, loc := <span class="hljs-keyword">range</span> localVars {
-                    locs.Add(loc.Name, <span class="hljs-literal">nil</span>)
-                }
-            }
-
-            <span class="hljs-keyword">if</span> spc := strings.LastIndex(line, <span class="hljs-string">&quot; &quot;</span>); spc &gt; <span class="hljs-number">0</span> {
-                prefix := line[:spc] + <span class="hljs-string">&quot; &quot;</span>
-                locals := locs.FuzzySearch(line[spc+<span class="hljs-number">1</span>:])
-                <span class="hljs-keyword">for</span> _, l := <span class="hljs-keyword">range</span> locals {
-                    c = <span class="hljs-built_in">append</span>(c, prefix+l)
-                }
-            }
-        }
-        <span class="hljs-keyword">return</span>
-    })
-
-    <span class="hljs-comment">// Read historical debug commands to quickly execute the previous command or repeat the last command via up/enter</span>
-    fullHistoryFile, err := config.GetConfigFilePath(historyFile)
-    <span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> {
-        fmt.Printf(<span class="hljs-string">&quot;Unable to load history file: %v.&quot;</span>, err)
-    }
-
-    t.historyFile, err = os.OpenFile(fullHistoryFile, os.O_RDWR|os.O_CREATE, <span class="hljs-number">0600</span>)
-    <span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> {
-        fmt.Printf(<span class="hljs-string">&quot;Unable to open history file: %v. History will not be saved for this session.&quot;</span>, err)
-    }
-    <span class="hljs-keyword">if</span> _, err := t.line.ReadHistory(t.historyFile); err != <span class="hljs-literal">nil</span> {
-        fmt.Printf(<span class="hljs-string">&quot;Unable to read history file %s: %v\n&quot;</span>, fullHistoryFile, err)
-    }
-
-    fmt.Println(<span class="hljs-string">&quot;Type &apos;help&apos; for list of commands.&quot;</span>)
-
-    <span class="hljs-keyword">if</span> t.InitFile != <span class="hljs-string">&quot;&quot;</span> {
-        err := t.cmds.executeFile(t, t.InitFile)
-        <span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> {
-            <span class="hljs-keyword">if</span> _, ok := err.(ExitRequestError); ok {
-                <span class="hljs-keyword">return</span> t.handleExit()
-            }
-            fmt.Fprintf(os.Stderr, <span class="hljs-string">&quot;Error executing init file: %s\n&quot;</span>, err)
-        }
-    }
-
-    <span class="hljs-comment">// Record the last executed command</span>
-    <span class="hljs-keyword">var</span> lastCmd <span class="hljs-keyword">string</span>
-
-    <span class="hljs-comment">// Ensure that the target process is neither running nor recording by</span>
-    <span class="hljs-comment">// making a blocking call.</span>
-    _, _ = t.client.GetState()
-
-    <span class="hljs-comment">// Enter the main loop of the debugger</span>
-    <span class="hljs-keyword">for</span> {
-        locs = <span class="hljs-literal">nil</span>
-
-        <span class="hljs-comment">// Read the user&apos;s input</span>
-        cmdstr, _ := t.promptForInput()
-        <span class="hljs-keyword">if</span> strings.TrimSpace(cmdstr) == <span class="hljs-string">&quot;&quot;</span> {
-            cmdstr = lastCmd
-        }
-
-        <span class="hljs-comment">// Record the last executed command</span>
-        lastCmd = cmdstr
-
-        <span class="hljs-comment">// Execute the debugging command</span>
-        <span class="hljs-keyword">if</span> err := t.cmds.Call(cmdstr, t); err != <span class="hljs-literal">nil</span> {
-            <span class="hljs-keyword">if</span> _, ok := err.(ExitRequestError); ok {
-                <span class="hljs-keyword">return</span> t.handleExit()
-            }
-            ...
-        }
-    }
-}
-</code></pre>
-<p>&#x518D;&#x6765;&#x770B;&#x770B;&#x6267;&#x884C;&#x547D;&#x4EE4;&#x7684; <code>t.cmds.Call(cmdstr, t)</code>&#xFF1A;</p>
-<pre><code class="lang-go"><span class="hljs-comment">// Call takes a command to execute.</span>
-<span class="hljs-keyword">func</span> (s *DebugCommands) Call(cmdstr <span class="hljs-keyword">string</span>, t *Session) error {
-    ctx := callContext{Prefix: noPrefix, Scope: api.EvalScope{GoroutineID: <span class="hljs-number">-1</span>, Frame: s.frame, DeferredCall: <span class="hljs-number">0</span>}}
-    <span class="hljs-keyword">return</span> s.CallWithContext(cmdstr, t, ctx)
-}
-
-<span class="hljs-comment">// callContext represents the context of a command.</span>
-<span class="hljs-keyword">type</span> callContext <span class="hljs-keyword">struct</span> {
-    Prefix     cmdPrefix
-    Scope      api.EvalScope
-    Breakpoint *api.Breakpoint
-}
-
-
-<span class="hljs-keyword">type</span> cmdfunc <span class="hljs-keyword">func</span>(t *Session, ctx callContext, args <span class="hljs-keyword">string</span>) error
-
-<span class="hljs-keyword">type</span> command <span class="hljs-keyword">struct</span> {
-    aliases         []<span class="hljs-keyword">string</span>
-    builtinAliases  []<span class="hljs-keyword">string</span>
-    group           commandGroup
-    allowedPrefixes cmdPrefix
-    helpMsg         <span class="hljs-keyword">string</span>
-    cmdFn           cmdfunc
-}
-
-<span class="hljs-keyword">type</span> DebugCommands <span class="hljs-keyword">struct</span> {
-    cmds   []*command
-    client service.Client
-    frame  <span class="hljs-keyword">int</span> <span class="hljs-comment">// Current frame as set by frame/up/down commands.</span>
-}
-
-<span class="hljs-comment">// CallWithContext takes a command and a context that command should be executed in.</span>
-<span class="hljs-keyword">func</span> (s *DebugCommands) CallWithContext(cmdstr <span class="hljs-keyword">string</span>, t *Session, ctx callContext) error {
-    vals := strings.SplitN(strings.TrimSpace(cmdstr), <span class="hljs-string">&quot; &quot;</span>, <span class="hljs-number">2</span>)
-    cmdname := vals[<span class="hljs-number">0</span>]
-    <span class="hljs-keyword">var</span> args <span class="hljs-keyword">string</span>
-    <span class="hljs-keyword">if</span> <span class="hljs-built_in">len</span>(vals) &gt; <span class="hljs-number">1</span> {
-        args = strings.TrimSpace(vals[<span class="hljs-number">1</span>])
-    }
-    <span class="hljs-keyword">return</span> s.Find(cmdname, ctx.Prefix).cmdFn(t, ctx, args)
-}
-</code></pre>
-<p>DebugCommands&#x76F8;&#x5F53;&#x4E8E;&#x662F;&#x5BF9;&#x8C03;&#x8BD5;&#x4F1A;&#x8BDD;&#x4E2D;&#x7684;&#x8C03;&#x8BD5;&#x547D;&#x4EE4;&#x7684;&#x7BA1;&#x7406;&#xFF0C;&#x8FD9;&#x91CC;&#x7684;&#x8C03;&#x8BD5;&#x547D;&#x4EE4;&#x9700;&#x8981;&#x7684;&#x53C2;&#x6570;&#xFF0C;&#x5C31;&#x6CA1;&#x6709;attach&#x3001;debug&#x3001;exec&#x3001;connect&#x3001;core&#x90A3;&#x4E48;&#x7B80;&#x5355;&#x4E86;&#xFF0C;&#x6BCF;&#x4E2A;&#x8C03;&#x8BD5;&#x547D;&#x4EE4;&#x9700;&#x8981;&#x7684;&#x53C2;&#x6570;&#x6709;&#x5F88;&#x5927;&#x4E0D;&#x540C;&#x3002;spf13/corbra&#x4E2D;command&#x7684;&#x6267;&#x884C;&#x51FD;&#x6570; <code>spf13/cobra.(*Command).Run(fset *flagsset, args []string)</code>&#xFF0C;&#x5982;&#x679C;&#x8FD8;&#x662F;&#x4F7F;&#x7528;flagset&#x3001;args&#x8FD9;&#x4FE9;&#x56FA;&#x5B9A;&#x53C2;&#x6570;&#xFF0C;&#x4E0D;&#x662F;&#x5F88;&#x591F;&#xFF0C;&#x4E3A;&#x4EC0;&#x4E48;&#x8FD9;&#x4E48;&#x8BF4;&#x5462;&#xFF1F;&#x6211;&#x4EEC;&#x7B2C;6&#x7AE0;&#x6307;&#x4EE4;&#x7EA7;&#x8C03;&#x8BD5;&#x7AE0;&#x8282;&#xFF0C;&#x4E0D;&#x5C31;&#x662F;&#x5B8C;&#x5168;&#x57FA;&#x4E8E;spf13/corbra Command&#x7BA1;&#x7406;&#x673A;&#x5236;&#x5B9E;&#x73B0;&#x7684;&#x5417;&#xFF1F;&#x6211;&#x4EEC;&#x63A5;&#x4E0B;&#x6765;&#x4F1A;&#x89E3;&#x91CA;&#x3002;</p>
-<pre><code class="lang-go"><span class="hljs-keyword">type</span> command <span class="hljs-keyword">struct</span> {
-    aliases         []<span class="hljs-keyword">string</span>
-    builtinAliases  []<span class="hljs-keyword">string</span>
-    group           commandGroup
-    allowedPrefixes cmdPrefix
-    helpMsg         <span class="hljs-keyword">string</span>
-    cmdFn           cmdfunc
-}
-</code></pre>
-<p>DebugCommands&#x76F8;&#x5F53;&#x4E8E;&#x81EA;&#x5DF1;&#x7EF4;&#x62A4;&#x6240;&#x6709;&#x7684;&#x8C03;&#x8BD5;&#x4F1A;&#x8BDD;&#x4E2D;&#x7684;&#x547D;&#x4EE4;&#xFF1A;</p>
+<p>&#x5728;&#x547D;&#x4EE4;&#x884C;&#x6572;&#x4E0B; <code>godbg exec ./prog</code>&#xFF08;&#x6216; <code>attach</code>&#x3001;<code>debug</code>&#x3001;<code>connect</code>&#xFF09;&#x4E4B;&#x540E;&#xFF0C;&#x8C03;&#x8BD5;&#x5668;&#x8FDB;&#x7A0B;&#x91CC;&#x5176;&#x5B9E;&#x505A;&#x4E86;&#x4E24;&#x4EF6;&#x4E92;&#x76F8;&#x72EC;&#x7ACB;&#x7684;&#x4E8B;&#xFF1A;&#x5148;&#x628A;&quot;&#x8981;&#x8C03;&#x8BD5;&#x8C01;&quot;&#x786E;&#x5B9A;&#x4E0B;&#x6765;&#x2014;&#x2014;&#x542F;&#x52A8;&#x4E00;&#x4E2A;&#x8FDB;&#x7A0B;&#x5E76;&#x8DDF;&#x8E2A;&#x5B83;&#xFF0C;&#x6216;&#x8005; attach &#x5230;&#x4E00;&#x4E2A;&#x5DF2;&#x7ECF;&#x5728;&#x8DD1;&#x7684;&#x8FDB;&#x7A0B;&#xFF1B;&#x7136;&#x540E;&#x8FDB;&#x5165;&#x4E00;&#x4E2A;&#x5FAA;&#x73AF;&#xFF0C;&#x8BFB;&#x4E00;&#x884C;&#x547D;&#x4EE4;&#x3001;&#x6267;&#x884C;&#x3001;&#x6253;&#x5370;&#x7ED3;&#x679C;&#x3001;&#x518D;&#x8BFB;&#x4E0B;&#x4E00;&#x884C;&#x3002;&#x540E;&#x8005;&#x5C31;&#x662F;&#x8C03;&#x8BD5;&#x4F1A;&#x8BDD;&#xFF08;debug session&#xFF09;&#xFF0C;&#x4E5F;&#x5C31;&#x662F;&#x6211;&#x4EEC;&#x4ECE;&#x7B2C;5&#x7AE0;&#x8D77;&#x4E00;&#x76F4;&#x5728;&#x7528;&#x7684; <code>godbg&gt;</code> &#x63D0;&#x793A;&#x7B26;&#x3002;</p>
+<p>&#x672C;&#x8282;&#x8981;&#x56DE;&#x7B54;&#x4E09;&#x4E2A;&#x95EE;&#x9898;&#xFF1A;</p>
 <ol>
-<li>&#x6BCF;&#x4E2A;&#x547D;&#x4EE4;&#x7684;&#x5185;&#x7F6E;&#x522B;&#x540D;&#x3001;&#x81EA;&#x5B9A;&#x4E49;&#x522B;&#x540D;&#xFF1B;</li>
-<li>&#x6BCF;&#x4E2A;&#x547D;&#x4EE4;&#x7684;&#x6240;&#x5C5E;&#x5206;&#x7EC4;&#xFF1B;           </li>
-<li>&#x6BCF;&#x4E2A;&#x547D;&#x4EE4;&#x5141;&#x8BB8;&#x7684;cmdprefix&#xFF1B;</li>
-<li>&#x6BCF;&#x4E2A;&#x547D;&#x4EE4;&#x7684;&#x5E2E;&#x52A9;&#x4FE1;&#x606F;&#xFF1B;</li>
-<li>&#x6BCF;&#x4E2A;&#x547D;&#x4EE4;&#x5BF9;&#x5E94;&#x7684;&#x6267;&#x884C;&#x51FD;&#x6570;&#xFF1B;</li>
+<li>&#x4F1A;&#x8BDD;&#x662F;&#x600E;&#x4E48;&#x88C5;&#x914D;&#x8D77;&#x6765;&#x7684;&#x2014;&#x2014;&#x8C01;&#x521B;&#x5EFA;&#x540E;&#x7AEF;&#xFF08;<code>debugger.Debugger</code>&#xFF09;&#x3001;&#x8C01;&#x628A;&#x5BA2;&#x6237;&#x7AEF;&#x6CE8;&#x5165;&#x7ED9;&#x547D;&#x4EE4;&#x5C42;&#x3001;&#x672C;&#x5730;&#x6A21;&#x5F0F;&#x4E0E; headless &#x6A21;&#x5F0F;&#x5230;&#x5E95;&#x5DEE;&#x5728;&#x54EA;&#x513F;&#xFF1B;</li>
+<li>&#x4E00;&#x884C;&#x547D;&#x4EE4;&#x662F;&#x600E;&#x4E48;&#x88AB;&#x5206;&#x53D1;&#x7684;&#x2014;&#x2014;<code>liner</code> &#x8BFB;&#x5165;&#x5B57;&#x7B26;&#x4E32;&#x3001;<code>cobra</code> &#x627E;&#x5230;&#x547D;&#x4EE4;&#x3001;&#x547D;&#x4EE4;&#x7684; <code>RunE</code> &#x8C03;&#x5230; <code>api.Client</code> &#x7684;&#x67D0;&#x4E2A;&#x65B9;&#x6CD5;&#x4E0A;&#xFF1B;</li>
+<li>&#x8FD9;&#x4E00;&#x6B21;&#x65B9;&#x6CD5;&#x8C03;&#x7528;&#x5982;&#x4F55;&#x8DE8;&#x8FC7; RPC &#x8FB9;&#x754C;&#x3001;&#x5728;&#x540E;&#x7AEF;&#x88AB;&#x6267;&#x884C;&#x3001;&#x518D;&#x628A;&#x7ED3;&#x679C;&#x539F;&#x8DEF;&#x5E26;&#x56DE;&#x6765;&#x3002;</li>
 </ol>
-<p>spf13/cobra&#x7684;&#x547D;&#x4EE4;&#x8865;&#x5168;&#x673A;&#x5236;&#x4F9D;&#x8D56;&#x751F;&#x6210;&#x7684;shell completion&#x6587;&#x4EF6;&#xFF0C;spf13/cobra&#x652F;&#x6301;&#x901A;&#x8FC7;annotation&#x673A;&#x5236;&#x6765;&#x5BF9;&#x547D;&#x4EE4;&#x5206;&#x7EC4;&#x3001;&#x53EF;&#x4EE5;&#x5B9A;&#x5236;&#x5E2E;&#x52A9;&#x4FE1;&#x606F;&#xFF0C;&#x4F46;&#x662F;&#x6BCF;&#x4E2A;&#x547D;&#x4EE4;&#x7684;&#x6267;&#x884C;&#x51FD;&#x6570;&#x8FD8;&#x662F;&#x56FA;&#x5B9A;&#x53EA;&#x6709;<code>flagset *pflag.FlagSet</code>&#x548C;<code>args []string</code>&#xFF0C;&#x5982;&#x679C;&#x51FD;&#x6570;&#x4E2D;&#x5E0C;&#x671B;&#x7528;&#x5230;&#x4E00;&#x4E9B;JSON-RPC client&#x6216;&#x8005;&#x5176;&#x4ED6;&#x4E1C;&#x897F;&#xFF0C;&#x5C31;&#x9700;&#x8981;&#x901A;&#x8FC7;&#x5168;&#x5C40;&#x53D8;&#x91CF;&#x7684;&#x5F62;&#x5F0F;&#x6765;&#x5B9A;&#x4E49;&#x3002;&#x4F46;&#x662F;&#x5230;&#x5904;&#x8BFB;&#x5199;&#x5168;&#x5C40;&#x53D8;&#x91CF;&#x7684;&#x5F62;&#x5F0F;&#xFF0C;&#x5BF9;&#x53EF;&#x8BFB;&#x6027;&#x548C;&#x53EF;&#x7EF4;&#x62A4;&#x6027;&#x4E0D;&#x597D;&#xFF0C;&#x8FD8;&#x662F;&#x5E0C;&#x671B;&#x51FD;&#x6570;&#x7B7E;&#x540D;&#x80FD;&#x4F53;&#x73B0;&#x5B83;&#x4F9D;&#x8D56;&#x7684;&#x5BF9;&#x8C61;&#x3002;</p>
-<p>OK&#xFF0C;&#x6240;&#x4EE5;dlv&#x8FD9;&#x91CC;&#x662F;&#x901A;&#x8FC7;&#x81EA;&#x5B9A;&#x4E49;&#x7684;&#x65B9;&#x5F0F;&#x6765;&#x5BF9;&#x8C03;&#x8BD5;&#x4F1A;&#x8BDD;&#x4E2D;&#x7684;&#x547D;&#x4EE4;&#x8FDB;&#x884C;&#x7BA1;&#x7406;&#xFF0C;&#x5F53;&#x627E;&#x5230;&#x5BF9;&#x5E94;&#x7684;&#x8C03;&#x8BD5;&#x547D;&#x4EE4;&#x540E;&#xFF0C;&#x5C31;&#x6267;&#x884C;&#x5BF9;&#x5E94;&#x547D;&#x4EE4;&#x7684; <code>cmdFn()</code>&#x3002;&#x6240;&#x4EE5;&#x6BCF;&#x4E2A;&#x8C03;&#x8BD5;&#x547D;&#x4EE4;&#x7684;&#x6838;&#x5FC3;&#xFF0C;&#x662F;&#x8FD9;&#x4E2A;cmdFn&#x5185;&#x7684;&#x5B9E;&#x73B0;&#x903B;&#x8F91;&#xFF0C;&#x5B83;&#x5F80;&#x5F80;&#x6D89;&#x53CA;&#x5230;&#x5BF9;&#x8FDC;&#x7A0B;&#x8C03;&#x8BD5;&#x5668;backend&#x7684;&#x8BF7;&#x6C42;&#xFF08;&#x62FC;&#x63A5;&#x8BF7;&#x6C42;&#x53C2;&#x6570;&#x3001;&#x5E8F;&#x5217;&#x5316;&#x6570;&#x636E;&#x3001;&#x7F51;&#x7EDC;&#x4EA4;&#x4E92;&#x3001;&#x6570;&#x636E;&#x5C55;&#x793A;&#xFF09;&#xFF0C;&#x6D89;&#x53CA;&#x5230;&#x7684;RPC&#x8BF7;&#x6C42;&#x53EF;&#x80FD;&#x4E5F;&#x4E0D;&#x6B62;&#x4E00;&#x4E2A;&#xFF0C;&#x6BD4;&#x5982;<code>print varNam&lt;tab&gt;</code> &#x53EF;&#x80FD;&#x6D89;&#x53CA;&#x5230; <code>client.ListLocalVariables(...)</code>&#xFF0C;<code>client.ExamineMemory(...)</code>, &#x7B49;&#x7B49;&#x3002;</p>
-<p>OK&#xFF0C;&#x4E0B;&#x9762;&#x6211;&#x4EEC;&#x5148;&#x770B;&#x770B;JSON-RPC&#x8FD9;&#x91CC;&#x7684;&#x4EE3;&#x7801;&#x903B;&#x8F91;&#xFF0C;&#x7136;&#x540E;&#x7ED3;&#x5408;&#x4E00;&#x4E2A;&#x5177;&#x4F53;&#x7684;&#x4F8B;&#x5B50;&#x770B;&#x770B;&#x3002;</p>
-<h4 id="&#x8C03;&#x8BD5;&#x5668;&#x524D;&#x7AEF;&#x53D1;&#x9001;-json-rpc&#x8BF7;&#x6C42;&#x7ED9;&#x540E;&#x7AEF;">&#x8C03;&#x8BD5;&#x5668;&#x524D;&#x7AEF;&#x53D1;&#x9001; json-rpc&#x8BF7;&#x6C42;&#x7ED9;&#x540E;&#x7AEF;</h4>
-<p>&#x8FD9;&#x4E2A;&#x5C0F;&#x8282;&#x6211;&#x4EEC;&#x91CD;&#x70B9;&#x5F97;&#x770B;&#x51E0;&#x4E2A;&#x4EE3;&#x8868;&#x6027;&#x7684;&#x8C03;&#x8BD5;&#x547D;&#x4EE4;&#x7684;cmdFn&#x7684;&#x5B9E;&#x73B0;&#x3002;</p>
-<pre><code class="lang-bash">t.cmds.Call(cmdstr, t)
-    \--&gt; DebugCommands.CallWithContext(...)
-            \--&gt; cmd:= s.Find(cmdname, ctx.Prefix)
-                    \--&gt; cmd.cmdFn(t, ctx, args)
+<p>&#x5148;&#x628A;&#x7ED3;&#x8BBA;&#x6446;&#x51FA;&#x6765;&#xFF1A;&#x80FD;&#x8FDB;&#x5165;&#x4F1A;&#x8BDD;&#x7684;&#x56DB;&#x4E2A;&#x8FDB;&#x7A0B;&#x7EA7;&#x547D;&#x4EE4;&#xFF08;attach&#x3001;exec&#x3001;debug&#x3001;connect&#xFF09;&#x6700;&#x7EC8;&#x90FD;&#x6536;&#x655B;&#x5230; <code>cmd/session.go</code> &#x7684; <code>startDebugSession</code>&#xFF0C;&#x5DEE;&#x522B;&#x53EA;&#x5728;&quot;&#x8FDB;&#x5165;&#x4F1A;&#x8BDD;&#x4E4B;&#x524D;&#xFF0C;&#x540E;&#x7AEF;&#x624B;&#x4E0A;&#x6709;&#x6CA1;&#x6709;&#x76EE;&#x6807;&#x8FDB;&#x7A0B;&quot;&#xFF1A;</p>
+<table>
+<thead>
+<tr>
+<th>&#x547D;&#x4EE4;</th>
+<th>&#x8FDB;&#x5165;&#x4F1A;&#x8BDD;&#x524D;&#x505A;&#x4E86;&#x4EC0;&#x4E48;</th>
+<th>&#x4F1A;&#x8BDD;&#x5165;&#x53E3;</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>godbg attach &lt;pid&gt;</code></td>
+<td><code>Client.Attach(pid)</code>&#xFF0C;&#x8DDF;&#x8E2A;&#x8FD0;&#x884C;&#x4E2D;&#x8FDB;&#x7A0B;&#x53CA;&#x5176;&#x5168;&#x90E8;&#x7EBF;&#x7A0B;</td>
+<td><code>PostRun</code> &#x2192; <code>startDebugSession</code></td>
+</tr>
+<tr>
+<td><code>godbg exec &lt;prog&gt;</code></td>
+<td><code>Client.Launch(api.KindExec, prog, args, opts)</code></td>
+<td>&#x540C;&#x4E0A;</td>
+</tr>
+<tr>
+<td>`godbg debug [dir\</td>
+<td>file]`</td>
+<td>&#x5148; <code>go build</code>&#xFF0C;&#x518D; <code>Client.Launch(api.KindDebug, &quot;./&quot;+BuildExecName, &#x2026;)</code></td>
+<td>&#x540C;&#x4E0A;</td>
+</tr>
+<tr>
+<td><code>godbg connect &lt;addr&gt;</code></td>
+<td><code>service.WireRemote(addr)</code>&#xFF0C;&#x4E0D;&#x521B;&#x5EFA;&#x76EE;&#x6807;&#x8FDB;&#x7A0B;</td>
+<td>&#x540C;&#x4E0A;</td>
+</tr>
+<tr>
+<td><code>godbg core &lt;core&gt; &lt;exe&gt;</code></td>
+<td><code>Client.OpenCore(core, exe)</code>&#xFF0C;&#x521B;&#x5EFA;&#x53EA;&#x8BFB;&#x7B26;&#x53F7;&#x4F1A;&#x8BDD;&#xFF08;9.2.47&#xFF09;</td>
+<td><code>PostRun</code> &#x2192; <code>startDebugSession</code></td>
+</tr>
+</tbody>
+</table>
+<p>&#x56E0;&#x6B64;&#x80FD;&#x8D70;&#x5230;&#x4F1A;&#x8BDD;&#x7684;&#x5165;&#x53E3;&#x662F; attach&#x3001;exec&#x3001;debug&#x3001;connect&#x3001;core &#x4E94;&#x6761;&#xFF1B;core &#x662F;&#x53EA;&#x8BFB;&#x4F1A;&#x8BDD;&#xFF08;9.2.47&#xFF09;&#x3002;</p>
+<p>&#x9700;&#x8981;&#x8BF4;&#x660E;&#x7684;&#x662F;&#xFF1A;&#x672C;&#x4E66;&#x65E9;&#x671F;&#x7248;&#x672C;&#x7684;&#x8FD9;&#x4E00;&#x8282;&#x4EE5; tinydbg&#xFF08;delve &#x7684;&#x88C1;&#x526A;&#x7248;&#xFF09;&#x4E3A;&#x793A;&#x8303;&#xFF0C;&#x65B0;&#x7248;&#x7EDF;&#x4E00;&#x6539;&#x6210; <code>godbgv2</code>&#xFF0C;&#x540E;&#x6587;&#x6240;&#x6709;&#x4EE3;&#x7801;&#x3001;&#x8C03;&#x7528;&#x94FE;&#x4E0E;&#x7ED3;&#x8BBA;&#x90FD;&#x4EE5; <code>godbgv2</code> &#x4E3A;&#x51C6;&#x3002;</p>
+<p>&#x672C;&#x8282;&#x4E0E;&#x76F8;&#x90BB;&#x5C0F;&#x8282;&#x6709;&#x660E;&#x786E;&#x5206;&#x5DE5;&#xFF0C;&#x907F;&#x514D;&#x91CD;&#x590D;&#xFF1A;&#x76EE;&#x6807;&#x8FDB;&#x7A0B;&#x7684;&#x542F;&#x52A8;&#x4E0E;&#x8DDF;&#x8E2A;&#x7EC6;&#x8282;&#x5728; 9.2.11&#xFF08;attach&#xFF09;&#x3001;9.2.13&#xFF08;exec&#xFF09;&#x3001;9.2.14&#xFF08;debug&#xFF09;&#x91CC;&#x8BB2;&#xFF1B;<code>break</code> &#x547D;&#x4EE4;&#x80CC;&#x540E;&#x7684; locspec &#x89E3;&#x6790;&#x4E0E;&#x65AD;&#x70B9;&#x7BA1;&#x7406;&#x5728; 9.2.19&#x3001;9.2.21&#x3001;9.2.22 &#x91CC;&#x8BB2;&#xFF1B;<code>funcs</code> &#x7684;&#x7B26;&#x53F7;&#x5C42;&#x5B9E;&#x73B0;&#x89C1; 9.2.32&#x3002;&#x672C;&#x8282;&#x53EA;&#x8BB2;&quot;&#x4F1A;&#x8BDD;&#x672C;&#x8EAB;&quot;&#xFF1A;&#x88C5;&#x914D;&#x3001;&#x5206;&#x53D1;&#x3001;&#x4E00;&#x6B21; RPC &#x5F80;&#x8FD4;&#xFF0C;&#x4EE5;&#x53CA; headless &#x6A21;&#x5F0F;&#x5728;&#x88C5;&#x914D;&#x4E0A;&#x7684;&#x5DEE;&#x5F02;&#xFF08;&#x670D;&#x52A1;&#x7AEF;&#x90E8;&#x5206;&#x7559;&#x7ED9; 9.2.16&#xFF09;&#x3002;</p>
+<h3 id="&#x57FA;&#x7840;&#x77E5;&#x8BC6;">&#x57FA;&#x7840;&#x77E5;&#x8BC6;</h3>
+<p>&#x524D;&#x51E0;&#x7AE0;&#x6211;&#x4EEC;&#x4E00;&#x76F4;&#x7528;&quot;&#x524D;&#x540E;&#x7AEF;&#x5206;&#x79BB;&quot;&#x6765;&#x63CF;&#x8FF0;&#x8C03;&#x8BD5;&#x5668;&#xFF1A;&#x524D;&#x7AEF;&#x8D1F;&#x8D23;&#x547D;&#x4EE4;&#x89E3;&#x6790;&#x4E0E;&#x7ED3;&#x679C;&#x5C55;&#x793A;&#xFF0C;&#x540E;&#x7AEF;&#x8D1F;&#x8D23;&#x771F;&#x6B63;&#x64CD;&#x4F5C; tracee&#x3002;<code>godbgv2</code> &#x5BF9;&#x8FD9;&#x53E5;&#x8BDD;&#x6709;&#x4E00;&#x4E2A;&#x66F4;&#x4E25;&#x683C;&#x7684;&#x843D;&#x5730;&#x65B9;&#x5F0F;&#x2014;&#x2014;<strong>&#x524D;&#x540E;&#x7AEF;&#x5206;&#x79BB;&#x7684;&#x8FB9;&#x754C;&#x5728;&#x4F20;&#x8F93;&#x5C42;&#xFF0C;&#x800C;&#x4E0D;&#x5728;&#x8FDB;&#x7A0B;&#x8FB9;&#x754C;</strong>&#xFF08;<code>main.go</code> &#x7684;&#x6CE8;&#x91CA;&#x539F;&#x8BDD;&#xFF09;&#x3002;&#x4E5F;&#x5C31;&#x662F;&#x8BF4;&#xFF0C;&#x5373;&#x4F7F;&#x672C;&#x5730;&#x8C03;&#x8BD5;&#x3001;&#x5373;&#x4F7F;&#x524D;&#x540E;&#x7AEF;&#x5728;&#x540C;&#x4E00;&#x4E2A;&#x8FDB;&#x7A0B;&#x91CC;&#xFF0C;&#x547D;&#x4EE4;&#x4E5F;&#x4E0D;&#x662F;&quot;&#x76F4;&#x63A5;&#x8C03;&#x7528;&#x540E;&#x7AEF;&#x5BF9;&#x8C61;&quot;&#xFF0C;&#x800C;&#x8981;&#x8D70;&#x4E00;&#x6B21;&#x5B8C;&#x6574;&#x7684; RPC &#x8BF7;&#x6C42;-&#x54CD;&#x5E94;&#xFF1A;&#x5BA2;&#x6237;&#x7AEF;&#x628A;&#x65B9;&#x6CD5;&#x540D;&#x548C;&#x53C2;&#x6570;&#x7F16;&#x7801;&#x6210;&#x5B57;&#x8282;&#xFF0C;&#x670D;&#x52A1;&#x7AEF;&#x89E3;&#x7801;&#x3001;&#x6267;&#x884C;&#x3001;&#x628A;&#x7ED3;&#x679C;&#x7F16;&#x7801;&#x6210;&#x5B57;&#x8282;&#x9001;&#x56DE;&#x6765;&#x3002;</p>
+<p>&#x4E3A;&#x4EC0;&#x4E48;&#x672C;&#x5730;&#x4E5F;&#x8981;&#x7ED5;&#x8FD9;&#x4E00;&#x5708;&#xFF1F;&#x56E0;&#x4E3A;&#x8FD9;&#x6837;&#x505A;&#x6362;&#x6765;&#x4E86;&#x56DB;&#x4EF6;&#x4E8B;&#xFF1A;</p>
+<ol>
+<li>&#x547D;&#x4EE4;&#x5C42;&#x7684;&#x4EE3;&#x7801;&#x53EA;&#x4F9D;&#x8D56; <code>api.Client</code> &#x5951;&#x7EA6;&#xFF0C;&#x4E0D;&#x4F9D;&#x8D56; <code>debugger.Debugger</code>&#xFF0C;&#x6240;&#x4EE5;&quot;&#x672C;&#x5730;&#x8FDB;&#x7A0B;&#x5185;&quot;&#x4E0E;&quot;&#x8FDC;&#x7A0B; headless&quot;&#x53EF;&#x4EE5;&#x5171;&#x7528;&#x540C;&#x4E00;&#x5957;&#x547D;&#x4EE4;&#x5B9E;&#x73B0;&#xFF1B;</li>
+<li>&#x5207;&#x6362;&#x5230; headless &#x6A21;&#x5F0F;&#x65F6;&#xFF0C;<code>cmd/</code> &#x76EE;&#x5F55;&#x4E00;&#x884C;&#x90FD;&#x4E0D;&#x7528;&#x6539;&#x2014;&#x2014;&#x5DEE;&#x5F02;&#x5168;&#x90E8;&#x6536;&#x655B;&#x5230; <code>main.go</code> &#x7684;&#x88C5;&#x914D;&#x5904;&#xFF1B;</li>
+<li>&#x5951;&#x7EA6;&#x7684;&#x7EA6;&#x675F;&#x662F;&#x786C;&#x6027;&#x7684;&#xFF1A;<code>docs/ARCH-RULES.md</code> &#x7684;&#x94C1;&#x5F8B; 1&#xFF08;&#x540E;&#x7AEF;&#x4E0D;&#x6253;&#x5370;&#xFF09;&#x3001;&#x94C1;&#x5F8B; 2&#xFF08;&#x53EA;&#x4F20;&#x503C;/&#x53EF;&#x5E8F;&#x5217;&#x5316;&#x7ED3;&#x6784;&#xFF09;&#x3001;&#x94C1;&#x5F8B; 3&#xFF08;&#x4E00;&#x6B21;&#x6027;&#x8FD4;&#x56DE;&#x5FEB;&#x7167;&#x3001;&#x4E0D;&#x505A;&#x6D41;&#x5F0F;&#xFF09;&#x3001;&#x94C1;&#x5F8B; 4&#xFF08;<code>cmd/</code> &#x7684; import &#x767D;&#x540D;&#x5355;&#xFF09;&#x2014;&#x2014;&#x5B83;&#x4EEC;&#x5171;&#x540C;&#x4FDD;&#x8BC1;&quot;&#x6362;&#x4E00;&#x4E2A; <code>api.Client</code> &#x5B9E;&#x73B0;&quot;&#x8FD9;&#x4EF6;&#x4E8B;&#x662F;&#x53EF;&#x884C;&#x7684;&#xFF1B;</li>
+<li>&#x4EE3;&#x4EF7;&#x662F;&#x4E00;&#x6B21;&#x8FDB;&#x7A0B;&#x5185;&#x5E8F;&#x5217;&#x5316;&#xFF0C;&#x7528; <code>net.Pipe</code> &#x65F6;&#x6536;&#x53D1;&#x662F;&#x540C;&#x6B65;&#x7684;&#xFF0C;&#x4F46;&#x76F8;&#x5BF9; ptrace &#x7CFB;&#x7EDF;&#x8C03;&#x7528;&#x7684;&#x5F00;&#x9500;&#x53EF;&#x4EE5;&#x5FFD;&#x7565;&#x3002;</li>
+</ol>
+<p>&#x4F1A;&#x8BDD;&#x7684;&#x6574;&#x4E2A;&#x751F;&#x547D;&#x5468;&#x671F;&#x53EF;&#x4EE5;&#x753B;&#x6210;&#x4E0B;&#x56FE;&#x3002;&#x4E0A;&#x534A;&#x90E8;&#x5206;&#x662F;&#x8FDB;&#x7A0B;&#x542F;&#x52A8;&#x65F6;&#x7684;&#x4E00;&#x6B21;&#x6027;&#x88C5;&#x914D;&#xFF0C;&#x4E0B;&#x534A;&#x90E8;&#x5206;&#x624D;&#x662F;&#x6BCF;&#x6572;&#x4E00;&#x884C;&#x547D;&#x4EE4;&#x91CD;&#x590D;&#x53D1;&#x751F;&#x7684;&#x4E8B;&#xFF1A;</p>
+<pre><code>[&#x8FDB;&#x7A0B;&#x542F;&#x52A8;&#xFF0C;&#x4E00;&#x6B21;&#x6027;&#x88C5;&#x914D;]
+main.main
+ &#x251C;&#x2500; debugger.New()                        &#x540E;&#x7AEF;&#x95E8;&#x9762;&#xFF08;&#x6B64;&#x523B;&#x8FD8;&#x6CA1;&#x6709;&#x76EE;&#x6807;&#x8FDB;&#x7A0B;&#xFF09;
+ &#x251C;&#x2500; service.WireLocal(dbg)                &#x672C;&#x5730;&#x6A21;&#x5F0F;&#xFF1A;&#x8FDB;&#x7A0B;&#x5185; RPC
+ &#x2502;   &#x251C;&#x2500; NewListenerPipe()                 net.Pipe() &#x2192; (srv, cli)
+ &#x2502;   &#x251C;&#x2500; go rpc.Accept(rpc.NewServer(dbg), ln)
+ &#x2502;   &#x2514;&#x2500; rpc.NewJSONClient(cli) &#x2192; rpc.Client &#x2500;&#x2500;&#x25BA; cmd.Client&#xFF08;api.Client &#x5951;&#x7EA6;&#xFF09;
+ &#x251C;&#x2500; cmd.ServeHeadless = func(listen)      &#x53EA;&#x6709; --headless &#x5206;&#x652F;&#x624D;&#x4F1A;&#x7528;&#x5230;
+ &#x2514;&#x2500; cmd.Execute() &#x2192; rootCmd.Execute()
+      &#x251C;&#x2500; RunE:    attach/exec/debug/connect &#x2500;&#x2500;&#x25BA; Client.Attach / Launch / &#x2026;&#xFF08;&#x4E5F;&#x662F; RPC&#xFF09;
+      &#x2514;&#x2500; PostRun: startDebugSession(cmd)
+            &#x251C;&#x2500; --headless &#x2192; ServeHeadless(listen)&#xFF1A;&#x53EA;&#x5F53;&#x670D;&#x52A1;&#x7AEF;&#xFF0C;&#x4E0D;&#x5F00;&#x4F1A;&#x8BDD;
+            &#x2514;&#x2500; &#x5426;&#x5219;     &#x2192; debug.Client = Client
+                          CurrentSession = NewDebugSession().AtExit(Cleanup)
+                          CurrentSession.Start()
+</code></pre><p>&#x6CE8;&#x610F;&#x4E24;&#x4E2A;&#x5BB9;&#x6613;&#x770B;&#x6F0F;&#x7684;&#x70B9;&#xFF1A;</p>
+<ul>
+<li><code>WireLocal</code> &#x53D1;&#x751F;&#x5728; <code>cmd.Execute()</code> <strong>&#x4E4B;&#x524D;</strong>&#x3002;&#x4E5F;&#x5C31;&#x662F;&#x8BF4;&#xFF0C;&#x672C;&#x5730;&#x6A21;&#x5F0F;&#x4E0B;&quot;&#x8FDE;&#x63A5;&quot;&#x662F;&#x8FDB;&#x7A0B;&#x542F;&#x52A8;&#x65F6;&#x5C31;&#x5EFA;&#x597D;&#x7684;&#xFF0C;&#x800C;&#x4E0D;&#x662F;&#x50CF;&#x65E9;&#x671F;&#x5B9E;&#x73B0;&#x90A3;&#x6837;&quot;&#x7B49; attach &#x6210;&#x529F;&#x540E;&#x518D;&#x5EFA;&quot;&#x3002;<code>attach</code> &#x547D;&#x4EE4;&#x81EA;&#x5DF1;&#x53D1;&#x7684;&#x90A3;&#x6B21; <code>Client.Attach(pid)</code> &#x540C;&#x6837;&#x662F;&#x4E00;&#x6B21; RPC&#xFF0C;&#x8D70;&#x7684;&#x5C31;&#x662F;&#x8FD9;&#x6761;&#x5DF2;&#x7ECF;&#x5EFA;&#x597D;&#x7684;&#x7BA1;&#x9053;&#x3002;</li>
+<li>headless &#x6A21;&#x5F0F;&#x5E76;&#x4E0D;&#x662F;&quot;&#x53E6;&#x4E00;&#x5957;&#x4EE3;&#x7801;&quot;&#xFF0C;&#x5B83;&#x53EA;&#x662F;&#x628A; <code>WireLocal</code> &#x7684; <code>net.Pipe</code> &#x6362;&#x6210; <code>net.Listen(&quot;tcp&quot;, &#x2026;)</code> &#x5E76;&#x628A; accept &#x5FAA;&#x73AF;&#x4EA4;&#x7ED9; JSON-RPC &#x670D;&#x52A1;&#x7AEF;&#x3002;&#x5BA2;&#x6237;&#x7AEF;&#x4E00;&#x4FA7;&#x5219;&#x7531; <code>godbg connect</code> &#x7528; <code>service.WireRemote(addr)</code> &#x5EFA;&#x8FDE;&#xFF0C;&#x7136;&#x540E;&#x540C;&#x6837;&#x8FDB;&#x5165; <code>startDebugSession</code>&#x3002;</li>
+</ul>
+<p>&#x524D;&#x540E;&#x7AEF;&#x4E4B;&#x95F4;&#x4F20;&#x9012;&#x7684;&#x4E1C;&#x897F;&#x662F;&#x4E24;&#x7C7B;&#x7ED3;&#x6784;&#x4F53;&#xFF1A;<strong>&#x8BF7;&#x6C42;&#x53C2;&#x6570;&#x5BF9;</strong>&#x4E0E;<strong>&#x54CD;&#x5E94;&#x6D88;&#x606F;&#x5BF9;</strong>&#x3002;<code>api.Client</code> &#x6709; 41 &#x4E2A;&#x65B9;&#x6CD5;&#xFF0C;&#x6BCF;&#x4E2A;&#x65B9;&#x6CD5;&#x5728; <code>pkg/service/rpc</code> &#x91CC;&#x90FD;&#x6709;&#x5BF9;&#x5E94;&#x7684; <code>XxxArgs</code> / <code>XxxReply</code>&#xFF08;&#x4E2A;&#x522B;&#x65B9;&#x6CD5;&#x590D;&#x7528;&#x540C;&#x5F62;&#x72B6;&#x7684;&#x54CD;&#x5E94;&#x7ED3;&#x6784;&#xFF09;&#xFF0C;&#x670D;&#x52A1;&#x7AEF;&#x65B9;&#x6CD5;&#x7684;&#x5F62;&#x5F0F;&#x56FA;&#x5B9A;&#x4E3A; <code>func (s *serverImpl) Xxx(args *XxxArgs, reply *XxxReply) error</code>&#x3002;&#x8FD9;&#x4E09;&#x4E2A;&#x8981;&#x7D20;&#xFF08;&#x65B9;&#x6CD5;&#x540D;&#x3001;&#x8BF7;&#x6C42;&#x7ED3;&#x6784;&#x3001;&#x54CD;&#x5E94;&#x7ED3;&#x6784;&#xFF09;&#x5C31;&#x662F; <code>net/rpc</code> &#x9700;&#x8981;&#x7684;&#x5168;&#x90E8;&#x4FE1;&#x606F;&#xFF1A;</p>
+<ul>
+<li>&#x4F20;&#x8F93;&#x534F;&#x8BAE;&#x662F;&#x6807;&#x51C6;&#x5E93; <code>net/rpc/jsonrpc</code>&#xFF1A;&#x672C;&#x5730;&#x662F; JSON-RPC over <code>net.Pipe</code>&#xFF0C;&#x8FDC;&#x7A0B;&#x662F; JSON-RPC over network&#xFF1B;</li>
+<li>&#x8C03;&#x7528;&#x662F;&#x5168;&#x540C;&#x6B65;&#x7684;&#xFF1A;<code>Call</code> &#x4E00;&#x76F4;&#x963B;&#x585E;&#x5230;&#x6536;&#x5230;&#x54CD;&#x5E94;&#xFF0C;&#x6CA1;&#x6709;&#x56DE;&#x8C03;&#x3001;&#x6CA1;&#x6709;&#x4E8B;&#x4EF6;&#x901A;&#x9053;&#xFF1B;</li>
+<li>&#x8DE8;&#x8FDE;&#x63A5;&#x7684;&#x8BF7;&#x6C42;/&#x54CD;&#x5E94;&#x9760; JSON-RPC &#x7684; <code>id</code>&#xFF08;&#x5BF9;&#x5E94; <code>net/rpc</code> &#x7684;&#x5E8F;&#x53F7;&#xFF09;&#x914D;&#x5BF9;&#xFF0C;&#x5BA2;&#x6237;&#x7AEF;&#x7528; <code>map[seq]*Call</code> &#x8BB0;&#x5F55;&#x5728;&#x9014;&#x8BF7;&#x6C42;&#x3002;</li>
+</ul>
+<p><code>api.Client</code> &#x7684;&#x4E09;&#x6761;&#x8BBE;&#x8BA1;&#x539F;&#x5219;&#xFF08;<code>pkg/service/api/client.go</code> &#x7684;&#x5305;&#x6CE8;&#x91CA;&#xFF09;&#x6B63;&#x662F;&#x4E3A;&#x8FD9;&#x79CD;&#x4F20;&#x8F93;&#x51C6;&#x5907;&#x7684;&#xFF1A;<strong>&#x53EA;&#x642C;&#x6570;&#x636E;&#x4E0D;&#x6253;&#x5370;</strong>&#xFF08;&#x540E;&#x7AEF;&#x8FD4;&#x56DE;&#x6570;&#x636E;&#x5FEB;&#x7167;&#xFF0C;&#x683C;&#x5F0F;&#x5316;&#x7531; UI &#x5C42;&#x505A;&#xFF09;&#x3001;<strong>&#x53EA;&#x4F20;&#x503C;/&#x53EF;&#x5E8F;&#x5217;&#x5316;&#x7ED3;&#x6784;</strong>&#xFF08;&#x4FBF;&#x4E8E; JSON-RPC &#x7F16;&#x7801;&#xFF09;&#x3001;<strong>&#x8BF7;&#x6C42;-&#x54CD;&#x5E94;&#x5FEB;&#x7167;&#x8BED;&#x4E49;</strong>&#xFF08;&#x4E0D;&#x505A;&#x6D41;&#x5F0F;/&#x8FED;&#x4EE3;&#x5668;&#xFF09;&#x3002;</p>
+<p>&#x672C;&#x5730;&#x4E0E; headless &#x4E24;&#x79CD;&#x6A21;&#x5F0F;&#x7684;&#x5DEE;&#x5F02;&#xFF0C;&#x6C47;&#x603B;&#x6210;&#x4E00;&#x5F20;&#x8868;&#x5C31;&#x6E05;&#x695A;&#x4E86;&#xFF1A;</p>
+<table>
+<thead>
+<tr>
+<th>&#x7EF4;&#x5EA6;</th>
+<th>&#x672C;&#x5730;&#x6A21;&#x5F0F;&#xFF08;&#x9ED8;&#x8BA4;&#xFF09;</th>
+<th>headless &#x6A21;&#x5F0F;</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>&#x670D;&#x52A1;&#x7AEF;&#x88C5;&#x914D;&#x70B9;</td>
+<td><code>main.main</code> &#x2192; <code>service.WireLocal</code></td>
+<td><code>main.main</code> &#x6CE8;&#x5165;&#x7684; <code>cmd.ServeHeadless</code></td>
+</tr>
+<tr>
+<td>&#x5BA2;&#x6237;&#x7AEF;&#x88C5;&#x914D;&#x70B9;</td>
+<td>&#x540C;&#x4E00;&#x6B21; <code>WireLocal</code></td>
+<td><code>godbg connect</code> &#x2192; <code>service.WireRemote</code></td>
+</tr>
+<tr>
+<td>&#x76D1;&#x542C;&#x5668;</td>
+<td><code>NewListenerPipe</code>&#xFF08;<code>net.Pipe</code>&#xFF09;</td>
+<td><code>net.Listen(&quot;tcp&quot;, listen)</code></td>
+</tr>
+<tr>
+<td>&#x8FDE;&#x63A5;&#x5EFA;&#x7ACB;&#x65F6;&#x673A;</td>
+<td>&#x8FDB;&#x7A0B;&#x542F;&#x52A8;&#x65F6;</td>
+<td>&#x5BA2;&#x6237;&#x7AEF;&#x6267;&#x884C; <code>connect</code> &#x65F6; <code>rpc.DialJSONRPC</code></td>
+</tr>
+<tr>
+<td>&#x547D;&#x4EE4;&#x53D1;&#x5F80;&#x54EA;&#x91CC;</td>
+<td>&#x540C;&#x8FDB;&#x7A0B;&#x5185;&#x7684;&#x670D;&#x52A1;&#x7AEF;&#x534F;&#x7A0B;</td>
+<td>&#x53E6;&#x4E00;&#x4E2A;&#x8FDB;&#x7A0B;&#x7684;&#x670D;&#x52A1;&#x7AEF;</td>
+</tr>
+<tr>
+<td>&#x7F16;&#x7801;</td>
+<td>JSON-RPC</td>
+<td>JSON-RPC</td>
+</tr>
+</tbody>
+</table>
+<h3 id="&#x4EE3;&#x7801;&#x5B9E;&#x73B0;">&#x4EE3;&#x7801;&#x5B9E;&#x73B0;</h3>
+<h4 id="&#x88C5;&#x914D;&#xFF1A;main-&#x628A;&#x670D;&#x52A1;&#x7AEF;&#x63A5;&#x8FDB;&#x524D;&#x7AEF;">&#x88C5;&#x914D;&#xFF1A;main &#x628A;&#x670D;&#x52A1;&#x7AEF;&#x63A5;&#x8FDB;&#x524D;&#x7AEF;</h4>
+<p><code>main</code> &#x51FD;&#x6570;&#x53EA;&#x6709; 20 &#x591A;&#x884C;&#xFF0C;&#x4F46;&#x5B83;&#x662F;&#x6574;&#x4E2A;&#x67B6;&#x6784;&#x7684;&#x88C5;&#x914D;&#x70B9;&#xFF08;<code>main.go</code>&#xFF09;&#xFF1A;</p>
+<pre><code class="lang-go"><span class="hljs-keyword">func</span> main() {
+    <span class="hljs-keyword">go</span> processSignals()
+
+    <span class="hljs-comment">// ch9.2.16&#xFF1A;&#x672C;&#x5730;&#x6A21;&#x5F0F;&#x4E5F;&#x7ECF;&#x8FDB;&#x7A0B;&#x5185; RPC &#x4E0E;&#x670D;&#x52A1;&#x7AEF;&#x901A;&#x4FE1;&#x2014;&#x2014;</span>
+    <span class="hljs-comment">// &#x524D;&#x540E;&#x7AEF;&#x5206;&#x79BB;&#x7684;&#x67B6;&#x6784;&#x8FB9;&#x754C;&#x5728;&#x4F20;&#x8F93;&#x5C42;&#xFF0C;&#x800C;&#x975E;&#x8FDB;&#x7A0B;&#x8FB9;&#x754C;</span>
+    dbg := debugger.New()
+    client, err := service.WireLocal(dbg)
+    <span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> {
+        fmt.Fprintf(os.Stderr, <span class="hljs-string">&quot;wire local: %v\n&quot;</span>, err)
+        os.Exit(<span class="hljs-number">1</span>)
+    }
+    cmd.Client = client
+
+    <span class="hljs-comment">// headless &#x6A21;&#x5F0F;&#x7684;&#x670D;&#x52A1;&#x7AEF;&#x88C5;&#x914D;&#xFF08;&#x7531;&#x4F1A;&#x8BDD;&#x5C42;&#x89E6;&#x53D1;&#xFF09;</span>
+    cmd.ServeHeadless = <span class="hljs-keyword">func</span>(listenAddr <span class="hljs-keyword">string</span>) error {
+        ln, err := net.Listen(<span class="hljs-string">&quot;tcp&quot;</span>, listenAddr)
+        <span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> {
+            <span class="hljs-keyword">return</span> err
+        }
+        fmt.Printf(<span class="hljs-string">&quot;godbg headless server listening on %s\n&quot;</span>, ln.Addr())
+        rpc.Accept(rpc.NewServer(dbg), ln)
+        <span class="hljs-keyword">return</span> <span class="hljs-literal">nil</span>
+    }
+
+    cmd.Execute()
+}
 </code></pre>
-<p>&#x6211;&#x4EEC;&#x770B;&#x4E0B;JSON-RPC client&#x5B9E;&#x73B0;&#x4E86;&#x54EA;&#x4E9B;&#x65B9;&#x6CD5;&#x5427;&#xFF0C;&#x7136;&#x540E;&#x9009;&#x51E0;&#x4E2A;&#x6709;&#x4EE3;&#x8868;&#x6027;&#x7684;&#x8FDB;&#x884C;&#x4ECB;&#x7ECD;&#xFF0C;&#x4E0D;&#x7528;&#x5728;&#x8FD9;&#x91CC;&#x4E00;&#x4E00;&#x4ECB;&#x7ECD;&#x3002;</p>
-<p>&#x6211;&#x4EEC;&#x4EE5;&#x67E5;&#x770B;&#x5F53;&#x524D;&#x6808;&#x5E27;&#x4E2D;&#x7684;&#x53D8;&#x91CF;&#x5217;&#x8868;&#x4E3A;&#x4F8B;&#x5427;&#xFF0C;ok&#xFF0C;&#x5F53;&#x6211;&#x4EEC;&#x6267;&#x884C; <code>godbg&gt; vars [-v] [&lt;regex&gt;]</code> &#xFF0C;&#x6B64;&#x65F6;&#x4F1A;&#x6267;&#x884C; <code>varsCmd.cmdFun(...) -&gt; vars(...)</code>&#x3002;</p>
-<p>see path-to/tinydbg/cmds/debug/def.go&#xFF0C;&#x9996;&#x5148;&#x89E3;&#x6790;&#x8F93;&#x5165;&#x7684;&#x547D;&#x4EE4;&#x884C;&#x53C2;&#x6570;&#xFF0C;filter&#x5C31;&#x662F;&#x8981;&#x5BF9;&#x53D8;&#x91CF;&#x5217;&#x8868;&#x8FDB;&#x884C;&#x8FC7;&#x6EE4;&#x7684;&#x4E00;&#x4E2A;&#x6B63;&#x5219;&#x8868;&#x8FBE;&#x5F0F;&#x3002;&#x7136;&#x540E;&#x8BF7;&#x6C42;t.client.ListPackageVariables(...)&#x53D1;&#x8D77;RPC&#x8C03;&#x7528;&#xFF0C;&#x62FF;&#x5230;&#x670D;&#x52A1;&#x7AEF;&#x8FD4;&#x56DE;&#x7684;&#x53D8;&#x91CF;&#x5217;&#x8868;&#x540E;&#xFF0C;&#x5C06;&#x5176;&#x6253;&#x5370;&#x51FA;&#x6765;&#x3002;</p>
-<pre><code class="lang-go"><span class="hljs-keyword">func</span> vars(t *Session, ctx callContext, args <span class="hljs-keyword">string</span>) error {
-    <span class="hljs-comment">// &#x89E3;&#x6790;</span>
-    filter, cfg := parseVarArguments(args, t)
-    vars, err := t.client.ListPackageVariables(filter, cfg)
+<p>&#x8FD9;&#x6BB5;&#x4EE3;&#x7801;&#x91CC;&#x6709;&#x4E09;&#x4E2A;&quot;&#x6CE8;&#x5165;&#x70B9;&quot;&#xFF0C;&#x5404;&#x81EA;&#x89E3;&#x51B3;&#x4E00;&#x4E2A;&#x95EE;&#x9898;&#xFF1A;</p>
+<ul>
+<li><code>cmd.Client = client</code>&#xFF1A;&#x628A; <code>api.Client</code> &#x7684;&#x5177;&#x4F53;&#x5B9E;&#x73B0;&#x4EA4;&#x7ED9; <code>cmd</code> &#x5305;&#x3002;<code>cmd/client.go</code> &#x91CC;&#x53EA;&#x6709;&#x4E00;&#x4E2A;&#x5305;&#x7EA7;&#x53D8;&#x91CF; <code>var Client api.Client</code>&#xFF0C;&#x6CA1;&#x6709;&#x6784;&#x9020;&#x51FD;&#x6570;&#x3001;&#x6CA1;&#x6709;&#x5355;&#x4F8B;&#xFF0C;&#x8C01;&#x88C5;&#x914D;&#x8C01;&#x8D1F;&#x8D23;&#xFF1B;</li>
+<li><code>cmd.ServeHeadless</code>&#xFF1A;headless &#x7684;&#x670D;&#x52A1;&#x7AEF;&#x8981;&#x7528; <code>rpc.NewServer</code>&#x3001;<code>rpc.Accept</code> &#x548C; <code>net.Listen</code>&#xFF0C;&#x800C;&#x94C1;&#x5F8B; 4 &#x7981;&#x6B62; <code>cmd/</code> import <code>pkg/service/rpc</code> &#x4E0E; <code>pkg/service/debugger</code>&#xFF0C;&#x6240;&#x4EE5; <code>cmd</code> &#x53EA;&#x58F0;&#x660E;&#x4E00;&#x4E2A;&#x51FD;&#x6570;&#x53D8;&#x91CF;&#xFF0C;&#x7531; <code>main</code> &#x628A;&#x5B9E;&#x73B0;&#x586B;&#x8FDB;&#x53BB;&#xFF1B;</li>
+<li><code>debugger.New()</code>&#xFF1A;&#x5148;&#x521B;&#x5EFA;&#x95E8;&#x9762;&#x5B9E;&#x4F8B;&#xFF0C;&#x518D;&#x628A;&#x5B83;&#x4EA4;&#x7ED9; RPC &#x670D;&#x52A1;&#x7AEF;&#x3002;&#x95E8;&#x9762;&#x662F;&quot;&#x540E;&#x7AEF;&quot;&#x7684;&#x5165;&#x53E3;&#xFF0C;&#x4F46;&#x521B;&#x5EFA;&#x65F6;&#x5B83;&#x8FD8;&#x6CA1;&#x6709;&#x76EE;&#x6807;&#x8FDB;&#x7A0B;&#x2014;&#x2014;&#x76EE;&#x6807;&#x8FDB;&#x7A0B;&#x662F;&#x540E;&#x7EED; <code>Launch</code> / <code>Attach</code> &#x624D;&#x4EA7;&#x751F;&#x7684;&#x3002;</li>
+</ul>
+<p><code>WireLocal</code> &#x672C;&#x8EAB;&#x53EA;&#x6709; 10 &#x884C;&#xFF08;<code>pkg/service/wire.go</code>&#xFF09;&#xFF1A;</p>
+<pre><code class="lang-go"><span class="hljs-keyword">func</span> WireLocal(dbg *debugger.Debugger) (api.Client, error) {
+    ln, cli, err := NewListenerPipe()
+    <span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> {
+        <span class="hljs-keyword">return</span> <span class="hljs-literal">nil</span>, err
+    }
+
+    server := rpc.NewServer(dbg)
+    <span class="hljs-keyword">go</span> rpc.Accept(server, ln)
+
+    <span class="hljs-keyword">return</span> rpc.NewClientFrom(rpc.NewJSONClient(cli)), <span class="hljs-literal">nil</span>
+}
+</code></pre>
+<p>&#x5B83;&#x505A;&#x7684;&#x4E09;&#x4EF6;&#x4E8B;&#xFF0C;&#x6B63;&#x597D;&#x5BF9;&#x5E94;&quot;&#x4E00;&#x6B21;&#x88C5;&#x914D;&quot;&#x7684;&#x4E09;&#x6B65;&#xFF1A;&#x62FF;&#x5230;&#x4E00;&#x5BF9;&#x5DF2;&#x7ECF;&#x8FDE;&#x597D;&#x7684;&#x7BA1;&#x9053;&#x3001;&#x5728;&#x670D;&#x52A1;&#x7AEF;&#x534F;&#x7A0B;&#x91CC;&#x8DD1; <code>Accept</code>&#x3001;&#x7528;&#x7BA1;&#x9053;&#x53E6;&#x4E00;&#x7AEF;&#x521B;&#x5EFA; JSON-RPC &#x5BA2;&#x6237;&#x7AEF;&#xFF0C;&#x5E76;&#x5305;&#x88C5;&#x6210;&#x5B9E;&#x73B0;&#x4E86; 41 &#x4E2A;&#x65B9;&#x6CD5;&#x7684; <code>rpc.Client</code>&#x3002;&#x7BA1;&#x9053;&#x6765;&#x81EA; <code>pkg/service/listenerpipe.go</code>&#xFF1A;</p>
+<pre><code class="lang-go"><span class="hljs-keyword">func</span> NewListenerPipe() (net.Listener, net.Conn, error) {
+    srv, cli := net.Pipe()
+    l := &amp;listenerPipe{
+        ch:   <span class="hljs-built_in">make</span>(<span class="hljs-keyword">chan</span> net.Conn, <span class="hljs-number">1</span>),
+        once: <span class="hljs-built_in">make</span>(<span class="hljs-keyword">chan</span> <span class="hljs-keyword">struct</span>{}),
+    }
+    l.ch &lt;- srv
+    <span class="hljs-keyword">return</span> l, cli, <span class="hljs-literal">nil</span>
+}
+</code></pre>
+<p><code>listenerPipe</code> &#x662F;&#x4E00;&#x4E2A;&quot;&#x53EA;&#x6709;&#x4E00;&#x6761;&#x8FDE;&#x63A5;&quot;&#x7684; <code>net.Listener</code>&#xFF1A;<code>Accept</code> &#x4ECE;&#x5E26;&#x7F13;&#x51B2;&#x7684; channel &#x91CC;&#x53D6;&#x90A3;&#x552F;&#x4E00;&#x4E00;&#x6761;&#x8FDE;&#x63A5;&#xFF0C;&#x53D6;&#x5B8C;&#x5C31;&#x963B;&#x585E;&#xFF1B;<code>Addr()</code> &#x8FD4;&#x56DE;&#x5360;&#x4F4D;&#x5730;&#x5740; <code>pipeAddr</code>&#xFF08;<code>Network()</code> &#x4E0E; <code>String()</code> &#x90FD;&#x662F; <code>&quot;pipe&quot;</code>&#xFF09;&#x3002;&#x8FD9;&#x91CC;&#x4E0D;&#x9700;&#x8981;&#x5730;&#x5740;&#xFF0C;&#x56E0;&#x4E3A;&#x5BA2;&#x6237;&#x7AEF;&#x6839;&#x672C;&#x4E0D;&#x7528;&#x62E8;&#x53F7;&#x2014;&#x2014;&#x5B83;&#x62FF;&#x5230;&#x7684; <code>cli</code> &#x5C31;&#x662F;&#x7BA1;&#x9053;&#x7684;&#x53E6;&#x4E00;&#x7AEF;&#x3002;</p>
+<p>headless &#x5206;&#x652F;&#x7684;&#x552F;&#x4E00;&#x533A;&#x522B;&#x662F; <code>main.go</code> &#x91CC;&#x7684;&#x90A3;&#x4E2A;&#x95ED;&#x5305;&#xFF1A;<code>net.Listen</code> &#x62FF;&#x5230; TCP &#x76D1;&#x542C;&#x5668;&#xFF0C;<code>rpc.Accept(rpc.NewServer(dbg), ln)</code> &#x963B;&#x585E;&#x5730;&#x670D;&#x52A1;&#x6240;&#x6709;&#x5165;&#x8FDE;&#x63A5;&#x3002;&#x8FD9;&#x4E00;&#x6BB5;&#x503C;&#x5F97;&#x7559;&#x5230; 9.2.16 &#x5C55;&#x5F00;&#xFF0C;&#x672C;&#x8282;&#x53EA;&#x9700;&#x8981;&#x77E5;&#x9053;&#x5B83;&#x590D;&#x7528;&#x4E86;&#x540C;&#x4E00;&#x4E2A; <code>dbg</code> &#x95E8;&#x9762;&#x3001;&#x540C;&#x4E00;&#x5957; <code>serverImpl</code> &#x65B9;&#x6CD5;&#x4E0E;&#x540C;&#x4E00;&#x4EFD;&#x6D88;&#x606F;&#x5BF9;&#x3002;</p>
+<h4 id="&#x5165;&#x53E3;&#x547D;&#x4EE4;&#xFF1A;&#x5148;&#x5EFA;&#x76EE;&#x6807;&#xFF0C;&#x518D;&#x5F00;&#x4F1A;&#x8BDD;">&#x5165;&#x53E3;&#x547D;&#x4EE4;&#xFF1A;&#x5148;&#x5EFA;&#x76EE;&#x6807;&#xFF0C;&#x518D;&#x5F00;&#x4F1A;&#x8BDD;</h4>
+<p><code>cmd/</code> &#x4E0B;&#x7684;&#x8FDB;&#x7A0B;&#x7EA7;&#x547D;&#x4EE4;&#x90FD;&#x9075;&#x5FAA;&#x540C;&#x4E00;&#x4E2A;&#x6A21;&#x5F0F;&#xFF1A;<code>RunE</code> &#x8D1F;&#x8D23;&#x5EFA;&#x7ACB;&#x76EE;&#x6807;&#xFF08;&#x6216;&#x8FDE;&#x63A5;&#xFF09;&#xFF0C;<code>PostRun</code> &#x8D1F;&#x8D23;&#x8FDB;&#x5165;&#x4F1A;&#x8BDD;&#x3002;&#x4EE5; attach &#x4E3A;&#x4F8B;&#xFF08;<code>cmd/attach.go</code>&#xFF09;&#xFF1A;</p>
+<pre><code class="lang-go">RunE: <span class="hljs-keyword">func</span>(cmd *cobra.Command, args []<span class="hljs-keyword">string</span>) error {
+    <span class="hljs-keyword">if</span> <span class="hljs-built_in">len</span>(args) != <span class="hljs-number">1</span> {
+        <span class="hljs-keyword">return</span> errors.New(<span class="hljs-string">&quot;&#x53C2;&#x6570;&#x9519;&#x8BEF;&quot;</span>)
+    }
+    pid, err := strconv.Atoi(args[<span class="hljs-number">0</span>])
+    <span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> {
+        <span class="hljs-keyword">return</span> fmt.Errorf(<span class="hljs-string">&quot;invalid pid %q: %v&quot;</span>, args[<span class="hljs-number">0</span>], err)
+    }
+
+    <span class="hljs-comment">// attach &#x5230;&#x8FD0;&#x884C;&#x4E2D;&#x7684;&#x8FDB;&#x7A0B;&#x53CA;&#x5176;&#x5168;&#x90E8;&#x7EBF;&#x7A0B;&#xFF0C;&#x7B49;&#x5F85;&#x5176;&#x56E0; SIGSTOP &#x800C;&#x505C;&#x6B62;</span>
+    tids, err := Client.Attach(pid)
     <span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> {
         <span class="hljs-keyword">return</span> err
     }
-    <span class="hljs-keyword">return</span> t.printFilteredVariables(<span class="hljs-string">&quot;vars&quot;</span>, vars, filter, cfg)
+    fmt.Printf(<span class="hljs-string">&quot;process %d attached, stopped by SIGSTOP\n&quot;</span>, pid)
+    <span class="hljs-keyword">for</span> _, tid := <span class="hljs-keyword">range</span> tids {
+        fmt.Printf(<span class="hljs-string">&quot;thread %d attached\n&quot;</span>, tid)
+    }
+    <span class="hljs-keyword">return</span> <span class="hljs-literal">nil</span>
+},
+PostRun: <span class="hljs-keyword">func</span>(cmd *cobra.Command, args []<span class="hljs-keyword">string</span>) {
+    startDebugSession(cmd)
+},
+</code></pre>
+<p>exec &#x4E0E; debug &#x53EA;&#x6362;&#x4E86; <code>Launch</code> &#x7684;&#x53C2;&#x6570;&#xFF1A;exec &#x7528; <code>Client.Launch(api.KindExec, args[0], args[1:], opts)</code>&#xFF1B;debug &#x5148; <code>go build -gcflags=all=-N -l -ldflags=-compressdwarf=false -o __debug_bin__</code>&#xFF0C;&#x518D; <code>Client.Launch(api.KindDebug, &quot;./&quot;+BuildExecName, traceeArgs, opts)</code>&#x3002;connect &#x5219;&#x6839;&#x672C;&#x4E0D;&#x78B0;&#x76EE;&#x6807;&#x8FDB;&#x7A0B;&#xFF0C;&#x53EA;&#x5728; <code>RunE</code> &#x91CC;&#x628A; <code>Client</code> &#x6362;&#x6210;&#x8FDC;&#x7A0B;&#x5BA2;&#x6237;&#x7AEF;&#xFF1A;</p>
+<pre><code class="lang-go">client, err := service.WireRemote(args[<span class="hljs-number">0</span>])
+<span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> {
+    <span class="hljs-keyword">return</span> err
+}
+Client = client
+</code></pre>
+<p>&#x4E8E;&#x662F;&#x56DB;&#x6761;&#x547D;&#x4EE4;&#x7684;&#x5904;&#x7406;&#x94FE;&#x53EF;&#x4EE5;&#x5E76;&#x6392;&#x5199;&#x51FA;&#x6765;&#xFF0C;&#x683C;&#x5F0F;&#x4E00;&#x81F4;&#x3001;&#x53EA;&#x662F;&#x4E2D;&#x95F4;&#x90A3;&#x4E00;&#x8DF3;&#x4E0D;&#x540C;&#xFF1A;</p>
+<pre><code class="lang-bash">godbg attach &lt;pid&gt;
+  main.go:main.main
+    \--&gt; cmd.Execute()                         rootCmd.Execute()
+          \--&gt; attachCmd.RunE                  cmd/attach.go
+                \--&gt; Client.Attach(pid)        rpc.Client.Attach &#x2192; Debugger.Attach&#xFF08;RPC&#xFF09;
+                      \--&gt; debugger.Debugger.Attach
+                            \--&gt; target.AttachTargetProcess(pid) &#x2192; proc.NewTarget(dbp)
+          \--&gt; attachCmd.PostRun &#x2192; startDebugSession(cmd)
+
+godbg <span class="hljs-built_in">exec</span> &lt;prog&gt;
+  &#x2026;--&gt; <span class="hljs-built_in">exec</span>Cmd.RunE --&gt; Client.Launch(api.KindExec,&#x2026;) --&gt; debugger.Launch --&gt; target.NewDebuggedProcess
+  &#x2026;--&gt; PostRun &#x2192; startDebugSession
+
+godbg debug [dir|file]
+  &#x2026;--&gt; debugCmd.RunE --&gt; go build --&gt; Client.Launch(api.KindDebug,&#x2026;)
+  &#x2026;--&gt; PostRun &#x2192; startDebugSession&#xFF08;&#x9000;&#x51FA;&#x540E;&#x5220;&#x9664; __debug_bin__&#xFF09;
+
+godbg connect &lt;addr&gt;
+  &#x2026;--&gt; connectCmd.RunE --&gt; service.WireRemote(addr) --&gt; Client = client
+  &#x2026;--&gt; PostRun &#x2192; startDebugSession
+</code></pre>
+<p>&#x56DB;&#x6761;&#x94FE;&#x5728; <code>startDebugSession</code> &#x5904;&#x6C47;&#x5408;&#x3002;&#x8FD9;&#x4E2A;&#x51FD;&#x6570;&#x53EA;&#x6709;&#x5341;&#x51E0;&#x884C;&#xFF0C;&#x5374;&#x5305;&#x542B;&#x4E86;&#x4F1A;&#x8BDD;&#x7684;&#x5168;&#x90E8;&#x4E09;&#x79CD;&#x53BB;&#x5411;&#xFF08;<code>cmd/session.go</code>&#xFF09;&#xFF1A;</p>
+<pre><code class="lang-go"><span class="hljs-keyword">func</span> startDebugSession(cmd *cobra.Command) {
+    <span class="hljs-keyword">if</span> headless, _ := cmd.Flags().GetBool(<span class="hljs-string">&quot;headless&quot;</span>); headless {
+        listen, _ := cmd.Flags().GetString(<span class="hljs-string">&quot;listen&quot;</span>)
+        <span class="hljs-keyword">if</span> err := ServeHeadless(listen); err != <span class="hljs-literal">nil</span> {
+            fmt.Fprintf(os.Stderr, <span class="hljs-string">&quot;headless serve error: %v\n&quot;</span>, err)
+        }
+        <span class="hljs-keyword">return</span>
+    }
+    initFile, _ := cmd.Flags().GetString(<span class="hljs-string">&quot;init&quot;</span>)
+
+    debug.Client = Client
+    <span class="hljs-comment">// &#x4F1A;&#x8BDD;&#x9000;&#x51FA;&#xFF08;&#x542B; --init &#x6279;&#x91CF;&#x56DE;&#x653E;&#x7ED3;&#x675F;&#xFF09;&#x65F6;&#xFF0C;&#x7EDF;&#x4E00;&#x6E05;&#x7406;&#x88AB;&#x8C03;&#x8BD5;&#x8FDB;&#x7A0B;</span>
+    debug.CurrentSession = debug.NewDebugSession().AtExit(debug.Cleanup)
+    <span class="hljs-keyword">if</span> initFile != <span class="hljs-string">&quot;&quot;</span> {
+        debug.CurrentSession.SetInitFile(initFile)
+    }
+    debug.CurrentSession.Start()
 }
 </code></pre>
-<p>see path-to/tinydbg/service/rpc2/client.go&#xFF0C;&#x8FD9;&#x90E8;&#x5206;&#x5C31;&#x662F;&#x53D1;&#x8D77;JSON-RPC&#x7684;&#x903B;&#x8F91;&#xFF0C;&#x8C03;&#x7528;&#x8C03;&#x8BD5;&#x5668;&#x540E;&#x7AEF;&#x7684;RPCServer.ListPackageVariables(...)&#x8FD9;&#x4E2A;&#x65B9;&#x6CD5;&#xFF0C;&#x8FD4;&#x56DE;&#x6B63;&#x5219;&#x5339;&#x914D;&#x7684;&#x53D8;&#x91CF;&#x5217;&#x8868;&#x3002;</p>
-<pre><code class="lang-go"><span class="hljs-keyword">func</span> (c *RPCClient) ListPackageVariables(filter <span class="hljs-keyword">string</span>, cfg api.LoadConfig) ([]api.Variable, error) {
-    <span class="hljs-keyword">var</span> out ListPackageVarsOut
-    err := c.call(<span class="hljs-string">&quot;ListPackageVars&quot;</span>, ListPackageVarsIn{filter, cfg}, &amp;out)
-    <span class="hljs-keyword">return</span> out.Variables, err
+<p>&#x4E09;&#x4E2A;&#x53BB;&#x5411;&#x5206;&#x522B;&#x662F;&#xFF1A;</p>
+<ol>
+<li><strong>headless</strong>&#xFF1A;&#x53EA;&#x5F53;&#x670D;&#x52A1;&#x7AEF;&#xFF0C;&#x963B;&#x585E;&#x5728; <code>ServeHeadless</code> &#x91CC;&#xFF0C;&#x4E0D;&#x521B;&#x5EFA;&#x4F1A;&#x8BDD;&#x2014;&#x2014;&#x6B64;&#x65F6;&#x7528;&#x6237;&#x5E94;&#x8BE5;&#x53E6;&#x5F00;&#x4E00;&#x4E2A;&#x7EC8;&#x7AEF;&#x6267;&#x884C; <code>godbg connect</code>&#xFF1B;</li>
+<li><strong>&#x6279;&#x91CF;&#x56DE;&#x653E;</strong>&#xFF1A;&#x5E26; <code>--init &lt;file&gt;</code> &#x65F6;&#x521B;&#x5EFA;&#x4F1A;&#x8BDD;&#x4F46;&#x8D70; <code>replay</code>&#xFF0C;&#x811A;&#x672C;&#x6267;&#x884C;&#x5B8C;&#x5C31;&#x9000;&#x51FA;&#xFF0C;&#x4F9B;&#x811A;&#x672C;&#x5316;&#x8C03;&#x8BD5;&#x4E0E;&#x5192;&#x70DF;&#x6D4B;&#x8BD5;&#x4F7F;&#x7528;&#xFF1B;</li>
+<li><strong>&#x4EA4;&#x4E92;</strong>&#xFF1A;&#x9ED8;&#x8BA4;&#x60C5;&#x51B5;&#xFF0C;<code>Start()</code> &#x91CC;&#x521B;&#x5EFA; <code>liner</code> &#x8FDB;&#x5165; REPL&#x3002;</li>
+</ol>
+<p><code>debug.Client = Client</code> &#x8FD9;&#x4E00;&#x884C;&#x4E5F;&#x503C;&#x5F97;&#x89E3;&#x91CA;&#xFF1A;<code>cmd</code> &#x4E0E; <code>cmd/debug</code> &#x662F;&#x4E24;&#x4E2A;&#x5305;&#xFF0C;&#x547D;&#x4EE4;&#x5B9E;&#x73B0;&#x91CC;&#x7528;&#x7684;&#x662F; <code>debug.Client</code>&#xFF08;<code>cmd/debug/shell.go</code> &#x7684;&#x5305;&#x7EA7;&#x53D8;&#x91CF;&#xFF09;&#xFF0C;&#x800C;&#x88C5;&#x914D;&#x53D1;&#x751F;&#x5728; <code>cmd</code> &#x5305;&#x3002;&#x4E24;&#x8FB9;&#x90FD;&#x53EA;&#x8BA4; <code>api.Client</code> &#x8FD9;&#x4E2A;&#x5951;&#x7EA6;&#x7C7B;&#x578B;&#xFF0C;&#x6240;&#x4EE5;&#x6CE8;&#x5165;&#x662F;&#x5B89;&#x5168;&#x7684;&#xFF1B;<code>cmd</code> &#x5305;&#x4E5F;&#x4E0D;&#x9700;&#x8981;&#x77E5;&#x9053;&#x5177;&#x4F53;&#x5B9E;&#x73B0;&#x662F; <code>rpc.Client</code>&#x3002;</p>
+<p>&#x4F1A;&#x8BDD;&#x9000;&#x51FA;&#x65F6;&#x8981;&#x5584;&#x540E;&#xFF0C;&#x5584;&#x540E;&#x52A8;&#x4F5C;&#x6CE8;&#x518C;&#x5728; <code>AtExit</code> &#x4E0A;&#xFF0C;&#x5B9E;&#x73B0;&#x662F; <code>debug.Cleanup</code>&#xFF08;<code>cmd/debug/exit.go</code>&#xFF09;&#xFF1A;</p>
+<pre><code class="lang-go"><span class="hljs-keyword">func</span> Cleanup() {
+    <span class="hljs-keyword">if</span> Client == <span class="hljs-literal">nil</span> {
+        <span class="hljs-keyword">return</span>
+    }
+
+    <span class="hljs-comment">// &#x8FD8;&#x539F;&#x5168;&#x90E8;&#x65AD;&#x70B9;</span>
+    <span class="hljs-keyword">if</span> err := Client.ClearAll(); err != <span class="hljs-literal">nil</span> {
+        fmt.Fprintf(os.Stderr, <span class="hljs-string">&quot;clearall failed err: %v\n&quot;</span>, err)
+    }
+
+    st, err := Client.State()
+    <span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> {
+        fmt.Fprintf(os.Stderr, <span class="hljs-string">&quot;get state error: %v\n&quot;</span>, err)
+        <span class="hljs-keyword">return</span>
+    }
+
+    <span class="hljs-keyword">switch</span> st.Kind {
+    <span class="hljs-keyword">case</span> api.KindDebug:
+        fmt.Println(<span class="hljs-string">&quot;tracee is built and run by tracer, remove binary and kill it&quot;</span>)
+        <span class="hljs-keyword">if</span> err := Client.Kill(); err != <span class="hljs-literal">nil</span> {
+            fmt.Fprintf(os.Stderr, <span class="hljs-string">&quot;kill tracee: %d, err: %v\n&quot;</span>, st.PID, err)
+        }
+    <span class="hljs-keyword">case</span> api.KindExec:
+        fmt.Println(<span class="hljs-string">&quot;tracee is run by tracer, kill it&quot;</span>)
+        <span class="hljs-keyword">if</span> err := Client.Kill(); err != <span class="hljs-literal">nil</span> {
+            fmt.Fprintf(os.Stderr, <span class="hljs-string">&quot;kill tracee: %d, err: %v\n&quot;</span>, st.PID, err)
+        }
+    <span class="hljs-keyword">case</span> api.KindAttach:
+        fmt.Println(<span class="hljs-string">&quot;tracee is an attached process, leave it running&quot;</span>)
+        <span class="hljs-keyword">if</span> err := Client.Detach(); err != <span class="hljs-literal">nil</span> {
+            fmt.Fprintf(os.Stderr, <span class="hljs-string">&quot;detach tracee: %d, err: %v\n&quot;</span>, st.PID, err)
+        }
+    }
+}
+</code></pre>
+<p>&#x8FD9;&#x91CC;&#x4F53;&#x73B0;&#x4E86;&quot;&#x8C01;&#x521B;&#x5EFA;&#x3001;&#x8C01;&#x8D1F;&#x8D23;&quot;&#x7684;&#x8BED;&#x4E49;&#xFF1A;<code>debug</code>/<code>exec</code> &#x7684;&#x76EE;&#x6807;&#x8FDB;&#x7A0B;&#x662F;&#x8C03;&#x8BD5;&#x5668;&#x81EA;&#x5DF1;&#x542F;&#x52A8;&#x7684;&#xFF0C;&#x8C03;&#x8BD5;&#x7ED3;&#x675F;&#x5C31; <code>Kill</code>&#xFF1B;<code>attach</code> &#x7684;&#x76EE;&#x6807;&#x8FDB;&#x7A0B;&#x672C;&#x6765;&#x5C31;&#x5728;&#x8DD1;&#xFF0C;&#x8C03;&#x8BD5;&#x7ED3;&#x675F;&#x53EA;&#x80FD; <code>Detach</code> &#x8BA9;&#x5B83;&#x7EE7;&#x7EED;&#x8FD0;&#x884C;&#x3002;&#x6E05;&#x7406;&#x52A8;&#x4F5C;&#x4E5F;&#x662F; RPC &#x8C03;&#x7528;&#xFF0C;&#x4E5F;&#x5C31;&#x662F;&#x8BF4;&#x4F1A;&#x8BDD;&#x9000;&#x51FA;&#x7684;&#x6700;&#x540E;&#x4E00;&#x6B65;&#x4ECD;&#x7136;&#x662F;&#x8DE8;&#x4F20;&#x8F93;&#x5C42;&#x7684;&#x5F80;&#x8FD4;&#x3002;</p>
+<h4 id="&#x4F1A;&#x8BDD;&#x5FAA;&#x73AF;&#xFF1A;liner&#x3001;cobra-&#x4E0E;-flag-&#x590D;&#x4F4D;">&#x4F1A;&#x8BDD;&#x5FAA;&#x73AF;&#xFF1A;liner&#x3001;cobra &#x4E0E; flag &#x590D;&#x4F4D;</h4>
+<p>&#x4F1A;&#x8BDD;&#x5BF9;&#x8C61;&#x662F; <code>cmd/debug/shell.go</code> &#x91CC;&#x7684; <code>DebugSession</code>&#xFF1A;</p>
+<pre><code class="lang-go"><span class="hljs-keyword">type</span> DebugSession <span class="hljs-keyword">struct</span> {
+    done   <span class="hljs-keyword">chan</span> <span class="hljs-keyword">bool</span>
+    prefix <span class="hljs-keyword">string</span>
+    root   *cobra.Command
+    liner  *liner.State
+    last   <span class="hljs-keyword">string</span>
+
+    initFile <span class="hljs-keyword">string</span> <span class="hljs-comment">// &#x4F1A;&#x8BDD;&#x542F;&#x52A8;&#x65F6;&#x8981;&#x56DE;&#x653E;&#x7684;&#x811A;&#x672C;&#x6587;&#x4EF6;&#xFF08;&#x975E;&#x4EA4;&#x4E92;&#x6A21;&#x5F0F;&#xFF09;</span>
+    stopped  <span class="hljs-keyword">bool</span>   <span class="hljs-comment">// &#x4F1A;&#x8BDD;&#x662F;&#x5426;&#x5DF2;&#x8BF7;&#x6C42;&#x7ED3;&#x675F;</span>
+
+    defers []<span class="hljs-keyword">func</span>()
+}
+</code></pre>
+<p>&#x5B83;&#x6301;&#x6709;&#x7684;&#x4E0D;&#x662F; <code>api.Client</code>&#xFF0C;&#x800C;&#x662F;&#x4E00;&#x68F5; <code>*cobra.Command</code> &#x547D;&#x4EE4;&#x6811;&#x2014;&#x2014;&#x4F1A;&#x8BDD;&#x91CC;&#x7684;&#x8C03;&#x8BD5;&#x547D;&#x4EE4;&#x4ECD;&#x7136;&#x7528; cobra &#x7BA1;&#x7406;&#x3002;<code>NewDebugSession</code> &#x505A;&#x4E09;&#x4EF6;&#x4E8B;&#xFF1A;&#x6CE8;&#x518C;&#x81EA;&#x5B9A;&#x4E49;&#x7684; help &#x51FD;&#x6570;&#xFF08;<code>godbg&gt; help</code> &#x6253;&#x5370;&#x5206;&#x7EC4;&#x540E;&#x7684;&#x547D;&#x4EE4;&#x8868;&#xFF09;&#x3001;&#x628A;&#x6CE8;&#x518C;&#x8868;&#x91CC;&#x7684;&#x547D;&#x4EE4;&#x6302;&#x5230;&#x6839;&#x547D;&#x4EE4;&#x4E0A;&#x3001;&#x521D;&#x59CB;&#x5316;&#x5B57;&#x6BB5;&#x3002;&#x8FD9;&#x91CC;&#x7684;&#x6CE8;&#x518C;&#x8868;&#xFF08;<code>cmd/debug/def.go</code> &#x7684; <code>commandDefs</code>/<code>installCommands</code>&#xFF09;&#x76EE;&#x524D;&#x8FD8;&#x662F;&#x7A7A;&#x8868;&#xFF0C;&#x5404;&#x547D;&#x4EE4;&#x4ECD;&#x4EE5; <code>init()</code> + <code>debugRootCmd.AddCommand</code> &#x7684;&#x65B9;&#x5F0F;&#x6302;&#x8F7D;&#xFF0C;&#x6CE8;&#x518C;&#x8868;&#x662F;&#x4E3A;&#x540E;&#x7EED;&#x7EDF;&#x4E00;&#x6302;&#x8F7D;&#x9884;&#x7559;&#x7684;&#x5165;&#x53E3;&#x3002;</p>
+<p><code>Start</code> &#x662F;&#x4F1A;&#x8BDD;&#x7684;&#x4E3B;&#x51FD;&#x6570;&#xFF0C;&#x903B;&#x8F91;&#x5206;&#x6210;&quot;&#x56DE;&#x653E;&quot;&#x548C;&quot;&#x4EA4;&#x4E92;&quot;&#x4E24;&#x6761;&#x8DEF;&#xFF1A;</p>
+<pre><code class="lang-go"><span class="hljs-keyword">func</span> (s *DebugSession) Start() {
+    <span class="hljs-keyword">defer</span> <span class="hljs-keyword">func</span>() {
+        <span class="hljs-keyword">for</span> idx := <span class="hljs-built_in">len</span>(s.defers) - <span class="hljs-number">1</span>; idx &gt;= <span class="hljs-number">0</span>; idx-- {
+            s.defers[idx]()
+        }
+    }()
+
+    <span class="hljs-comment">// &#x56DE;&#x653E; init &#x811A;&#x672C;&#xFF0C;&#x56DE;&#x653E;&#x7ED3;&#x675F;&#x540E;&#x9000;&#x51FA;&#x4F1A;&#x8BDD;&#x3002;</span>
+    <span class="hljs-comment">//</span>
+    <span class="hljs-comment">// &#x6279;&#x91CF;&#x6A21;&#x5F0F;&#x4E0D;&#x521B;&#x5EFA; liner&#xFF1A;liner.Close &#x4F1A;&#x65E0;&#x6761;&#x4EF6;&#x5BF9; stdin &#x505A; tcsetattr</span>
+    <span class="hljs-comment">// &#x6062;&#x590D;&#x7EC8;&#x7AEF;&#x6A21;&#x5F0F;&#xFF0C;&#x800C;&#x5192;&#x70DF;&#x6D4B;&#x8BD5;&#x7528; `timeout 30 ./godbg ...` &#x542F;&#x52A8;&#x4F1A;&#x8BDD;&#x2014;&#x2014;</span>
+    <span class="hljs-comment">// GNU timeout &#x9ED8;&#x8BA4;&#x628A;&#x5B50;&#x8FDB;&#x7A0B;&#x653E;&#x8FDB;&#x65B0;&#x7684;&#x8FDB;&#x7A0B;&#x7EC4;&#xFF0C;godbg &#x4E8E;&#x662F;&#x662F;&#x7EC8;&#x7AEF;&#x7684;&#x540E;&#x53F0;</span>
+    <span class="hljs-comment">// &#x8FDB;&#x7A0B;&#x7EC4;&#xFF1B;&#x540E;&#x53F0;&#x8FDB;&#x7A0B;&#x7EC4;&#x5BF9;&#x7EC8;&#x7AEF;&#x505A; tcsetattr &#x4F1A;&#x88AB;&#x5185;&#x6838;&#x4EE5; SIGTTOU &#x505C;&#x6B62;&#x2026;&#x2026;</span>
+    <span class="hljs-keyword">if</span> s.initFile != <span class="hljs-string">&quot;&quot;</span> {
+        <span class="hljs-keyword">if</span> err := s.replay(s.initFile); err != <span class="hljs-literal">nil</span> {
+            fmt.Fprintf(os.Stderr, <span class="hljs-string">&quot;replay init file %s error: %v\n&quot;</span>, s.initFile, err)
+        }
+        <span class="hljs-keyword">return</span>
+    }
+
+    s.liner = liner.NewLiner()
+    s.liner.SetCompleter(completer)
+    s.liner.SetTabCompletionStyle(liner.TabPrints)
+    <span class="hljs-keyword">defer</span> s.liner.Close()
+
+    <span class="hljs-keyword">for</span> {
+        <span class="hljs-keyword">select</span> {
+        <span class="hljs-keyword">case</span> &lt;-s.done:
+            <span class="hljs-keyword">return</span>
+        <span class="hljs-keyword">default</span>:
+        }
+
+        txt, err := s.liner.Prompt(s.prefix)
+        <span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> {
+            <span class="hljs-built_in">panic</span>(err)
+        }
+
+        txt = strings.TrimSpace(txt)
+        <span class="hljs-keyword">if</span> <span class="hljs-built_in">len</span>(txt) != <span class="hljs-number">0</span> {
+            s.last = txt
+            s.liner.AppendHistory(txt)
+        } <span class="hljs-keyword">else</span> {
+            txt = s.last
+        }
+
+        _ = s.execute(txt)
+    }
+}
+</code></pre>
+<p>&#x7B2C;&#x4E00;&#x6BB5; <code>defer</code> &#x662F;&quot;&#x9000;&#x51FA;&#x6808;&quot;&#xFF1A;&#x6CE8;&#x518C;&#x7684;&#x6E05;&#x7406;&#x51FD;&#x6570;&#x6309;&#x540E;&#x8FDB;&#x5148;&#x51FA;&#x6267;&#x884C;&#xFF0C;<code>AtExit(debug.Cleanup)</code> &#x6CE8;&#x518C;&#x7684;&#x90A3;&#x4E2A;&#x5C31;&#x5728;&#x5176;&#x4E2D;&#x3002;</p>
+<p>&#x7B2C;&#x4E8C;&#x6BB5;&#x662F;&#x6279;&#x91CF;&#x56DE;&#x653E;&#x3002;<strong><code>liner</code> &#x53EA;&#x5728;&#x4EA4;&#x4E92;&#x6A21;&#x5F0F;&#x4E0B;&#x521B;&#x5EFA;</strong>&#xFF0C;&#x8FD9;&#x4E0D;&#x662F;&#x968F;&#x624B;&#x5199;&#x7684;&#x4F18;&#x5316;&#xFF0C;&#x800C;&#x662F;&#x8E29;&#x8FC7;&#x4E00;&#x4E2A;&#x5F88;&#x9690;&#x853D;&#x7684;&#x5751;&#xFF1A;<code>liner.Close()</code> &#x4F1A;&#x65E0;&#x6761;&#x4EF6;&#x5BF9; stdin &#x505A; <code>tcsetattr</code>&#xFF0C;&#x628A;&#x7EC8;&#x7AEF;&#x6A21;&#x5F0F;&#x6062;&#x590D;&#x56DE;&#x6765;&#xFF1B;&#x800C;&#x5192;&#x70DF;&#x6D4B;&#x8BD5;&#x7528; <code>timeout 30 ./godbg &#x2026;</code> &#x542F;&#x52A8;&#x4F1A;&#x8BDD;&#xFF0C;GNU <code>timeout</code> &#x9ED8;&#x8BA4;&#x628A;&#x5B50;&#x8FDB;&#x7A0B;&#x653E;&#x8FDB;&#x65B0;&#x7684;&#x8FDB;&#x7A0B;&#x7EC4;&#xFF0C;<code>godbg</code> &#x4E8E;&#x662F;&#x6210;&#x4E86;&#x7EC8;&#x7AEF;&#x7684;&#x540E;&#x53F0;&#x8FDB;&#x7A0B;&#x7EC4;&#xFF0C;&#x540E;&#x53F0;&#x8FDB;&#x7A0B;&#x7EC4;&#x8C03;&#x7528; <code>tcsetattr</code> &#x4F1A;&#x88AB;&#x5185;&#x6838;&#x7528; <code>SIGTTOU</code> &#x505C;&#x4F4F;&#xFF08;&#x8FDB;&#x7A0B;&#x72B6;&#x6001;&#x53D8;&#x4E3A; <code>T</code>&#xFF09;&#x3002;&#x6B64;&#x65F6; <code>timeout</code> &#x5230;&#x70B9;&#x53D1;&#x7684; <code>SIGTERM</code> &#x53EA;&#x80FD; pending&#xFF0C;&#x4E0D;&#x5E26; <code>-k</code> &#x7684; <code>timeout</code> &#x53C8;&#x4F1A;&#x4E00;&#x76F4;&#x7B49;&#x5B50;&#x8FDB;&#x7A0B;&#x9000;&#x51FA;&#x2014;&#x2014;&#x6574;&#x4E2A; <code>make smoke</code> &#x5C31;&#x6C38;&#x4E45;&#x6302;&#x4F4F;&#x4E86;&#x3002;&#x6279;&#x91CF;&#x6A21;&#x5F0F;&#x4ECE;&#x5934;&#x5230;&#x5C3E;&#x4E0D;&#x8BFB;&#x5199;&#x7EC8;&#x7AEF;&#xFF0C;&#x4E5F;&#x5C31;&#x4E0D;&#x9700;&#x8981;&#x6062;&#x590D;&#x4EFB;&#x4F55;&#x7EC8;&#x7AEF;&#x6A21;&#x5F0F;&#xFF0C;&#x6240;&#x4EE5;&#x5E72;&#x8106;&#x4E0D;&#x521B;&#x5EFA; <code>liner</code>&#x3002;</p>
+<p>&#x7B2C;&#x4E09;&#x6BB5;&#x662F;&#x4EA4;&#x4E92;&#x5FAA;&#x73AF;&#x3002;&#x51E0;&#x4E2A;&#x7EC6;&#x8282;&#xFF1A;<code>select</code> &#x5148;&#x68C0;&#x67E5; <code>done</code>&#xFF0C;&#x8BA9; <code>exit</code> &#x547D;&#x4EE4;&#x6709;&#x673A;&#x4F1A;&#x5728;&#x4E0B;&#x4E00;&#x8F6E;&#x5FAA;&#x73AF;&#x5F00;&#x59CB;&#x524D;&#x9000;&#x51FA;&#xFF1B;&#x7A7A;&#x884C;&#xFF08;&#x542B;&#x7EAF;&#x7A7A;&#x767D;&#xFF09;&#x590D;&#x7528; <code>last</code>&#xFF0C;&#x5B9E;&#x73B0;&quot;&#x56DE;&#x8F66;&#x91CD;&#x590D;&#x4E0A;&#x4E00;&#x6761;&#x547D;&#x4EE4;&quot;&#xFF1B;<code>AppendHistory</code> &#x53EA;&#x5199;&#x5185;&#x5B58;&#xFF0C;godbgv2 &#x4E0D;&#x8BFB;&#x5199;&#x4EFB;&#x4F55;&#x5386;&#x53F2;&#x6587;&#x4EF6;&#x3002;</p>
+<p>&#x5FAA;&#x73AF;&#x4F53;&#x91CC;&#x771F;&#x6B63;&#x7684;&#x5206;&#x53D1;&#x903B;&#x8F91;&#x5728; <code>execute</code> &#x91CC;&#xFF0C;&#x53EA;&#x6709; 8 &#x884C;&#xFF0C;&#x5374;&#x89E3;&#x51B3;&#x4E86; cobra &#x5728; REPL &#x573A;&#x666F;&#x4E0B;&#x7684;&#x4E00;&#x4E2A;&#x771F;&#x95EE;&#x9898;&#xFF1A;</p>
+<pre><code class="lang-go"><span class="hljs-keyword">func</span> (s *DebugSession) execute(line <span class="hljs-keyword">string</span>) error {
+    s.root.SetArgs(strings.Split(line, <span class="hljs-string">&quot; &quot;</span>))
+    cmd, err := s.root.ExecuteC()
+    <span class="hljs-keyword">if</span> cmd != <span class="hljs-literal">nil</span> {
+        resetFlags(cmd)
+    }
+    <span class="hljs-keyword">return</span> err
 }
 
-<span class="hljs-comment">// don&apos;t change this method name, it&apos;s used by main_test.go:TestTypecheckRPC</span>
-<span class="hljs-keyword">func</span> (c *RPCClient) call(method <span class="hljs-keyword">string</span>, args, reply <span class="hljs-keyword">interface</span>{}) error {
-    <span class="hljs-keyword">return</span> c.client.Call(<span class="hljs-string">&quot;RPCServer.&quot;</span>+method, args, reply)
+<span class="hljs-comment">// resetFlags &#x628A;&#x672C;&#x6B21;&#x6267;&#x884C;&#x6539;&#x8FC7;&#x7684; flag &#x6062;&#x590D;&#x4E3A;&#x9ED8;&#x8BA4;&#x503C;&#x3002;</span>
+<span class="hljs-keyword">func</span> resetFlags(cmd *cobra.Command) {
+    cmd.Flags().VisitAll(<span class="hljs-keyword">func</span>(f *pflag.Flag) {
+        <span class="hljs-keyword">if</span> !f.Changed {
+            <span class="hljs-keyword">return</span>
+        }
+        _ = f.Value.Set(f.DefValue)
+        f.Changed = <span class="hljs-literal">false</span>
+    })
 }
 </code></pre>
-<p>&#x6240;&#x6709;&#x7684;JSON-RPC&#x7684;&#x8BF7;&#x6C42;&#x3001;&#x54CD;&#x5E94;&#x7C7B;&#x578B;&#x90FD;&#x5B9A;&#x4E49;&#x5728; <code>path-to/tinydbg/service/rpc2/*.go</code> &#x4E2D;&#xFF0C;OK&#xFF0C;&#x63A5;&#x4E0B;&#x6765;&#x5C31;&#x662F;Go&#x6807;&#x51C6;&#x5E93;&#x4E2D;JSON-RPC&#x5B9E;&#x73B0;&#x7684;&#x7EC6;&#x8282;&#x4E86;&#xFF1A;</p>
-<pre><code class="lang-bash">go/src/net/rpc.(*Client).Call(serverMethod, args, reply) error
-    \--&gt; rpc.(*Client).Go(serviceMethod, args, reply, donechan) *Call {
-            \--&gt; rpc.(*Client).send(call)
-                    \--&gt; rpc.(*clientCodec).WriteRequest(request, call.Args)
-                            \--&gt; rpc.(*Encoder).Encode(request)
-                                     \--&gt; e.marshal(v, encOpts) as JSON data
-                                     \--&gt; e.w.Write(jsondata), w==net.Conn
+<p>&#x4E24;&#x4E2A;&#x8981;&#x70B9;&#xFF1A;</p>
+<ul>
+<li><code>SetArgs</code> + <code>ExecuteC</code> &#x8BA9;&quot;&#x4E00;&#x884C;&#x6587;&#x672C;&quot;&#x53D8;&#x6210;&quot;&#x4E00;&#x6B21; cobra &#x547D;&#x4EE4;&#x6267;&#x884C;&quot;&#xFF0C;<code>ExecuteC</code> &#x8FD4;&#x56DE;&#x5B9E;&#x9645;&#x6267;&#x884C;&#x7684;&#x90A3;&#x6761;&#x5B50;&#x547D;&#x4EE4;&#xFF0C;&#x4F9B;&#x540E;&#x9762;&#x590D;&#x4F4D; flag &#x7528;&#x3002;&#x6CE8;&#x610F;&#x53C2;&#x6570;&#x662F;&#x6309;&#x7A7A;&#x683C; <code>strings.Split</code> &#x5207;&#x5F00;&#x7684;&#xFF08;&#x4E0D;&#x662F; shell &#x8BCD;&#x6CD5;&#xFF09;&#xFF0C;&#x56E0;&#x6B64;&#x8C03;&#x8BD5;&#x547D;&#x4EE4;&#x7684;&#x53C2;&#x6570;&#x91CC;&#x4E0D;&#x80FD;&#x5E26;&#x5F15;&#x53F7;/&#x8F6C;&#x4E49;&#x7684;&#x7A7A;&#x767D;&#x2014;&#x2014;&#x8FD9;&#x662F;&#x8FD9;&#x4E00;&#x7248;&#x5B9E;&#x73B0;&#x7684;&#x5DF2;&#x77E5;&#x8FB9;&#x754C;&#xFF1B;</li>
+<li><code>resetFlags</code> &#x662F;&#x5FC5;&#x987B;&#x7684;&#x3002;REPL &#x4ECE;&#x5934;&#x5230;&#x5C3E;&#x590D;&#x7528;&#x540C;&#x4E00;&#x68F5;&#x547D;&#x4EE4;&#x6811;&#xFF0C;&#x800C; pflag &#x5728;&#x591A;&#x6B21; <code>Parse</code> &#x4E4B;&#x95F4;<strong>&#x4E0D;&#x4F1A;</strong>&#x628A;&#x4E0A;&#x4E00;&#x884C;&#x8BBE;&#x7F6E;&#x8FC7;&#x7684; flag &#x6062;&#x590D;&#x6210;&#x9ED8;&#x8BA4;&#x503C;&#xFF1A;&#x672C;&#x6B21;&#x547D;&#x4EE4;&#x884C;&#x91CC;&#x6CA1;&#x51FA;&#x73B0;&#x7684; flag &#x4F1A;&#x4FDD;&#x7559;&#x4E0A;&#x4E00;&#x884C;&#x7684;&#x503C;&#x3002;&#x6BD4;&#x5982;&#x5148;&#x6267;&#x884C; <code>break -n foo main.main</code>&#xFF0C;&#x518D;&#x6267;&#x884C; <code>break main.main</code>&#xFF0C;&#x5982;&#x679C;&#x4E0D;&#x590D;&#x4F4D;&#xFF0C;&#x7B2C;&#x4E8C;&#x6761;&#x547D;&#x4EE4;&#x4F1A;&#x83AB;&#x540D;&#x5176;&#x5999;&#x5E26;&#x4E0A; <code>-n foo</code>&#x3002;&#x7EDF;&#x4E00;&#x5728; <code>execute</code> &#x91CC;&#x590D;&#x4F4D;&#xFF0C;&#x4EA4;&#x4E92;&#x6A21;&#x5F0F;&#x548C; <code>--init</code> &#x56DE;&#x653E;&#x624D;&#x80FD;&#x4FDD;&#x8BC1;&#x6BCF;&#x6761;&#x547D;&#x4EE4;&#x90FD;&#x4ECE;&#x9ED8;&#x8BA4;&#x72B6;&#x6001;&#x5F00;&#x59CB;&#x3002;<code>cmd/debug/shell_test.go</code> &#x91CC;&#x7684; <code>TestExecuteResetsFlags</code> &#x5C31;&#x662F;&#x8FD9;&#x6761;&#x89C4;&#x5219;&#x7684;&#x56DE;&#x5F52;&#x6D4B;&#x8BD5;&#xFF08;<code>demo -n 3</code> &#x4E4B;&#x540E;&#x6267;&#x884C;&#x88F8; <code>demo</code>&#xFF0C;&#x671F;&#x671B; <code>n</code> &#x56DE;&#x5230;&#x9ED8;&#x8BA4;&#x503C; 10&#xFF09;&#x3002;</li>
+</ul>
+<p>&#x6279;&#x91CF;&#x6A21;&#x5F0F;&#x8D70;&#x7684;&#x662F;&#x53E6;&#x4E00;&#x4E2A;&#x5165;&#x53E3; <code>replay</code>&#xFF0C;&#x5B83;&#x4E0D;&#x7ECF;&#x8FC7; cobra &#x4E4B;&#x5916;&#x7684;&#x4EFB;&#x4F55;&#x4E1C;&#x897F;&#xFF0C;&#x53EA;&#x662F;&#x9010;&#x884C;&#x5582;&#x7ED9; <code>execute</code>&#xFF08;&#x4E0B;&#x9762;&#x662F;&#x8282;&#x9009;&#xFF0C;&#x7701;&#x7565;&#x4E86; <code>@capture</code> &#x7684;&#x6B63;&#x5219;&#x63D0;&#x53D6;&#x4E0E;&#x8F93;&#x51FA;&#x91CD;&#x5B9A;&#x5411;&#x7684;&#x7EC6;&#x8282;&#xFF09;&#xFF1A;</p>
+<pre><code class="lang-go">scanner := bufio.NewScanner(f)
+<span class="hljs-keyword">for</span> scanner.Scan() {
+    line := strings.TrimSpace(scanner.Text())
+    <span class="hljs-keyword">if</span> line == <span class="hljs-string">&quot;&quot;</span> || strings.HasPrefix(line, <span class="hljs-string">&quot;#&quot;</span>) ||
+        strings.HasPrefix(line, <span class="hljs-string">&quot;!&quot;</span>) || strings.HasPrefix(line, <span class="hljs-string">&quot;=&quot;</span>) {
+        <span class="hljs-keyword">continue</span>                       <span class="hljs-comment">// &#x6CE8;&#x91CA;&#x4E0E;&#x5192;&#x70DF;&#x6D4B;&#x8BD5;&#x7684;&#x5BBF;&#x4E3B;&#x6307;&#x4EE4;</span>
+    }
+    <span class="hljs-keyword">if</span> strings.HasPrefix(line, <span class="hljs-string">&quot;@&quot;</span>) {
+        <span class="hljs-comment">// &#x53EA;&#x6709; @capture &#x7531;&#x56DE;&#x653E;&#x5668;&#x81EA;&#x5DF1;&#x5904;&#x7406;&#xFF1A;&#x4ECE;&#x4E0A;&#x4E00;&#x547D;&#x4EE4;&#x8F93;&#x51FA;&#x91CC;&#x6309;&#x6B63;&#x5219;</span>
+        <span class="hljs-comment">// &#x63D0;&#x53D6;&#x7B2C;&#x4E00;&#x4E2A;&#x6355;&#x83B7;&#x7EC4;&#x5B58;&#x5165; $&lt;var&gt;&#xFF0C;&#x4F9B;&#x540E;&#x7EED;&#x547D;&#x4EE4;&#x884C;&#x505A;&#x53D8;&#x91CF;&#x66FF;&#x6362;</span>
+        <span class="hljs-keyword">continue</span>
+    }
+
+    fmt.Printf(<span class="hljs-string">&quot;godbg&gt; %s\n&quot;</span>, line)
+    err = s.execute(line)              <span class="hljs-comment">// &#x8F93;&#x51FA;&#x88AB;&#x4E34;&#x65F6;&#x91CD;&#x5B9A;&#x5411;&#x5230;&#x7BA1;&#x9053;&#xFF0C;&#x4F9B; @capture &#x8BFB;&#x53D6;</span>
+    <span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> {
+        <span class="hljs-keyword">return</span> err
+    }
+    <span class="hljs-keyword">if</span> s.stopped {                     <span class="hljs-comment">// &#x811A;&#x672C;&#x91CC;&#x6267;&#x884C;&#x4E86; exit</span>
+        <span class="hljs-keyword">return</span> <span class="hljs-literal">nil</span>
+    }
+}
 </code></pre>
-<p>&#x53D1;&#x51FA;&#x53BB;&#x4E4B;&#x540E;&#xFF0C;&#x8C03;&#x8BD5;&#x5668;&#x524D;&#x7AEF;&#x5C31;&#x7B49;&#x7740;&#x8C03;&#x8BD5;&#x5668;&#x540E;&#x7AEF;&#x63A5;&#x53D7;&#x8BF7;&#x6C42;&#x5E76;&#x5904;&#x7406;&#x3001;&#x8FD4;&#x56DE;&#x7ED3;&#x679C;&#xFF0C;&#x90A3;&#x8FD9;&#x91CC;&#x7684;JSON-RPC client&#x662F;&#x5982;&#x4F55;&#x8BFB;&#x53D6;&#x5230;&#x7ED3;&#x679C;&#x8FD4;&#x56DE;&#x7684;&#x5462;&#xFF1F;</p>
-<p>&#x6CE8;&#x610F;JSON-RPC client.Call&#x8FD9;&#x4E2A;&#x65B9;&#x6CD5;&#x7684;&#x5B9E;&#x73B0;&#xFF0C; <code>client.Go(serviceMethod, args, reply, ...)</code> &#x6267;&#x884C;&#x540E;&#x4F1A;&#x8FD4;&#x56DE;&#x4E00;&#x4E2A;chan&#xFF0C;&#x8FD9;&#x4E2A;chan&#x91CC;&#x5C31;&#x653E;&#x7684;&#x662F;RPC&#x7684;&#x4E0A;&#x4E0B;&#x6587;&#x7684;&#x4FE1;&#x606F; <code>*rpc.Call</code>&#xFF0C;&#x8FD9;&#x4E2A;call&#x5305;&#x542B;&#x4E86;request&#x3001;request-id&#x3001;response&#x3001;error&#x4FE1;&#x606F;&#xFF0C;&#x5F53;RPC&#x6267;&#x884C;&#x7ED3;&#x675F;&#xFF0C;&#x5982;&#x8D85;&#x65F6;&#x3001;&#x7F51;&#x7EDC;&#x9519;&#x8BEF;&#x3001;&#x6216;&#x8005;&#x6536;&#x5230;&#x56DE;&#x5305;&#x7684;&#x65F6;&#x5019;&#xFF0C;&#x5C31;&#x4F1A;&#x5C06;&#x8FD9;&#x4E2A;call&#x653E;&#x56DE;&#x8FD9;&#x4E2A;chan&#x5E76;close&#x6389;&#xFF0C;&#x8868;&#x793A;&#x8FD9;&#x4E2A;&#x8BF7;&#x6C42;&#x5DF2;&#x7ECF;&#x5904;&#x7406;&#x7ED3;&#x675F;&#x3002;&#x6B64;&#x65F6; <code>&lt;-client.Go(...).Done</code> &#x5C31;&#x4F1A;&#x8FD4;&#x56DE;RPC&#x4E0A;&#x4E0B;&#x6587;&#x4FE1;&#x606F;&#xFF0C;&#x8FD9;&#x4E2A;&#x51FD;&#x6570;&#x6700;&#x7EC8;&#x8FD4;&#x56DE;&#x6709;&#x6CA1;&#x6709;&#x9519;&#x8BEF;&#x3002;</p>
-<pre><code class="lang-go"><span class="hljs-comment">// Call invokes the named function, waits for it to complete, and returns its error status.</span>
+<p><code>@capture</code> &#x4E0E; <code>$var</code> &#x66FF;&#x6362;&#x662F;&#x4E3A;&#x5192;&#x70DF;&#x6D4B;&#x8BD5;&#x51C6;&#x5907;&#x7684;&#xFF1A;&#x7EBF;&#x7A0B; id &#x8FD9;&#x7C7B;&#x53EA;&#x5728;&#x5F53;&#x6B21;&#x4F1A;&#x8BDD;&#x8F93;&#x51FA;&#x91CC;&#x51FA;&#x73B0;&#x7684;&#x503C;&#xFF0C;&#x6CA1;&#x6CD5;&#x5199;&#x6B7B;&#x5728;&#x811A;&#x672C;&#x91CC;&#xFF0C;&#x53EA;&#x80FD;&#x5148;&#x6355;&#x83B7;&#x3001;&#x518D;&#x5728;&#x540E;&#x9762;&#x51E0;&#x884C;&#x91CC;&#x66FF;&#x6362;&#x3002;&#x8FD9;&#x4E00;&#x6BB5;&#x5C5E;&#x4E8E;&#x6D4B;&#x8BD5;&#x57FA;&#x7840;&#x8BBE;&#x65BD;&#xFF0C;&#x8BFB;&#x8005;&#x4E86;&#x89E3;&#x7528;&#x9014;&#x5373;&#x53EF;&#x3002;</p>
+<p>&#x4F1A;&#x8BDD;&#x7684;&#x9000;&#x51FA;&#x6709;&#x4E24;&#x6761;&#x8DEF;&#x3002;&#x6B63;&#x5E38;&#x9000;&#x51FA;&#x662F; <code>exit</code> &#x547D;&#x4EE4;&#xFF08;<code>cmd/debug/exit.go</code>&#xFF09;&#xFF1A;<code>CurrentSession.Stop()</code> &#x8BBE;&#x7F6E; <code>stopped = true</code> &#x5E76; <code>close(s.done)</code>&#xFF0C;&#x4EA4;&#x4E92;&#x5FAA;&#x73AF;&#x5728;&#x4E0B;&#x4E00;&#x8F6E;&#x5F00;&#x5934;&#x770B;&#x5230; <code>done</code> &#x5173;&#x95ED;&#x5C31; <code>return</code>&#xFF0C;&#x968F;&#x540E; <code>defer</code> &#x91CC;&#x7684;&#x9000;&#x51FA;&#x6808;&#x4F9D;&#x6B21;&#x6267;&#x884C; <code>debug.Cleanup</code>&#xFF0C;&#x6700;&#x540E; <code>Start</code> &#x8FD4;&#x56DE;&#x3001;<code>startDebugSession</code> &#x8FD4;&#x56DE;&#x3001;&#x547D;&#x4EE4;&#x7ED3;&#x675F;&#x3002;&#x5F02;&#x5E38;&#x9000;&#x51FA;&#x662F; <code>main.go</code> &#x91CC;&#x7684; <code>processSignals</code>&#xFF1A;&#x6536;&#x5230; <code>SIGTERM</code>/<code>SIGINT</code>/<code>SIGQUIT</code> &#x65F6;&#x76F4;&#x63A5;&#x8C03; <code>debug.Cleanup()</code> &#x518D; <code>os.Exit(1)</code>&#xFF0C;&#x4E0D;&#x8D70; <code>AtExit</code>&#xFF0C;&#x6240;&#x4EE5;&#x90A3;&#x91CC;&#x663E;&#x5F0F;&#x8865;&#x4E86;&#x4E00;&#x6B21;&#x6E05;&#x7406;&#x3002;</p>
+<p>&#x8FD8;&#x6709;&#x4E00;&#x4E2A;&#x5FC5;&#x987B;&#x5982;&#x5B9E;&#x5199;&#x51FA;&#x6765;&#x7684;&#x5DF2;&#x77E5;&#x95EE;&#x9898;&#xFF1A;<strong>&#x5728;&#x4EA4;&#x4E92;&#x6A21;&#x5F0F;&#x4E0B;&#x6309; Ctrl+C &#x6216; Ctrl+D&#xFF0C;&#x5F53;&#x524D;&#x4F1A; panic</strong>&#x3002;<code>liner.Prompt</code> &#x5728;&#x8FD9;&#x4E24;&#x79CD;&#x6309;&#x952E;&#x4E0B;&#x5E76;&#x4E0D;&#x8FD4;&#x56DE;&#x4E00;&#x4E2A;&quot;&#x53D6;&#x6D88;&quot;&#x6807;&#x8BB0;&#xFF0C;&#x800C;&#x662F;&#x8FD4;&#x56DE;&#x9519;&#x8BEF;&#xFF08;&#x5206;&#x522B;&#x4E3A; <code>liner.ErrPromptAborted</code> &#x4E0E; <code>io.EOF</code>&#xFF09;&#xFF0C;&#x800C; <code>Start</code> &#x5BF9;&#x4EFB;&#x4F55; <code>Prompt</code> &#x9519;&#x8BEF;&#x90FD;&#x662F; <code>panic(err)</code>&#x3002;&#x7531;&#x4E8E; panic &#x4F1A;&#x89E6;&#x53D1;&#x6808;&#x5C55;&#x5F00;&#xFF0C;<code>defer</code> &#x91CC;&#x7684; <code>liner.Close</code> &#x4E0E;&#x9000;&#x51FA;&#x6808;&#x4ECD;&#x4F1A;&#x6267;&#x884C;&#xFF0C;&#x76EE;&#x6807;&#x8FDB;&#x7A0B;&#x4E0D;&#x4F1A;&#x53D8;&#x6210;&#x5B64;&#x513F;&#xFF1B;&#x4F46;&#x7528;&#x6237;&#x4F53;&#x9A8C;&#x662F;&#x6253;&#x5370;&#x4E00;&#x6574;&#x6BB5; panic &#x6808;&#x3001;&#x4EE5;&#x975E;&#x96F6;&#x72B6;&#x6001;&#x9000;&#x51FA;&#xFF0C;&#x800C;&#x4E0D;&#x662F;&quot;&#x4F18;&#x96C5;&#x5730;&#x7ED3;&#x675F;&#x4F1A;&#x8BDD;&quot;&#x3002;&#x8FD9;&#x662F; <code>cmd/debug/shell.go</code> &#x76EE;&#x524D;&#x771F;&#x5B9E;&#x7684;&#x7F3A;&#x9677;&#xFF0C;&#x4FEE;&#x590D;&#x65B9;&#x5F0F;&#xFF08;&#x628A;&#x9519;&#x8BEF;&#x5206;&#x652F;&#x6539;&#x6210; <code>s.Stop()</code> &#x6216;&#x76F4;&#x63A5; <code>return</code>&#xFF09;&#x7559;&#x7ED9;&#x540E;&#x7EED;&#x5C0F;&#x8282;&#xFF0C;&#x672C;&#x8282;&#x4E0D;&#x505A;&#x7F8E;&#x5316;&#x3002;</p>
+<h4 id="&#x4E00;&#x6B21;&#x5B8C;&#x6574;&#x7684;-rpc-&#x5F80;&#x8FD4;&#xFF1A;break-mainmain">&#x4E00;&#x6B21;&#x5B8C;&#x6574;&#x7684; RPC &#x5F80;&#x8FD4;&#xFF1A;break main.main</h4>
+<p>&#x73B0;&#x5728;&#x628A;&#x955C;&#x5934;&#x5BF9;&#x51C6;&#x4E00;&#x884C;&#x547D;&#x4EE4;&#x3002;&#x5047;&#x8BBE;&#x76EE;&#x6807;&#x8FDB;&#x7A0B;&#x5DF2;&#x7ECF;&#x505C;&#x5728;&#x5165;&#x53E3;&#x5904;&#xFF0C;&#x6211;&#x4EEC;&#x5728;&#x63D0;&#x793A;&#x7B26;&#x4E0B;&#x8F93;&#x5165;&#xFF1A;</p>
+<pre><code>godbg&gt; break main.main
+</code></pre><p>&#x8FD9;&#x4E00;&#x6B21;&#x8F93;&#x5165;&#x8981;&#x7ECF;&#x8FC7;&#x5341;&#x6B65;&#x624D;&#x80FD;&#x53D8;&#x6210;&#x754C;&#x9762;&#x4E0A;&#x7684;&#x4E00;&#x884C;&#x8F93;&#x51FA;&#xFF1A;</p>
+<pre><code> &#x2460; liner.Prompt(&quot;godbg&gt; &quot;) &#x8BFB;&#x5230; &quot;break main.main&quot;
+ &#x2461; DebugSession.execute: SetArgs(strings.Split(line,&quot; &quot;)) + ExecuteC()
+ &#x2462; breakCmd.RunE: parseAddress(&quot;main.main&quot;) &#x5931;&#x8D25; &#x21D2; spec = &quot;main.main&quot;
+ &#x2463; Client.CreateBreakpoint(spec, cond=&quot;&quot;, name=&quot;&quot;)        &#x2190; api.Client &#x5951;&#x7EA6;
+ &#x2464; rpc.Client: c.c.Call(&quot;Debugger.CreateBreakpoint&quot;,
+                         &amp;CreateBreakpointArgs{...}, &amp;reply)
+ &#x2465; net/rpc Client.Call &#x2192; Go &#x2192; send&#xFF1A;JSON-RPC &#x7F16;&#x7801; method/params/id + Args
+      &#x4F20;&#x8F93;&#x4ECB;&#x8D28;&#xFF1A;net.Pipe()&#xFF08;&#x672C;&#x5730;&#xFF09; / TCP&#xFF08;--headless + connect&#xFF09;
+ &#x2466; rpc.Server.serveCodec&#xFF1A;JSON-RPC &#x89E3;&#x7801; &#x2192; &#x6309; method &#x53CD;&#x5C04;&#x8C03;&#x7528;&#x5BF9;&#x5E94;&#x65B9;&#x6CD5;
+ &#x2467; serverImpl.CreateBreakpoint(args, reply) &#x2192; debugger.Debugger.CreateBreakpoint
+ &#x2468; proc.Target.CreateBreakpointByLoc &#x2192; target.AddBreakpoint&#xFF1A;PTRACE_PEEKTEXT/POKETEXT(0xCC)
+ &#x2469; &#x56DE;&#x7A0B;&#xFF1A;JSON-RPC &#x7F16;&#x7801; result + id &#x2192; &#x2463; &#x62FF;&#x5230; reply.Bps
+</code></pre><p><strong>&#x7B2C; &#x2462; &#x6B65;&#xFF1A;&#x547D;&#x4EE4;&#x5C42;&#x628A;&#x6587;&#x672C;&#x53D8;&#x6210;&#x4E00;&#x6B21;&#x5951;&#x7EA6;&#x8C03;&#x7528;&#x3002;</strong> <code>break</code> &#x547D;&#x4EE4;&#x7684; <code>RunE</code>&#xFF08;<code>cmd/debug/break.go</code>&#xFF09;&#x5148;&#x5C1D;&#x8BD5;&#x6309;&#x7EAF;&#x5730;&#x5740;&#x89E3;&#x6790;&#xFF0C;<code>main.main</code> &#x4E0D;&#x662F;&#x4E00;&#x4E2A;&#x5730;&#x5740;&#xFF0C;&#x4E8E;&#x662F;&#x8FDB;&#x5165; locspec &#x5206;&#x652F;&#xFF1A;</p>
+<pre><code class="lang-go">spec := loc
+<span class="hljs-keyword">if</span> addr, err := parseAddress(loc); err == <span class="hljs-literal">nil</span> {
+    spec = fmt.Sprintf(<span class="hljs-string">&quot;*%#x&quot;</span>, addr)
+}
+
+<span class="hljs-comment">// &#x4F4D;&#x7F6E;&#x63CF;&#x8FF0;&#xFF08;locspec&#xFF09;&#xFF1A;&#x53EF;&#x80FD;&#x89E3;&#x6790;&#x51FA;&#x591A;&#x4E2A;&#x5730;&#x5740;&#xFF08;&#x5982;&#x6B63;&#x5219;&#x5339;&#x914D;&#xFF09;</span>
+bps, err := Client.CreateBreakpoint(spec, cond, name)
+<span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> {
+    <span class="hljs-keyword">return</span> err
+}
+<span class="hljs-keyword">for</span> _, bp := <span class="hljs-keyword">range</span> bps {
+    info := fmt.Sprintf(<span class="hljs-string">&quot;breakpoint %d added at %#x&quot;</span>, bp.ID, bp.Addr)
+    <span class="hljs-keyword">if</span> bp.Pos != <span class="hljs-string">&quot;&quot;</span> {
+        info += fmt.Sprintf(<span class="hljs-string">&quot; (%s)&quot;</span>, bp.Pos)
+    }
+    <span class="hljs-keyword">if</span> bp.Name != <span class="hljs-string">&quot;&quot;</span> {
+        info += fmt.Sprintf(<span class="hljs-string">&quot;, name %q&quot;</span>, bp.Name)
+    }
+    <span class="hljs-keyword">if</span> cond != <span class="hljs-string">&quot;&quot;</span> {
+        info += fmt.Sprintf(<span class="hljs-string">&quot;, cond %q&quot;</span>, cond)
+    }
+    fmt.Println(info)
+}
+</code></pre>
+<p>&#x6CE8;&#x610F;&#x8FD9;&#x91CC;&#x6CA1;&#x6709;&quot;&#x68C0;&#x67E5;&#x5F53;&#x524D;&#x6709;&#x6CA1;&#x6709;&#x76EE;&#x6807;&#x8FDB;&#x7A0B;&quot;&#x4E4B;&#x7C7B;&#x7684;&#x5224;&#x65AD;&#xFF0C;&#x4E5F;&#x6CA1;&#x6709;&#x4EFB;&#x4F55;&#x683C;&#x5F0F;&#x5316;&#x4E4B;&#x5916;&#x7684;&#x540E;&#x7AEF;&#x804C;&#x8D23;&#x2014;&#x2014;&#x547D;&#x4EE4;&#x5C42;&#x62FF;&#x5230; <code>[]api.Breakpoint</code>&#xFF0C;&#x53EA;&#x8D1F;&#x8D23;&#x6253;&#x5370;&#x3002;</p>
+<p><strong>&#x7B2C; &#x2463;&#x2464; &#x6B65;&#xFF1A;&#x5951;&#x7EA6;&#x65B9;&#x6CD5;&#x53D8;&#x6210; RPC &#x6D88;&#x606F;&#x3002;</strong> <code>Client</code> &#x5728;&#x547D;&#x4EE4;&#x5C42;&#x662F;&#x63A5;&#x53E3;&#xFF0C;&#x5B9E;&#x9645;&#x7C7B;&#x578B;&#x662F; <code>rpc.Client</code>&#xFF0C;&#x65B9;&#x6CD5;&#x4F53;&#x5C31;&#x662F;&#x4E00;&#x6B21; <code>Call</code>&#xFF08;<code>pkg/service/rpc/client.go</code>&#xFF09;&#xFF1A;</p>
+<pre><code class="lang-go"><span class="hljs-keyword">func</span> (c *Client) CreateBreakpoint(loc, cond, name <span class="hljs-keyword">string</span>) ([]api.Breakpoint, error) {
+    <span class="hljs-keyword">var</span> reply CreateBreakpointReply
+    err := c.c.Call(<span class="hljs-string">&quot;Debugger.CreateBreakpoint&quot;</span>, &amp;CreateBreakpointArgs{Loc: loc, Cond: cond, Name: name}, &amp;reply)
+    <span class="hljs-keyword">return</span> reply.Bps, err
+}
+</code></pre>
+<p><code>c.c</code> &#x662F;&#x6807;&#x51C6;&#x5E93;&#x7684; <code>*rpc.Client</code>&#x3002;&#x6CE8;&#x610F;&#x8FD9;&#x91CC;&#x6CA1;&#x6709;&#x518D;&#x5305;&#x4E00;&#x5C42; <code>call</code> &#x8F85;&#x52A9;&#x65B9;&#x6CD5;&#xFF1A;&#x6BCF;&#x4E2A;&#x5951;&#x7EA6;&#x65B9;&#x6CD5;&#x90FD;&#x76F4;&#x63A5;&#x8C03; <code>c.c.Call</code>&#xFF0C;&#x65B9;&#x6CD5;&#x540D;&#x5B57;&#x7B26;&#x4E32;&#x4E0E;&#x6D88;&#x606F;&#x5BF9;&#x5199;&#x5728;&#x4E00;&#x8D77;&#xFF0C;&#x8BFB;&#x7684;&#x65F6;&#x5019;&#x4E0D;&#x7528;&#x6765;&#x56DE;&#x8DF3;&#x3002;&#x65B9;&#x6CD5;&#x540D; <code>&quot;Debugger.CreateBreakpoint&quot;</code> &#x4E2D;&#x7684; <code>Debugger</code> &#x5C31;&#x662F;&#x670D;&#x52A1;&#x7AEF;&#x6CE8;&#x518C;&#x65F6;&#x7528;&#x7684;&#x540D;&#x5B57;&#xFF08;<code>RegisterName(&quot;Debugger&quot;, &#x2026;)</code>&#xFF09;&#xFF0C;&#x540E;&#x534A;&#x6BB5;&#x662F; Go &#x65B9;&#x6CD5;&#x540D;&#x3002;&#x6240;&#x6709;&#x8BF7;&#x6C42;/&#x54CD;&#x5E94;&#x7ED3;&#x6784;&#x4F53;&#x90FD;&#x5B9A;&#x4E49;&#x5728; <code>pkg/service/rpc/server.go</code> &#x7684;&#x524D;&#x534A;&#x90E8;&#x5206;&#xFF0C;&#x548C;&#x5951;&#x7EA6;&#x65B9;&#x6CD5;&#x4E00;&#x4E00;&#x5BF9;&#x5E94;&#xFF1A;</p>
+<pre><code class="lang-go"><span class="hljs-comment">// CreateBreakpointArgs/CreateBreakpointReply &#x5BF9;&#x5E94;</span>
+<span class="hljs-comment">// api.Client.CreateBreakpoint&#xFF08;ch9.2.22&#xFF09;</span>
+<span class="hljs-keyword">type</span> CreateBreakpointArgs <span class="hljs-keyword">struct</span> {
+    Loc  <span class="hljs-keyword">string</span>
+    Cond <span class="hljs-keyword">string</span>
+    Name <span class="hljs-keyword">string</span>
+}
+
+<span class="hljs-comment">// CreateBreakpointReply &#x521B;&#x5EFA;&#x7684;&#x65AD;&#x70B9;&#xFF08;locspec &#x53EF;&#x89E3;&#x6790;&#x51FA;&#x591A;&#x4E2A;&#x5730;&#x5740;&#xFF09;</span>
+<span class="hljs-keyword">type</span> CreateBreakpointReply <span class="hljs-keyword">struct</span>{ Bps []api.Breakpoint }
+</code></pre>
+<p><strong>&#x7B2C; &#x2465; &#x6B65;&#xFF1A;&#x6807;&#x51C6;&#x5E93;&#x628A;&#x6D88;&#x606F;&#x5199;&#x8FDB;&#x8FDE;&#x63A5;&#x3002;</strong> &#x8FD9;&#x4E00;&#x6B65;&#x4E0D;&#x5728; <code>godbgv2</code> &#x91CC;&#xFF0C;&#x5728; <code>$GOROOT/src/net/rpc</code> &#x91CC;&#xFF0C;&#x4F46;&#x503C;&#x5F97;&#x77E5;&#x9053;&#x5B83;&#x505A;&#x4E86;&#x4EC0;&#x4E48;&#xFF1A;</p>
+<pre><code class="lang-go"><span class="hljs-comment">// $GOROOT/src/net/rpc/client.go&#xFF08;&#x6807;&#x51C6;&#x5E93;&#xFF0C;&#x975E;&#x672C;&#x4E66;&#x4EE3;&#x7801;&#xFF09;</span>
 <span class="hljs-keyword">func</span> (client *Client) Call(serviceMethod <span class="hljs-keyword">string</span>, args any, reply any) error {
     call := &lt;-client.Go(serviceMethod, args, reply, <span class="hljs-built_in">make</span>(<span class="hljs-keyword">chan</span> *Call, <span class="hljs-number">1</span>)).Done
     <span class="hljs-keyword">return</span> call.Error
 }
 </code></pre>
-<p>&#x51FD;&#x6570;&#x8C03;&#x7528;&#x9010;&#x7EA7;&#x8FD4;&#x56DE;&#xFF0C;&#x5F53;&#x5230;&#x8FBE;&#x4E0B;&#x9762;&#x8FD9;&#x4E2A;&#x51FD;&#x6570;&#x65F6;&#xFF0C;&#x5C31;&#x8FD4;&#x56DE;&#x4E86;&#x670D;&#x52A1;&#x5668;&#x8FD4;&#x56DE;&#x7684;&#x53D8;&#x91CF;&#x5217;&#x8868;&#xFF1A;</p>
-<pre><code class="lang-go"><span class="hljs-keyword">func</span> (c *RPCClient) ListPackageVariables(filter <span class="hljs-keyword">string</span>, cfg api.LoadConfig) ([]api.Variable, error) {
-    <span class="hljs-keyword">var</span> out ListPackageVarsOut
-    err := c.call(<span class="hljs-string">&quot;ListPackageVars&quot;</span>, ListPackageVarsIn{filter, cfg}, &amp;out)
-    <span class="hljs-keyword">return</span> out.Variables, err
+<p><code>Go</code> &#x5206;&#x914D;&#x4E00;&#x4E2A;&#x9012;&#x589E;&#x7684;&#x5E8F;&#x53F7;&#xFF0C;&#x628A; <code>*Call{ServiceMethod, Args, Reply, Done}</code> &#x5B58;&#x8FDB; <code>client.pending[seq]</code>&#xFF0C;&#x7136;&#x540E;&#x7531; JSON-RPC &#x7F16;&#x89E3;&#x7801;&#x5668;&#x628A;&#x65B9;&#x6CD5;&#x540D;&#x3001;&#x53C2;&#x6570;&#x548C;&#x5E8F;&#x53F7;&#x5199;&#x6210; JSON &#x8BF7;&#x6C42;&#xFF0C;&#x5199;&#x5230;&#x8FDE;&#x63A5;&#x4E0A;&#xFF1B;&#x540E;&#x53F0;&#x7684; <code>input()</code> &#x534F;&#x7A0B;&#x4E0D;&#x65AD;&#x8BFB; JSON &#x54CD;&#x5E94;&#xFF0C;&#x6309;&#x5E8F;&#x53F7;&#x4ECE; <code>pending</code> &#x91CC;&#x627E;&#x56DE;&#x5BF9;&#x5E94;&#x7684; <code>*Call</code>&#xFF0C;&#x89E3;&#x7801;&#x54CD;&#x5E94;&#x4F53;&#x5230; <code>call.Reply</code>&#xFF0C;&#x6700;&#x540E; <code>call.Done &lt;- call</code>&#x3002;<code>Call</code> &#x56E0;&#x6B64;&#x662F;&#x540C;&#x6B65;&#x7684;&#xFF1A;&#x5B83;&#x53EA;&#x662F;&#x5728;&#x7B49;&#x81EA;&#x5DF1;&#x7684; <code>Done</code>&#x3002;&#x7F16;&#x89E3;&#x7801;&#x8D70;&#x6807;&#x51C6;&#x5E93; <code>net/rpc/jsonrpc</code>&#xFF0C;&#x6CA1;&#x6709;&#x81EA;&#x7814;&#x7684;&#x65B9;&#x6CD5;&#x8868;&#xFF0C;&#x4E5F;&#x6CA1;&#x6709;&#x5F02;&#x6B65;&#x56DE;&#x8C03;&#x2014;&#x2014;&#x670D;&#x52A1;&#x7AEF;&#x65B9;&#x6CD5;&#x662F;&#x88AB; <code>net/rpc</code> &#x53CD;&#x5C04;&#x8C03;&#x7528;&#x7684;&#xFF0C;&#x4E0D;&#x9700;&#x8981;&#x624B;&#x5DE5;&#x6CE8;&#x518C;&#x3002;&#x4E3A;&#x4EC0;&#x4E48;&#x4E0D;&#x7528; Gob&#xFF0C;&#x89C1; 9.1.3&#x3002;</p>
+<p><strong>&#x7B2C; &#x2466;&#x2467; &#x6B65;&#xFF1A;&#x670D;&#x52A1;&#x7AEF;&#x89E3;&#x7801;&#x5E76;&#x8C03;&#x7528;&#x3002;</strong> &#x670D;&#x52A1;&#x7AEF;&#x5BF9;&#x8C61;&#x662F; <code>serverImpl</code>&#xFF0C;&#x5B83;&#x53EA;&#x5305;&#x4E00;&#x4E2A;&#x95E8;&#x9762;&#x6307;&#x9488;&#xFF1B;<code>NewServer</code> &#x628A;&#x5B83;&#x6CE8;&#x518C;&#x6210; <code>Debugger</code> &#x670D;&#x52A1;&#xFF1A;</p>
+<pre><code class="lang-go"><span class="hljs-keyword">type</span> serverImpl <span class="hljs-keyword">struct</span> {
+    dbg *debugger.Debugger
+}
+
+<span class="hljs-keyword">func</span> NewServer(dbg *debugger.Debugger) *rpc.Server {
+    s := rpc.NewServer()
+    <span class="hljs-keyword">if</span> err := s.RegisterName(<span class="hljs-string">&quot;Debugger&quot;</span>, &amp;serverImpl{dbg: dbg}); err != <span class="hljs-literal">nil</span> {
+        <span class="hljs-built_in">panic</span>(err)
+    }
+    <span class="hljs-keyword">return</span> s
+}
+
+<span class="hljs-keyword">func</span> (s *serverImpl) CreateBreakpoint(args *CreateBreakpointArgs, reply *CreateBreakpointReply) error {
+    bps, err := s.dbg.CreateBreakpoint(args.Loc, args.Cond, args.Name)
+    reply.Bps = bps
+    <span class="hljs-keyword">return</span> err
 }
 </code></pre>
-<p>&#x7136;&#x540E;&#xFF0C;&#x5C31;&#x53EF;&#x4EE5;&#x6253;&#x5370;&#x51FA;&#x8FD9;&#x4E9B;&#x53D8;&#x91CF;&#x5217;&#x8868;&#xFF0C;&#x663E;&#x793A;&#x7ED9;&#x7528;&#x6237;&#x4E86;&#xFF1A;</p>
-<pre><code class="lang-go"><span class="hljs-keyword">func</span> vars(t *Session, ctx callContext, args <span class="hljs-keyword">string</span>) error {
-    filter, cfg := parseVarArguments(args, t)
-    vars, err := t.client.ListPackageVariables(filter, cfg)
+<p>&#x80FD;&#x88AB; <code>net/rpc</code> &#x6CE8;&#x518C;&#x7684;&#x65B9;&#x6CD5;&#x8981;&#x6EE1;&#x8DB3;&#x51E0;&#x6761;&#x7EA6;&#x5B9A;&#xFF1A;&#x65B9;&#x6CD5;&#x540D;&#x53EF;&#x5BFC;&#x51FA;&#xFF08;&#x9996;&#x5B57;&#x6BCD;&#x5927;&#x5199;&#xFF09;&#x3001;&#x6070;&#x597D;&#x4E24;&#x4E2A;&#x53C2;&#x6570;&#x4E14;&#x90FD;&#x662F;&#x6307;&#x9488;&#x3001;&#x7B2C;&#x4E8C;&#x4E2A;&#x53C2;&#x6570;&#x5145;&#x5F53;&#x54CD;&#x5E94;&#x3001;&#x8FD4;&#x56DE;&#x503C;&#x53EA;&#x6709;&#x4E00;&#x4E2A; <code>error</code>&#x3002;&#x8BF7;&#x6C42;&#x662F;&#x5426;&#x6210;&#x529F;&#xFF0C;&#x5C31;&#x770B;&#x8FD9;&#x4E2A; <code>error</code>&#xFF1B;&#x54CD;&#x5E94;&#x5185;&#x5BB9;&#x76F4;&#x63A5;&#x5199;&#x8FDB; <code>reply</code>&#x2014;&#x2014;&#x8FD9;&#x4E5F;&#x662F;&#x4E3A;&#x4EC0;&#x4E48; <code>serverImpl</code> &#x7684;&#x6BCF;&#x4E2A;&#x65B9;&#x6CD5;&#x90FD;&#x957F;&#x6210;&#x4E00;&#x4E2A;&#x6837;&#x5B50;&#xFF1A;&#x8F6C;&#x8C03;&#x95E8;&#x9762;&#x3001;&#x586B; reply&#x3001;&#x8FD4;&#x56DE; err&#x3002;</p>
+<p><strong>&#x7B2C; &#x2467;&#x2468; &#x6B65;&#xFF1A;&#x95E8;&#x9762;&#x4E0E;&#x76EE;&#x6807;&#x5C42;&#x771F;&#x6B63;&#x5E72;&#x6D3B;&#x3002;</strong> &#x95E8;&#x9762;&#xFF08;<code>pkg/service/debugger/debugger.go</code>&#xFF09;&#x505A;&#x4E09;&#x4EF6;&#x4E8B;&#xFF1A;&#x68C0;&#x67E5;&#x6709;&#x6CA1;&#x6709;&#x76EE;&#x6807;&#x8FDB;&#x7A0B;&#x3001;&#x628A; locspec &#x4EA4;&#x7ED9; <code>proc.Target</code>&#x3001;&#x628A;&#x5185;&#x90E8;&#x65AD;&#x70B9;&#x7C7B;&#x578B;&#x7FFB;&#x8BD1;&#x6210;&#x5951;&#x7EA6;&#x7C7B;&#x578B;&#xFF1A;</p>
+<pre><code class="lang-go"><span class="hljs-keyword">func</span> (d *Debugger) CreateBreakpoint(loc, cond, name <span class="hljs-keyword">string</span>) ([]api.Breakpoint, error) {
+    <span class="hljs-keyword">if</span> d.t == <span class="hljs-literal">nil</span> {
+        <span class="hljs-keyword">return</span> <span class="hljs-literal">nil</span>, fmt.Errorf(<span class="hljs-string">&quot;no debugged process&quot;</span>)
+    }
+    bps, err := d.t.CreateBreakpointByLoc(loc, cond, name)
     <span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> {
-        <span class="hljs-keyword">return</span> err
+        <span class="hljs-keyword">return</span> <span class="hljs-literal">nil</span>, err
     }
-    <span class="hljs-keyword">return</span> t.printFilteredVariables(<span class="hljs-string">&quot;vars&quot;</span>, vars, filter, cfg)
+    out := <span class="hljs-built_in">make</span>([]api.Breakpoint, <span class="hljs-built_in">len</span>(bps))
+    <span class="hljs-keyword">for</span> i, bp := <span class="hljs-keyword">range</span> bps {
+        out[i] = toAPIBreakpoint(bp)
+    }
+    <span class="hljs-keyword">return</span> out, <span class="hljs-literal">nil</span>
 }
 </code></pre>
-<p>OK&#xFF0C;&#x90A3;&#x5E95;&#x5C42;&#x7F51;&#x7EDC;&#x6536;&#x5305;&#x7684;&#x7EC6;&#x8282;&#x662F;&#x600E;&#x6837;&#x7684;&#x5462;&#xFF1F;&#x548C;&#x5176;&#x4ED6;&#x652F;&#x6301;TCPConn&#x3001;UnixConn&#x5168;&#x53CC;&#x5DE5;&#x901A;&#x4FE1;&#x7684;&#x7F51;&#x7EDC;&#x7F16;&#x7A0B;&#x6846;&#x67B6;&#x7C7B;&#x4F3C;&#xFF0C;&#x534F;&#x8BAE;&#x8BBE;&#x8BA1;&#x7684;&#x65F6;&#x5019;&#x8BF7;&#x6C42;&#x3001;&#x54CD;&#x5E94;&#x90FD;&#x8981;&#x5305;&#x542B;request-id&#xFF0C;clientside&#x8BB0;&#x5F55;&#x4E00;&#x4E2A;<code>map[request-id]*rpc.Call</code>&#xFF0C;&#x7B49;&#x4ECE;&#x670D;&#x52A1;&#x7AEF;&#x8FDE;&#x63A5;&#x6536;&#x5230;&#x54CD;&#x5E94;&#x65F6;&#xFF0C;&#x5C31;&#x4ECE;&#x54CD;&#x5E94;&#x4F53;&#x529B;&#x63D0;&#x53D6;request-id&#xFF0C;&#x7136;&#x540E;&#x4ECE;&#x4E0A;&#x8FF0;map&#x4E2D;&#x627E;&#x5230;&#x539F;&#x59CB;&#x7684;&#x8BF7;&#x6C42;&#x4F53;&#xFF0C;&#x5E76;&#x5C06;&#x54CD;&#x5E94;&#x7ED3;&#x679C;&#x653E;&#x56DE;&#x8FD9;&#x4E2A;RPC&#x4E0A;&#x4E0B;&#x6587;&#x7684;&#x5185;&#x90E8;<code>*rpc.Call.Reply</code>&#x3002;</p>
-<p>see go/src/net/rpc/client.go</p>
-<pre><code class="lang-go"><span class="hljs-comment">// Call represents an active RPC.</span>
-<span class="hljs-keyword">type</span> Call <span class="hljs-keyword">struct</span> {
-    ServiceMethod <span class="hljs-keyword">string</span>     <span class="hljs-comment">// The name of the service and method to call.</span>
-    Args          any        <span class="hljs-comment">// The argument to the function (*struct).</span>
-    Reply         any        <span class="hljs-comment">// The reply from the function (*struct).</span>
-    Error         error      <span class="hljs-comment">// After completion, the error status.</span>
-    Done          <span class="hljs-keyword">chan</span> *Call <span class="hljs-comment">// Receives *Call when Go is complete.</span>
+<p><code>proc.Target.CreateBreakpointByLoc</code>&#xFF08;<code>pkg/proc/location.go</code>&#xFF09;&#x8D1F;&#x8D23; locspec &#x5230;&#x5730;&#x5740;&#x7684;&#x89E3;&#x6790;&#x4E0E;&#x591A;&#x5730;&#x5740;&#x5904;&#x7406;&#xFF1A;&#x5148;&#x6821;&#x9A8C;&#x65AD;&#x70B9;&#x540D;&#x5B57;&#xFF08;&#x4E0D;&#x80FD;&#x662F;&#x7EAF;&#x6570;&#x5B57;&#x3001;&#x4E0D;&#x80FD;&#x91CD;&#x540D;&#xFF09;&#xFF0C;&#x518D; <code>FindLocation</code> &#x628A; <code>main.main</code> &#x89E3;&#x6790;&#x6210;&#x51FD;&#x6570;&#x5165;&#x53E3;&#x5730;&#x5740;&#xFF0C;&#x7136;&#x540E;&#x5BF9;&#x6BCF;&#x4E2A;&#x5730;&#x5740;&#x5EFA;&#x4E00;&#x6761;&#x903B;&#x8F91;&#x65AD;&#x70B9;&#xFF1B;&#x591A;&#x4E2A;&#x5730;&#x5740;&#x4E2D;&#x7684;&#x4EFB;&#x610F;&#x4E00;&#x4E2A;&#x5931;&#x8D25;&#xFF0C;&#x5C31;&#x56DE;&#x6EDA;&#x5DF2;&#x7ECF;&#x5EFA;&#x597D;&#x7684;&#xFF1A;</p>
+<pre><code class="lang-go">addrs, err := t.FindLocation(loc)
+<span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> {
+    <span class="hljs-keyword">return</span> <span class="hljs-literal">nil</span>, err
 }
-</code></pre>
-<p>see go/src/net/rpc/client.go&#xFF0C;&#x6536;&#x56DE;&#x5305;&#x7684;&#x8DEF;&#x5F84;&#x662F;&#x8FD9;&#x6837;&#x7684;&#xFF1A;</p>
-<pre><code class="lang-bash">go/src/net/rpc.(*Client).input()
-    \--&gt; forloop
-            \--&gt; client.codec.ReadResponseHeader(&amp;response)
-            \--&gt; seq := response.Seq
-            \--&gt; call := client.pending[seq]
-                 delete(client.pending, seq)
-            \--&gt; <span class="hljs-keyword">if</span> call == nil <span class="hljs-keyword">then</span> this request timeout and deleted already
-            \--&gt; <span class="hljs-keyword">if</span> reponse.Error != <span class="hljs-string">&quot;&quot;</span> <span class="hljs-keyword">then</span> <span class="hljs-built_in">set</span> call.Error and <span class="hljs-keyword">done</span>
-                    \--&gt; call.Done &lt;- call
-            \--&gt; <span class="hljs-keyword">if</span> reponse.Error == nil <span class="hljs-keyword">then</span> <span class="hljs-built_in">set</span> call.Replay and <span class="hljs-keyword">done</span>
-                    \--&gt; call.Done &lt;- call
+<span class="hljs-keyword">if</span> name != <span class="hljs-string">&quot;&quot;</span> &amp;&amp; <span class="hljs-built_in">len</span>(addrs) &gt; <span class="hljs-number">1</span> {
+    <span class="hljs-keyword">return</span> <span class="hljs-literal">nil</span>, fmt.Errorf(<span class="hljs-string">&quot;breakpoint name %q cannot be used for %d locations&quot;</span>, name, <span class="hljs-built_in">len</span>(addrs))
+}
 
-go/src/net/rpc.(*Client).Call(serviceMethod string, args any, reply any) error
-    \--&gt; call := &lt;-client.Go(serviceMethod, args, reply, make(chan *Call, 1)).Done
-    \--&gt; <span class="hljs-built_in">return</span> call.Err
-
-func (c *RPCClient) ListPackageVariables(filter string, cfg api.LoadConfig) ([]api.Variable, error)
-    \--&gt; err := c.call(<span class="hljs-string">&quot;ListPackageVars&quot;</span>, ListPackageVarsIn{filter, cfg}, &amp;out)
-    \--&gt; <span class="hljs-built_in">return</span> out.Variables, err
-</code></pre>
-<p>OK&#xFF0C;&#x5927;&#x81F4;&#x5C31;&#x662F;&#x8FD9;&#x6837;&#xFF0C;&#x5982;&#x679C;&#x4F60;&#x5BF9;&#x66F4;&#x591A;&#x7EC6;&#x8282;&#x611F;&#x5174;&#x8DA3;&#xFF0C;&#x53EF;&#x4EE5;&#x81EA;&#x5DF1;&#x770B;&#x4E0B;&#x8FD9;&#x90E8;&#x5206;&#x7684;&#x6E90;&#x7801;&#x3002;</p>
-<h4 id="&#x8C03;&#x8BD5;&#x5668;&#x540E;&#x7AEF;&#x521D;&#x59CB;&#x5316;&#x5E76;&#x63A5;&#x53D7;&#x8BF7;&#x6C42;">&#x8C03;&#x8BD5;&#x5668;&#x540E;&#x7AEF;&#x521D;&#x59CB;&#x5316;&#x5E76;&#x63A5;&#x53D7;&#x8BF7;&#x6C42;</h4>
-<p>OK&#xFF0C;&#x63A5;&#x4E0B;&#x6765;&#x5C31;&#x662F;&#x670D;&#x52A1;&#x5668;&#x4FA7;&#x6536;&#x5305;&#x5E76;&#x5904;&#x7406;&#x8FD9;&#x4E9B;&#x8BF7;&#x6C42;&#x4E86;&#xFF0C;&#x5F53;&#x6211;&#x4EEC;&#x4EE5; <code>--headless</code> &#x6A21;&#x5F0F;&#x542F;&#x52A8;&#x65F6;&#xFF0C;&#x6211;&#x4EEC;&#x4F1A;&#x542F;&#x52A8;&#x4E00;&#x4E2A;&#x8C03;&#x8BD5;&#x5668;backend&#xFF0C;&#x5B83;&#x4EE5;&#x670D;&#x52A1;&#x7684;&#x5F62;&#x5F0F;&#x8FD0;&#x884C;&#x3002;</p>
-<p>see path-to/tinydbg/cmds/root.go</p>
-<pre><code class="lang-go"><span class="hljs-keyword">func</span> execute(attachPid <span class="hljs-keyword">int</span>, processArgs []<span class="hljs-keyword">string</span>, conf *config.Config, coreFile <span class="hljs-keyword">string</span>, kind debugger.ExecuteKind, dlvArgs []<span class="hljs-keyword">string</span>, buildFlags <span class="hljs-keyword">string</span>) <span class="hljs-keyword">int</span> {
-    ...
-    <span class="hljs-comment">// Make a TCP listener or Unix listener, or preConnectedListener via net.Pipe</span>
-    <span class="hljs-keyword">if</span> headless {
-        listener, err = netListen(addr)
-    } <span class="hljs-keyword">else</span> {
-        listener, clientConn = service.ListenerPipe()
-    }
-    ...
-
-    <span class="hljs-comment">// Create and start a debugger server</span>
-    server := rpccommon.NewServer(&amp;service.Config{
-        Listener:       listener,
-        ProcessArgs:    processArgs,
-        AcceptMulti:    acceptMulti,
-        Debugger: debugger.Config{
-            AttachPid:             attachPid,
-            WorkingDir:            workingDir,
-            CoreFile:              coreFile,
-            Foreground:            headless &amp;&amp; tty == <span class="hljs-string">&quot;&quot;</span>,
-            Packages:              dlvArgs,
-            ...
-        },
-    })
-    ...
-
-    <span class="hljs-comment">// run the server</span>
-    _ = server.Run()
-    ...
-</code></pre>
-<p>&#x90A3;&#x4E48;server.Run()&#x5177;&#x4F53;&#x505A;&#x4E86;&#x4EC0;&#x4E48;&#x5462;&#xFF1F;</p>
-<pre><code class="lang-go"><span class="hljs-comment">// Run starts a debugger and exposes it with an JSON-RPC server. The debugger</span>
-<span class="hljs-comment">// itself can be stopped with the `detach` API.</span>
-<span class="hljs-keyword">func</span> (s *ServerImpl) Run() error {
-    ...
-    <span class="hljs-comment">// Create and start the debugger</span>
-    config := s.config.Debugger
-    <span class="hljs-keyword">if</span> s.debugger, err = debugger.New(&amp;config, s.config.ProcessArgs); err != <span class="hljs-literal">nil</span> {
-        <span class="hljs-keyword">return</span> err
-    }
-
-    <span class="hljs-comment">// Register the RPC methods mapping, map[methodName] = methodHandler</span>
-    s.s2 = rpc2.NewServer(s.config, s.debugger)
-    s.methodMap = <span class="hljs-built_in">make</span>(<span class="hljs-keyword">map</span>[<span class="hljs-keyword">string</span>]*methodType)
-    registerMethods(s.s2, s.methodMap)
-
-    <span class="hljs-comment">// Accept connection and serve the connection requests</span>
-    <span class="hljs-keyword">go</span> <span class="hljs-keyword">func</span>() {
-        <span class="hljs-keyword">defer</span> s.listener.Close()
-        <span class="hljs-keyword">for</span> {
-            c, err := s.listener.Accept()
-            <span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> {
-                <span class="hljs-keyword">select</span> {
-                <span class="hljs-keyword">case</span> &lt;-s.stopChan:
-                    <span class="hljs-comment">// We were supposed to exit, do nothing and return</span>
-                    <span class="hljs-keyword">return</span>
-                <span class="hljs-keyword">default</span>:
-                    <span class="hljs-built_in">panic</span>(err)
-                }
-            }
-
-            <span class="hljs-comment">// serve the connection requests</span>
-            <span class="hljs-keyword">go</span> s.serveConnection(c)
-            <span class="hljs-keyword">if</span> !s.config.AcceptMulti {
-                <span class="hljs-keyword">break</span>
-            }
+bps := []*Breakpoint{}
+<span class="hljs-keyword">for</span> _, addr := <span class="hljs-keyword">range</span> addrs {
+    bp, err := t.createBreakpoint(addr, loc, UserBreakpoint)
+    <span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> {
+        <span class="hljs-keyword">for</span> _, created := <span class="hljs-keyword">range</span> bps {
+            _, _ = t.ClearBreakpoint(created.ID)
         }
-    }()
-    <span class="hljs-keyword">return</span> <span class="hljs-literal">nil</span>
-}
-
-<span class="hljs-keyword">func</span> registerMethods(s *rpc2.RPCServer, methods <span class="hljs-keyword">map</span>[<span class="hljs-keyword">string</span>]*methodType) {
-    methods[<span class="hljs-string">&quot;RPCServer.Command&quot;</span>] = &amp;methodType{method: reflect.ValueOf(s.Command)}
-    methods[<span class="hljs-string">&quot;RPCServer.CreateBreakpoint&quot;</span>] = &amp;methodType{method: reflect.ValueOf(s.CreateBreakpoint)}
-    methods[<span class="hljs-string">&quot;RPCServer.CreateWatchpoint&quot;</span>] = &amp;methodType{method: reflect.ValueOf(s.CreateWatchpoint)}
-    methods[<span class="hljs-string">&quot;RPCServer.Detach&quot;</span>] = &amp;methodType{method: reflect.ValueOf(s.Detach)}
-    methods[<span class="hljs-string">&quot;RPCServer.Disassemble&quot;</span>] = &amp;methodType{method: reflect.ValueOf(s.Disassemble)}
-    methods[<span class="hljs-string">&quot;RPCServer.Eval&quot;</span>] = &amp;methodType{method: reflect.ValueOf(s.Eval)}
-    methods[<span class="hljs-string">&quot;RPCServer.ExamineMemory&quot;</span>] = &amp;methodType{method: reflect.ValueOf(s.ExamineMemory)}
-    ...
-    methods[<span class="hljs-string">&quot;RPCServer.ListLocalVars&quot;</span>] = &amp;methodType{method: reflect.ValueOf(s.ListLocalVars)}
-    methods[<span class="hljs-string">&quot;RPCServer.ListPackageVars&quot;</span>] = &amp;methodType{method: reflect.ValueOf(s.ListPackageVars)}
+        <span class="hljs-keyword">return</span> <span class="hljs-literal">nil</span>, err
+    }
+    bp.Name = name
+    bp.Cond = cond
+    bps = <span class="hljs-built_in">append</span>(bps, bp)
 }
 </code></pre>
-<p>OK&#xFF0C;&#x770B;&#x4E0B;&#x5982;&#x4F55;&#x5904;&#x7406;&#x8FDE;&#x63A5;&#x8BF7;&#x6C42;&#x7684;&#xFF0C;JSON-RPC&#x8FD9;&#x91CC;&#x7684;serializer&#x5F53;&#x7136;&#x662F;JSON decoder&#x4E86;&#xFF0C;&#x8FD9;&#x91CC;&#x4ECE;&#x8FDE;&#x63A5;&#x5FAA;&#x73AF;&#x6536;&#x5305;&#xFF0C;&#x6536;&#x5B8C;&#x4E00;&#x4E2A;request&#xFF0C;&#x5C31;&#x53D6;&#x51FA;request.Method&#x5BF9;&#x5E94;&#x7684;handler <code>mtype</code>&#xFF0C;&#x8FD9;&#x4E2A;handler&#x5C31;&#x662F;&#x4E00;&#x4E2A;&#x65B9;&#x6CD5;&#x4E86;&#xFF0C;&#x7136;&#x540E;&#x5C31;&#x6839;&#x636E;&#x65B9;&#x6CD5;&#x7684;&#x5165;&#x53C2;&#x7C7B;&#x578B;&#x3001;&#x51FA;&#x53C2;&#x7C7B;&#x578B;&#xFF0C;&#x901A;&#x8FC7;&#x53CD;&#x5C04;&#x5C06;JSON&#x4E2D;&#x7684;&#x6570;&#x636E;decode&#x6210;&#x5177;&#x4F53;&#x7C7B;&#x578B;&#x7684;&#x5B57;&#x6BB5;&#x503C;&#xFF0C;&#x7136;&#x540E;&#x901A;&#x8FC7;&#x53CD;&#x5C04;&#x8C03;&#x7528;&#x5BF9;&#x5E94;&#x7684;&#x65B9;&#x6CD5;&#x8FDB;&#x884C;&#x5904;&#x7406;&#x3002;&#x5904;&#x7406;&#x5B8C;&#x6210;&#x540E;&#x56DE;&#x5305;&#x3002;</p>
-<p>&#x503C;&#x5F97;&#x4E00;&#x63D0;&#x7684;&#x662F;&#xFF0C;&#x8FD9;&#x91CC;&#x7684;RPC&#x63A5;&#x53E3;&#xFF0C;&#x5728;C/S&#x901A;&#x4FE1;&#x4EA4;&#x4E92;&#x65B9;&#x5F0F;&#x4E0A;&#x65E2;&#x6709;&#x540C;&#x6B65;&#x63A5;&#x53E3;&#xFF0C;&#x4E5F;&#x6709;&#x5F02;&#x6B65;&#x63A5;&#x53E3;&#x3002;&#x6240;&#x8C13;&#x540C;&#x6B65;&#x3001;&#x5F02;&#x6B65;&#xFF0C;&#x5C31;&#x662F;&#x5BA2;&#x6237;&#x7AEF;&#x662F;&#x5426;&#x5FC5;&#x987B;&#x7B49;&#x5F85;&#x670D;&#x52A1;&#x5668;&#x54CD;&#x5E94;&#x624D;&#x80FD;&#x7EE7;&#x7EED;&#x6267;&#x884C;&#x505A;&#x540E;&#x7EED;&#x5904;&#x7406;&#x3002;</p>
+<p><code>FindLocation</code> &#x5185;&#x90E8;&#x6309; <code>locspec.Parse</code> &#x7684;&#x7ED3;&#x679C;&#x5206;&#x652F;&#xFF1A;<code>funcname</code> &#x8D70; <code>FindFunction</code> &#x62FF;&#x5165;&#x53E3;&#x5730;&#x5740;&#x3001;<code>file:line</code> &#x8D70;&#x884C;&#x53F7;&#x8868;&#x53CD;&#x67E5;&#x3001;<code>/regexp/</code> &#x5339;&#x914D;&#x591A;&#x4E2A;&#x51FD;&#x6570;&#x3001;<code>*addr</code>/<code>+N</code>/<code>-N</code> &#x5404;&#x6709;&#x5BF9;&#x5E94;&#x8DEF;&#x5F84;&#x3002;<code>main.main</code> &#x5C5E;&#x4E8E;&#x7B2C;&#x4E00;&#x79CD;&#x3002;</p>
+<p>&#x6700;&#x540E;&#x4E00;&#x5C42;&#x662F;&#x76EE;&#x6807;&#x5C42;&#x5199;&#x65AD;&#x70B9;&#x6307;&#x4EE4;&#xFF08;<code>pkg/target/breakpoint.go</code>&#xFF09;&#xFF1A;<code>PTRACE_PEEKTEXT</code> &#x8BFB;&#x51FA;&#x65AD;&#x70B9;&#x5904;&#x7684;&#x539F;&#x59CB;&#x9996;&#x5B57;&#x8282;&#x5B58;&#x8FDB; <code>Orig</code>&#xFF0C;<code>PTRACE_POKETEXT</code> &#x628A;&#x5B83;&#x66FF;&#x6362;&#x6210; <code>0xCC</code>&#xFF08;<code>int3</code>&#xFF09;&#xFF0C;&#x540C;&#x65F6;&#x5728; <code>Breakpoints[addr]</code> &#x4E0E; <code>BreakpointsByID[id]</code> &#x4E24;&#x5F20;&#x7D22;&#x5F15;&#x91CC;&#x767B;&#x8BB0;&#x3002;&#x5230;&#x8FD9;&#x91CC;&#xFF0C;&#x5185;&#x6838;&#x91CC;&#x7684; tracee &#x5185;&#x5B58;&#x88AB;&#x771F;&#x7684;&#x6539;&#x6389;&#x4E86;&#x2014;&#x2014;<strong>&#x8FD9;&#x662F;&#x672C;&#x6B21;&#x8C03;&#x7528;&#x94FE;&#x4E0A;&#x552F;&#x4E00;&#x4E00;&#x5904;&#x6539;&#x52A8; tracee &#x7684;&#x64CD;&#x4F5C;</strong>&#xFF0C;&#x524D;&#x9762;&#x6240;&#x6709;&#x73AF;&#x8282;&#x90FD;&#x53EA;&#x662F;&#x642C;&#x8FD0;&#x3002;</p>
+<p><strong>&#x7B2C; &#x2469; &#x6B65;&#xFF1A;&#x56DE;&#x7A0B;&#x3002;</strong> <code>serverImpl</code> &#x628A; <code>[]api.Breakpoint</code> &#x586B;&#x8FDB; <code>reply</code>&#xFF0C;JSON-RPC &#x7F16;&#x89E3;&#x7801;&#x5668;&#x628A;&#x54CD;&#x5E94;&#x4E0E;&#x5E8F;&#x53F7;&#x5199;&#x56DE;&#x8FDE;&#x63A5;&#xFF1B;&#x5BA2;&#x6237;&#x7AEF; <code>input()</code> &#x534F;&#x7A0B;&#x6309;&#x5E8F;&#x53F7;&#x627E;&#x5230; <code>*Call</code>&#x3001;&#x89E3;&#x7801;&#x5230; <code>reply</code>&#x3001;&#x5524;&#x9192; <code>Call</code>&#xFF1B;<code>rpc.Client.CreateBreakpoint</code> &#x8FD4;&#x56DE; <code>reply.Bps</code>&#xFF1B;<code>breakCmd.RunE</code> &#x9010;&#x6761;&#x6253;&#x5370; <code>breakpoint 1 added at 0x&#x2026; (main.go:12)</code>&#x3002;&#x4E00;&#x6B21;&#x5B8C;&#x6574;&#x7684;&#x5F80;&#x8FD4;&#x5230;&#x6B64;&#x7ED3;&#x675F;&#xFF0C;&#x4F1A;&#x8BDD;&#x5FAA;&#x73AF;&#x56DE;&#x5230; <code>liner.Prompt</code>&#x3002;</p>
+<p><strong>&#x9519;&#x8BEF;&#x8DEF;&#x5F84;&#x540C;&#x6837;&#x8981;&#x8FC7;&#x4E00;&#x904D; RPC&#xFF0C;&#x800C;&#x4E14;&#x4F1A;&#x4E22;&#x6389;&#x9519;&#x8BEF;&#x8EAB;&#x4EFD;&#x3002;</strong> &#x5047;&#x8BBE;&#x67D0;&#x4E2A;&#x6D41;&#x7A0B;&#x5BF9;&#x6CA1;&#x6709;&#x7269;&#x7406;&#x65AD;&#x70B9;&#x7684;&#x5730;&#x5740;&#x8C03;&#x7528; <code>Client.RestoreInstruction(addr)</code>&#xFF08;<code>step</code> &#x8D8A;&#x8FC7;&#x65AD;&#x70B9;&#x65F6;&#x5C31;&#x4F1A;&#x8FD9;&#x4E48;&#x505A;&#xFF09;&#xFF1A;&#x670D;&#x52A1;&#x7AEF; <code>target.DebuggedProcess.RestoreInstruction</code> &#x627E;&#x4E0D;&#x5230;&#x5730;&#x5740;&#x5BF9;&#x5E94;&#x7684;&#x65AD;&#x70B9;&#xFF0C;&#x8FD4;&#x56DE; <code>api.ErrBreakpointNotExisted</code>&#xFF1B;<code>net/rpc</code> &#x8DE8;&#x8FDB;&#x7A0B;&#x53EA;&#x80FD;&#x4F20;&#x5B57;&#x7B26;&#x4E32;&#xFF0C;&#x4E8E;&#x662F;&#x5BA2;&#x6237;&#x7AEF;&#x6536;&#x5230;&#x7684;&#x662F;&#x4E00;&#x4E2A; <code>rpc.ServerError(&quot;breakpoint not existed&quot;)</code>&#x2014;&#x2014;&#x5185;&#x5BB9;&#x5BF9;&#x3001;&#x7C7B;&#x578B;&#x9519;&#xFF0C;<code>err == api.ErrBreakpointNotExisted</code> &#x76F4;&#x63A5;&#x4E0D;&#x6210;&#x7ACB;&#xFF0C;<code>cmd/debug/step.go</code> &#x91CC;&#x90A3;&#x53E5;</p>
+<pre><code class="lang-go"><span class="hljs-keyword">if</span> err := Client.RestoreInstruction(addr); err != <span class="hljs-literal">nil</span> {
+    <span class="hljs-keyword">if</span> err == api.ErrBreakpointNotExisted {
+        <span class="hljs-comment">// PC-1 &#x5904;&#x4E0D;&#x662F;&#x65AD;&#x70B9;&#xFF0C;&#x76F4;&#x63A5;&#x5355;&#x6B65;</span>
+</code></pre>
+<p>&#x7684;&#x5206;&#x652F;&#x5C31;&#x6C38;&#x8FDC;&#x8D70;&#x4E0D;&#x5230;&#x3002;&#x89E3;&#x51B3;&#x529E;&#x6CD5;&#x662F;&#x5BA2;&#x6237;&#x7AEF;&#x6309;&#x6D88;&#x606F;&#x8FD8;&#x539F;&#x54E8;&#x5175;&#xFF08;<code>pkg/service/rpc/client.go</code>&#xFF09;&#xFF1A;</p>
+<pre><code class="lang-go"><span class="hljs-comment">// translateErr &#x5C06;&#x670D;&#x52A1;&#x7AEF;&#x9519;&#x8BEF;&#x8FD8;&#x539F;&#x4E3A;&#x5951;&#x7EA6;&#x54E8;&#x5175;&#x9519;&#x8BEF;&#x3002;</span>
+<span class="hljs-comment">//</span>
+<span class="hljs-comment">// net/rpc &#x8DE8;&#x8FDB;&#x7A0B;&#x4F20;&#x8F93;&#x9519;&#x8BEF;&#x65F6;&#x53EA;&#x4FDD;&#x7559;&#x9519;&#x8BEF;&#x6D88;&#x606F;&#x3001;&#x4E0D;&#x4FDD;&#x7559;&#x9519;&#x8BEF;&#x540C;&#x4E00;&#x6027;&#xFF0C;</span>
+<span class="hljs-comment">// &#x5BA2;&#x6237;&#x7AEF;&#x6309;&#x6D88;&#x606F;&#x8FD8;&#x539F;&#x54E8;&#x5175;&#xFF0C;&#x4FDD;&#x8BC1; api.Client &#x5951;&#x7EA6;&#x5728; RPC &#x6A21;&#x5F0F;&#x4E0B;&#x4F9D;&#x7136;&#x6210;&#x7ACB;</span>
+<span class="hljs-comment">// &#xFF08;cmd/ &#x5C42;&#x5BF9;&#x54E8;&#x5175;&#x7684;&#x5224;&#x7B49;&#x2014;&#x2014;&#x5982; step/continue &#x5BF9;</span>
+<span class="hljs-comment">// api.ErrBreakpointNotExisted &#x7684; == &#x6BD4;&#x8F83;&#x2014;&#x2014;&#x4F9D;&#x8D56;&#x8FD9;&#x4E00;&#x70B9;&#xFF09;&#x3002;</span>
+<span class="hljs-keyword">func</span> translateErr(err error) error {
+    <span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> &amp;&amp; err.Error() == api.ErrBreakpointNotExisted.Error() {
+        <span class="hljs-keyword">return</span> api.ErrBreakpointNotExisted
+    }
+    <span class="hljs-keyword">return</span> err
+}
+</code></pre>
+<p>&#x8FD9;&#x4E2A;&#x8BDD;&#x9898;&#x8FD8;&#x6709;&#x4E00;&#x4E2A;&#x8BDA;&#x5B9E;&#x7684;&#x8865;&#x5145;&#xFF1A;<code>translateErr</code> &#x53EA;&#x5305;&#x88F9;&#x4E86;&#x5C11;&#x6570;&#x51E0;&#x4E2A;&#x65B9;&#x6CD5;&#x2014;&#x2014;<code>ClearBreakpoint</code>&#x3001;<code>SetBreakpointCondition</code>&#x3001;<code>ToggleBreakpoint</code>&#x3001;<code>ListSource</code>&#x3001;<code>SetVariable</code>&#x3001;<code>RestoreInstruction</code>&#xFF1B;&#x50CF; <code>CreateBreakpoint</code>&#x3001;<code>Continue</code>&#x3001;<code>ReadRegs</code> &#x8FD9;&#x6837;&#x7684;&#x65B9;&#x6CD5;&#x6CA1;&#x6709;&#x5305;&#x88F9;&#xFF0C;&#x9519;&#x8BEF;&#x53EA;&#x4EE5;&#x5B57;&#x7B26;&#x4E32;&#x5F62;&#x6001;&#x900F;&#x4F20;&#x3002;&#x539F;&#x56E0;&#x5F88;&#x5B9E;&#x9645;&#xFF1A;&#x53EA;&#x6709; <code>cmd/</code> &#x5C42;&#x771F;&#x7684;&#x7528; <code>==</code> &#x5224;&#x7B49;&#x54E8;&#x5175;&#x7684;&#x5730;&#x65B9;&#xFF0C;&#x624D;&#x9700;&#x8981;&#x8FD8;&#x539F;&#xFF1B;&#x800C;&#x6F0F;&#x6389;&#x4E00;&#x5904;&#xFF0C;&#x5C31;&#x4F1A;&#x51FA;&#x73B0;&quot;&#x672C;&#x5730;&#x6A21;&#x5F0F;&#x8D70;&#x5F97;&#x5230;&#x3001;RPC &#x6A21;&#x5F0F;&#x8D70;&#x4E0D;&#x5230;&quot;&#x7684;&#x5206;&#x652F;&#x3002;</p>
+<p><strong>&#x540C;&#x4E00;&#x5F80;&#x8FD4;&#x7684;&#x53E6;&#x4E00;&#x526F;&#x9762;&#x5B54;&#xFF1A;<code>funcs main.*</code>&#x3002;</strong> &#x8FD9;&#x6761;&#x547D;&#x4EE4;&#x7684;&#x94FE;&#x8DEF;&#x6BD4; <code>break</code> &#x77ED;&#x5F97;&#x591A;&#xFF0C;&#x4F46;&#x5F62;&#x72B6;&#x4E0D;&#x540C;&#xFF0C;&#x6B63;&#x597D;&#x7528;&#x6765;&#x7406;&#x89E3;&quot;&#x5FEB;&#x7167;&#x8BED;&#x4E49;&quot;&#xFF1A;<code>funcsCmd.RunE</code> &#x53EA;&#x505A;&#x4E00;&#x6B21; <code>Client.ListFunctions()</code>&#xFF0C;&#x62FF;&#x56DE;&#x5168;&#x90E8;&#x51FD;&#x6570;&#xFF08;<code>[]api.Function</code>&#xFF0C;&#x6309;&#x5165;&#x53E3;&#x5730;&#x5740;&#x5347;&#x5E8F;&#xFF09;&#xFF0C;&#x7136;&#x540E;&#x5728;&#x5BA2;&#x6237;&#x7AEF;&#x7528;&#x6B63;&#x5219;&#x8FC7;&#x6EE4;&#x3001;&#x6253;&#x5370;&#xFF1A;</p>
+<pre><code class="lang-go">fns, err := Client.ListFunctions()
+<span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> {
+    <span class="hljs-keyword">return</span> err
+}
+<span class="hljs-keyword">for</span> _, fn := <span class="hljs-keyword">range</span> fns {
+    <span class="hljs-keyword">if</span> !re.MatchString(fn.Name) {
+        <span class="hljs-keyword">continue</span>
+    }
+    info := fmt.Sprintf(<span class="hljs-string">&quot;%s %#x&quot;</span>, fn.Name, fn.Entry)
+    <span class="hljs-keyword">if</span> fn.DeclFile != <span class="hljs-string">&quot;&quot;</span> {
+        info += fmt.Sprintf(<span class="hljs-string">&quot; (%s:%d)&quot;</span>, fn.DeclFile, fn.DeclLine)
+    }
+    fmt.Println(info)
+}
+</code></pre>
+<p>&#x5BF9;&#x5E94;&#x7684; RPC &#x662F; <code>Debugger.ListFunctions</code>&#xFF0C;&#x8BF7;&#x6C42;&#x4F53;&#x662F;&#x7A7A;&#x7684; <code>ListFunctionsArgs{}</code>&#xFF0C;&#x54CD;&#x5E94;&#x4F53;&#x662F; <code>ListFunctionsReply{Fns []api.Function}</code>&#x3002;&#x8FD9;&#x91CC;&#x6CA1;&#x6709;&#x5206;&#x9875;&#x3001;&#x6CA1;&#x6709;&#x8FED;&#x4EE3;&#x5668;&#x3001;&#x6CA1;&#x6709;&quot;&#x5148;&#x8FD4;&#x56DE;&#x524D; 100 &#x4E2A;&#x518D;&#x62C9;&#x4E0B;&#x4E00;&#x9875;&quot;&#x7684;&#x6D41;&#x5F0F;&#x63A5;&#x53E3;&#x2014;&#x2014;&#x4E00;&#x6B21;&#x8C03;&#x7528;&#x8FD4;&#x56DE;&#x5B8C;&#x6574;&#x5FEB;&#x7167;&#xFF0C;&#x8FC7;&#x6EE4;&#x653E;&#x5728;&#x5BA2;&#x6237;&#x7AEF;&#x3002;&#x8FD9;&#x6B63;&#x662F;&#x94C1;&#x5F8B; 3 &#x7684;&#x76F4;&#x89C2;&#x4F53;&#x73B0;&#xFF0C;&#x4E5F;&#x662F; <code>ListFunctions</code> &#x88AB;&#x5F53;&#x4F5C; 9.2.01 &#x8FD9;&#x4E00;&#x8282;&#xFF08;&quot;api &#x589E;&#x52A0;&#x7B26;&#x53F7;&#x5C42;&#x80FD;&#x529B;&#x5165;&#x53E3;&quot;&#xFF09;&#x4EE3;&#x8868;&#x65B9;&#x6CD5;&#x7684;&#x539F;&#x56E0;&#x3002;</p>
+<p>&#x628A;&#x8FD9;&#x51E0;&#x6B21;&#x8C03;&#x7528;&#x6574;&#x7406;&#x6210;&#x4E00;&#x5F20;&#x5BF9;&#x7167;&#x8868;&#xFF0C;<code>api.Client</code> &#x7684;&#x4E00;&#x4E2A;&#x65B9;&#x6CD5;&#x5982;&#x4F55;&#x843D;&#x5230; RPC &#x5C31;&#x4E00;&#x76EE;&#x4E86;&#x7136;&#xFF1A;</p>
+<table>
+<thead>
+<tr>
+<th>&#x5951;&#x7EA6;&#x65B9;&#x6CD5;</th>
+<th>RPC &#x65B9;&#x6CD5;&#x540D;</th>
+<th>&#x8BF7;&#x6C42;&#x7ED3;&#x6784;</th>
+<th>&#x54CD;&#x5E94;&#x7ED3;&#x6784;</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>CreateBreakpoint(loc, cond, name)</code></td>
+<td><code>Debugger.CreateBreakpoint</code></td>
+<td><code>CreateBreakpointArgs{Loc, Cond, Name}</code></td>
+<td><code>CreateBreakpointReply{Bps []api.Breakpoint}</code></td>
+</tr>
+<tr>
+<td><code>ListFunctions()</code></td>
+<td><code>Debugger.ListFunctions</code></td>
+<td><code>ListFunctionsArgs{}</code></td>
+<td><code>ListFunctionsReply{Fns []api.Function}</code></td>
+</tr>
+<tr>
+<td><code>RestoreInstruction(addr)</code></td>
+<td><code>Debugger.RestoreInstruction</code></td>
+<td><code>RestoreInstructionArgs{Addr}</code></td>
+<td><code>RestoreInstructionReply{}</code></td>
+</tr>
+<tr>
+<td><code>Continue()</code></td>
+<td><code>Debugger.Continue</code></td>
+<td><code>ContinueArgs{}</code></td>
+<td><code>ContinueReply{Stop *api.StopInfo}</code></td>
+</tr>
+</tbody>
+</table>
+<p><code>Continue</code> &#x8FD9;&#x4E00;&#x884C;&#x503C;&#x5F97;&#x591A;&#x770B;&#x4E00;&#x773C;&#xFF1A;&#x5B83;&#x662F;&#x5168;&#x540C;&#x6B65;&#x7684;&#x2014;&#x2014;&#x670D;&#x52A1;&#x7AEF; <code>debugger.Continue</code> &#x4E00;&#x76F4;&#x7B49;&#x5230; tracee &#x505C;&#x4E0B;&#x6765;&#x624D;&#x8FD4;&#x56DE; <code>*api.StopInfo</code>&#xFF0C;&#x5BA2;&#x6237;&#x7AEF;&#x7684; <code>Call</code> &#x4E5F;&#x5C31;&#x4E00;&#x76F4;&#x963B;&#x585E;&#x3002;&#x6240;&#x4EE5;&#x8FD9;&#x4E00;&#x7248;&#x6CA1;&#x6709;&quot;&#x72B6;&#x6001;&#x53D8;&#x5316;&#x4E8B;&#x4EF6;&#x63A8;&#x7ED9;&#x524D;&#x7AEF;&quot;&#x7684;&#x673A;&#x5236;&#xFF0C;&#x524D;&#x7AEF;&#x4E5F;&#x4E0D;&#x9700;&#x8981;&#x5904;&#x7406;&quot;&#x6B63;&#x5728;&#x8FD0;&#x884C;&quot;&#x7684;&#x4E2D;&#x95F4;&#x6001;&#x3002;</p>
+<h4 id="&#x80FD;&#x529B;&#x8FB9;&#x754C;&#xFF1A;&#x8FD9;&#x4E00;&#x7248;&#x6CA1;&#x6709;&#x7684;&#x4E1C;&#x897F;">&#x80FD;&#x529B;&#x8FB9;&#x754C;&#xFF1A;&#x8FD9;&#x4E00;&#x7248;&#x6CA1;&#x6709;&#x7684;&#x4E1C;&#x897F;</h4>
+<p>&#x628A; godbgv2 &#x4E0E; delve &#x5BF9;&#x7167;&#xFF0C;&#x80FD;&#x66F4;&#x6E05;&#x695A;&#x5730;&#x5212;&#x5B9A;&#x672C;&#x8282;&#x7684;&#x8FB9;&#x754C;&#x3002;&#x4EE5;&#x4E0B;&#x80FD;&#x529B;&#x5728; godbgv2 &#x91CC;<strong>&#x4E0D;&#x5B58;&#x5728;</strong>&#xFF0C;&#x8BFB;&#x4EE3;&#x7801;&#x65F6;&#x4E0D;&#x8981;&#x53BB;&#x627E;&#xFF1A;</p>
 <ul>
-<li>&#x5BF9;&#x4E8E;&#x5BA2;&#x6237;&#x7AEF;&#x6765;&#x8BF4;&#xFF1A;<ul>
-<li>&#x540C;&#x6B65;&#x63A5;&#x53E3;&#x7684;&#x8BDD;&#xFF0C;&#x5BA2;&#x6237;&#x7AEF;&#x4F1A;&#x7B49;&#x670D;&#x52A1;&#x5668;&#x7684;&#x5904;&#x7406;&#x7ED3;&#x679C;&#xFF0C;&#x4E00;&#x822C;&#x8C03;&#x7528;&#x65B9;&#x6CD5; <code>RPCClient.Go(...)</code>&#xFF1B;</li>
-<li>&#x800C;&#x5F02;&#x6B65;&#x63A5;&#x53E3;&#x7684;&#x8BDD;&#xFF0C;&#x5BA2;&#x6237;&#x7AEF;&#x6709;&#x53EF;&#x80FD;&#x4E0D;&#x4F1A;&#x7B49;&#x670D;&#x52A1;&#x5668;&#x7684;&#x5904;&#x7406;&#x7ED3;&#x679C;&#xFF0C;&#x6BD4;&#x5982;disconnect&#x64CD;&#x4F5C;&#x901A;&#x77E5;&#x4E0B;&#x670D;&#x52A1;&#x5668;&#x5C31;&#x9000;&#x51FA;&#x4E86;&#xFF0C;&#x4E00;&#x822C;&#x8C03;&#x7528;&#x65B9;&#x6CD5; <code>RPCClient.Call(...)</code>&#xFF1B;</li>
+<li><strong>&#x6CA1;&#x6709; <code>cmd/dlv</code> &#x90A3;&#x6837;&#x7684; <code>cmds</code> &#x5305;</strong>&#x3002;delve &#x7528; <code>DebugCommands</code> + <code>callContext</code> + <code>cmdfunc</code> &#x81EA;&#x5DF1;&#x7BA1;&#x7406;&#x4F1A;&#x8BDD;&#x5185;&#x547D;&#x4EE4;&#xFF0C;&#x7406;&#x7531;&#x662F; cobra &#x7684; <code>Run(fset, args)</code> &#x7B7E;&#x540D;&#x8868;&#x8FBE;&#x4E0D;&#x4E86;&#x547D;&#x4EE4;&#x5BF9; client&#x3001;frame &#x7684;&#x4F9D;&#x8D56;&#x3002;godbgv2 &#x53CD;&#x8FC7;&#x6765;&#xFF1A;&#x4ECD;&#x7136;&#x7528; cobra &#x7BA1;&#x7406;&#x8C03;&#x8BD5;&#x547D;&#x4EE4;&#xFF0C;&#x4F9D;&#x8D56;&#x901A;&#x8FC7;&#x5305;&#x7EA7; <code>Client</code> &#x6CE8;&#x5165;&#xFF08;<code>cmd/debug/shell.go</code> &#x7684; <code>var Client api.Client</code>&#xFF09;&#xFF0C;&#x4EE3;&#x4EF7;&#x662F;&#x8981;&#x81EA;&#x5DF1;&#x5904;&#x7406; flag &#x590D;&#x4F4D;&#x8FD9;&#x7C7B;&#x95EE;&#x9898;&#xFF08;&#x89C1; <code>resetFlags</code>&#xFF09;&#x3002;&#x4E24;&#x6761;&#x8DEF;&#x7EBF;&#x5404;&#x6709;&#x53D6;&#x820D;&#xFF0C;&#x4F46;&#x4E0D;&#x8981;&#x7528;&#x524D;&#x8005;&#x7684;&#x6A21;&#x578B;&#x53BB;&#x5957;&#x540E;&#x8005;&#x7684;&#x4EE3;&#x7801;&#x3002;</li>
+<li><strong>&#x6CA1;&#x6709; <code>TargetGroup</code></strong>&#x3002;<code>debugger.Debugger</code> &#x53EA;&#x6709;&#x4E00;&#x4E2A; <code>t *proc.Target</code> &#x5B57;&#x6BB5;&#xFF0C;&#x4E00;&#x6B21;&#x4F1A;&#x8BDD;&#x53EA;&#x5BF9;&#x5E94;&#x4E00;&#x4E2A;&#x76EE;&#x6807;&#x8FDB;&#x7A0B;&#xFF1B;&#x4E0D;&#x652F;&#x6301;&#x591A;&#x8FDB;&#x7A0B;/&#x591A;&#x76EE;&#x6807;&#x5207;&#x6362;&#x3002;</li>
+<li><strong>&#x6CA1;&#x6709;&#x6D41;&#x5F0F;&#x72B6;&#x6001; channel</strong>&#x3002;<code>Continue()</code>&#x3001;<code>StepOut()</code> &#x90FD;&#x662F;&quot;&#x963B;&#x585E;&#x5230;&#x505C;&#x6B62;&#x518D;&#x8FD4;&#x56DE;&#x5FEB;&#x7167;&quot;&#xFF0C;&#x6CA1;&#x6709;&#x628A;&#x505C;&#x6B62;&#x4E8B;&#x4EF6;&#x3001;&#x8F93;&#x51FA;&#x3001;&#x65AD;&#x70B9;&#x547D;&#x4E2D;&#x63A8;&#x7ED9;&#x524D;&#x7AEF;&#x7684;&#x901A;&#x9053;&#xFF0C;&#x4E5F;&#x6CA1;&#x6709;&#x5F02;&#x6B65;&#x56DE;&#x8C03;&#x3002;</li>
+<li><strong>&#x6CA1;&#x6709;&#x591A;&#x5BA2;&#x6237;&#x7AEF;</strong>&#x3002;&#x4EE3;&#x7801;&#x91CC;&#x6CA1;&#x6709; <code>--accept-multiclient</code> &#x4E4B;&#x7C7B;&#x7684;&#x5F00;&#x5173;&#xFF0C;&#x6CA1;&#x6709;&#x5BA2;&#x6237;&#x7AEF;&#x6CE8;&#x518C;&#x8868;&#xFF0C;&#x4E5F;&#x6CA1;&#x6709;&#x4F1A;&#x8BDD;&#x9694;&#x79BB;&#x3002;<code>rpc.Accept</code> &#x786E;&#x5B9E;&#x4F1A;&#x4E3A;&#x6BCF;&#x4E2A;&#x5165;&#x8FDE;&#x63A5;&#x8D77;&#x4E00;&#x4E2A;&#x534F;&#x7A0B;&#x670D;&#x52A1;&#xFF0C;&#x4F46;&#x6240;&#x6709;&#x8FDE;&#x63A5;&#x5171;&#x4EAB;&#x540C;&#x4E00;&#x4E2A; <code>debugger.Debugger</code>&#xFF0C;&#x56E0;&#x6B64;&#x4E0D;&#x80FD;&#x5F53;&#x4F5C;&#x591A;&#x4EBA;&#x8054;&#x5408;&#x8C03;&#x8BD5;&#x7279;&#x6027;&#x6765;&#x7528;&#x3002;</li>
+<li><strong>&#x6CA1;&#x6709; DAP</strong>&#x3002;&#x6CA1;&#x6709; <code>godbg dap</code>&#xFF0C;&#x4E5F;&#x6CA1;&#x6709;&#x4EFB;&#x4F55; DAP &#x7F16;&#x89E3;&#x7801;&#xFF1B;VSCode &#x96C6;&#x6210;&#x4E0D;&#x5728;&#x8FD9;&#x4E00;&#x7248;&#x7684;&#x8303;&#x56F4;&#x5185;&#x3002;</li>
 </ul>
-</li>
-<li>&#x5BF9;&#x4E8E;&#x670D;&#x52A1;&#x7AEF;&#x6765;&#x8BF4;&#xFF1A;<ul>
-<li>&#x540C;&#x6B65;&#x63A5;&#x53E3;&#xFF0C;&#x8FD9;&#x79CD;&#x63A5;&#x53E3;&#x4E00;&#x822C;&#x8017;&#x65F6;&#x6BD4;&#x8F83;&#x77ED;&#xFF0C;&#x6216;&#x8005;&#x5BA2;&#x6237;&#x7AEF;&#x5FC5;&#x987B;&#x7B49;&#x5F85;&#x670D;&#x52A1;&#x7AEF;&#x5904;&#x7406;&#x5B8C;&#x6210;&#xFF0C;&#x8FD9;&#x7C7B;&#x63A5;&#x53E3;&#x51FA;&#x53C2;out&#x7684;&#x7C7B;&#x578B; != RPCCallback&#xFF0C;&#x800C;&#x662F;&#x5177;&#x4F53;&#x7684;req&#x5BF9;&#x5E94;&#x7684;&#x7C7B;&#x578B;rsp&#xFF1B;</li>
-<li>&#x5F02;&#x6B65;&#x63A5;&#x53E3;&#xFF0C;&#x8FD9;&#x79CD;&#x63A5;&#x53E3;&#x4E00;&#x822C;&#x8017;&#x65F6;&#x6BD4;&#x8F83;&#x957F;&#xFF0C;&#x6216;&#x8005;&#x5BA2;&#x6237;&#x7AEF;&#x4E0D;&#x5173;&#x5FC3;&#x670D;&#x52A1;&#x5668;&#x662F;&#x5426;&#x5904;&#x7406;&#x5B8C;&#x6210;&#xFF0C;&#x6BD4;&#x5982;&#x5BA2;&#x6237;&#x7AEF;exit&#x65F6;&#x4EC5;&#x901A;&#x77E5;&#x670D;&#x52A1;&#x5668;&#x5373;&#x53EF;&#x3001;&#x4E0D;&#x7528;&#x7B49;&#x5230;&#x670D;&#x52A1;&#x5668;detach&#x5B8C;&#x6210;&#xFF0C;&#x8FD9;&#x7C7B;&#x63A5;&#x53E3;&#x51FA;&#x53C2;out&#x7684;&#x7C7B;&#x578B;&#x4E3A;RPCCallback&#xFF0C;req&#x5BF9;&#x5E94;&#x7684;&#x54CD;&#x5E94;&#x7C7B;&#x578B;rsp&#xFF0C;&#x8FD9;&#x91CC;&#x7684;rsp&#x901A;&#x8FC7; <code>RPCCallback.Return(rsp)</code> &#x8FD4;&#x56DE;&#x5BA2;&#x6237;&#x7AEF;&#xFF1B;</li>
-</ul>
-</li>
-</ul>
-<p>ps: &#x6211;&#x4EEC;&#x5F00;&#x53D1;&#x7F51;&#x7EDC;&#x670D;&#x52A1;&#x5668;&#x65F6;&#xFF0C;&#x4E3B;&#x8C03;&#x670D;&#x52A1;&#x6709;&#x65F6;&#x4E5F;&#x4F1A;&#x6709;&#x4E9B;&#x901A;&#x77E5;&#x88AB;&#x8C03;&#x670D;&#x52A1;&#x7684;&#x64CD;&#x4F5C;&#xFF0C;&#x4EC5;&#x505A;&#x901A;&#x77E5;&#x4E0D;&#x7B49;&#x7ED3;&#x679C;&#xFF0C;&#x6216;&#x8005;&#x88AB;&#x8C03;&#x670D;&#x52A1;&#x5904;&#x7406;&#x5B8C;&#x540E;&#x518D;&#x901A;&#x77E5;&#x4E3B;&#x8C03;&#x65B9;&#x3002;&#x88AB;&#x8C03;&#x65B9;&#x4E5F;&#x53EF;&#x80FD;&#x4E3A;&#x4E86;&#x8868;&#x793A;&#x6536;&#x5230;&#x4E86;&#x8BF7;&#x6C42;&#x800C;&#x56DE;&#x5305;&#xFF0C;&#x4F46;&#x662F;&#x8BF7;&#x6C42;&#x7684;&#x5904;&#x7406;&#x662F;&#x5F02;&#x6B65;&#x7684;&#x3002;&#x5BF9;&#x4E8E;&#x540E;&#x8005;&#xFF0C;C/S&#x901A;&#x4FE1;&#x4EA4;&#x4E92;&#x65B9;&#x5F0F;&#x4E0A;&#x8FD8;&#x662F;&#x540C;&#x6B65;&#x7684;&#xFF0C;&#x53EA;&#x662F;Server&#x7AEF;&#x8BF7;&#x6C42;&#x5904;&#x7406;&#x4E0A;&#x662F;&#x5F02;&#x6B65;&#x5904;&#x7406;&#x7684;&#x3002;&#x6240;&#x4EE5;&#x6709;&#x65F6;&#x5019;&#x4F60;&#x8BF4;&#x201C;&#x5F02;&#x6B65;&#x201D;&#xFF0C;&#x662F;&#x5F3A;&#x8C03;&#x201C;&#x5F02;&#x6B65;&#x901A;&#x4FE1;&#x201D;&#xFF0C;&#x8FD8;&#x662F;&#x201C;&#x5F02;&#x6B65;&#x5904;&#x7406;&#x201D;&#xFF0C;&#x4E8C;&#x5B57;&#x4E4B;&#x5DEE;&#x53EF;&#x80FD;&#x5C31;&#x4F1A;&#x88AB;&#x6311;&#x6218;&#x3002;&#x5982;&#x679C;&#x6CA1;&#x6709;&#x5176;&#x4ED6;&#x4E0A;&#x4E0B;&#x6587;&#x4FE1;&#x606F;&#x5E2E;&#x8BC6;&#x522B;&#x201C;&#x5F02;&#x6B65;&#x201D;&#x5177;&#x4F53;&#x6307;&#x7684;&#x662F;&#x901A;&#x4FE1;&#x65B9;&#x5F0F;&#x5F02;&#x6B65;&#xFF0C;&#x8FD8;&#x662F;&#x670D;&#x52A1;&#x7AEF;&#x5904;&#x7406;&#x65B9;&#x5F0F;&#x5F02;&#x6B65;&#xFF0C;&#x6211;&#x4EEC;&#x5E94;&#x8BE5;&#x7528;&#x8BCD;&#x51C6;&#x786E;&#x907F;&#x514D;&#x5F15;&#x53D1;&#x4E0D;&#x5FC5;&#x8981;&#x7684;&#x6B67;&#x4E49;&#x3002;&#x5199;&#x4E1C;&#x897F;&#x5199;&#x591A;&#x4E86;&#xFF0C;&#x624D;&#x53D1;&#x73B0;&#xFF0C;&#x8BED;&#x8A00;&#x7684;&#x9B45;&#x529B;&#x9664;&#x4E86;&#x201C;&#x5185;&#x6DB5;&#x6587;&#x5B57;&#x201D;&#xFF0C;&#x201C;&#x7CBE;&#x786E;&#x8868;&#x8FBE;&#x201D;&#x624D;&#x662F;&#x5B83;&#x6700;&#x5927;&#x7684;&#x9B45;&#x529B;&#x3002;</p>
-<pre><code class="lang-go"><span class="hljs-keyword">func</span> (s *ServerImpl) serveConnection(c io.ReadWriteCloser) {
-    conn := &amp;bufReadWriteCloser{bufio.NewReader(c), c}
-    s.log.Debugf(<span class="hljs-string">&quot;serving JSON-RPC on new connection&quot;</span>)
-    <span class="hljs-keyword">go</span> s.serveJSONCodec(conn)
-}
-
-<span class="hljs-keyword">func</span> (s *ServerImpl) serveJSONCodec(conn io.ReadWriteCloser) {
-    ...
-    codec := jsonrpc.NewServerCodec(conn)
-    <span class="hljs-keyword">var</span> req rpc.Request
-    <span class="hljs-keyword">var</span> resp rpc.Response
-    <span class="hljs-keyword">for</span> {
-        req = rpc.Request{}
-        err := codec.ReadRequestHeader(&amp;req)
-        ...
-
-        mtype, ok := s.methodMap[req.ServiceMethod]
-
-        <span class="hljs-keyword">var</span> argv, replyv reflect.Value
-        ...
-
-        <span class="hljs-comment">// argv guaranteed to be a pointer now.</span>
-        <span class="hljs-keyword">if</span> err = codec.ReadRequestBody(argv.Interface()); err != <span class="hljs-literal">nil</span> {
-            <span class="hljs-keyword">return</span>
-        }
-        ...
-
-        <span class="hljs-keyword">if</span> mtype.Synchronous {
-            replyv = reflect.New(mtype.ReplyType.Elem())
-            function := mtype.method
-            returnValues := function.Call([]reflect.Value{argv, replyv})
-            errInter := returnValues[<span class="hljs-number">0</span>].Interface()
-            ...
-            resp = rpc.Response{}
-            s.sendResponse(sending, &amp;req, &amp;resp, replyv.Interface(), codec, errmsg)
-            ...
-        } <span class="hljs-keyword">else</span> {
-            function := mtype.method
-            ctl := &amp;RPCCallback{s, sending, codec, req, <span class="hljs-built_in">make</span>(<span class="hljs-keyword">chan</span> <span class="hljs-keyword">struct</span>{}), clientDisconnectChan}
-            <span class="hljs-keyword">go</span> <span class="hljs-keyword">func</span>() {
-                ...
-                function.Call([]reflect.Value{argv, reflect.ValueOf(ctl)})
-            }()
-            &lt;-ctl.setupDone
-        }
-    }
-    ...
-}
-</code></pre>
-<p>&#x4EE5;RPCServer.Command&#x4E3A;&#x4F8B;&#xFF0C;&#x8FD9;&#x4E2A;Command&#x64CD;&#x4F5C;&#x662F;&#x4E2A;&#x5178;&#x578B;&#x7684;&#x5F02;&#x6B65;&#x64CD;&#x4F5C;&#xFF1A;</p>
-<pre><code class="lang-go"><span class="hljs-comment">// Command interrupts, continues and steps through the program.</span>
-<span class="hljs-keyword">func</span> (s *RPCServer) Command(command api.DebuggerCommand, cb service.RPCCallback) {
-    <span class="hljs-comment">// &#x6267;&#x884C;&#x5BF9;&#x5E94;&#x547D;&#x4EE4;</span>
-    st, err := s.debugger.Command(&amp;command, cb.SetupDoneChan(), cb.DisconnectChan())
-    <span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> {
-        cb.Return(<span class="hljs-literal">nil</span>, err)
-        <span class="hljs-keyword">return</span>
-    }
-    <span class="hljs-keyword">var</span> out CommandOut
-    out.State = *st
-    <span class="hljs-comment">// &#x901A;&#x8FC7;callback&#x8FD4;&#x56DE;&#x7ED3;&#x679C;</span>
-    cb.Return(out, <span class="hljs-literal">nil</span>)
-}
-</code></pre>
-<p>&#x4E3E;&#x4E00;&#x4E2A;&#x5F02;&#x6B65;&#x7684;&#x8C03;&#x8BD5;&#x547D;&#x4EE4;disconnect&#x4F5C;&#x4E3A;&#x53C2;&#x8003;&#xFF0C;&#x6CE8;&#x610F;&#x5B83;&#x548C;&#x540C;&#x6B65;&#x547D;&#x4EE4;vars&#x7684;&#x4E0D;&#x540C;&#x3002;C/S&#x5F02;&#x6B65;&#x901A;&#x4FE1;&#x4EA4;&#x4E92;&#x65B9;&#x5F0F;&#x7528;&#x7684;&#x662F; <code>RPCClient.Go(...)</code>&#xFF0C;&#x540C;&#x6B65;&#x901A;&#x4FE1;&#x65B9;&#x5F0F;&#x7528;&#x7684;&#x662F; <code>RPCClient.Call(...)</code>&#xFF1A;</p>
-<pre><code class="lang-go"><span class="hljs-comment">// disconnectCmd</span>
-<span class="hljs-keyword">func</span> (c *RPCClient) Disconnect(cont <span class="hljs-keyword">bool</span>) error {
-    <span class="hljs-keyword">if</span> cont {
-        out := <span class="hljs-built_in">new</span>(CommandOut)
-        <span class="hljs-comment">// &#x5F02;&#x6B65;&#x5904;&#x7406;&#x7684;&#xFF0C;&#x5E76;&#x6CA1;&#x6709;&#x7B49;&#x5F85;RPCServer.Command&#x6267;&#x884C;&#x7ED3;&#x675F;&#x624D;&#x8FD4;&#x56DE;</span>
-        c.client.Go(<span class="hljs-string">&quot;RPCServer.Command&quot;</span>, &amp;api.DebuggerCommand{Name: api.Continue, ReturnInfoLoadConfig: c.retValLoadCfg}, &amp;out, <span class="hljs-literal">nil</span>)
-    }
-    <span class="hljs-keyword">return</span> c.client.Close()
-}
-
-<span class="hljs-comment">// varsCmd</span>
-<span class="hljs-keyword">func</span> (c *RPCClient) ListPackageVariables(filter <span class="hljs-keyword">string</span>, cfg api.LoadConfig) ([]api.Variable, error) {
-    <span class="hljs-keyword">var</span> out ListPackageVarsOut
-    <span class="hljs-comment">// call&#x64CD;&#x4F5C;&#xFF0C;&#x7B49;&#x5230;&#x6536;&#x5230;&#x5904;&#x7406;&#x7ED3;&#x679C;&#x540E;&#x624D;&#x8FD4;&#x56DE;</span>
-    err := c.call(<span class="hljs-string">&quot;ListPackageVars&quot;</span>, ListPackageVarsIn{filter, cfg}, &amp;out)
-    <span class="hljs-keyword">return</span> out.Variables, err
-}
-</code></pre>
-<p>OK! &#x5173;&#x4E8E;&#x8C03;&#x8BD5;&#x4F1A;&#x8BDD;&#x5982;&#x4F55;&#x5EFA;&#x7ACB;&#x7684;&#xFF0C;&#x6211;&#x4EEC;&#x5C31;&#x4ECB;&#x7ECD;&#x5230;&#x8FD9;&#x91CC;&#x3002;</p>
+<p>&#x9664;&#x6B64;&#x4E4B;&#x5916;&#xFF0C;&#x8FD8;&#x6709;&#x4E00;&#x4E9B;&quot;&#x5C0F;&#x4E00;&#x53F7;&quot;&#x7684;&#x8FB9;&#x754C;&#xFF0C;&#x5199;&#x5728;&#x8FD9;&#x91CC;&#x514D;&#x5F97;&#x8BFB;&#x8005;&#x8BD5;&#x4E86;&#x534A;&#x5929;&#x627E;&#x4E0D;&#x5230;&#xFF1A;<code>core</code> &#x5DF2;&#x7ECF;&#x662F;&#x53EF;&#x7528;&#x7684;&#x53EA;&#x8BFB;&#x4F1A;&#x8BDD;&#xFF08;9.2.47&#xFF09;&#xFF0C;&#x5199;&#x64CD;&#x4F5C;&#x4F1A;&#x88AB;&#x62A4;&#x680F;&#x62D2;&#x7EDD;&#xFF1B;&#x6CA1;&#x6709; <code>--allow-non-terminal-interactive</code>&#x3001;<code>--redirect</code> &#x8FD9;&#x7C7B; dlv &#x9009;&#x9879;&#xFF1B;&#x6CA1;&#x6709; <code>restart</code> &#x547D;&#x4EE4;&#xFF08;&#x76EE;&#x6807;&#x5C42;&#x4FDD;&#x7559;&#x4E86; <code>Command</code>/<code>Args</code> &#x5B57;&#x6BB5;&#xFF0C;&#x547D;&#x4EE4;&#x5C42;&#x53EA;&#x5B9E;&#x73B0;&#x4E86; <code>debug</code> &#x4E13;&#x7528;&#x7684; <code>rebuild</code>&#xFF09;&#xFF1B;&#x8865;&#x5168;&#x5668;&#x53EA;&#x8865;&#x547D;&#x4EE4;&#x540D;&#x4E0E;&#x522B;&#x540D;&#xFF0C;&#x4E0D;&#x8865;&#x51FD;&#x6570;&#x540D;&#x3001;&#x53D8;&#x91CF;&#x540D;&#xFF08;&#x7B2C;5.4&#x8282;&#x8BA8;&#x8BBA;&#x7684;&#x8865;&#x5168;&#x80FD;&#x529B;&#x53EA;&#x843D;&#x5730;&#x4E86;&#x4E00;&#x90E8;&#x5206;&#xFF09;&#xFF1B;&#x547D;&#x4EE4;&#x5386;&#x53F2;&#x53EA;&#x5B58;&#x5728;&#x5185;&#x5B58;&#x91CC;&#x3001;&#x4E0D;&#x843D;&#x76D8;&#xFF1B;&#x547D;&#x4EE4;&#x53C2;&#x6570;&#x6309;&#x7A7A;&#x683C;&#x5207;&#x5206;&#xFF0C;&#x4E0D;&#x652F;&#x6301;&#x5F15;&#x53F7;&#x3002;</p>
 <h3 id="&#x672C;&#x8282;&#x5C0F;&#x7ED3;">&#x672C;&#x8282;&#x5C0F;&#x7ED3;</h3>
-<p>&#x8FD9;&#x4E2A;&#x5C0F;&#x8282;&#x6211;&#x4EEC;&#x5BF9;tinydbg&#x8C03;&#x8BD5;&#x5668;&#x4F1A;&#x8BDD;&#x8FDB;&#x884C;&#x4E86;&#x975E;&#x5E38;&#x8BE6;&#x7EC6;&#x7684;&#x4ECB;&#x7ECD;&#xFF0C;&#x6211;&#x4EEC;&#x4ECB;&#x7ECD;&#x4E86;&#x88C1;&#x526A;go-delve/delve&#x8FC7;&#x7A0B;&#x4E2D;&#x79FB;&#x9664;&#x7684;&#x4E00;&#x4E9B;&#x7279;&#x6027;&#xFF0C;&#x4EE5;&#x8BA9;tinydbg&#x5C3D;&#x53EF;&#x80FD;&#x4FDD;&#x6301;&#x4EE3;&#x7801;&#x7CBE;&#x7B80;&#xFF0C;&#x65B9;&#x4FBF;&#x8BFB;&#x8005;&#x670B;&#x53CB;&#x4EEC;&#x5B66;&#x4E60;&#x3002;&#x6211;&#x4EEC;&#x4ECB;&#x7ECD;&#x4E86;tinydbg&#x542F;&#x52A8;&#x524D;&#x540E;&#x7AEF;&#x4EE5;&#x53CA;&#x8C03;&#x8BD5;&#x4F1A;&#x8BDD;&#x5DE5;&#x4F5C;&#x671F;&#x95F4;&#xFF0C;&#x6574;&#x4E2A;&#x7684;&#x4E00;&#x4E2A;&#x4EA4;&#x4E92;&#x65F6;&#x5E8F;&#xFF0C;&#x524D;&#x540E;&#x7AEF;&#x7684;&#x4E00;&#x4E9B;&#x5173;&#x952E;&#x64CD;&#x4F5C;&#x4EE5;&#x53CA;Linux&#x5185;&#x6838;&#x4ECB;&#x5165;&#x7684;&#x4E00;&#x4E9B;&#x5173;&#x952E;&#x5904;&#x7406;&#x3002;&#x7136;&#x540E;&#xFF0C;&#x6211;&#x4EEC;&#x4ECB;&#x7ECD;&#x4E86;&#x8C03;&#x8BD5;&#x5668;&#x4F1A;&#x8BDD;&#x4E2D;&#x952E;&#x5165;&#x4E00;&#x4E2A;&#x8C03;&#x8BD5;&#x5668;&#x547D;&#x4EE4;&#x5F00;&#x59CB;&#xFF0C;&#x8C03;&#x8BD5;&#x5668;&#x524D;&#x7AEF;&#x5982;&#x4F55;&#x89E3;&#x6790;&#x5E76;&#x8F6C;&#x5165;JSON&#x2014;RPC&#x53D1;&#x8D77;&#x5BF9;&#x8C03;&#x8BD5;&#x5668;&#x540E;&#x7AEF;RPC&#x65B9;&#x6CD5;&#x7684;&#x8C03;&#x7528;&#x3001;&#x8C03;&#x8BD5;&#x5668;&#x540E;&#x7AEF;&#x7684;&#x6536;&#x5305;&#x3001;&#x5904;&#x7406;&#x3001;&#x8FD4;&#x56DE;&#x7ED3;&#x679C;&#xFF0C;&#x6211;&#x4EEC;&#x751A;&#x81F3;&#x8FD8;&#x4ECB;&#x7ECD;&#x4E86;&#x6807;&#x51C6;&#x5E93;JSON-RPC&#x7684;&#x5DE5;&#x4F5C;&#x8FC7;&#x7A0B;&#x3002;</p>
-<p>&#x76F8;&#x4FE1;&#x8BFB;&#x8005;&#x5DF2;&#x7ECF;&#x4E86;&#x89E3;&#x4E86;&#x8C03;&#x8BD5;&#x5668;&#x4F1A;&#x8BDD;&#x7684;&#x5177;&#x4F53;&#x5DE5;&#x4F5C;&#x8FC7;&#x7A0B;&#xFF0C;&#x5C06;&#x6765;&#x6211;&#x4EEC;&#x5982;&#x679C;&#x8981;&#x6269;&#x5C55;&#x4E00;&#x4E2A;&#x65B0;&#x7684;&#x8C03;&#x8BD5;&#x547D;&#x4EE4;&#xFF0C;&#x5927;&#x5BB6;&#x5E94;&#x8BE5;&#x4E86;&#x89E3;&#x6211;&#x4EEC;&#x9700;&#x8981;&#x5BF9;&#x9879;&#x76EE;&#x4E2D;&#x54EA;&#x4E9B;&#x90E8;&#x5206;&#x505A;&#x8C03;&#x6574;&#x4E86;&#x3002;OK&#xFF0C;&#x672C;&#x8282;&#x5C31;&#x5148;&#x4ECB;&#x7ECD;&#x5230;&#x8FD9;&#x91CC;&#x3002;</p>
+<p>&#x8FD9;&#x4E00;&#x8282;&#x6211;&#x4EEC;&#x62C6;&#x5F00;&#x4E86; godbgv2 &#x7684;&#x8C03;&#x8BD5;&#x4F1A;&#x8BDD;&#xFF0C;&#x8981;&#x70B9;&#x53EF;&#x4EE5;&#x5F52;&#x7EB3;&#x6210;&#x4E09;&#x53E5;&#x8BDD;&#xFF1A;</p>
+<ol>
+<li><strong>&#x88C5;&#x914D;&#x5728; <code>main</code>&#xFF0C;&#x4F1A;&#x8BDD;&#x5728; <code>cmd</code>&#x3002;</strong> <code>main.main</code> &#x7528; <code>debugger.New()</code> + <code>service.WireLocal(dbg)</code> &#x5EFA;&#x597D;&#x8FDB;&#x7A0B;&#x5185; RPC&#xFF0C;&#x628A; <code>api.Client</code> &#x6CE8;&#x5165; <code>cmd.Client</code>&#xFF1B;&#x56DB;&#x4E2A;&#x547D;&#x4EE4;&#x5728; <code>RunE</code> &#x91CC;&#x5EFA;&#x7ACB;&#x76EE;&#x6807;&#x8FDB;&#x7A0B;&#xFF08;&#x6216;&#x8FDC;&#x7A0B;&#x8FDE;&#x63A5;&#xFF09;&#xFF0C;&#x5728; <code>PostRun</code> &#x91CC;&#x7EDF;&#x4E00;&#x6C47;&#x5165; <code>cmd/session.go</code> &#x7684; <code>startDebugSession</code>&#x3002;</li>
+<li><strong>&#x4F1A;&#x8BDD;&#x672C;&#x8EAB;&#x53EA;&#x662F;&#x4E00;&#x4E2A;&#x5FAA;&#x73AF;&#x52A0;&#x4E00;&#x68F5;&#x547D;&#x4EE4;&#x6811;&#x3002;</strong> <code>DebugSession.Start</code> &#x5206;&#x6D41;&#x51FA; <code>--init</code> &#x6279;&#x91CF;&#x56DE;&#x653E;&#x4E0E;&#x4EA4;&#x4E92; REPL&#xFF08;&#x540E;&#x8005;&#x624D;&#x521B;&#x5EFA; <code>liner</code>&#xFF0C;&#x4EE5;&#x907F;&#x514D; <code>SIGTTOU</code>&#xFF09;&#xFF0C;&#x6BCF;&#x884C;&#x8F93;&#x5165;&#x7ECF; <code>SetArgs</code> + <code>ExecuteC</code> &#x5206;&#x53D1;&#x5230;&#x5177;&#x4F53;&#x547D;&#x4EE4;&#x7684; <code>RunE</code>&#xFF0C;<code>resetFlags</code> &#x8D1F;&#x8D23;&#x8BA9; pflag &#x56DE;&#x5230;&#x9ED8;&#x8BA4;&#x72B6;&#x6001;&#xFF1B;<code>exit</code> &#x2192; <code>Stop</code> &#x2192; &#x9000;&#x51FA;&#x6808; &#x2192; <code>debug.Cleanup</code> &#x662F;&#x6B63;&#x5E38;&#x7684;&#x6536;&#x5C3E;&#x8DEF;&#x5F84;&#xFF0C;&#x800C; Ctrl+C/Ctrl+D &#x76EE;&#x524D;&#x4F1A; panic&#xFF0C;&#x5C5E;&#x4E8E;&#x5F85;&#x4FEE;&#x7684;&#x5DF2;&#x77E5;&#x95EE;&#x9898;&#x3002;</li>
+<li><strong>&#x6BCF;&#x6761;&#x547D;&#x4EE4;&#x90FD;&#x662F;&#x4E00;&#x6B21;&#x5B8C;&#x6574; RPC &#x5F80;&#x8FD4;&#x3002;</strong> <code>break main.main</code> &#x4F9D;&#x6B21;&#x7ECF;&#x8FC7; locspec &#x89E3;&#x6790;&#x3001;<code>Client.CreateBreakpoint</code>&#x3001;<code>rpc.Client.Call</code>&#x3001;JSON-RPC &#x7F16;&#x89E3;&#x7801;&#x3001;<code>serverImpl</code>&#x3001;<code>debugger</code> &#x95E8;&#x9762;&#x3001;<code>proc.Target</code>&#x3001;<code>target</code> &#x7684; <code>PTRACE_POKETEXT</code>&#xFF0C;&#x518D;&#x628A; <code>[]api.Breakpoint</code> &#x539F;&#x8DEF;&#x5E26;&#x56DE;&#xFF1B;&#x672C;&#x5730;&#x6A21;&#x5F0F;&#x4E0E; headless &#x6A21;&#x5F0F;&#x7684;&#x5DEE;&#x522B;&#x53EA;&#x5728;&#x4F20;&#x8F93;&#x4ECB;&#x8D28;&#xFF0C;&#x534F;&#x8BAE;&#x3001;&#x6D88;&#x606F;&#x5BF9;&#x3001;&#x670D;&#x52A1;&#x7AEF;&#x65B9;&#x6CD5;&#x5B8C;&#x5168;&#x5171;&#x7528;&#x3002;</li>
+</ol>
+<p>&#x7406;&#x89E3;&#x4E86;&#x8FD9;&#x6761;&#x4E3B;&#x7EBF;&#x548C;&#x5B83;&#x7684;&#x8FB9;&#x754C;&#xFF0C;&#x518D;&#x53BB;&#x770B; 9.2.11 &#x8D77;&#x7684;&#x5404;&#x4E2A;&#x547D;&#x4EE4;&#x5B9E;&#x73B0;&#xFF0C;&#x5C31;&#x4F1A;&#x53D1;&#x73B0;&#x5B83;&#x4EEC;&#x90FD;&#x53EA;&#x662F;&#x5728;&quot;&#x547D;&#x4EE4;&#x5C42;&#x7684;&#x4E00;&#x6B21;&#x8C03;&#x7528;&quot;&#x4E0E;&quot;&#x76EE;&#x6807;&#x5C42;&#x7684;&#x4E00;&#x6B21; ptrace&quot;&#x4E4B;&#x95F4;&#x586B;&#x5145;&#x4E2D;&#x95F4;&#x5C42;&#x2014;&#x2014;&#x800C;&#x4F1A;&#x8BDD;&#x5FAA;&#x73AF;&#x3001;&#x88C5;&#x914D;&#x65B9;&#x5F0F;&#x3001;RPC &#x5F80;&#x8FD4;&#x8FD9;&#x4E09;&#x4EF6;&#x4E8B;&#xFF0C;&#x672C;&#x8282;&#x5DF2;&#x7ECF;&#x8BB2;&#x5B8C;&#x4E86;&#x3002;</p>
 
                                 
                                 </section>
@@ -3011,7 +3334,7 @@ func (c *RPCClient) ListPackageVariables(filter string, cfg api.LoadConfig) ([]a
     <script>
         var gitbook = gitbook || [];
         gitbook.push(function() {
-            gitbook.page.hasChanged({"page":{"title":"9.2.01 打开调试会话","level":"1.9.2.2","depth":3,"next":{"title":"9.2.11 godbg attach","level":"1.9.2.3","depth":3,"path":"9-develop-sym-debugger/2-核心调试逻辑/11-tinydbg_attach.md","ref":"9-develop-sym-debugger/2-核心调试逻辑/11-tinydbg_attach.md","articles":[]},"previous":{"title":"9.2.00 核心调试命令","level":"1.9.2.1","depth":3,"path":"9-develop-sym-debugger/2-核心调试逻辑/00-cmds.md","ref":"9-develop-sym-debugger/2-核心调试逻辑/00-cmds.md","articles":[]},"dir":"ltr"},"config":{"gitbook":"*","theme":"default","variables":{},"plugins":["numbered-headings","github","intopic-toc","splitter","-lunr","-search","search-pro"],"pluginsConfig":{"disqus":{"shortName":"gitbookuse"},"github":{"url":"https://github.com/hitzhangjie/golang-debugger-book"},"intopic-toc":{"isCollapsed":false,"isScrollspyActive":false,"label":"本文目录","maxDepth":6,"mode":"nested","selector":".markdown-section h1, .markdown-section h2, .markdown-section h3, .markdown-section h4, .markdown-section h5, .markdown-section h6","visible":true},"splitter":{},"search-pro":{},"fontsettings":{"theme":"white","family":"sans","size":2},"highlight":{},"numbered-headings":{},"sharing":{"facebook":true,"twitter":true,"google":false,"weibo":false,"instapaper":false,"vk":false,"all":["facebook","google","twitter","weibo","instapaper"]},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56}},"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"}},"file":{"path":"9-develop-sym-debugger/2-核心调试逻辑/01-debug-session.md","mtime":"2026-12-29T16:29:15.147Z","type":"markdown"},"gitbook":{"version":"3.2.3","time":"2026-12-29T16:29:36.169Z"},"basePath":"../..","book":{"language":""}});
+            gitbook.page.hasChanged({"page":{"title":"9.2.01 打开调试会话","level":"1.9.2.2","depth":3,"next":{"title":"9.2.11 godbg attach","level":"1.9.2.3","depth":3,"path":"9-develop-sym-debugger/2-核心调试逻辑/11-tinydbg_attach.md","ref":"9-develop-sym-debugger/2-核心调试逻辑/11-tinydbg_attach.md","articles":[]},"previous":{"title":"9.2.00 核心调试命令","level":"1.9.2.1","depth":3,"path":"9-develop-sym-debugger/2-核心调试逻辑/00-cmds.md","ref":"9-develop-sym-debugger/2-核心调试逻辑/00-cmds.md","articles":[]},"dir":"ltr"},"config":{"gitbook":"*","theme":"default","variables":{},"plugins":["numbered-headings","github","intopic-toc","splitter","-lunr","-search","search-pro"],"pluginsConfig":{"disqus":{"shortName":"gitbookuse"},"github":{"url":"https://github.com/hitzhangjie/golang-debugger-book"},"intopic-toc":{"isCollapsed":false,"isScrollspyActive":false,"label":"本文目录","maxDepth":6,"mode":"nested","selector":".markdown-section h1, .markdown-section h2, .markdown-section h3, .markdown-section h4, .markdown-section h5, .markdown-section h6","visible":true},"splitter":{},"search-pro":{},"fontsettings":{"theme":"white","family":"sans","size":2},"highlight":{},"numbered-headings":{},"sharing":{"facebook":true,"twitter":true,"google":false,"weibo":false,"instapaper":false,"vk":false,"all":["facebook","google","twitter","weibo","instapaper"]},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56}},"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"}},"file":{"path":"9-develop-sym-debugger/2-核心调试逻辑/01-debug-session.md","mtime":"2026-12-29T17:42:03.723Z","type":"markdown"},"gitbook":{"version":"3.2.3","time":"2026-12-29T17:42:23.802Z"},"basePath":"../..","book":{"language":""}});
         });
     </script>
 </div>

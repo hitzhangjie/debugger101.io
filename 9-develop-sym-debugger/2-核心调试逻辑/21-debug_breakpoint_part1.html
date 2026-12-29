@@ -1366,7 +1366,7 @@
                 <a href="15-tinydbg_core.html">
             
                     
-                    9.2.15 godbg core
+                    9.2.15 godbg core（文件解析）
             
                 </a>
             
@@ -1392,7 +1392,7 @@
                 <a href="17-tinydbg_trace.html">
             
                     
-                    9.2.17 godbg trace
+                    9.2.17 godbg trace（后端）
             
                 </a>
             
@@ -1517,72 +1517,7 @@
             
         </li>
     
-        <li class="chapter " data-level="1.9.2.19" data-path="27-debug_continue.html">
-            
-                <a href="27-debug_continue.html">
-            
-                    
-                    9.2.27 godbg> continue
-            
-                </a>
-            
-
-            
-        </li>
-    
-        <li class="chapter " data-level="1.9.2.20" data-path="28-debug_next.html">
-            
-                <a href="28-debug_next.html">
-            
-                    
-                    9.2.28 godbg> next
-            
-                </a>
-            
-
-            
-        </li>
-    
-        <li class="chapter " data-level="1.9.2.21" data-path="29-debug_step.html">
-            
-                <a href="29-debug_step.html">
-            
-                    
-                    9.2.29 godbg> step
-            
-                </a>
-            
-
-            
-        </li>
-    
-        <li class="chapter " data-level="1.9.2.22" data-path="30-debug_pmem.html">
-            
-                <a href="30-debug_pmem.html">
-            
-                    
-                    9.2.30 godbg> pmem
-            
-                </a>
-            
-
-            
-        </li>
-    
-        <li class="chapter " data-level="1.9.2.23" data-path="31-debug_regs.html">
-            
-                <a href="31-debug_regs.html">
-            
-                    
-                    9.2.31 godbg> regs
-            
-                </a>
-            
-
-            
-        </li>
-    
-        <li class="chapter " data-level="1.9.2.24" data-path="32-debug_funcs.html">
+        <li class="chapter " data-level="1.9.2.19" data-path="32-debug_funcs.html">
             
                 <a href="32-debug_funcs.html">
             
@@ -1595,12 +1530,12 @@
             
         </li>
     
-        <li class="chapter " data-level="1.9.2.25" data-path="33-debug_vars.html">
+        <li class="chapter " data-level="1.9.2.20" data-path="33-debug_vars.html">
             
                 <a href="33-debug_vars.html">
             
                     
-                    9.2.33 godbg> vars
+                    9.2.33 godbg> print（一）变量定位
             
                 </a>
             
@@ -1608,7 +1543,7 @@
             
         </li>
     
-        <li class="chapter " data-level="1.9.2.26" data-path="34-debug_bt.html">
+        <li class="chapter " data-level="1.9.2.21" data-path="34-debug_bt.html">
             
                 <a href="34-debug_bt.html">
             
@@ -1621,12 +1556,51 @@
             
         </li>
     
-        <li class="chapter " data-level="1.9.2.27" data-path="100-debug_goroutines.html">
+        <li class="chapter " data-level="1.9.2.22" data-path="35-debug_list.html">
+            
+                <a href="35-debug_list.html">
+            
+                    
+                    9.2.35 godbg> list
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.23" data-path="36-debug_print.html">
+            
+                <a href="36-debug_print.html">
+            
+                    
+                    9.2.36 godbg> print（二）表达式求值
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.24" data-path="37-debug_set.html">
+            
+                <a href="37-debug_set.html">
+            
+                    
+                    9.2.37 godbg> set
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.25" data-path="100-debug_goroutines.html">
             
                 <a href="100-debug_goroutines.html">
             
                     
-                    9.2.38 goroutines：列举全部 goroutine
+                    9.2.38 godbg> goroutines
             
                 </a>
             
@@ -1634,12 +1608,25 @@
             
         </li>
     
-        <li class="chapter " data-level="1.9.2.28" data-path="100-multi-threads.html">
+        <li class="chapter " data-level="1.9.2.26" data-path="39-debug_stepout.html">
+            
+                <a href="39-debug_stepout.html">
+            
+                    
+                    9.2.39 godbg> stepout
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.27" data-path="100-multi-threads.html">
             
                 <a href="100-multi-threads.html">
             
                     
-                    9.2.40 goroutine 逻辑切换与多线程调试
+                    9.2.40 godbg> goroutine 逻辑切换
             
                 </a>
             
@@ -1647,12 +1634,311 @@
             
         </li>
     
-        <li class="chapter " data-level="1.9.2.29" data-path="100-how_listfunctions_work.html">
+        <li class="chapter " data-level="1.9.2.28" data-path="41-debug_threads.html">
             
-                <a href="100-how_listfunctions_work.html">
+                <a href="41-debug_threads.html">
             
                     
-                    9.2.100 how ListFunctions work
+                    9.2.41 godbg> threads/thread
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.29" data-path="42-debug_call.html">
+            
+                <a href="42-debug_call.html">
+            
+                    
+                    9.2.42 godbg> call
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.30" data-path="43-debug_next.html">
+            
+                <a href="43-debug_next.html">
+            
+                    
+                    9.2.43 godbg> next（源码级）
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.31" data-path="44-debug_step.html">
+            
+                <a href="44-debug_step.html">
+            
+                    
+                    9.2.44 godbg> step（源码级）
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.32" data-path="45-debug_step_instruction.html">
+            
+                <a href="45-debug_step_instruction.html">
+            
+                    
+                    9.2.45 godbg> step-instruction
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.33" data-path="46-debug_next_instruction.html">
+            
+                <a href="46-debug_next_instruction.html">
+            
+                    
+                    9.2.46 godbg> next-instruction
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.34" data-path="47-debug_core_command.html">
+            
+                <a href="47-debug_core_command.html">
+            
+                    
+                    9.2.47 godbg core：命令与只读会话
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.35" data-path="48-debug_args.html">
+            
+                <a href="48-debug_args.html">
+            
+                    
+                    9.2.48 godbg> args
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.36" data-path="49-debug_locals.html">
+            
+                <a href="49-debug_locals.html">
+            
+                    
+                    9.2.49 godbg> locals
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.37" data-path="50-debug_vars.html">
+            
+                <a href="50-debug_vars.html">
+            
+                    
+                    9.2.50 godbg> vars
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.38" data-path="51-debug_whatis.html">
+            
+                <a href="51-debug_whatis.html">
+            
+                    
+                    9.2.51 godbg> whatis
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.39" data-path="52-debug_ptype.html">
+            
+                <a href="52-debug_ptype.html">
+            
+                    
+                    9.2.52 godbg> ptype
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.40" data-path="53-debug_types.html">
+            
+                <a href="53-debug_types.html">
+            
+                    
+                    9.2.53 godbg> types
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.41" data-path="54-debug_frame.html">
+            
+                <a href="54-debug_frame.html">
+            
+                    
+                    9.2.54 godbg> frame
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.42" data-path="55-debug_up.html">
+            
+                <a href="55-debug_up.html">
+            
+                    
+                    9.2.55 godbg> up
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.43" data-path="56-debug_down.html">
+            
+                <a href="56-debug_down.html">
+            
+                    
+                    9.2.56 godbg> down
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.44" data-path="57-debug_deferred.html">
+            
+                <a href="57-debug_deferred.html">
+            
+                    
+                    9.2.57 godbg> deferred
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.45" data-path="58-debug_display.html">
+            
+                <a href="58-debug_display.html">
+            
+                    
+                    9.2.58 godbg> display
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.46" data-path="59-debug_config.html">
+            
+                <a href="59-debug_config.html">
+            
+                    
+                    9.2.59 godbg> config
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.47" data-path="60-debug_dump.html">
+            
+                <a href="60-debug_dump.html">
+            
+                    
+                    9.2.60 godbg> dump
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.48" data-path="61-debug_rebuild.html">
+            
+                <a href="61-debug_rebuild.html">
+            
+                    
+                    9.2.61 godbg> rebuild
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.49" data-path="62-debug_pmem_alias.html">
+            
+                <a href="62-debug_pmem_alias.html">
+            
+                    
+                    9.2.62 godbg> examinemem / x
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.50" data-path="63-debug_regs_alias.html">
+            
+                <a href="63-debug_regs_alias.html">
+            
+                    
+                    9.2.63 godbg> regs
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.51" data-path="65-summary.html">
+            
+                <a href="65-summary.html">
+            
+                    
+                    9.2.65 9.2 能力收口
             
                 </a>
             
@@ -1815,6 +2101,19 @@
             
                     
                     9.3.110 如何实现确定性调试
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.3.12" data-path="../3-高级功能扩展/111-howto_smoke_testing.html">
+            
+                <a href="../3-高级功能扩展/111-howto_smoke_testing.html">
+            
+                    
+                    9.3.111 冒烟测试机制
             
                 </a>
             
@@ -2336,404 +2635,428 @@ body {
   counter-reset: h1 97;
 }
 </style></p>
-<h2 id="breakpoint-part1-&#x73B0;&#x4EE3;&#x8C03;&#x8BD5;&#x5668;&#x65AD;&#x70B9;&#x7CBE;&#x7EC6;&#x5316;&#x7BA1;&#x7406;">Breakpoint part1: &#x73B0;&#x4EE3;&#x8C03;&#x8BD5;&#x5668;&#x65AD;&#x70B9;&#x7CBE;&#x7EC6;&#x5316;&#x7BA1;&#x7406;</h2>
+<h2 id="breakpoint-part1-&#x65AD;&#x70B9;&#x7CBE;&#x7EC6;&#x5316;&#x7BA1;&#x7406;">Breakpoint part1: &#x65AD;&#x70B9;&#x7CBE;&#x7EC6;&#x5316;&#x7BA1;&#x7406;</h2>
 <h3 id="&#x524D;&#x8A00;">&#x524D;&#x8A00;</h3>
-<p>&#x65AD;&#x70B9;&#x662F;&#x8C03;&#x8BD5;&#x5668;&#x80FD;&#x529B;&#x7684;&#x6838;&#x5FC3;&#x529F;&#x80FD;&#x4E4B;&#x4E00;&#xFF0C;&#x5728;&#x4ECB;&#x7ECD;&#x6307;&#x4EE4;&#x7EA7;&#x8C03;&#x8BD5;&#x5668;&#x65F6;&#xFF0C;&#x6211;&#x4EEC;&#x8BE6;&#x7EC6;&#x4ECB;&#x7ECD;&#x8FC7;&#x65AD;&#x70B9;&#x7684;&#x5E95;&#x5C42;&#x5DE5;&#x4F5C;&#x539F;&#x7406;&#x3002;&#x5982;&#x679C;&#x4F60;&#x5FD8;&#x8BB0;&#x4E86;&#x6307;&#x4EE4;0xCC&#x7684;&#x4F5C;&#x7528;&#xFF0C;&#x5FD8;&#x8BB0;&#x4E86; <code>ptrace(PTRACE_PEEKDATA/POKEDATA/PEEKTEXT/POKETEXT, ...)</code> &#x7684;&#x529F;&#x80FD;&#xFF0C;&#x5FD8;&#x8BB0;&#x4E86;&#x5904;&#x7406;&#x5668;&#x6267;&#x884C;0xCC&#x540E;&#x4F1A;&#x53D1;&#x751F;&#x4EC0;&#x4E48;&#xFF0C;&#x5FD8;&#x8BB0;&#x4E86;Linux&#x5185;&#x6838;&#x5982;&#x4F55;&#x54CD;&#x5E94;SIGTRAP&#x4FE1;&#x53F7;&#xFF0C;&#x5FD8;&#x8BB0;&#x4E86;&#x5B50;&#x8FDB;&#x7A0B;&#x72B6;&#x6001;&#x53D8;&#x5316;&#x5982;&#x4F55;&#x901A;&#x8FC7;SIGCHLD&#x901A;&#x77E5;&#x5230;&#x7236;&#x8FDB;&#x7A0B;&#x5E76;__wake_up_parent&#x5524;&#x9192;&#x963B;&#x585E;&#x5728;wait4&#x4E0A;&#x7684;ptracer&#xFF0C;&#x751A;&#x81F3;&#x5FD8;&#x8BB0;&#x4E86;ptracer&#x8C03;&#x7528;wait4&#x662F;&#x7528;&#x6765;&#x5E72;&#x4EC0;&#x4E48;&#x7684; &#x2026;&#x2026; &#x90A3;&#x6211;&#x5EFA;&#x8BAE;&#x8BFB;&#x8005;&#x53EF;&#x4EE5;&#x5148;&#x7FFB;&#x5230; <a href="../../6-develop-inst-debugger/7-breakpoint.html">&#x7B2C;6&#x7AE0; &#x52A8;&#x6001;&#x65AD;&#x70B9;</a> &#x5C0F;&#x8282;&#x5FEB;&#x901F;&#x56DE;&#x987E;&#x4E00;&#x4E0B;&#x3002;</p>
-<p>&#x9664;&#x6B64;&#x4EE5;&#x5916;&#xFF0C;&#x4F5C;&#x4E3A;&#x6211;&#x4EEC;&#x672C;&#x8282;&#x53CA;&#x540E;&#x7EED;&#x5C0F;&#x8282;&#x7684;&#x524D;&#x7F6E;&#x5185;&#x5BB9;&#xFF0C;&#x6211;&#x4EEC;&#x5DF2;&#x7ECF;&#x4ECB;&#x7ECD;&#x4E86;&#xFF1A;</p>
-<ul>
-<li>&#x4F4D;&#x7F6E;&#x63CF;&#x8FF0;locspec&#xFF1A;&#x7B26;&#x53F7;&#x7EA7;&#x8C03;&#x8BD5;&#x5668;&#x6DFB;&#x52A0;&#x65AD;&#x70B9;&#x65F6;&#xFF0C;&#x53EF;&#x4EE5;&#x4F7F;&#x7528;locspec&#x652F;&#x6301;&#x7684;&#x6240;&#x6709;&#x4F4D;&#x7F6E;&#x63CF;&#x8FF0;&#x7C7B;&#x578B;&#xFF1B;</li>
-<li>&#x8868;&#x8FBE;&#x5F0F;&#x6C42;&#x503C;evalexpr&#xFF1A;&#x6761;&#x4EF6;&#x65AD;&#x70B9;&#xFF0C;&#x5176;&#x5B9E;&#x662F;&#x666E;&#x901A;&#x65AD;&#x70B9;+&#x6761;&#x4EF6;&#x8868;&#x8FBE;&#x5F0F;&#xFF0C;&#x5F53;&#x65AD;&#x70B9;&#x547D;&#x4E2D;&#x540E;&#xFF0C;tracer&#x4F1A;&#x68C0;&#x67E5;&#x8BE5;&#x65AD;&#x70B9;&#x5173;&#x8054;&#x7684;&#x6761;&#x4EF6;&#x8868;&#x8FBE;&#x5F0F;&#x662F;&#x5426;&#x6210;&#x7ACB;&#xFF0C;&#x5982;&#x679C;&#x4E0D;&#x6210;&#x7ACB;&#x4F1A;&#x7ACB;&#x5373;&#x6062;&#x590D;tracee&#x7684;&#x6267;&#x884C;&#xFF1B;</li>
-<li>&#x53CD;&#x6C47;&#x7F16;&#x64CD;&#x4F5C;disass&#xFF1A;&#x7B26;&#x53F7;&#x7EA7;&#x8C03;&#x8BD5;&#x5668;&#x4E2D;&#x5BF9;&#x7279;&#x5B9A;&#x6307;&#x4EE4;&#x5730;&#x5740;&#x6DFB;&#x52A0;&#x65AD;&#x70B9;&#xFF0C;&#x4E5F;&#x662F;&#x652F;&#x6301;&#x7684;&#xFF0C;&#x4F46;&#x662F;&#x6211;&#x4EEC;&#x53EF;&#x80FD;&#x9700;&#x8981;&#x5148;&#x501F;&#x52A9;&#x53CD;&#x6C47;&#x7F16;&#x64CD;&#x4F5C;&#x5BF9;&#x6307;&#x5B9A;&#x6E90;&#x7801;&#x4F4D;&#x7F6E;&#x8FDB;&#x884C;&#x53CD;&#x6C47;&#x7F16;&#xFF0C;&#x770B;&#x5230;&#x5BF9;&#x5E94;&#x7684;&#x6307;&#x4EE4;&#x5217;&#x8868;&#x540E;&#x518D;&#x786E;&#x5B9A;&#x52A0;&#x65AD;&#x70B9;&#x7684;&#x5730;&#x5740;&#xFF1B;</li>
-</ul>
-<p>&#x672C;&#x8282;&#x5185;&#x5BB9;&#x4E0D;&#x4F1A;&#x518D;&#x91CD;&#x590D;&#x4E0A;&#x8FF0;&#x5E95;&#x5C42;&#x7EC6;&#x8282;&#xFF0C;&#x800C;&#x662F;&#x4F1A;&#x5C06;&#x7CBE;&#x529B;&#x805A;&#x7126;&#x5728;&#x73B0;&#x4EE3;&#x8C03;&#x8BD5;&#x5668;&#x4E2D;&#x5BF9;&#x65AD;&#x70B9;&#x7684;&#x7CBE;&#x7EC6;&#x5316;&#x7BA1;&#x7406;&#x4E0A;&#xFF0C;&#x5305;&#x62EC;&#x903B;&#x8F91;&#x65AD;&#x70B9;&#x4E0E;&#x7269;&#x7406;&#x65AD;&#x70B9;&#xFF0C;&#x7269;&#x7406;&#x65AD;&#x70B9;&#x91CD;&#x53E0;&#x70B9;&#x4E0E;Breaklets&#xFF0C;&#x786C;&#x4EF6;&#x65AD;&#x70B9;&#x4E0E;&#x8F6F;&#x4EF6;&#x65AD;&#x70B9;&#x3002;&#x8C03;&#x8BD5;&#x5668;gdb&#x3001;lldb&#x7B49;&#x4E5F;&#x662F;&#x91C7;&#x7528;&#x4E86;&#x4E0E;&#x672C;&#x8282;&#x5185;&#x5BB9;&#x76F8;&#x4EFF;&#x7684;&#x8BBE;&#x8BA1;&#xFF0C;&#x6240;&#x4EE5;&#x5F53;&#x4F60;&#x638C;&#x63E1;&#x4E86;&#x672C;&#x8282;&#x5185;&#x5BB9;&#xFF0C;&#x53EF;&#x4EE5;&#x5F88;&#x81EA;&#x4FE1;&#x5730;&#x8BF4;&#x638C;&#x63E1;&#x4E86;&#x73B0;&#x4EE3;&#x8C03;&#x8BD5;&#x5668;&#x7684;&#x65AD;&#x70B9;&#x7CBE;&#x7EC6;&#x5316;&#x7BA1;&#x7406;&#x3002;</p>
-<p>OK&#xFF0C;&#x63A5;&#x4E0B;&#x6765;&#x6211;&#x4EEC;&#x4E00;&#x8D77;&#x770B;&#x770B;&#x7B26;&#x53F7;&#x7EA7;&#x8C03;&#x8BD5;&#x65AD;&#x70B9;&#x7BA1;&#x7406;&#x8FD9;&#x5757;&#x5B58;&#x5728;&#x54EA;&#x4E9B;&#x6311;&#x6218;&#xFF0C;&#x4EE5;&#x53CA;&#x5982;&#x4F55;&#x901A;&#x8FC7;&#x5C42;&#x6B21;&#x5316;&#x3001;&#x7CBE;&#x7EC6;&#x5316;&#x7BA1;&#x7406;&#x6765;&#x89E3;&#x51B3;&#x8FD9;&#x4E9B;&#x6311;&#x6218;&#x3002;</p>
+<p>&#x65AD;&#x70B9;&#x662F;&#x8C03;&#x8BD5;&#x5668;&#x6700;&#x6838;&#x5FC3;&#x7684;&#x80FD;&#x529B;&#x4E4B;&#x4E00;&#x3002;&#x5728;&#x4ECB;&#x7ECD;&#x6307;&#x4EE4;&#x7EA7;&#x8C03;&#x8BD5;&#x5668;&#x65F6;&#xFF0C;&#x6211;&#x4EEC;&#x5DF2;&#x7ECF;&#x62C6;&#x89E3;&#x8FC7;&#x5B83;&#x7684;&#x5E95;&#x5C42;&#x673A;&#x5236;&#xFF1A;&#x65AD;&#x70B9;&#x5904;&#x7684;&#x6307;&#x4EE4;&#x9996;&#x5B57;&#x8282;&#x88AB;&#x66FF;&#x6362;&#x4E3A; <code>0xCC</code>&#xFF08;<code>int3</code>&#xFF09;&#xFF0C;&#x8FDB;&#x7A0B;&#x6267;&#x884C;&#x5230;&#x8FD9;&#x91CC;&#x89E6;&#x53D1; <code>#BP</code> &#x5F02;&#x5E38;&#xFF0C;&#x5185;&#x6838;&#x628A;&#x5F02;&#x5E38;&#x7FFB;&#x8BD1;&#x6210; <code>SIGTRAP</code> &#x5E76;&#x5524;&#x9192;&#x963B;&#x585E;&#x5728; <code>wait4</code> &#x4E0A;&#x7684; tracer&#x3002;&#x5982;&#x679C;&#x5370;&#x8C61;&#x5DF2;&#x7ECF;&#x6A21;&#x7CCA;&#xFF0C;&#x5EFA;&#x8BAE;&#x5148;&#x7FFB;&#x56DE; <a href="../../6-develop-inst-debugger/7-breakpoint.html">&#x7B2C;6&#x7AE0; &#x52A8;&#x6001;&#x65AD;&#x70B9;</a> &#x5FEB;&#x901F;&#x56DE;&#x987E;&#x3002;</p>
+<p>&#x524D;&#x9762;&#x51E0;&#x8282;&#x8865;&#x9F50;&#x4E86;&#x4E09;&#x5757;&#x524D;&#x7F6E;&#x77E5;&#x8BC6;&#xFF1A;locspec&#xFF08;9.2.19&#xFF09;&#x628A;&#x51FD;&#x6570;&#x540D;&#x3001;<code>file:line</code>&#x3001;<code>*addr</code>&#x3001;<code>+N/-N</code>&#x3001;<code>/regexp/</code> &#x89E3;&#x6790;&#x6210;&#x6307;&#x4EE4;&#x5730;&#x5740;&#xFF08;<code>pkg/proc/location.go:19</code>&#xFF09;&#xFF1B;&#x8868;&#x8FBE;&#x5F0F;&#x6C42;&#x503C;&#xFF08;9.2.18&#xFF09;&#x8BA9;&#x6761;&#x4EF6;&#x65AD;&#x70B9;&#x5728;&#x547D;&#x4E2D;&#x540E;&#x51B3;&#x5B9A;&#x505C;&#x8FD8;&#x662F;&#x7EE7;&#x7EED;&#xFF1B;&#x884C;&#x53F7;&#x8868;&#x6B63;&#x53CD;&#x5411;&#x67E5;&#x8BE2;&#xFF08;9.2.20&#xFF09;&#x63D0;&#x4F9B; <code>PCToLine</code> &#x4E0E; <code>LineToPC</code>&#x3002;</p>
+<p>&#x672C;&#x8282;&#x56DE;&#x7B54;&#x4E00;&#x4E2A;&#x66F4;&#x4E0A;&#x5C42;&#x7684;&#x95EE;&#x9898;&#xFF1A;<strong>&#x4ECE;&quot;&#x5728; <code>main.go:16</code> &#x8BBE;&#x4E00;&#x4E2A;&#x65AD;&#x70B9;&quot;&#x5230;&quot;&#x5728; <code>0x4b3971</code> &#x5904;&#x5199;&#x5165;&#x4E00;&#x4E2A; <code>0xCC</code>&quot;&#xFF0C;&#x4E2D;&#x95F4;&#x9694;&#x7740;&#x54EA;&#x4E9B;&#x6982;&#x5FF5;&#xFF1F;</strong> &#x7B54;&#x6848;&#x5206;&#x4E09;&#x5C42;&#xFF1A;&#x903B;&#x8F91;&#x65AD;&#x70B9;&#xFF08;&#x7528;&#x6237;&#x89C6;&#x89D2;&#xFF09;&#x3001;&#x7269;&#x7406;&#x65AD;&#x70B9;&#xFF08;&#x6307;&#x4EE4;&#x8865;&#x4E01;&#xFF09;&#x3001;Breaklet&#xFF08;&#x540C;&#x4E00;&#x5730;&#x5740;&#x4E0A;&#x7684;&#x91CD;&#x53E0;&#x767B;&#x8BB0;&#xFF09;&#x3002;&#x7136;&#x540E;&#x8BA8;&#x8BBA;&#x8F6F;&#x4EF6;&#x65AD;&#x70B9;&#x4E0E;&#x786C;&#x4EF6;&#x65AD;&#x70B9;&#x7684;&#x5206;&#x5DE5;&#xFF0C;&#x4EE5;&#x53CA;&quot;&#x4E00;&#x4E2A;&#x7EBF;&#x7A0B;&#x505C;&#x4E0B;&#xFF0C;&#x5176;&#x4ED6;&#x7EBF;&#x7A0B;&#x600E;&#x4E48;&#x529E;&quot;&#x3002;</p>
+<p>&#x5148;&#x4EA4;&#x4EE3;&#x8FB9;&#x754C;&#x3002;godbgv2 &#x662F;<strong>&#x5355;&#x8FDB;&#x7A0B;&#x3001;all-stop</strong> &#x7684;&#x8C03;&#x8BD5;&#x5668;&#xFF1A;&#x6CA1;&#x6709;&#x591A;&#x8FDB;&#x7A0B;&#x8DDF;&#x8E2A;&#x3001;&#x6CA1;&#x6709;&#x65AD;&#x70B9;&#x4F20;&#x64AD;&#x3001;&#x6CA1;&#x6709; follow-exec&#x3001;&#x6CA1;&#x6709; suspended &#x65AD;&#x70B9;&#xFF0C;Breaklet &#x4E5F;&#x6CA1;&#x6709;&#x56DE;&#x8C03;&#x3002;&#x672C;&#x8282;&#x65E9;&#x671F;&#x7248;&#x672C;&#x4EE5; tinydbg&#xFF08;delve &#x7684;&#x88C1;&#x526A;&#x7248;&#xFF09;&#x4E3A;&#x53C2;&#x8003;&#x3001;&#x6309; delve &#x7684;&#x591A;&#x8FDB;&#x7A0B;&#x6A21;&#x578B;&#x8BB2;&#x8FF0;&#xFF1B;&#x8FD9;&#x4E00;&#x7248;&#x6309; godbgv2 &#x7684;&#x771F;&#x5B9E;&#x4EE3;&#x7801;&#x91CD;&#x5199;&#xFF0C;delve &#x4FA7;&#x7684;&#x80FD;&#x529B;&#x53EA;&#x5728;&#x6700;&#x540E;&#x5217;&#x6210;&#x8303;&#x56F4;&#x5BF9;&#x7167;&#xFF0C;&#x907F;&#x514D;&#x8BFB;&#x8005;&#x628A;&quot;&#x522B;&#x7684;&#x8C03;&#x8BD5;&#x5668;&#x6709;&quot;&#x8BEF;&#x8BFB;&#x6210;&quot;godbgv2 &#x6709;&quot;&#x3002;&#x672C;&#x8282;&#x4EE3;&#x7801;&#x8DEF;&#x5F84;&#x5747;&#x76F8;&#x5BF9; godbgv2 &#x4ED3;&#x5E93;&#x6839;&#x76EE;&#x5F55;&#xFF1B;&#x4EE3;&#x7801;&#x7247;&#x6BB5;&#x4E3A;&#x63A7;&#x5236;&#x7BC7;&#x5E45;&#x505A;&#x4E86;&#x5220;&#x8282;&#xFF0C;&#x53EA;&#x4FDD;&#x7559;&#x4E0E;&#x4E3B;&#x7EBF;&#x76F8;&#x5173;&#x7684;&#x8BED;&#x53E5;&#xFF0C;&#x6807;&#x6CE8;&#x7684;&#x6587;&#x4EF6;&#x4E0E;&#x884C;&#x53F7;&#x53EF;&#x7528;&#x4E8E;&#x5BF9;&#x7167;&#x5B8C;&#x6574;&#x5B9E;&#x73B0;&#x3002;</p>
 <h3 id="&#x5B9A;&#x70B9;&#x505C;&#x8F66;&#x7684;&#x827A;&#x672F;">&#x5B9A;&#x70B9;&#x505C;&#x8F66;&#x7684;&#x827A;&#x672F;</h3>
-<p>&#x5927;&#x5BB6;&#x5728;&#x5750;&#x5730;&#x94C1;&#x65F6;&#xFF0C;&#x90FD;&#x6709;&#x6CE8;&#x610F;&#x5230;&#x5217;&#x8F66;&#x8F66;&#x95E8;&#x4F1A;&#x901A;&#x8FC7;&#x201C;&#x5B9A;&#x70B9;&#x505C;&#x8F66;&#x201D;&#x76F8;&#x5173;&#x7684;&#x6280;&#x672F;&#x8BA9;&#x5217;&#x8F66;&#x8F66;&#x95E8;&#x4E0E;&#x7AD9;&#x53F0;&#x7CBE;&#x51C6;&#x5BF9;&#x9F50;&#xFF0C;&#x4EE5;&#x65B9;&#x4FBF;&#x4E58;&#x5BA2;&#x4E0A;&#x4E0B;&#x8F66;&#x3002;&#x5927;&#x5BB6;&#x65E9;&#x5DF2;&#x89C1;&#x602A;&#x4E0D;&#x602A;&#xFF0C;&#x5927;&#x5BB6;&#x6709;&#x6CA1;&#x6709;&#x60F3;&#x8FC7;&#xFF0C;&#x8C03;&#x8BD5;&#x5668;&#x5982;&#x4F55;&#x505A;&#x5230;&#x201C;&#x5B9A;&#x70B9;&#x505C;&#x8F66;&#x201D;&#xFF1F;</p>
-<p>&#x8BFB;&#x8005;&#x53EF;&#x80FD;&#x60F3;&#x5230;&#x4E86;&#x8C03;&#x8BD5;&#x5668;&#x652F;&#x6301;&#x5404;&#x79CD;&#x7C7B;&#x578B;&#x7684;&#x4F4D;&#x7F6E;&#x63CF;&#x8FF0;locspec&#xFF0C;&#x5BF9;&#xFF0C;&#x5B83;&#x63D0;&#x4F9B;&#x4E86;&#x63CF;&#x8FF0;&#x6E90;&#x7801;&#x4F4D;&#x7F6E; or &#x6307;&#x4EE4;&#x5730;&#x5740;&#x7684;&#x65B9;&#x5F0F;&#x3002;&#x5355;&#x7EAF;&#x5C31;&#x6E90;&#x7801;&#x4F4D;&#x7F6E;&#x800C;&#x8A00;&#xFF0C;&#x6BCF;&#x4E00;&#x884C;&#x6E90;&#x7801;&#x53EF;&#x80FD;&#x5BF9;&#x5E94;&#x7740;1&#x4E2A;or&#x591A;&#x4E2A;&#x8868;&#x8FBE;&#x5F0F;&#x3001;1&#x4E2A;or&#x591A;&#x4E2A;&#x8BED;&#x53E5;&#xFF0C;&#x6BCF;&#x4E2A;&#x8868;&#x8FBE;&#x5F0F;&#x3001;&#x8BED;&#x53E5;&#x6709;&#x4F1A;&#x5BF9;&#x5E94;&#x7740;&#x591A;&#x6761;&#x673A;&#x5668;&#x6307;&#x4EE4; &#x2026;&#x2026; &#x90A3;1&#x4E2A;&#x6E90;&#x7801;&#x4F4D;&#x7F6E;&#x5BF9;&#x5E94;&#x7740;&#x90A3;&#x4E48;&#x591A;&#x6761;&#x6307;&#x4EE4;&#xFF0C;&#x7A76;&#x7ADF;&#x5E94;&#x8BE5;&#x5728;&#x54EA;&#x4E9B;&#x6307;&#x4EE4;&#x5730;&#x5740;&#x5904;&#x6DFB;&#x52A0;&#x65AD;&#x70B9;&#x5462;&#xFF1F;</p>
-<p>&#x8FD9;&#x6D89;&#x53CA;&#x5230;DWARF&#x884C;&#x53F7;&#x8868;&#x4E00;&#x4E2A;&#x5341;&#x5206;&#x5173;&#x952E;&#x7684;&#x8BBE;&#x8BA1; <code>lineEntry.IsStmt</code>&#xFF0C;&#x6BCF;&#x884C;&#x6E90;&#x7801;&#x5BF9;&#x5E94;&#x54EA;&#x4E9B;&#x673A;&#x5668;&#x6307;&#x4EE4;&#xFF0C;&#x8FD9;&#x4E2A;&#x7F16;&#x8BD1;&#x5668;&#x751F;&#x6210;&#x6307;&#x4EE4;&#x65F6;&#x65E9;&#x5C31;&#x786E;&#x5B9A;&#x4E86;&#xFF0C;&#x5E76;&#x4E14;&#x7F16;&#x8BD1;&#x5668;&#x77E5;&#x9053;&#x5728;&#x54EA;&#x6761;&#x6307;&#x4EE4;&#x5730;&#x5740;&#x5904;&#x8BBE;&#x7F6E;&#x65AD;&#x70B9;&#x66F4;&#x52A0;&#x5408;&#x9002;&#xFF0C;&#x6240;&#x4EE5;&#x4F1A;&#x5728;&#x5BF9;&#x5E94;&#x884C;&#x53F7;&#x8868;&#x4E2D;&#x8BB0;&#x5F55;&#x5BF9;&#x5E94;&#x6307;&#x4EE4;&#x7684; <code>lineEntry.IsStmt=true</code> &#x3002;&#x5F53;&#x6307;&#x5B9A;&#x4E86;locspec&#x5B9E;&#x4F8B;&#xFF0C;&#x5E76;&#x89E3;&#x6790;&#x5BF9;&#x5E94;&#x7684;&#x65AD;&#x70B9;&#x4F4D;&#x7F6E;&#x5217;&#x8868;&#x65F6;&#xFF0C;&#x5C31;&#x9700;&#x8981;&#x901A;&#x8FC7; <code>lineEntry.IsStmt=true</code> &#x5BF9;lineEntries&#x8FDB;&#x884C;&#x7B5B;&#x9009;&#xFF0C;&#x7B5B;&#x9009;&#x51FA;&#x6765;&#x7684;&#x6BCF;&#x4E2A;lineEntry&#x90FD;&#x5BF9;&#x5E94;&#x7740;&#x4E00;&#x4E2A;&#x5019;&#x9009;&#x65AD;&#x70B9;&#x5730;&#x5740;lineEntry.Addr&#x3002;</p>
-<p>&#x7136;&#x540E;&#xFF0C;&#x5728;&#x8FD9;&#x4E9B;&#x5730;&#x5740;&#x5904;&#x901A;&#x8FC7;&#x6307;&#x4EE4;patch&#x6DFB;&#x52A0;&#x65AD;&#x70B9;&#xFF0C;&#x6216;&#x8005;&#x901A;&#x8FC7;&#x8C03;&#x8BD5;&#x5BC4;&#x5B58;&#x5668;&#x6DFB;&#x52A0;&#x65AD;&#x70B9;&#xFF0C;&#x4E5F;&#x5C31;&#x5B9E;&#x73B0;&#x4E86;&#x5B9A;&#x70B9;&#x505C;&#x8F66;&#x3002;</p>
-<h3 id="&#x6267;&#x884C;&#x5230;&#x4E0B;&#x884C;&#x6E90;&#x7801;">&#x6267;&#x884C;&#x5230;&#x4E0B;&#x884C;&#x6E90;&#x7801;</h3>
-<h4 id="&#x6267;&#x884C;&#x4E00;&#x884C;&#x6E90;&#x7801;&#xFF1A;next">&#x6267;&#x884C;&#x4E00;&#x884C;&#x6E90;&#x7801;&#xFF1A;next</h4>
-<p>&#x4EE5;next&#x64CD;&#x4F5C;&#x4E3A;&#x4F8B;&#xFF0C;&#x5B83;&#x8868;&#x793A;&#x8981;&#x6267;&#x884C;&#x5230;&#x4E0B;&#x4E00;&#x884C;&#xFF0C;&#x90A3;&#x5982;&#x4F55;&#x786E;&#x5B9A;&#x4E0B;&#x4E00;&#x884C;&#x662F;&#x54EA;&#x4E00;&#x884C;&#x5462;&#xFF1F;</p>
-<ul>
-<li>&#x5BF9;&#x4E8E;&#x987A;&#x5E8F;&#x6267;&#x884C;&#x7684;&#x4EE3;&#x7801;&#xFF0C;&#x53EF;&#x4EE5;&#x4ECE;&#x5F53;&#x524D;PC&#x786E;&#x5B9A;&#x884C;&#x53F7;&#xFF0C;&#x7136;&#x540E;line++&#x76F4;&#x5230;&#x627E;&#x5230;&#x4E0B;&#x4E00;&#x4E2A;&#x5305;&#x542B;&#x53EF;&#x6267;&#x884C;&#x6307;&#x4EE4;&#x7684;&#x884C;(&#x8DF3;&#x8FC7;&#x6CE8;&#x91CA;&#x3001;&#x7A7A;&#x884C;&#x7B49;)&#xFF0C;&#x5728;&#x8BE5;&#x5904;&#x8BBE;&#x7F6E;&#x65AD;&#x70B9;&#x5373;&#x53EF;&#x3002;</li>
-<li>&#x5BF9;&#x4E8E;&#x4EE3;&#x7801;&#x5305;&#x542B;&#x5206;&#x652F;&#x63A7;&#x5236;(if-else&#x3001;switch-case)&#x548C;&#x5FAA;&#x73AF;&#x63A7;&#x5236;(for&#x3001;break&#x3001;continue)&#x65F6;&#xFF0C;&#x8FD8;&#x53EF;&#x4EE5;&#x7EE7;&#x7EED;line++&#x6765;&#x5BFB;&#x627E;&#x5417;&#xFF1F;</li>
-</ul>
-<p>&#x660E;&#x663E;&#x4E0D;&#x884C;&#xFF01;&#x4E0B;&#x9762;&#x8FD9;&#x4E2A;&#x793A;&#x4F8B;&#x6BD4;&#x8F83;&#x5BB9;&#x6613;&#x8BF4;&#x660E;&#x8FD9;&#x70B9;&#xFF1A;&#x6B64;&#x65F6;&#x7B80;&#x5355;&#x5730;&#x9012;&#x589E;&#x884C;&#x53F7;&#x662F;&#x9519;&#x8BEF;&#x7684;&#x3002;&#x56E0;&#x4E3A;&#x7A0B;&#x5E8F;&#x5305;&#x542B;&#x4E86;&#x5206;&#x652F;&#x63A7;&#x5236;&#x3001;&#x8DF3;&#x8F6C;&#xFF0C;&#x7A0B;&#x5E8F;&#x53EF;&#x80FD;&#x8DF3;&#x8F6C;&#x56DE;forloop&#x5224;&#x65AD;&#x8BED;&#x53E5;&#x6216;&#x7279;&#x5B9A;LABEL&#x5904;&#xFF0C;&#x884C;&#x53F7;&#x5E76;&#x4E0D;&#x662F;&#x7B80;&#x5355;&#x5730; <code>+1</code> &#xFF0C;&#x4E0B;&#x4E00;&#x884C;&#x7684;&#x884C;&#x53F7;&#x53EF;&#x80FD;&#x53D8;&#x5927;&#x3001;&#x53D8;&#x5C0F;&#x3002;</p>
-<pre><code class="lang-go"><span class="hljs-number">10</span>     <span class="hljs-keyword">var</span> uploaded <span class="hljs-keyword">int</span>
-<span class="hljs-number">11</span> UploadNextFile:
-<span class="hljs-number">12</span>     <span class="hljs-keyword">for</span> _, f := <span class="hljs-keyword">range</span> files {
-<span class="hljs-number">13</span>         _, err := uploader.Upload(f)
-<span class="hljs-number">14</span>         <span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> {
-<span class="hljs-number">15</span>             <span class="hljs-keyword">if</span> err == APIExceedLimit {
-<span class="hljs-number">16</span>                 slog.Error(<span class="hljs-string">&quot;exceed api limit ... quit&quot;</span>)
-<span class="hljs-number">17</span>                 <span class="hljs-keyword">break</span> UploadNextFile          <span class="hljs-comment">// &lt;= &#x6267;&#x884C;next&#xFF0C;&#x5E94;&#x8BE5;&#x6267;&#x884C;&#x5230; line 29</span>
-<span class="hljs-number">18</span>             }
-<span class="hljs-number">19</span>             <span class="hljs-keyword">if</span> err == APIBadFileFormat {
-<span class="hljs-number">20</span>                 slog.Error(<span class="hljs-string">&quot;bad file format ... try next&quot;</span>)   
-<span class="hljs-number">21</span>                 <span class="hljs-keyword">continue</span>                      <span class="hljs-comment">// &lt;= &#x6267;&#x884C;next&#xFF0C;&#x5E94;&#x8BE5;&#x6267;&#x884C;&#x5230; line 12</span>
-<span class="hljs-number">22</span>             }
-<span class="hljs-number">23</span>             slog.Error(<span class="hljs-string">&quot;unknown error ... quit&quot;</span>)
-<span class="hljs-number">24</span>             <span class="hljs-keyword">break</span> UploadNextFile
-<span class="hljs-number">25</span>         }
-<span class="hljs-number">26</span>         slog.Info(<span class="hljs-string">&quot;upload success&quot;</span>, slog.String(<span class="hljs-string">&quot;file&quot;</span>, f.Name)) <span class="hljs-comment">// &lt;= &#x6267;&#x884C;next&#xFF0C;&#x5E94;&#x8BE5;&#x6267;&#x884C;&#x5230; line 12</span>
-<span class="hljs-number">27</span>     }
-<span class="hljs-number">28</span> 
-<span class="hljs-number">29</span>     <span class="hljs-built_in">println</span>(<span class="hljs-string">&quot;uploaded files:&quot;</span>, uploaded)      <span class="hljs-comment">// &lt;= &#x6267;&#x884C;next&#xFF0C;&#x5E94;&#x8BE5;&#x6267;&#x884C;&#x5230; line 30</span>
-<span class="hljs-number">30</span>     <span class="hljs-built_in">println</span>(<span class="hljs-string">&quot;total files:&quot;</span> <span class="hljs-built_in">len</span>(files))
+<p>&#x5750;&#x5730;&#x94C1;&#x65F6;&#xFF0C;&#x5217;&#x8F66;&#x8F66;&#x95E8;&#x603B;&#x80FD;&#x4E0E;&#x7AD9;&#x53F0;&#x7CBE;&#x51C6;&#x5BF9;&#x9F50;&#xFF0C;&#x9760;&#x7684;&#x662F;&quot;&#x5B9A;&#x70B9;&#x505C;&#x8F66;&quot;&#x3002;&#x8C03;&#x8BD5;&#x5668;&#x505A;&#x7684;&#x662F;&#x540C;&#x4E00;&#x4EF6;&#x4E8B;&#xFF1A;&#x628A;&#x7EBF;&#x7A0B;&#x505C;&#x5728;&#x4F60;&#x6307;&#x5B9A;&#x7684;&#x4F4D;&#x7F6E;&#xFF0C;&#x800C;&#x4E0D;&#x662F;&quot;&#x5927;&#x6982;&#x9644;&#x8FD1;&quot;&#x3002;</p>
+<p>locspec &#x80FD;&#x63CF;&#x8FF0;&#x4F4D;&#x7F6E;&#xFF0C;&#x4F46;&#x5BF9;&#x6E90;&#x7801;&#x4F4D;&#x7F6E;&#x800C;&#x8A00;&#xFF0C;&#x4E00;&#x884C;&#x6E90;&#x7801;&#x53EF;&#x80FD;&#x5BF9;&#x5E94;&#x591A;&#x4E2A;&#x8868;&#x8FBE;&#x5F0F;&#x3001;&#x591A;&#x6761;&#x8BED;&#x53E5;&#xFF0C;&#x7F16;&#x8BD1;&#x540E;&#x5C31;&#x662F;&#x591A;&#x6761;&#x673A;&#x5668;&#x6307;&#x4EE4;&#x3002;<strong>&#x8FD9;&#x4E00;&#x884C;&#x8BE5;&#x5728;&#x54EA;&#x6761;&#x6307;&#x4EE4;&#x4E0A;&#x4E0B;&#x65AD;&#x70B9;&#xFF1F;</strong> &#x7B54;&#x6848;&#x6765;&#x81EA; DWARF &#x884C;&#x53F7;&#x8868;&#x7684;&#x5173;&#x952E;&#x8BBE;&#x8BA1; <code>is_stmt</code> &#x6807;&#x8BB0;&#xFF1A;&#x54EA;&#x4E9B;&#x5730;&#x5740;&#x9002;&#x5408;&#x4F5C;&#x4E3A;&#x8BED;&#x53E5;&#x8FB9;&#x754C;&#xFF0C;&#x7F16;&#x8BD1;&#x5668;&#x751F;&#x6210;&#x6307;&#x4EE4;&#x65F6;&#x5DF2;&#x7ECF;&#x786E;&#x5B9A;&#xFF0C;&#x5E76;&#x5199;&#x8FDB; <code>.debug_line</code>&#x3002;&#x8C03;&#x8BD5;&#x5668;&#x4E0D;&#x5FC5;&#x81EA;&#x5DF1;&#x5206;&#x6790;&#x63A7;&#x5236;&#x6D41;&#xFF0C;&#x7167;&#x6284;&#x7F16;&#x8BD1;&#x5668;&#x7684;&#x5224;&#x65AD;&#x5373;&#x53EF;&#x2014;&#x2014;&#x8FD9;&#x5C31;&#x662F;&quot;&#x5B9A;&#x70B9;&#x505C;&#x8F66;&quot;&#x7684;&#x8F66;&#x4F4D;&#x7EBF;&#x3002;</p>
+<p>godbgv2 &#x6709;&#x4E00;&#x4E2A;&#x5BB9;&#x6613;&#x88AB;&#x5FFD;&#x7565;&#x7684;&#x7EC6;&#x8282;&#xFF1A;<strong>&#x7B5B;&#x9009;&#x53D1;&#x751F;&#x5728; DWARF &#x89E3;&#x6790;&#x9636;&#x6BB5;&#xFF0C;&#x800C;&#x4E0D;&#x662F;&#x65AD;&#x70B9;&#x89E3;&#x6790;&#x9636;&#x6BB5;</strong>&#x3002;<code>LineEntry</code> &#x53EA;&#x6709;&#x4E09;&#x4E2A;&#x5B57;&#x6BB5;&#xFF08;<code>pkg/dwarf/line.go:21</code>&#xFF09;&#xFF1A;</p>
+<pre><code class="lang-go"><span class="hljs-keyword">type</span> LineEntry <span class="hljs-keyword">struct</span> {
+    File    <span class="hljs-keyword">string</span> <span class="hljs-comment">// &#x6E90;&#x6587;&#x4EF6;</span>
+    Line    <span class="hljs-keyword">int</span>    <span class="hljs-comment">// &#x884C;&#x53F7;</span>
+    Address <span class="hljs-keyword">uint64</span> <span class="hljs-comment">// &#x5BF9;&#x5E94;&#x7684;&#x673A;&#x5668;&#x5730;&#x5740;</span>
+}
 </code></pre>
-<p>DWARF&#x884C;&#x53F7;&#x8868;&#x652F;&#x6301;&#x901A;&#x8FC7;PC&#x67E5;&#x8BE2;&#x5BF9;&#x5E94;&#x6E90;&#x7801;&#x884C;&#xFF0C;&#x4F46;&#x65E0;&#x6CD5;&#x76F4;&#x63A5;&#x83B7;&#x53D6;&quot;&#x4E0B;&#x4E00;&#x884C;&#x8981;&#x6267;&#x884C;&#x7684;&#x6E90;&#x7801;&quot;&#xFF0C;&#x90A3;&#x6211;&#x4EEC;&#x5982;&#x4F55;&#x624D;&#x80FD;&#x505A;&#x5230;&#x8FD9;&#x70B9;&#x5462;&#xFF1F;</p>
+<p><code>is_stmt</code> &#x662F;&#x884C;&#x53F7;&#x7A0B;&#x5E8F;&#x72B6;&#x6001;&#x673A;&#x7684;&#x79C1;&#x6709;&#x5BC4;&#x5B58;&#x5668;&#xFF0C;<code>emitRow</code> &#x5728;&#x4EA7;&#x51FA;&#x884C;&#x8BB0;&#x5F55;&#x65F6;&#x76F4;&#x63A5;&#x4E22;&#x5F03;&#x975E;&#x8BED;&#x53E5;&#x884C;&#xFF08;<code>pkg/dwarf/line.go:628</code>&#xFF09;&#xFF1B;&#x7B49; <code>FindLocation</code> &#x6216; <code>LineToPC</code> &#x770B;&#x5230; <code>Rows()</code> &#x65F6;&#xFF0C;&#x8868;&#x91CC;&#x5DF2;&#x7ECF;&#x53EA;&#x5269;&#x8BED;&#x53E5;&#x884C;&#x3002;&#x4E00;&#x4E2A;&#x5E38;&#x89C1;&#x7684;&#x8BF4;&#x6CD5;&#x662F;&quot;&#x89E3;&#x6790; locspec &#x65F6;&#x7528; <code>is_stmt</code> &#x7B5B;&#x9009;&#x5019;&#x9009;&#x5730;&#x5740;&quot;&#xFF0C;&#x8FD9;&#x4E2A;&#x52A8;&#x4F5C;&#x5728; godbgv2 &#x91CC;&#x786E;&#x5B9E;&#x53D1;&#x751F;&#x4E86;&#xFF0C;&#x53EA;&#x662F;&#x63D0;&#x524D;&#x5230;&#x4E86;&#x89E3;&#x6790;&#x5668;&#x5185;&#x90E8;&#xFF1B;&#x4EE3;&#x4EF7;&#x662F; <code>LineEntry</code> &#x4E0D;&#x518D;&#x66B4;&#x9732;&#x8FD9;&#x4E2A;&#x5B57;&#x6BB5;&#xFF0C;&#x67E5;&#x8BE2;&#x4FA7;&#x65E0;&#x6CD5;&#x4E8C;&#x6B21;&#x5224;&#x65AD;&#x3002;</p>
+<p>&#x5B9A;&#x70B9;&#x505C;&#x8F66;&#x7684;&#x53E6;&#x4E00;&#x534A;&#x662F;&quot;&#x9009;&#x54EA;&#x4E00;&#x6761;&quot;&#x3002;<code>LineToPC</code> &#x7684;&#x505A;&#x6CD5;&#x5F88;&#x6734;&#x7D20;&#xFF08;<code>pkg/dwarf/line.go:50</code>&#xFF09;&#xFF1A;&#x5168;&#x8868;&#x7EBF;&#x6027;&#x626B;&#x63CF;&#x3001;&#x6587;&#x4EF6;&#x6309;&#x540E;&#x7F00;&#x5339;&#x914D;&#x3001;<strong>&#x8FD4;&#x56DE;&#x7B2C;&#x4E00;&#x6761;&#x547D;&#x4E2D;&#x7684;&#x884C;&#x8BB0;&#x5F55;</strong>&#x3002;&#x8FD9;&#x89E3;&#x91CA;&#x4E86;&#x5B9E;&#x6D4B;&#x4E2D; <code>break main.go:16</code> &#x4E3A;&#x4F55;&#x843D;&#x5728; <code>0x4b3971</code>&#x2014;&#x2014;&#x5B83;&#x662F;&#x884C;&#x53F7;&#x8868;&#x91CC;&#x7B2C;&#x4E00;&#x6761; <code>Line==16</code> &#x4E14;&#x6587;&#x4EF6;&#x540D;&#x540E;&#x7F00;&#x5339;&#x914D;&#x7684;&#x8BB0;&#x5F55;&#x3002;&#x6734;&#x7D20;&#x4E5F;&#x610F;&#x5473;&#x7740;&#x8FB9;&#x754C;&#xFF1A;&#x540C;&#x4E00;&#x4E2A; <code>file:line</code> &#x82E5;&#x5728;&#x591A;&#x5904;&#x51FA;&#x73B0;&#xFF08;&#x6CDB;&#x578B;&#x5B9E;&#x4F8B;&#x5316;&#x3001;&#x51FD;&#x6570;&#x5185;&#x8054;&#x90FD;&#x4F1A;&#x9020;&#x6210;&#x590D;&#x5236;&#xFF09;&#xFF0C;&#x53EA;&#x4F1A;&#x7ED9;&#x7B2C;&#x4E00;&#x4E2A;&#x5730;&#x5740;&#x4E0B;&#x65AD;&#x70B9;&#xFF0C;&#x5176;&#x4F59;&#x526F;&#x672C;&#x6F0F;&#x6389;&#x3002;&#x8FD9;&#x4E2A;&#x95EE;&#x9898;&#x653E;&#x5230;&quot;&#x903B;&#x8F91;&#x65AD;&#x70B9; vs &#x7269;&#x7406;&#x65AD;&#x70B9;&quot;&#x4E00;&#x8282;&#x5C55;&#x5F00;&#x3002;</p>
+<h4 id="&#x5728;&#x51FD;&#x6570;&#x5165;&#x53E3;&#x4E0B;&#x65AD;&#x70B9;&#xFF1A;go-&#x7684;&#x6808;&#x6269;&#x5BB9;">&#x5728;&#x51FD;&#x6570;&#x5165;&#x53E3;&#x4E0B;&#x65AD;&#x70B9;&#xFF1A;Go &#x7684;&#x6808;&#x6269;&#x5BB9;</h4>
+<p>&#x51FD;&#x6570;&#x5165;&#x53E3;&#x662F;&#x5B9A;&#x70B9;&#x505C;&#x8F66;&#x6700;&#x5BB9;&#x6613;&#x7FFB;&#x8F66;&#x7684;&#x5730;&#x65B9;&#x3002;Go &#x7684; goroutine &#x6808;&#x6309;&#x9700;&#x589E;&#x957F;&#xFF0C;&#x7F16;&#x8BD1;&#x5668;&#x4F1A;&#x5728;&#x6BCF;&#x4E2A;&#x51FD;&#x6570;&#x5E8F;&#x8A00;&#x63D2;&#x5165;&#x6808;&#x68C0;&#x67E5;&#xFF1B;&#x6808;&#x4E0D;&#x591F;&#x65F6;&#x8DF3;&#x53BB; <code>runtime.morestack_noctxt</code>&#xFF0C;&#x6269;&#x5BB9;&#x3001;&#x62F7;&#x6808;&#x3001;&#x8C03;&#x6574;&#x6808;&#x6307;&#x9488;&#xFF0C;&#x7136;&#x540E;<strong>&#x8DF3;&#x56DE;&#x51FD;&#x6570;&#x5165;&#x53E3;&#x91CD;&#x65B0;&#x6267;&#x884C;</strong>&#x3002;&#x4E8E;&#x662F;&#x4E00;&#x6BB5;&#x5E73;&#x5E38;&#x7684;&#x5E8F;&#x8A00;&#x85CF;&#x7740;&#x4E24;&#x6761;&#x8DEF;&#x5F84;&#xFF1A;</p>
+<pre><code class="lang-nasm">; main.main &#x5E8F;&#x8A00;&#x7684;&#x4E00;&#x822C;&#x5F62;&#x72B6;&#xFF08;go build -gcflags &apos;all=-N -l&apos;&#xFF0C;&#x5730;&#x5740;&#x968F;&#x6784;&#x5EFA;&#x800C;&#x53D8;&#xFF09;
+cmp  rsp, qword [r14+0x10]   ; &#x6808;&#x8FD8;&#x5269;&#x591A;&#x5C11;&#xFF1F;g &#x7ED3;&#x6784;&#x91CC;&#x5B58;&#x7740;&#x6808;&#x8FB9;&#x754C;
+jbe  &lt;morestack &#x5165;&#x53E3;&gt;         ; &#x4E0D;&#x591F; &#x2192; &#x6269;&#x5BB9;&#x540E;&#x8DF3;&#x56DE;&#x672C;&#x51FD;&#x6570;&#x5165;&#x53E3;&#x91CD;&#x6765;
+push rbp
+mov  rbp, rsp
+sub  rsp, 0x28               ; &#x5E8F;&#x8A00;&#x7ED3;&#x675F;&#xFF0C;&#x4E0B;&#x9762;&#x662F;&#x7B2C;&#x4E00;&#x6761;&#x6E90;&#x7801;&#x8BED;&#x53E5;
+</code></pre>
+<p>&#x5982;&#x679C;&#x65AD;&#x70B9;&#x6253;&#x5728;&#x9996;&#x6307;&#x4EE4; <code>cmp</code> &#x4E0A;&#xFF0C;&#x4F1A;&#x53D1;&#x751F;&#x4E24;&#x4EF6;&#x4E8B;&#xFF1A;<strong>&#x547D;&#x4E2D;&#x4E24;&#x6B21;&#x7684;&#x5047;&#x8C61;</strong>&#x2014;&#x2014;&#x7B2C;&#x4E00;&#x6B21;&#x547D;&#x4E2D;&#x540E;&#x8C03;&#x8BD5;&#x5668;&#x8D8A;&#x8FC7;&#x65AD;&#x70B9;&#x7EE7;&#x7EED;&#x6267;&#x884C;&#xFF0C;&#x6808;&#x4E0D;&#x591F;&#x5C31;&#x6269;&#x5BB9;&#xFF0C;&#x6269;&#x5BB9;&#x5B8C;&#x8DF3;&#x56DE;&#x5165;&#x53E3;&#x53C8;&#x547D;&#x4E2D;&#x4E00;&#x6B21;&#xFF0C;&#x7528;&#x6237;&#x770B;&#x5230;&quot;&#x540C;&#x4E00;&#x4E2A;&#x51FD;&#x6570;&#x88AB;&#x8C03;&#x7528;&#x4E86;&#x4E24;&#x6B21;&quot;&#xFF0C;&#x5176;&#x5B9E;&#x53EA;&#x6709;&#x4E00;&#x6B21;&#xFF1B;<strong>&#x505C;&#x5728;&#x4E86;&#x4E0D;&#x8BE5;&#x505C;&#x7684;&#x5730;&#x65B9;</strong>&#x2014;&#x2014;&#x7528;&#x6237;&#x5728;&#x51FD;&#x6570;&#x540D;&#x4E0A;&#x4E0B;&#x65AD;&#x70B9;&#xFF0C;&#x9884;&#x671F;&#x662F;&quot;&#x8FDB;&#x5165;&#x51FD;&#x6570;&#x4F53;&#x7684;&#x7B2C;&#x4E00;&#x6761;&#x8BED;&#x53E5;&quot;&#xFF0C;&#x5B9E;&#x9645;&#x505C;&#x5728;&#x6808;&#x68C0;&#x67E5;&#x4E0A;&#xFF0C;&#x6B64;&#x65F6;&#x5E27;&#x57FA;&#x5740;&#x548C;&#x5C40;&#x90E8;&#x53D8;&#x91CF;&#x533A;&#x90FD;&#x8FD8;&#x6CA1;&#x5EFA;&#x7ACB;&#x3002;</p>
+<p>&#x884C;&#x53F7;&#x8868;&#x6070;&#x597D;&#x628A;&#x8FD9;&#x4E2A;&#x4F4D;&#x7F6E;&#x6807;&#x6210;&#x5408;&#x6CD5;&#x505C;&#x70B9;&#xFF1A;<code>cmp</code> &#x548C; <code>sub rsp</code> &#x4E4B;&#x540E;&#x7684;&#x7B2C;&#x4E00;&#x6761;&#x6307;&#x4EE4;&#xFF0C;&#x5728;&#x4E24;&#x4E2A;&#x4E0D;&#x540C;&#x5730;&#x5740;&#x4E0A;&#x5171;&#x4EAB;&#x51FD;&#x6570;&#x7684;&#x7B2C;&#x4E00;&#x884C;&#xFF0C;&#x4E14;&#x90FD;&#x5E26; <code>is_stmt</code>&#x3002;&#x7F16;&#x8BD1;&#x5668;&#x53EA;&#x662F;&#x8BF4;&quot;&#x8FD9;&#x4E24;&#x5904;&#x90FD;&#x53EF;&#x4EE5;&#x4F5C;&#x4E3A;&#x51FD;&#x6570;&#x7B2C;&#x4E00;&#x884C;&#x7684;&#x505C;&#x70B9;&quot;&#xFF0C;&#x8C03;&#x8BD5;&#x5668;&#x9700;&#x8981;&#x9009;&#x540E;&#x4E00;&#x4E2A;&#x3002;</p>
+<p>godbgv2 &#x76EE;&#x524D;<strong>&#x6CA1;&#x6709;&#x505A;&#x8FD9;&#x4E2A;&#x9009;&#x62E9;</strong>&#x3002;<code>Function.Entry</code> &#x6765;&#x81EA; DIE &#x7684; <code>DW_AT_low_pc</code>&#xFF08;&#x7ECF; <code>EntryRange</code> &#x5904;&#x7406;&#xFF0C;<code>pkg/proc/funcs.go:54</code>&#xFF09;&#xFF0C;<code>break main.main</code> &#x76F4;&#x63A5;&#x505C;&#x5728;&#x8FD9;&#x6761;&#x6808;&#x68C0;&#x67E5;&#x6307;&#x4EE4;&#x4E0A;&#xFF1A;</p>
+<pre><code class="lang-text">godbg&gt; break main.main
+breakpoint 1 added at 0x4b3940 (main.go:13)
+godbg&gt; continue
+thread 2101 status: stopped: trace/breakpoint trap
+&gt; main.go:13 (pc: 0x4b3941)
+</code></pre>
+<p>&#x8BE5;&#x8F93;&#x51FA;&#x53EF;&#x5728; <code>testdata/script/ch9.2.22.txt</code> &#x4E0E; <code>ch9.2.24.txt</code> &#x590D;&#x73B0;&#xFF08;<code>_fixtures/loop</code> &#x4EE5; <code>-N -l</code> &#x6784;&#x5EFA;&#xFF1B;&#x8F93;&#x51FA;&#x4E2D;&#x7684;&#x6E90;&#x7801;&#x8DEF;&#x5F84;&#x524D;&#x7F00;&#x4ECE;&#x7565;&#xFF09;&#x3002;<strong>&quot;&#x5728;&#x51FD;&#x6570;&#x5165;&#x53E3;&#x505C;&quot;&#x672C;&#x8EAB;&#x5BF9;&#x5165;&#x53E3;&#x65AD;&#x70B9;&#x53EF;&#x4EE5;&#x63A5;&#x53D7;</strong>&#x2014;&#x2014;&#x9996;&#x6B21;&#x8FDB;&#x5165;&#x5C31;&#x505C;&#x4E0B;&#xFF0C;&#x7B26;&#x5408;&quot;&#x8FDB;&#x5165;&#x8FD9;&#x4E2A;&#x51FD;&#x6570;&quot;&#x7684;&#x76F4;&#x89C9;&#xFF1B;&#x771F;&#x6B63;&#x4F1A;&#x9519;&#x7684;&#x662F;&#x4E24;&#x79CD;&#x573A;&#x666F;&#xFF1A;&#x6808;&#x6269;&#x5BB9;&#x540E;&#x91CD;&#x5165;&#x5BFC;&#x81F4;&#x7684;&#x91CD;&#x590D;&#x547D;&#x4E2D;&#xFF0C;&#x4EE5;&#x53CA;&#x7528;&#x884C;&#x53F7;&#x65AD;&#x70B9;&#x8868;&#x8FBE;&quot;&#x6267;&#x884C;&#x5230;&#x51FD;&#x6570;&#x4F53;&#x7B2C;&#x4E00;&#x53E5;&quot;&#x65F6;&#x505C;&#x5728;&#x5E8F;&#x8A00;&#x5185;&#x90E8;&#x3002;&#x89C4;&#x907F;&#x65B9;&#x5F0F;&#x5F88;&#x76F4;&#x63A5;&#xFF1A;&#x7528;&#x5E8F;&#x8A00;&#x4E4B;&#x540E;&#x7684;&#x6E90;&#x7801;&#x884C;&#x4E0B;&#x65AD;&#x70B9;&#xFF0C;&#x5982; <code>break main.go:14</code>&#x3002;</p>
+<p>&#x4FEE;&#x590D;&#x7684;&#x53E3;&#x5B50;&#x5DF2;&#x7ECF;&#x7559;&#x597D;&#xFF1A;<code>DW_LNS_set_prologue_end</code> &#x5DF2;&#x88AB;&#x89E3;&#x6790;&#xFF08;<code>pkg/dwarf/line.go:612</code>&#xFF09;&#xFF0C;&#x4F46;&#x53EA;&#x5199;&#x8FDB;&#x72B6;&#x6001;&#x673A;&#x7684;&#x79C1;&#x6709;&#x5B57;&#x6BB5; <code>prologueEnd</code>&#xFF0C;&#x65E2;&#x6CA1;&#x6709;&#x843D;&#x8FDB; <code>LineEntry</code>&#xFF0C;&#x4E5F;&#x6CA1;&#x6709;&#x4EFB;&#x4F55;&#x4EE3;&#x7801;&#x8BFB;&#x53D6;&#x3002;&#x8981;&#x8BA9;&quot;&#x5E8F;&#x8A00;&#x8DF3;&#x8FC7;&quot;&#x751F;&#x6548;&#xFF0C;&#x9700;&#x8981;&#x628A;&#x5B83;&#x66B4;&#x9732;&#x5230;&#x884C;&#x8BB0;&#x5F55;&#x4E0A;&#xFF0C;&#x5E76;&#x5728; <code>FindLocation</code> &#x9009;&#x5730;&#x5740;&#x65F6;&#x53D6; <code>prologue_end</code> &#x4E4B;&#x540E;&#x7684;&#x7B2C;&#x4E00;&#x6761;&#x8BED;&#x53E5;&#x884C;&#x3002;godbgv2 &#x6CA1;&#x6709;&#x5728; <code>morestack</code> &#x5904;&#x57CB;&quot;&#x6808;&#x6269;&#x5BB9;&#x54E8;&#x5175;&quot;&#x65AD;&#x70B9;&#xFF0C;&#x4E5F;&#x6CA1;&#x6709;&#x4EFB;&#x4F55; prologue-end &#x5224;&#x65AD;&#x2014;&#x2014;&#x8FD9;&#x662F;&#x9700;&#x8981;&#x5982;&#x5B9E;&#x8BF4;&#x660E;&#x7684;&#x5DF2;&#x77E5;&#x7F3A;&#x53E3;&#xFF0C;&#x800C;&#x4E0D;&#x662F;&#x5DF2;&#x5B9E;&#x73B0;&#x7684;&#x884C;&#x4E3A;&#x3002;</p>
+<h3 id="&#x9690;&#x5F0F;&#x65AD;&#x70B9;&#x64CD;&#x4F5C;">&#x9690;&#x5F0F;&#x65AD;&#x70B9;&#x64CD;&#x4F5C;</h3>
+<p>&#x7528;&#x6237;&#x6267;&#x884C; <code>break</code> &#x663E;&#x5F0F;&#x521B;&#x5EFA;&#x65AD;&#x70B9;&#xFF0C;&#x53E6;&#x4E00;&#x4E9B;&#x547D;&#x4EE4;&#x4F1A;&#x9690;&#x5F0F;&#x521B;&#x5EFA;&#xFF1B;&#x533A;&#x522B;&#x5728;&#x4E8E;&quot;&#x8C01;&#x9700;&#x8981;&#x5B83;&quot;&#x548C;&quot;&#x4EC0;&#x4E48;&#x65F6;&#x5019;&#x64A4;&#x6389;&quot;&#x3002;<code>step-instruction</code> &#x662F;<strong>&#x6307;&#x4EE4;&#x7EA7;</strong>&#x5355;&#x6B65;&#xFF1A;<code>cmd/debug/step_instruction.go</code> &#x8C03; <code>Client.Step</code>&#xFF0C;&#x5E95;&#x5C42;&#x662F; <code>PtraceSingleStep</code>&#xFF08;<code>pkg/target/step.go:12</code>&#xFF09;&#xFF0C;&#x4E0D;&#x9700;&#x8981;&#x65AD;&#x70B9;&#x3002;<code>step</code>&#xFF08;9.2.44&#xFF09;&#x662F;&#x6E90;&#x7801;&#x884C;&#x7EA7;&#x5355;&#x6B65;&#xFF0C;&#x9760;&#x53CD;&#x590D; <code>SingleStep</code> &#x76F4;&#x5230;&#x884C;&#x53F7;&#x53D8;&#x5316;&#xFF1B;<code>next</code>&#xFF08;9.2.43&#xFF09;&#x662F;&#x6E90;&#x7801;&#x884C;&#x7EA7;&#x5355;&#x6B65;&#x7684;&#x53E6;&#x4E00;&#x79CD;&#x505A;&#x6CD5;&#xFF1A;<code>pkg/proc/source_step.go</code> &#x7684; <code>Target.Next</code> &#x5728;&#x5F53;&#x524D;&#x51FD;&#x6570;&#x6240;&#x6709;&#x201C;&#x4E0D;&#x540C;&#x4E8E;&#x5F53;&#x524D;&#x884C;&#x201D;&#x7684;&#x884C;&#x53F7;&#x5730;&#x5740;&#x4E0A;&#x8BBE; <code>NextBreakpoint</code>&#xFF0C;&#x518D; <code>continue</code>&#x2014;&#x2014;&#x8FD9;&#x6B63;&#x662F;&#x9690;&#x5F0F;&#x65AD;&#x70B9;&#x7684;&#x5178;&#x578B;&#x7528;&#x6CD5;&#x3002;</p>
+<p><code>stepout</code>&#xFF08;9.2.39&#xFF0C;<code>pkg/proc/backtrace.go</code>&#xFF09;&#x540C;&#x6837;&#x5728;&#x751F;&#x4EA7;&#x4E2D;&#x4F7F;&#x7528;&#x9690;&#x5F0F;&#x65AD;&#x70B9;&#xFF1A;&#x6309; Go &#x8C03;&#x7528;&#x7EA6;&#x5B9A;&#xFF0C;&#x8FD4;&#x56DE;&#x5730;&#x5740;&#x4FDD;&#x5B58;&#x5728;&#x88AB;&#x8C03;&#x51FD;&#x6570;&#x7684; <code>CFA-8</code> &#x5904;&#xFF1B;&#x53D6;&#x5230;&#x540E;&#x5728;&#x90A3;&#x91CC;&#x8BBE;&#x4E00;&#x4E2A;&#x6B65;&#x8FDB;&#x7C7B;&#x4E34;&#x65F6;&#x65AD;&#x70B9;&#xFF0C;continue &#x8FC7;&#x53BB;&#xFF0C;&#x505C;&#x5728;&#x8FD4;&#x56DE;&#x5730;&#x5740;&#x65F6;&#x518D;&#x6E05;&#x6389;&#xFF0C;&#x5BF9;&#x5E94;&#x4EE3;&#x7801;&#x5982;&#x4E0B;&#xFF08;&#x8282;&#x9009;&#xFF09;&#xFF1A;</p>
+<pre><code class="lang-go">ra, err := t.ReturnAddress()       <span class="hljs-comment">// &#x8FD4;&#x56DE;&#x5730;&#x5740; = CFA-8</span>
+bp, err := t.SetStepBreakpoint(ra) <span class="hljs-comment">// &#x751F;&#x6210; StepBreakpoint</span>
+stop, err := t.dbp.Continue()
+<span class="hljs-comment">// bp &#x7528;&#x4E8E;&#x505C;&#x70B9;&#x5224;&#x5B9A;&#xFF0C;&#x547D;&#x4E2D;&#x8FD4;&#x56DE;&#x5730;&#x5740;&#x540E;&#x6E05;&#x9664;&#xFF0C;&#x89C1; :137-142</span>
+</code></pre>
+<p>&#x4E0D;&#x7BA1;&#x663E;&#x5F0F;&#x8FD8;&#x662F;&#x9690;&#x5F0F;&#xFF0C;&#x6700;&#x7EC8;&#x90FD;&#x8981;&#x7ECF;&#x8FC7; <code>createBreakpoint</code> &#x2192; <code>dbp.AddBreakpoint</code> &#x843D;&#x5230;&#x4E00;&#x4E2A; <code>0xCC</code> &#x8865;&#x4E01;&#xFF0C;&#x5DEE;&#x522B;&#x53EA;&#x5728; <code>Kind</code> &#x4E0E;&#x751F;&#x547D;&#x5468;&#x671F;&#x3002;</p>
+<h4 id="&#x9690;&#x5F0F;&#x65AD;&#x70B9;&#x7684;&#x5206;&#x7C7B;&#xFF1A;5-&#x79CD;-kind">&#x9690;&#x5F0F;&#x65AD;&#x70B9;&#x7684;&#x5206;&#x7C7B;&#xFF1A;5 &#x79CD; Kind</h4>
+<p>&#x9690;&#x5F0F;&#x65AD;&#x70B9;&#x548C;&#x7528;&#x6237;&#x65AD;&#x70B9;&#x53EF;&#x80FD;&#x843D;&#x5728;&#x540C;&#x4E00;&#x5730;&#x5740;&#xFF0C;&#x8C03;&#x8BD5;&#x5668;&#x5FC5;&#x987B;&#x80FD;&#x533A;&#x5206;&quot;&#x8FD9;&#x4E2A;&#x65AD;&#x70B9;&#x662F;&#x8C01;&#x8981;&#x7684;&#x3001;&#x4E3A;&#x4EC0;&#x4E48;&quot;&#xFF0C;&#x5426;&#x5219;&#x65E0;&#x6CD5;&#x51B3;&#x5B9A;&#x547D;&#x4E2D;&#x4F18;&#x5148;&#x7EA7;&#x548C;&#x6E05;&#x7406;&#x65F6;&#x673A;&#x3002;godbgv2 &#x7528;&#x4F4D;&#x96C6;&#x8868;&#x8FBE;&#x7C7B;&#x578B;&#xFF08;<code>pkg/proc/breakpoints.go:12</code>&#xFF09;&#xFF1A;</p>
+<pre><code class="lang-go"><span class="hljs-keyword">type</span> BreakpointKind <span class="hljs-keyword">uint16</span>
+
+<span class="hljs-keyword">const</span> (
+    UserBreakpoint       BreakpointKind = <span class="hljs-number">1</span> &lt;&lt; <span class="hljs-literal">iota</span> <span class="hljs-comment">// break &#x547D;&#x4EE4;&#x521B;&#x5EFA;</span>
+    NextBreakpoint                                  <span class="hljs-comment">// next &#x547D;&#x4EE4;&#x9690;&#x5F0F;&#x521B;&#x5EFA;&#xFF08;&#x9884;&#x7559;&#xFF09;</span>
+    StepBreakpoint                                  <span class="hljs-comment">// step &#x547D;&#x4EE4;&#x9690;&#x5F0F;&#x521B;&#x5EFA;&#xFF08;stepout &#x5728;&#x7528;&#xFF09;</span>
+    TracepointBreakpoint                            <span class="hljs-comment">// trace &#x547D;&#x4EE4;&#x521B;&#x5EFA;&#x7684;&#x8DDF;&#x8E2A;&#x70B9;</span>
+    WatchBreakpoint                                 <span class="hljs-comment">// watch &#x547D;&#x4EE4;&#x521B;&#x5EFA;&#x7684;&#x76D1;&#x89C6;&#x70B9;&#xFF08;&#x9884;&#x7559;&#xFF09;</span>
+
+    steppingMask = NextBreakpoint | StepBreakpoint <span class="hljs-comment">// &#x6B65;&#x8FDB;&#x7C7B;&#xFF1A;&#x5141;&#x8BB8;&#x4E0E;&#x5176;&#x4ED6;&#x65AD;&#x70B9;&#x91CD;&#x53E0;</span>
+)
+</code></pre>
+<p>&#x53EA;&#x6709; 5 &#x79CD;&#xFF0C;&#x4E0E;&#x4F7F;&#x7528;&#x73B0;&#x72B6;&#x4E00;&#x4E00;&#x5BF9;&#x5E94;&#xFF1A;</p>
 <table>
 <thead>
 <tr>
-<th>&#x65B9;&#x6848;&#x5217;&#x8868;</th>
-<th>&#x6267;&#x884C;&#x64CD;&#x4F5C;</th>
-<th>&#x662F;&#x5426;&#x53EF;&#x884C;</th>
-<th>&#x539F;&#x56E0;</th>
+<th>Kind</th>
+<th>&#x503C;</th>
+<th>&#x751F;&#x4EA7;&#x8005;</th>
+<th>&#x73B0;&#x72B6;</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>&#x65B9;&#x6848;1</td>
-<td>&#x4ECE;&#x5F53;&#x524D;PC&#x5F00;&#x59CB;&#x987A;&#x5E8F;&#x626B;&#x63CF;&#x6307;&#x4EE4;&#xFF0C;<br>&#x76F4;&#x5230;&#x627E;&#x5230;&#x5BF9;&#x5E94;&#x884C;&#x53F7;&#x4E0D;&#x540C;&#x7684;PC&#x4F4D;&#x7F6E;</td>
-<td>&#x5426;</td>
-<td>&#x8981;&#x9891;&#x7E41;&#x8BFB;&#x53D6;&#x5185;&#x5B58;&#x6307;&#x4EE4;&#x6570;&#x636E;&#xFF0C;&#x8FD8;&#x5FC5;&#x987B;&#x5BF9;jmp&#x3001;call&#x6307;&#x4EE4;&#x8FDB;&#x884C;&#x5206;&#x6790;&#xFF0C;&#x975E;&#x5E38;&#x4F4E;&#x6548;</td>
+<td><code>UserBreakpoint</code></td>
+<td><code>1&lt;&lt;0</code></td>
+<td><code>break</code> &#x2192; <code>CreateBreakpointByLoc</code></td>
+<td>&#x5728;&#x7528;</td>
 </tr>
 <tr>
-<td>&#x65B9;&#x6848;2</td>
-<td>&#x901A;&#x8FC7;AST&#x5206;&#x6790;&#x51FD;&#x6570;&#x4F53;&#xFF0C;<br>&#x8BC6;&#x522B;&#x5E76;&#x5904;&#x7406;&#x5404;&#x7C7B;&#x63A7;&#x5236;&#x6D41;&#xFF0C;<br>&#x5728;&#x63A7;&#x5236;&#x6D41;&#x7684;&#x5206;&#x652F;&#x5224;&#x65AD;&#x8868;&#x8FBE;&#x5F0F;&#x5904;&#x5747;&#x6DFB;&#x52A0;&#x65AD;&#x70B9;</td>
-<td>&#x5426;</td>
-<td>&#x9700;&#x8981;&#x505A;&#x590D;&#x6742;&#x7684;AST&#x5206;&#x6790;&#xFF0C;&#x4E14;&#x5BB9;&#x6613;&#x53D7;Go&#x8BED;&#x8A00;&#x7248;&#x672C;&#x6F14;&#x8FDB;&#x4E2D;AST&#x53D8;&#x5316;&#x7684;&#x5F71;&#x54CD;</td>
+<td><code>NextBreakpoint</code></td>
+<td><code>1&lt;&lt;1</code></td>
+<td><code>next</code> &#x7684; <code>Target.Next</code></td>
+<td>&#x5728;&#x7528;&#xFF08;9.2.43&#xFF09;</td>
 </tr>
 <tr>
-<td>&#x65B9;&#x6848;3</td>
-<td>&#xFF1F;</td>
-<td>&#xFF1F;</td>
-<td>&#xFF1F;</td>
+<td><code>StepBreakpoint</code></td>
+<td><code>1&lt;&lt;2</code></td>
+<td><code>stepout</code> &#x7684; <code>SetStepBreakpoint</code></td>
+<td>&#x5728;&#x7528;</td>
+</tr>
+<tr>
+<td><code>TracepointBreakpoint</code></td>
+<td><code>1&lt;&lt;3</code></td>
+<td><code>trace</code> &#x7684; <code>SetTracepoints</code>&#xFF08;<code>pkg/proc/trace.go:35</code>&#xFF09;</td>
+<td>&#x5728;&#x7528;</td>
+</tr>
+<tr>
+<td><code>WatchBreakpoint</code></td>
+<td><code>1&lt;&lt;4</code></td>
+<td>&#x65E0;</td>
+<td>&#x9884;&#x7559;&#xFF08;<code>watch</code> &#x8D70;&#x786C;&#x4EF6;&#x5BC4;&#x5B58;&#x5668;&#x8DEF;&#x5F84;&#xFF09;</td>
 </tr>
 </tbody>
 </table>
-<p>&#x65B9;&#x6848;1&#x3001;&#x65B9;&#x6848;2&#x5DE5;&#x7A0B;&#x4E2D;&#x90FD;&#x662F;&#x96BE;&#x4EE5;&#x843D;&#x5730;&#x7684;&#xFF0C;&#x6709;&#x6CA1;&#x6709;&#x66F4;&#x7B80;&#x5355;&#x6709;&#x6548;&#x7684;&#x529E;&#x6CD5;&#x5462;&#xFF1F;&#x6709;&#xFF01;</p>
-<p>&#x6211;&#x4EEC;&#x6362;&#x4E2A;&#x601D;&#x8DEF;&#xFF0C;&#x7528; <strong>&#x4E00;&#x79CD;&#x66F4;&#x7B80;&#x5355;&#x9AD8;&#x6548;&#x7684;&#x201C;&#x5E7F;&#x6492;&#x7F51;&#x201D;&#x7684;&#x65B9;&#x5F0F;</strong>&#xFF0C;&#x800C;&#x4E0D;&#x662F;&#x53EA;&#x5728;&#x8981;&#x6267;&#x884C;&#x7684;&#x4E0B;&#x4E00;&#x884C;&#x6E90;&#x7801;&#x5904;&#x8BBE;&#x7F6E;&#x65AD;&#x70B9;&#xFF1A;</p>
-<ol>
-<li>&#x6267;&#x884C;next&#x64CD;&#x4F5C;&#x65F6;&#xFF0C;&#x9996;&#x5148;&#x786E;&#x5B9A;&#x5F53;&#x524D;PC&#xFF1B;</li>
-<li>&#x8FDB;&#x800C;&#x786E;&#x5B9A;&#x5F53;&#x524D;PC&#x6240;&#x5C5E;&#x7684;&#x51FD;&#x6570;&#xFF0C;&#x901A;&#x8FC7;&#x51FD;&#x6570;FDE&#x786E;&#x5B9A;&#x51FD;&#x6570;&#x7684;&#x6307;&#x4EE4;&#x5730;&#x5740;&#x8303;&#x56F4; [low,high)&#xFF1B;</li>
-<li>&#x7136;&#x540E;&#x5728;&#x884C;&#x53F7;&#x8868;&#x4E2D;&#x7B5B;&#x9009;&#x51FA;&#x8FD9;&#x6837;&#x7684;lineEntries&#xFF1A;<ul>
-<li>lineEntry&#x5730;&#x5740;&#x5FC5;&#x987B;&#x662F;&#x5728;&#x51FD;&#x6570;&#x6307;&#x4EE4;&#x5730;&#x5740;&#x8303;&#x56F4;[low,high)&#x5185;&#xFF1B;</li>
-<li>&#x5E76;&#x4E14;lineEntry.IsStmt=true&#xFF1B;</li>
-</ul>
-</li>
-<li>&#x5728;&#x7B5B;&#x9009;&#x51FA;&#x7684;lineEntries&#x7684;lineEntry.Addr&#x5904;&#x6DFB;&#x52A0;&#x65AD;&#x70B9;&#xFF1B;</li>
-</ol>
-<p>&#x4EE5; <code>for i:=0; i&lt;10; i++ {...}</code> &#x4E3A;&#x4F8B;&#xFF0C;&#x7F16;&#x8BD1;&#x5DE5;&#x5177;&#x94FE;&#x751F;&#x6210;DWARF&#x884C;&#x53F7;&#x8868;&#x65F6;&#xFF0C;&#x4F1A;&#x4E3A; i:=0&#x3001;i&lt;10&#x3001;i++ &#x8FD9;&#x51E0;&#x4E2A;&#x4F4D;&#x7F6E;&#x5904;&#x7684;&#x6307;&#x4EE4;&#x751F;&#x6210;&#x5BF9;&#x5E94;&#x7684;lineEntries&#xFF0C;&#x6BCF;&#x4E2A;&#x4F4D;&#x7F6E;&#x90FD;&#x5B58;&#x5728;&#x4E00;&#x4E2A;lineEntry&#x6EE1;&#x8DB3;lineEntry.IsStmt=true&#x3002;&#x8C03;&#x8BD5;&#x5668;&#x53EF;&#x4EE5;&#x5728;&#x8FD9;&#x4E9B;entries&#x7684;Addr&#x5904;&#x8BBE;&#x7F6E;&#x65AD;&#x70B9;&#x3002;&#x8FD9;&#x6837;&#x6211;&#x4EEC;&#x5C31;&#x80FD;&#x786E;&#x4FDD;&#x5728;&#x5FAA;&#x73AF;&#x6267;&#x884C;&#x8FC7;&#x7A0B;&#x4E2D;&#x6B63;&#x786E;&#x5730;&#x505C;&#x5728; i:=0&#x3001;i++&#x3001;i&lt;10 &#x8FD9;&#x51E0;&#x4E2A;&#x4F4D;&#x7F6E;&#xFF0C;&#x800C;&#x4E0D;&#x662F;&#x76F4;&#x63A5;&#x6267;&#x884C;&#x5230;forloop&#x5FAA;&#x73AF;&#x4F53;&#x4E4B;&#x540E;&#x7684;&#x4F4D;&#x7F6E;&#x3002;</p>
-<p>&#x8FD9;&#x79CD;&#x65B9;&#x6CD5;&#xFF0C;&#x4E0D;&#x4EC5;&#x53EF;&#x4EE5;&#x89E3;&#x51B3;&#x4E0A;&#x8FF0;forloop&#x7684;&#x95EE;&#x9898;&#xFF0C;&#x5373;&#x4F7F;&#x6E90;&#x7801;&#x4E2D;&#x5305;&#x542B;&#x4E86;break&#x3001;continue&#x3001;break LABEL&#x3001;continue LABEL&#xFF0C;&#x4E5F;&#x540C;&#x6837;&#x594F;&#x6548;&#x3002;</p>
-<h4 id="&#x8FDB;&#x5165;&#x9000;&#x51FA;&#x51FD;&#x6570;&#xFF1A;stepin-stepout">&#x8FDB;&#x5165;&#x9000;&#x51FA;&#x51FD;&#x6570;&#xFF1A;stepin, stepout</h4>
-<p>stepin&#x548C;stepout&#x7684;&#x5B9E;&#x73B0;&#x4E5F;&#x9700;&#x8981;&#x81EA;&#x52A8;&#x9690;&#x5F0F;&#x521B;&#x5EFA;&#x65AD;&#x70B9;&#xFF1A;</p>
-<ul>
-<li>stepin, &#x51FD;&#x6570;&#x5165;&#x53E3;&#x5730;&#x5740;&#x53EF;&#x4EE5;&#x4ECE;&#x51FD;&#x6570;&#x5B9A;&#x4E49;&#x5BF9;&#x5E94;&#x7684;DWARF DIE&#x83B7;&#x53D6;&#xFF0C;</li>
-<li>stepout, &#x800C;&#x8FD4;&#x56DE;&#x5730;&#x5740;&#x5219;&#x9700;&#x8981;&#x901A;&#x8FC7;DWARF&#x8C03;&#x7528;&#x5E27;&#x4FE1;&#x606F;(CFA)&#x8FDB;&#x884C;&#x8BA1;&#x7B97;&#xFF0C;</li>
-</ul>
-<p>&#x8FD9;&#x6837;&#x6267;&#x884C;stepin&#x3001;stepout&#x65F6;&#xFF0C;&#x5728;&#x76F8;&#x5E94;&#x4F4D;&#x7F6E;&#x8BBE;&#x7F6E;&#x597D;&#x65AD;&#x70B9;&#x4F4D;&#x7F6E;&#xFF0C;&#x5E76;continue&#x6267;&#x884C;&#x5230;&#x65AD;&#x70B9;&#x4F4D;&#x7F6E;&#x5373;&#x53EF;&#x3002;</p>
-<h4 id="go&#x5B9A;&#x5236;&#x5316;&#x9700;&#x8981;&#xFF1A;&#x6808;&#x6269;&#x5BB9;--stack-growth">Go&#x5B9A;&#x5236;&#x5316;&#x9700;&#x8981;&#xFF1A;&#x6808;&#x6269;&#x5BB9; / stack growth</h4>
-<p>go&#x4E3A;&#x4E86;&#x652F;&#x6301;&#x534F;&#x7A0B;&#x6808;&#x4F38;&#x7F29;&#xFF0C;&#x7F16;&#x8BD1;&#x5668;&#x5728;&#x51FD;&#x6570;&#x5E8F;&#x8A00;&#x90E8;&#x5206;&#x5B89;&#x63D2;&#x4E86;&#x4E00;&#x4E9B;&#x6808;&#x68C0;&#x67E5;&#x6307;&#x4EE4;&#xFF1B;&#x5F53;&#x51FD;&#x6570;&#x8C03;&#x7528;&#x53D1;&#x751F;&#x65F6;&#xFF0C;runtime &#x4F1A;&#x5148;&#x68C0;&#x67E5;&#x5F53;&#x524D;&#x6808;&#x7A7A;&#x95F4;&#x662F;&#x5426;&#x8DB3;&#x591F;&#x3002;&#x5982;&#x679C;&#x6808;&#x7A7A;&#x95F4;&#x4E0D;&#x591F;&#xFF0C;&#x5C31;&#x4F1A;&#x5206;&#x914D;&#x4E00;&#x4E2A;&#x66F4;&#x5927;&#x7684;&#x6808;&#xFF0C;&#x5E76;&#x5C06;&#x5F53;&#x524D;&#x6808;&#x4E0A;&#x7684;&#x6570;&#x636E;&#x62F7;&#x8D1D;&#x5230;&#x65B0;&#x6808;&#x4E2D;&#xFF0C;&#x7136;&#x540E;&#x8C03;&#x6574; goroutine &#x7684;&#x4E00;&#x4E9B;&#x786C;&#x4EF6;&#x4E0A;&#x4E0B;&#x6587;&#x4FE1;&#x606F;&#xFF0C;&#x5305;&#x62EC;&#x5C06; goroutine &#x7684;&#x6808;&#x6307;&#x9488;&#x66F4;&#x65B0;&#x5230;&#x65B0;&#x7684;&#x6808;&#x4F4D;&#x7F6E;&#x3002;&#x8FD9;&#x4E2A;&#x8FC7;&#x7A0B;&#x901A;&#x5E38;&#x79F0;&#x4F5C; &#x201C;&#x6808;&#x6269;&#x5BB9;&#x201D; &#x6216; &#x201C;stack growth / stack copy&#x201D;&#x3002;&#x5728; Go 1.13+ &#x7684;&#x4E3B;&#x7EBF;&#x5B9E;&#x73B0;&#x4E2D;&#xFF0C;&#x901A;&#x5E38;&#x4E0D;&#x518D;&#x4F7F;&#x7528;&#x201C;&#x5206;&#x6BB5;&#x6808; / split stack&#x201D;&#x8FD9;&#x4E00;&#x8BF4;&#x6CD5;&#xFF0C;&#x800C;&#x662F;&#x4EE5;&#x8FDE;&#x7EED;&#x6808;&#x548C;&#x6808;&#x62F7;&#x8D1D;&#x7684;&#x65B9;&#x5F0F;&#x5904;&#x7406;&#x6269;&#x5BB9;&#x3002;</p>
-<p>&#x6808;&#x6269;&#x5BB9;&#x7279;&#x6B8A;&#x5728;&#x54EA;&#x91CC;&#xFF1F;&#x4E3A;&#x4EC0;&#x4E48;&#x9700;&#x8981;&#x8C03;&#x8BD5;&#x5668;&#x7279;&#x522B;&#x5173;&#x6CE8;&#xFF1F;&#x4E0D;&#x59A8;&#x601D;&#x8003;&#x4E0B; stepin &#x65F6;&#x5E94;&#x8BE5;&#x5728;&#x51FD;&#x6570;&#x5165;&#x53E3;&#x54EA;&#x4E2A;&#x6307;&#x4EE4;&#x5730;&#x5740;&#x5904;&#x6DFB;&#x52A0;&#x65AD;&#x70B9;&#x3002;&#x51FD;&#x6570;&#x5F00;&#x5934;&#x7684;&#x7B2C;&#x4E00;&#x6761;&#x6307;&#x4EE4;&#xFF1F;&#x7B2C;&#x4E8C;&#x6761;&#x6307;&#x4EE4;&#xFF1F;or others? &#x5982;&#x679C;&#x6211;&#x4EEC;&#x5728;&#x7B2C;&#x4E00;&#x6761;&#x6307;&#x4EE4;&#x6216;&#x7B2C;&#x4E8C;&#x6761;&#x6307;&#x4EE4;&#x5904;&#x6DFB;&#x52A0;&#x65AD;&#x70B9;&#xFF0C;&#x90A3;&#x4E48;&#x5927;&#x6982;&#x7387;&#x4F1A;&#x89C2;&#x5BDF;&#x5230;&#x4E00;&#x4E2A;&#x51FD;&#x6570;&#x88AB;&#x8C03;&#x7528;&#x4E86;&#x4E24;&#x6B21;&#xFF0C;&#x5F88;&#x8BE1;&#x5F02;&#x3002;&#x5B9E;&#x9645;&#x4E0A;&#x6211;&#x4EEC;&#x5E94;&#x8BE5;&#x505C;&#x5728;&#x6808;&#x6269;&#x5BB9;&#x76F8;&#x5173;&#x4EE3;&#x7801;&#x5B8C;&#x6210;&#x3001;callee &#x4FDD;&#x5B58; rbp &#x5E76;&#x91CD;&#x65B0;&#x66F4;&#x65B0; rbp &#x4E4B;&#x540E;&#x7684;&#x7B2C;&#x4E00;&#x6761;&#x6307;&#x4EE4;&#x4F4D;&#x7F6E;&#x5904;&#x3002;&#x7C7B;&#x4F3C;&#x5730;&#xFF0C;Go &#x8C03;&#x8BD5;&#x5668;&#x9700;&#x8981;&#x5BF9;&#x6B64;&#x505A;&#x7279;&#x6B8A;&#x5904;&#x7406;&#x3002;</p>
-<p>&#x4EE5;&#x4E0B;&#x9762;&#x6E90;&#x7801;&#x4E3A;&#x4F8B;&#xFF0C;&#x6211;&#x4EEC;&#x6765;&#x8BF4;&#x660E;&#x4E0B;&#x7279;&#x6B8A;&#x5904;&#x7406;&#x7684;&#x5FC5;&#x8981;&#x6027;&#xFF0C;&#x7136;&#x540E;&#x6267;&#x884C; <code>go build -o main -gcflags &apos;all=-N -l&apos; main.go</code> &#x5B8C;&#x6210;&#x6784;&#x5EFA;&#xFF1A;</p>
-<pre><code class="lang-go"><span class="hljs-number">01</span> <span class="hljs-keyword">package</span> main
-<span class="hljs-number">02</span>
-<span class="hljs-number">03</span> <span class="hljs-keyword">func</span> main() {
-<span class="hljs-number">04</span>        <span class="hljs-keyword">var</span> a <span class="hljs-keyword">int</span> = <span class="hljs-number">1</span>
-<span class="hljs-number">05</span>        <span class="hljs-keyword">var</span> b <span class="hljs-keyword">int</span> = <span class="hljs-number">2</span>
-<span class="hljs-number">06</span>        <span class="hljs-keyword">var</span> c <span class="hljs-keyword">int</span>
-<span class="hljs-number">07</span>
-<span class="hljs-number">08</span>        c = Add(a, b)
-<span class="hljs-number">09</span>        <span class="hljs-built_in">println</span>(c)
-<span class="hljs-number">10</span> }
-<span class="hljs-number">11</span>
-<span class="hljs-number">12</span> <span class="hljs-keyword">func</span> Add(a, b <span class="hljs-keyword">int</span>) <span class="hljs-keyword">int</span> {
-<span class="hljs-number">13</span>        <span class="hljs-keyword">return</span> a + b
-<span class="hljs-number">14</span> }
-</code></pre>
-<p>&#x63A5;&#x4E0B;&#x6765;&#x6211;&#x4EEC;&#x4F7F;&#x7528; radare2 (r2) &#x6765;&#x6F14;&#x793A;&#x4E0B; go &#x51FD;&#x6570;&#x53CD;&#x6C47;&#x7F16;&#x540E;&#x6307;&#x4EE4;&#x6267;&#x884C;&#x3001;&#x8DF3;&#x8F6C;&#x6D41;&#x7A0B;&#xFF0C;&#x5F88;&#x660E;&#x663E;&#x53EF;&#x4EE5;&#x770B;&#x5230; main.main &#x5F00;&#x5934;&#x5B58;&#x5728;&#x4E00;&#x4E2A;&#x6808;&#x68C0;&#x67E5;&#x3001;&#x6808;&#x6269;&#x5BB9;&#x8FC7;&#x7A0B;&#xFF1A;</p>
-<pre><code>$ r2 ./main
-[0x00470b60]&gt; s sym.main.main
-[0x00470ae0]&gt; af
-[0x00470ae0]&gt; pdf
-&#x250C; 103: sym.main.main ();
-&#x2502; afv: vars(3:sp[0x10..0x20])
-&#x2502;       &#x250C;&#x2500;&gt; 0x00470ae0      493b6610       cmp rsp, qword [r14 + 0x10]               // main.main&#x5165;&#x53E3;&#x5730;&#x5740;
-&#x2502;      &#x250C;&#x2500;&#x2500;&lt; 0x00470ae4      7659           jbe 0x470b3f                              // &#x5982;&#x679C;&#x6808;&#x7A7A;&#x95F4;&#x4E0D;&#x591F;&#xFF0C;&#x5219;&#x8DF3;&#x8F6C;&#x5230;0x004700b3f&#x6267;&#x884C;&#x6808;&#x6269;&#x5BB9;&#x903B;&#x8F91;
-&#x2502;      &#x2502;&#x254E;   0x00470ae6      55             push rbp  
-&#x2502;      &#x2502;&#x254E;   0x00470ae7      4889e5         mov rbp, rsp
-&#x2502;      &#x2502;&#x254E;   0x00470aea      4883ec28       sub rsp, 0x28                             // &lt;== &#x6808;&#x6269;&#x5BB9;&#x5B8C;&#x6210;&#x3001;callee&#x4FDD;&#x5B58;&#x5E76;&#x8BBE;&#x7F6E;&#x5E27;&#x57FA;&#x5740;&#x540E;&#xFF0C;&#x8FD9;&#x4E2A;&#x5730;&#x5740;&#x66F4;&#x9002;&#x5408;&#x7528;&#x505A;&#x65AD;&#x70B9;
-&#x2502;      &#x2502;&#x254E;   0x00470aee      48c7442420..   mov qword [var_20h], 1
-&#x2502;      &#x2502;&#x254E;   0x00470af7      48c7442418..   mov qword [var_18h], 2
-&#x2502;      &#x2502;&#x254E;   0x00470b00      48c7442410..   mov qword [var_10h], 0
-&#x2502;      &#x2502;&#x254E;   0x00470b09      b801000000     mov eax, 1
-&#x2502;      &#x2502;&#x254E;   0x00470b0e      bb02000000     mov ebx, 2
-&#x2502;      &#x2502;&#x254E;   0x00470b13      e848000000     call sym.main.Add
-&#x2502;      &#x2502;&#x254E;   0x00470b18      4889442410     mov qword [var_10h], rax
-&#x2502;      &#x2502;&#x254E;   0x00470b1d      0f1f00         nop dword [rax]
-&#x2502;      &#x2502;&#x254E;   0x00470b20      e85b8bfcff     call sym.runtime.printlock
-&#x2502;      &#x2502;&#x254E;   0x00470b25      488b442410     mov rax, qword [var_10h]
-&#x2502;      &#x2502;&#x254E;   0x00470b2a      e8f191fcff     call sym.runtime.printint
-&#x2502;      &#x2502;&#x254E;   0x00470b2f      e88c8dfcff     call sym.runtime.printnl
-&#x2502;      &#x2502;&#x254E;   0x00470b34      e8a78bfcff     call sym.runtime.printunlock
-&#x2502;      &#x2502;&#x254E;   0x00470b39      4883c428       add rsp, 0x28
-&#x2502;      &#x2502;&#x254E;   0x00470b3d      5d             pop rbp
-&#x2502;      &#x2502;&#x254E;   0x00470b3e      c3             ret
-&#x2502;      &#x2514;&#x2500;&#x2500;&gt; 0x00470b3f      90             nop
-&#x2502;       &#x254E;   0x00470b40      e89badffff     call sym.runtime.morestack_noctxt.abi0   // &#x6808;&#x6269;&#x5BB9;&#x5165;&#x53E3;&#xFF1A;runtime.morestack_noctxt
-&#x2514;       &#x2514;&#x2500;&lt; 0x00470b45      eb99           jmp sym.main.main                        // &#x5F53;&#x6808;&#x6269;&#x5BB9;&#x51C6;&#x5907;&#x597D;&#x540E;&#xFF0C;&#x91CD;&#x65B0;&#x8DF3;&#x8F6C;&#x56DE;main.main&#x6267;&#x884C;
-[0x00470ae0]&gt;
-</code></pre><p>&#x524D;&#x9762;&#x6211;&#x4EEC;&#x63D0;&#x8FC7;&#x4E86;&#xFF0C;&#x4E3A;&#x4E86;&#x907F;&#x514D;&#x6808;&#x6269;&#x5BB9;&#x5BFC;&#x81F4;&#x7684;&#x540C;&#x4E00;&#x4E2A;&#x51FD;&#x6570;&#x88AB;&#x8C03;&#x7528;&#x4E24;&#x6B21;&#x7684;&#x5047;&#x8C61;&#xFF0C;&#x6211;&#x4EEC;&#x4E0D;&#x5E94;&#x8BE5;&#x5728;&#x6808;&#x68C0;&#x67E5;&#x76F8;&#x5173;&#x7684;&#x51E0;&#x6761;&#x6307;&#x4EE4;&#x4F4D;&#x7F6E;&#x6DFB;&#x52A0;&#x65AD;&#x70B9;&#xFF0C;&#x5982; <code>0x00470ae0</code> <code>0x00470ae4</code> &#x8FD9;&#x51E0;&#x6761;&#x90FD;&#x662F;&#x4E0D;&#x5408;&#x9002;&#x7684;&#xFF1B;&#x4F46;&#x662F;&#x504F;&#x504F; go &#x7F16;&#x8BD1;&#x5668;&#x751F;&#x6210;&#x884C;&#x53F7;&#x8868;&#x7684;&#x65F6;&#x5019;&#xFF0C;&#x5C06; <code>0x00470ae0</code> &#x5BF9;&#x5E94;&#x7684; lineEntry.IsStmt &#x8BBE;&#x7F6E;&#x4E3A;&#x4E86; true&#xFF0C;&#x610F;&#x5473;&#x7740;&#x8C03;&#x8BD5;&#x5668;&#x5E94;&#x8BE5;&#x5C06;&#x6B64;&#x4F4D;&#x7F6E;&#x4F5C;&#x4E3A;&#x4E00;&#x4E2A;&#x65AD;&#x70B9;&#x4F4D;&#x7F6E;&#x3002;</p>
-<p>&#x4F60;&#x53EF;&#x4EE5;&#x901A;&#x8FC7;dwarfviewer&#x6765;&#x67E5;&#x770B;&#x884C;&#x53F7;&#x8868;&#xFF0C;&#x4E0B;&#x9762;&#x662F;&#x622A;&#x53D6;&#x7684;&#x4E00;&#x90E8;&#x5206;main.main&#x5F00;&#x5934;&#x7684;&#x6307;&#x4EE4;&#x5BF9;&#x5E94;&#x7684;&#x884C;&#x53F7;&#x8868;lineEntries:</p>
-<pre><code>Address    Line    File    Column    IsStmt    Basic Block
-0x00470ae0    3    /home/zhangjie/debugger101/test/go_func/main.go    0    true    false   // &#x8FD9;&#x4E2A;&#x4F4D;&#x7F6E;&#x4E0D;&#x5408;&#x9002;&#xFF0C;&#x6808;&#x6269;&#x5BB9;&#x65F6;&#x4F1A;&#x5BFC;&#x81F4;&#x540C;&#x4E00;&#x4E2A;&#x51FD;&#x6570;&#x88AB;&#x6267;&#x884C;&#x4E24;&#x6B21;&#x7684;&#x5047;&#x8C61;
-0x00470aea    3    /home/zhangjie/debugger101/test/go_func/main.go    0    true    false   // &#x8FD9;&#x4E2A;&#x4F4D;&#x7F6E;&#x53EF;&#x4EE5;&#xFF01;
-0x00470aee    4    /home/zhangjie/debugger101/test/go_func/main.go    0    true    false
-0x00470af7    5    /home/zhangjie/debugger101/test/go_func/main.go    0    true    false
-</code></pre><p>&#x5176;&#x5B9E;&#x5C06; <code>0x00470ae0</code> &#x4F5C;&#x4E3A;&#x5019;&#x9009;&#x65AD;&#x70B9;&#x4F4D;&#x7F6E;&#x4E0D;&#x592A;&#x5408;&#x9002;&#xFF0C;&#x81F3;&#x5C11;&#x5BF9;&#x666E;&#x901A;&#x5F00;&#x53D1;&#x8005;&#x6765;&#x8BF4;&#x662F;&#x4E0D;&#x5408;&#x9002;&#x7684;&#x3002;&#x4F46;&#x662F;&#x5BF9;&#x4E8E;&#x8FD0;&#x884C;&#x65F6;&#x8C03;&#x8BD5;&#x4EBA;&#x5458;&#xFF0C;&#x6BD4;&#x5982;&#x4F60;&#x60F3;&#x8DDF;&#x8E2A;&#x6808;&#x6269;&#x5BB9;&#x903B;&#x8F91;&#xFF0C;&#x90A3;&#x4E48;&#x5728; <code>0x00470ae0</code> &#x8BBE;&#x7F6E;&#x65AD;&#x70B9;&#x5C31;&#x662F;&#x5408;&#x9002;&#x7684;&#x3002;&#x6240;&#x4EE5;&#x4E5F;&#x53EF;&#x4EE5;&#x7406;&#x89E3;&#x6210; go &#x7F16;&#x8BD1;&#x5668;&#x5F00;&#x53D1;&#x4EBA;&#x5458;&#x7ED9;&#x4E86;&#x8C03;&#x8BD5;&#x5668;&#x8BBE;&#x8BA1;&#x4EBA;&#x5458;&#x4E00;&#x5B9A;&#x7684;&#x81EA;&#x7531;&#x5EA6;&#xFF0C;&#x4F60;&#x53EF;&#x4EE5;&#x901A;&#x8FC7;&#x4E00;&#x4E2A;&#x9009;&#x9879;&#x6765;&#x6253;&#x5F00;&#x5BF9;&#x6808;&#x6269;&#x5BB9;&#x903B;&#x8F91;&#x7684;&#x8DDF;&#x8E2A;&#xFF08;&#x5728;0x00470ae0&#x8BBE;&#x7F6E;&#x65AD;&#x70B9;&#xFF09;&#xFF0C;&#x9ED8;&#x8BA4;&#x4E0D;&#x8DDF;&#x8E2A;&#x6808;&#x6269;&#x5BB9;&#x903B;&#x8F91;&#xFF08;&#x5728;0x00470aea&#x8BBE;&#x7F6E;&#x65AD;&#x70B9;&#xFF09;&#x3002;</p>
-<blockquote>
-<p>&#x5173;&#x4E8E;&#x5982;&#x4F55;&#x4F7F;&#x7528;dwarfviewer&#x67E5;&#x770B;&#x884C;&#x53F7;&#x8868;&#xFF1F;</p>
-<p>&#x6267;&#x884C;&#x547D;&#x4EE4;  <code>dwarfviewer -file=./main -view=line -webui</code>, &#x7136;&#x540E;&#x4F7F;&#x7528;&#x6D4F;&#x89C8;&#x5668;&#x6253;&#x5F00;webui&#xFF08; <a href="http://localhost:8080" target="_blank">http://localhost:8080</a> &#xFF09;&#xFF0C;&#x6CE8;&#x610F;&#x4ECE;webui&#x5DE6;&#x4FA7;&#x4FA7;&#x8FB9;&#x680F;&#x4E2D;&#x9009;&#x62E9;&#x7F16;&#x8BD1;&#x5355;&#x5143; <code>main</code>&#xFF0C;&#x4FBF;&#x53EF;&#x4EE5;&#x67E5;&#x770B;&#x8BE5;&#x7F16;&#x8BD1;&#x5355;&#x5143;&#x7684;&#x884C;&#x53F7;&#x8868;&#x3002;</p>
-</blockquote>
-<h3 id="&#x9690;&#x5F0F;&#x65AD;&#x70B9;&#x64CD;&#x4F5C;-next-stepin-stepout">&#x9690;&#x5F0F;&#x65AD;&#x70B9;&#x64CD;&#x4F5C; <code>next</code> <code>stepin</code> <code>stepout</code></h3>
-<p>&#x7B26;&#x53F7;&#x7EA7;&#x8C03;&#x8BD5;&#x5668;&#x4E2D;&#xFF0C;&#x7528;&#x6237;&#x4F1A;&#x901A;&#x8FC7;&#x6267;&#x884C; <code>break</code> &#x547D;&#x4EE4;&#x663E;&#x5F0F;&#x521B;&#x5EFA;&#x7684;&#x65AD;&#x70B9;&#xFF0C;&#x4E5F;&#x6709;&#x4E9B;&#x8C03;&#x8BD5;&#x547D;&#x4EE4;&#x4F1A;&#x9690;&#x5F0F;&#x5730;&#x81EA;&#x52A8;&#x521B;&#x5EFA;&#x65AD;&#x70B9;&#xFF0C;&#x6BD4;&#x5982; <code>next</code> <code>stepin</code> <code>stepout</code>&#x3002;</p>
-<p>&#x6211;&#x4EEC;&#x8FD9;&#x91CC;&#x6BD4;&#x8F83;&#x4E0B;step&#x548C;next&#xFF0C;step&#x8868;&#x793A;&#x6B65;&#x8FDB;&#x5355;&#x6761;&#x6307;&#x4EE4;&#xFF0C;next&#x8868;&#x793A;&#x6267;&#x884C;&#x5230;&#x4E0B;&#x4E00;&#x884C;&#x6E90;&#x7801;&#x5904;&#xFF1A;</p>
-<ul>
-<li>&#x5728;&#x6307;&#x4EE4;&#x7EA7;&#x8C03;&#x8BD5;&#x5668;&#x4E2D;&#xFF0C;step&#x547D;&#x4EE4;&#x901A;&#x8FC7; <code>ptrace(PTRACE_SINGLESTEP, ...)</code>&#x5F00;&#x542F;CPU&#x5355;&#x6B65;&#x6267;&#x884C;&#x6A21;&#x5F0F;&#x6765;&#x5B9E;&#x73B0;&#x6307;&#x4EE4;&#x7EA7;&#x522B;&#x7684;&#x6B65;&#x8FDB;&#x3002;&#x672C;&#x8D28;&#x4E0A;&#x662F;CPU&#x63A7;&#x5236;&#x7684;&#xFF0C;CPU&#x53D1;&#x73B0;flags&#x662F;&#x6B65;&#x8FDB;&#x6A21;&#x5F0F;&#xFF0C;&#x90A3;&#x4E48;&#x5C31;&#x6267;&#x884C;&#x4E00;&#x6761;&#x6307;&#x4EE4;&#x540E;&#x89E6;&#x53D1;&#x4E00;&#x4E2A;DebugException&#xFF0C;&#x8BE5;&#x5F02;&#x5E38;&#x5904;&#x7406;&#x7A0B;&#x5E8F;&#x4E2D;&#x4F1A;&#x8BA9;tracee&#x505C;&#x4E0B;&#x6765;&#xFF0C;&#x5E76;&#x901A;&#x77E5;tracer&#x6765;&#x89C2;&#x5BDF;tracee&#x72B6;&#x6001;&#x3002;</li>
-<li>&#x800C;&#x5728;&#x7B26;&#x53F7;&#x7EA7;&#x8C03;&#x8BD5;&#x5668;&#x4E2D;&#xFF0C;&#x8981;&#x5B9E;&#x73B0;next&#x6E90;&#x7801;&#x884C;&#x7EA7;&#x522B;&#x7684;&#x6B65;&#x8FDB;&#x64CD;&#x4F5C;&#xFF0C;&#x5C31;&#x9700;&#x8981;&#x667A;&#x80FD;&#x5730;&#x786E;&#x5B9A;&#x8981;&#x6267;&#x884C;&#x5230;&#x7684;&#x4E0B;&#x4E2A;&#x6E90;&#x7801;&#x884C;&#x662F;&#x54EA;&#x4E00;&#x884C;&#xFF0C;&#x5E76;&#x5728;&#x6B64;&#x5904;&#x8BBE;&#x7F6E;&#x5BF9;&#x5E94;&#x7684;&#x65AD;&#x70B9;&#xFF0C;&#x7136;&#x540E;continue&#x5230;&#x6B64;&#x65AD;&#x70B9;&#x5904;&#xFF0C;&#x5982;&#x679C;&#x662F;0xCC&#x8F6F;&#x4EF6;&#x65AD;&#x70B9;&#x5219;&#x89E6;&#x53D1;BreakpointException&#xFF0C;&#x8BE5;&#x5F02;&#x5E38;&#x5904;&#x7406;&#x7A0B;&#x5E8F;&#x4E2D;&#x4F1A;&#x8BA9;tracee&#x505C;&#x4E0B;&#x6765;&#xFF0C;&#x5E76;&#x901A;&#x77E5;tracer&#x6765;&#x89C2;&#x5BDF;tracee&#x72B6;&#x6001;&#x3002;&#x901A;&#x8FC7;&#x8FD9;&#x79CD;&#x65B9;&#x5F0F;&#x6765;&#x5B9E;&#x73B0;&#x6E90;&#x7801;&#x884C;&#x7EA7;&#x522B;&#x7684;&#x6B65;&#x8FDB;&#x3002;</li>
-</ul>
-<p>stepin&#x548C;stepout&#x7684;&#x5B9E;&#x73B0;&#x4E5F;&#x9700;&#x8981;&#x81EA;&#x52A8;&#x9690;&#x5F0F;&#x521B;&#x5EFA;&#x65AD;&#x70B9;&#xFF1A;</p>
-<ul>
-<li>stepin, stepin&#x4E00;&#x4E2A;&#x51FD;&#x6570;&#x65F6;&#xFF0C;&#x9700;&#x8981;&#x5728;&#x51FD;&#x6570;&#x5165;&#x53E3;&#x5730;&#x5740;&#x5904;&#x6DFB;&#x52A0;&#x65AD;&#x70B9;&#xFF0C;&#x7136;&#x540E;continue&#x5230;&#x65AD;&#x70B9;&#x5904;&#xFF1B;</li>
-<li>stepout, &#x4ECE;&#x4E00;&#x4E2A;&#x51FD;&#x6570;&#x4E2D;stepout&#x65F6;&#xFF0C;&#x9700;&#x8981;&#x5728;&#x51FD;&#x6570;&#x8FD4;&#x56DE;&#x5730;&#x5740;&#x5904;&#x6DFB;&#x52A0;&#x65AD;&#x70B9;&#xFF0C;&#x7136;&#x540E;continue&#x5230;&#x65AD;&#x70B9;&#x5904;&#xFF1B;</li>
-</ul>
-<p><strong>&#x4E3A;&#x4E86;&#x65B9;&#x4FBF;&#x5728;&#x6E90;&#x7801;&#x7EA7;&#x522B;&#x8FDB;&#x884C;&#x8C03;&#x8BD5;&#xFF0C;&#x7B26;&#x53F7;&#x7EA7;&#x8C03;&#x8BD5;&#x5668;&#x4F1A;&#x9690;&#x5F0F;&#x5730;&#x81EA;&#x52A8;&#x521B;&#x5EFA;&#x65AD;&#x70B9;</strong>&#x3002;&#x8BBE;&#x60F3;&#x4E0B;&#xFF0C;&#x5982;&#x679C;&#x6CA1;&#x6709;next&#x81EA;&#x52A8;&#x5730;&#x65AD;&#x70B9;&#x7BA1;&#x7406;&#x673A;&#x5236;&#xFF0C;&#x8981;&#x5B9E;&#x73B0;&#x6267;&#x884C;&#x4E00;&#x884C;&#x6E90;&#x7801;&#x7684;&#x64CD;&#x4F5C;&#xFF0C;&#x6211;&#x4EEC;&#x8FD8;&#x9700;&#x8981;&#x624B;&#x52A8;&#x8D70;&#x8BFB;&#x4E0B;&#x4EE3;&#x7801;&#x5224;&#x65AD;&#x4E0B;&#x4E0B;&#x4E00;&#x884C;&#x6E90;&#x7801;&#x4F4D;&#x7F6E;&#x662F;&#x8DF3;&#x8F6C;&#x5230;line10&#x8FD8;&#x662F;line20&#xFF0C;&#x7136;&#x540E;&#x518D;&#x624B;&#x52A8;&#x6DFB;&#x52A0;&#x65AD;&#x70B9;&#xFF0C;&#x518D;continue &#x2026;&#x2026; &#x8FD9;&#x5F97;&#x591A;&#x4E0D;&#x65B9;&#x4FBF;&#x3002;</p>
-<h3 id="&#x9690;&#x5F0F;&#x65AD;&#x70B9;&#x7EC6;&#x5206;">&#x9690;&#x5F0F;&#x65AD;&#x70B9;&#x7EC6;&#x5206;</h3>
-<p>&#x4E3A;&#x4E86;&#x66F4;&#x597D;&#x5730;&#x8FDB;&#x884C;&#x65AD;&#x70B9;&#x7BA1;&#x7406;&#xFF0C;&#x9700;&#x8981;&#x533A;&#x5206;&#x4EBA;&#x5DE5;&#x624B;&#x52A8;&#x521B;&#x5EFA;&#x3001;&#x9690;&#x5F0F;&#x81EA;&#x52A8;&#x521B;&#x5EFA;&#x7684;&#x65AD;&#x70B9;&#xFF0C;&#x5BF9;&#x540E;&#x8005;&#x8FD8;&#x9700;&#x8981;&#x518D;&#x8FDB;&#x4E00;&#x6B65;&#x7EC6;&#x5206;&#x5176;&#x521B;&#x5EFA;&#x7684;&#x60C5;&#x666F;&#x3001;&#x539F;&#x56E0;&#x3002;&#x5F53;&#x4E0A;&#x8FF0;&#x4E24;&#x7C7B;&#x65AD;&#x70B9;&#x5728;&#x540C;&#x4E00;&#x4E2A;&#x6E90;&#x7801;&#x4F4D;&#x7F6E;&#x591A;&#x6B21;&#x6DFB;&#x52A0;&#x65F6;&#x3001;&#x91CD;&#x53E0;&#x65F6;&#xFF0C;&#x6211;&#x4EEC;&#x9700;&#x8981;&#x7CBE;&#x7EC6;&#x5316;&#x63A7;&#x5236;&#x8FD9;&#x4E2A;&#x65AD;&#x70B9;&#x7684;&#x884C;&#x4E3A;&#x3002;</p>
-<pre><code class="lang-go"><span class="hljs-comment">// BreakpointKind determines the behavior of debugger when the breakpoint is reached.</span>
-<span class="hljs-keyword">type</span> BreakpointKind <span class="hljs-keyword">uint16</span>
-
-<span class="hljs-keyword">const</span> (
-    <span class="hljs-comment">// &#x7528;&#x6237;&#x6267;&#x884C;break&#x547D;&#x4EE4;&#x521B;&#x5EFA;&#x7684;&#x65AD;&#x70B9;</span>
-    UserBreakpoint BreakpointKind = (<span class="hljs-number">1</span> &lt;&lt; <span class="hljs-literal">iota</span>)
-    <span class="hljs-comment">// &#x7528;&#x6237;&#x6267;&#x884C;next&#x547D;&#x4EE4;&#x65F6;&#x9690;&#x5F0F;&#x521B;&#x5EFA;&#x7684;&#x65AD;&#x70B9;</span>
-    NextBreakpoint
-    <span class="hljs-comment">// ...</span>
-    NextDeferBreakpoint
-    <span class="hljs-comment">// ...</span>
-    StepBreakpoint
-    <span class="hljs-comment">// ...</span>
-    WatchOutOfScopeBreakpoint
-    <span class="hljs-comment">// ...</span>
-    StackResizeBreakpoint
-    <span class="hljs-comment">// ...</span>
-    PluginOpenBreakpoint
-    <span class="hljs-comment">// &#x7528;&#x6237;&#x6267;&#x884C;stepin&#x547D;&#x4EE4;&#x65F6;&#x9690;&#x5F0F;&#x521B;&#x5EFA;&#x7684;&#x65AD;&#x70B9;</span>
-    StepIntoNewProcBreakpoint
-    <span class="hljs-comment">// ...</span>
-    NextInactivatedBreakpoint
-    <span class="hljs-comment">// ...</span>
-    StepIntoRangeOverFuncBodyBreakpoint
-
-    <span class="hljs-comment">// &#x8BE5;bitset&#x8868;&#x793A;&#x6B65;&#x8FDB;&#x64CD;&#x4F5C;&#x65AD;&#x70B9;&#x7684;&#x6240;&#x6709;&#x7C7B;&#x578B;</span>
-    steppingMask = NextBreakpoint | NextDeferBreakpoint | StepBreakpoint | StepIntoNewProcBreakpoint | NextInactivatedBreakpoint | StepIntoRangeOverFuncBodyBreakpoint
-)
-</code></pre>
+<p>&#x7528;&#x4F4D;&#x96C6;&#x800C;&#x4E0D;&#x662F;&#x679A;&#x4E3E;&#xFF0C;&#x662F;&#x4E3A;&#x4E86;&#x8868;&#x8FBE;&quot;&#x540C;&#x65F6;&#x5C5E;&#x4E8E;&#x591A;&#x7C7B;&quot;&#x7684;&#x7EC4;&#x5408;&#x3002;&#x5224;&#x65AD;&quot;&#x80FD;&#x4E0D;&#x80FD;&#x91CD;&#x53E0;&quot;&#x53EA;&#x505A;&#x4E00;&#x6B21;&#x4F4D;&#x4E0E;&#xFF08;<code>pkg/proc/breakpoints.go:31</code>&#xFF09;&#xFF1A;<code>kind&amp;steppingMask != 0</code>&#x3002;<code>breakpoints_test.go:36</code> &#x7684;&#x5355;&#x6D4B;&#x7ED9;&#x51FA;&#x5224;&#x5B9A;&#x8868;&#xFF1A;<code>User</code>&#x3001;<code>Tracepoint</code>&#x3001;<code>Watch</code> &#x4E0D;&#x53EF;&#x91CD;&#x53E0;&#xFF0C;<code>Next</code>&#x3001;<code>Step</code> &#x53EF;&#x4EE5;&#xFF0C;<code>Next|User</code> &#x8FD9;&#x79CD;&#x7EC4;&#x5408;&#x4E5F;&#x7B97;&quot;&#x53EF;&#x4EE5;&quot;&#x3002;</p>
 <h3 id="&#x903B;&#x8F91;&#x65AD;&#x70B9;-vs-&#x7269;&#x7406;&#x65AD;&#x70B9;">&#x903B;&#x8F91;&#x65AD;&#x70B9; vs &#x7269;&#x7406;&#x65AD;&#x70B9;</h3>
-<p>&#x6211;&#x4EEC;&#x671F;&#x671B;&#x5728;&#x6307;&#x5B9A;&#x7684;&#x4E00;&#x4E2A;&#x6E90;&#x4EE3;&#x7801;&#x4F4D;&#x7F6E;&#x5904;&#x6DFB;&#x52A0;&#x65AD;&#x70B9;&#xFF0C;&#x5728;&#x4E2A;&#x522B;&#x7279;&#x6B8A;&#x573A;&#x666F;&#x4E0B;&#xFF0C;&#x4E3A;&#x4E86;&#x8FBE;&#x5230;&#x8FD9;&#x4E2A;&#x65AD;&#x70B9;&#x6548;&#x679C;&#xFF0C;&#x6211;&#x4EEC;&#x8981;&#x5728;&#x591A;&#x4E2A;&#x4E0D;&#x540C;&#x673A;&#x5668;&#x6307;&#x4EE4;&#x5730;&#x5740;&#x5904;&#x6DFB;&#x52A0;&#x65AD;&#x70B9;&#x3002;</p>
-<p>&#x8003;&#x8651;&#x5982;&#x4E0B;&#x51E0;&#x79CD;&#x5E38;&#x89C1;&#x60C5;&#x51B5;&#xFF1A;</p>
-<ul>
-<li>Go&#x6CDB;&#x578B;&#x51FD;&#x6570; <code>func Add[T ~int|~int32|~int64](a, b T) T {return a+b;}</code>&#xFF0C;&#x5982;&#x679C;&#x7A0B;&#x5E8F;&#x4E2D;&#x4F7F;&#x7528;&#x4E86; <code>Add(1,2), Add(uint(1), uint(2))</code> &#x90A3;&#x4E48;&#x8FD9;&#x4E2A;&#x6CDB;&#x578B;&#x51FD;&#x6570;&#x5C31;&#x4F1A;&#x4E3A;int&#x3001;uint&#x5206;&#x522B;&#x5B9E;&#x4F8B;&#x5316;&#x4E24;&#x4E2A;&#x51FD;&#x6570;&#xFF08;&#x4E86;&#x89E3;&#x4E0B;Go&#x6CDB;&#x578B;&#x51FD;&#x6570;&#x5B9E;&#x73B0;&#x65B9;&#x6848;&#xFF0C;gcshaped stenciling&#xFF09;&#x3002;&#x7EE7;&#x7EED;&#x8F6C;&#x6210;&#x673A;&#x5668;&#x6307;&#x4EE4;&#x540E;&#xFF0C;&#x6CDB;&#x578B;&#x51FD;&#x6570;&#x5185;&#x540C;&#x4E00;&#x4E2A;&#x6E90;&#x7801;&#x884C;&#x81EA;&#x7136;&#x5C31;&#x5BF9;&#x5E94;&#x7740;&#x4E24;&#x4E2A;&#x5730;&#x5740;&#xFF08;&#x4E00;&#x4E2A;&#x662F;int&#x7C7B;&#x578B;&#x5B9E;&#x4F8B;&#x5316;&#x4F4D;&#x7F6E;&#xFF0C;&#x4E00;&#x4E2A;&#x662F;uint&#x7C7B;&#x578B;&#x5B9E;&#x4F8B;&#x5316;&#x4F4D;&#x7F6E;&#xFF09;&#x3002;</li>
-<li>&#x5BF9;&#x4E8E;&#x51FD;&#x6570;&#x5185;&#x8054;&#xFF0C;&#x5176;&#x5B9E;&#x4E5F;&#x5B58;&#x5728;&#x7C7B;&#x4F3C;&#x7684;&#x60C5;&#x51B5;&#x3002;&#x6EE1;&#x8DB3;&#x5185;&#x8054;&#x89C4;&#x5219;&#x7684;&#x5C0F;&#x51FD;&#x6570;&#xFF0C;&#x5728;&#x591A;&#x4E2A;&#x6E90;&#x7801;&#x4F4D;&#x7F6E;&#x591A;&#x6B21;&#x8C03;&#x7528;&#xFF0C;&#x7F16;&#x8BD1;&#x5668;&#x5C06;&#x5176;&#x5185;&#x8054;&#x5904;&#x7406;&#x540E;&#xFF0C;&#x51FD;&#x6570;&#x4F53;&#x5185;&#x540C;&#x4E00;&#x884C;&#x6E90;&#x7801;&#x5BF9;&#x5E94;&#x7684;&#x6307;&#x4EE4;&#x88AB;&#x590D;&#x5236;&#x5230;&#x591A;&#x4E2A;&#x8C03;&#x7528;&#x4F4D;&#x7F6E;&#x5904;&#xFF0C;&#x4E5F;&#x5B58;&#x5728;&#x540C;&#x4E00;&#x4E2A;&#x6E90;&#x7801;&#x884C;&#x5BF9;&#x5E94;&#x591A;&#x4E2A;&#x5730;&#x5740;&#x7684;&#x60C5;&#x51B5;&#x3002;</li>
-</ul>
-<p>&#x5B9E;&#x9645;&#x4E0A;&#x6211;&#x4EEC;&#x6267;&#x884C; <code>break locspec</code> &#x6DFB;&#x52A0;&#x65AD;&#x70B9;&#x7684;&#x65F6;&#x5019;&#xFF0C;&#x6211;&#x4EEC;&#x538B;&#x6839;&#x4E0D;&#x4F1A;&#x53BB;&#x8003;&#x8651;&#x6CDB;&#x578B;&#x51FD;&#x6570;&#x5982;&#x4F55;&#x53BB;&#x5B9E;&#x4F8B;&#x5316;&#x6210;&#x591A;&#x4E2A;&#x3001;&#x54EA;&#x4E9B;&#x51FD;&#x6570;&#x4F1A;&#x88AB;&#x5185;&#x8054;&#x3002;&#x5373;&#x4F7F;&#x77E5;&#x9053;&#x4E5F;&#x80AF;&#x5B9A;&#x4E0D;&#x60F3;&#x7528;&#x6CDB;&#x578B;&#x51FD;&#x6570;&#x5B9E;&#x4F8B;&#x5316;&#x540E;&#x7684;&#x6307;&#x4EE4;&#x5730;&#x5740;&#x3001;&#x51FD;&#x6570;&#x5185;&#x8054;&#x540E;&#x7684;&#x5730;&#x5740;&#x53BB;&#x9010;&#x4E2A;&#x8BBE;&#x7F6E;&#x65AD;&#x70B9; &#x2026;&#x2026; &#x56E0;&#x4E3A;&#x8FD9;&#x6837;&#x975E;&#x5E38;&#x4E0D;&#x65B9;&#x4FBF;&#x3002;</p>
-<p><strong>&#x201C;&#x5728;1&#x4E2A;&#x6E90;&#x7801;&#x4F4D;&#x7F6E;&#x6DFB;&#x52A0;&#x65AD;&#x70B9;&#xFF0C;&#x5B9E;&#x9645;&#x4E0A;&#x9700;&#x8981;&#x5728;&#x6CDB;&#x578B;&#x5B9E;&#x4F8B;&#x5316;&#x3001;&#x5185;&#x8054;&#x540E;&#x7684;&#x591A;&#x4E2A;&#x6307;&#x4EE4;&#x5730;&#x5740;&#x5904;&#x521B;&#x5EFA;&#x65AD;&#x70B9;&#x201D;</strong>&#xFF0C;&#x4E3A;&#x4E86;&#x63CF;&#x8FF0;&#x8FD9;&#x79CD;&#x5173;&#x7CFB;&#xFF0C;&#x5C31;&#x6709;&#x4E86;<strong>&#x201C;&#x903B;&#x8F91;&#x65AD;&#x70B9;&#x201D; &#x548C; &#x201C;&#x7269;&#x7406;&#x65AD;&#x70B9;&#x201D;</strong> &#x7684;&#x6982;&#x5FF5;&#xFF1A;</p>
-<ul>
-<li>&#x903B;&#x8F91;&#x65AD;&#x70B9;&#xFF1A;<code>break &#x6E90;&#x7801;&#x4F4D;&#x7F6E;</code>&#xFF0C;&#x901A;&#x8FC7;&#x8FD9;&#x79CD;&#x65B9;&#x5F0F;&#x521B;&#x5EFA;&#x65AD;&#x70B9;&#xFF0C;&#x4F1A;&#x5728;&#x5BF9;&#x5E94;&#x6E90;&#x7801;&#x4F4D;&#x7F6E;&#x5904;&#x521B;&#x5EFA;1&#x4E2A;&#x903B;&#x8F91;&#x65AD;&#x70B9;&#xFF1B;</li>
-<li>&#x7269;&#x7406;&#x65AD;&#x70B9;&#xFF1A;&#x903B;&#x8F91;&#x65AD;&#x70B9;&#x5F3A;&#x8C03;&#x7684;&#x662F;&#x6E90;&#x4EE3;&#x7801;&#x4F4D;&#x7F6E;&#xFF0C;&#x7269;&#x7406;&#x65AD;&#x70B9;&#x5F3A;&#x8C03;&#x7684;&#x662F;&#x5E95;&#x5C42;&#x5B9E;&#x73B0;&#x65F6;&#x8981;&#x7528;&#x65AD;&#x70B9;&#x6307;&#x4EE4;0xCC&#x8FDB;&#x884C;&#x6307;&#x4EE4;patch&#xFF0C;&#x4E00;&#x4E2A;&#x903B;&#x8F91;&#x65AD;&#x70B9;&#x5BF9;&#x5E94;&#x7740;&#x81F3;&#x5C11;1&#x4E2A;&#x7269;&#x7406;&#x65AD;&#x70B9;&#x3002;
-&#x6CDB;&#x578B;&#x51FD;&#x6570;&#x591A;&#x6B21;&#x5B9E;&#x4F8B;&#x5316;&#x3001;&#x6EE1;&#x8DB3;&#x5185;&#x8054;&#x89C4;&#x5219;&#x7684;&#x51FD;&#x6570;&#x591A;&#x6B21;&#x5185;&#x8054;&#x65F6;&#xFF0C;1&#x4E2A;&#x903B;&#x8F91;&#x65AD;&#x70B9;&#x4F1A;&#x5BF9;&#x5E94;&#x7740;&#x591A;&#x4E2A;&#x7269;&#x7406;&#x65AD;&#x70B9;&#x3002;</li>
-</ul>
-<p>&#x5B9E;&#x9645;&#x65E5;&#x5E38;&#x8C03;&#x8BD5;&#x8FC7;&#x7A0B;&#x4E2D;&#xFF0C;&#x6211;&#x4EEC;&#x8BF4;&#x201C;&#x6DFB;&#x52A0;&#x65AD;&#x70B9;&#x201D;&#x5F3A;&#x8C03;&#x7684;&#x662F;&#x66F4;&#x5BB9;&#x6613;&#x611F;&#x77E5;&#x7684;&#x201C;&#x903B;&#x8F91;&#x65AD;&#x70B9;&#x201D;&#xFF0C;&#x5E95;&#x5C42;&#x5B9E;&#x73B0;&#x65F6;&#x4F1A;&#x6D89;&#x53CA;1&#x4E2A;&#x6216;&#x591A;&#x4E2A;&#x201C;&#x7269;&#x7406;&#x65AD;&#x70B9;&#x201D;&#x7684;&#x521B;&#x5EFA;&#x3002;</p>
-<h3 id="&#x65AD;&#x70B9;&#x91CD;&#x53E0;&#x7BA1;&#x7406;-breaklet">&#x65AD;&#x70B9;&#x91CD;&#x53E0;&#x7BA1;&#x7406; breaklet</h3>
-<p>&#x5148;&#x4E3E;&#x4E2A;&#x4F8B;&#x5B50;&#xFF0C;&#x6BD4;&#x5982;&#x6709;&#x4E0B;&#x9762;&#x4EE3;&#x7801;&#x7247;&#x6BB5;: &#x5047;&#x5B9A;&#x5F53;&#x524D;&#x6211;&#x4EEC;&#x73B0;&#x5728;&#x505C;&#x5728;11&#x884C;&#x8FD9;&#x4E2A;&#x4F4D;&#x7F6E;&#xFF0C;&#x73B0;&#x5728;&#x6211;&#x4EEC;&#x6267;&#x884C; <code>break 12</code> &#x90A3;&#x4E48;&#x5C06;&#x4F1A;&#x5728;12&#x884C;&#x521B;&#x5EFA;&#x4E00;&#x4E2A;&#x903B;&#x8F91;&#x65AD;&#x70B9;&#xFF0C;&#x5BF9;&#x5E94;&#x7684;&#x4E5F;&#x4F1A;&#x521B;&#x5EFA;1&#x4E2A;&#x7269;&#x7406;&#x65AD;&#x70B9;&#xFF0C;&#x7136;&#x540E;&#x6211;&#x4EEC;&#x6267;&#x884C; <code>next</code>&#x64CD;&#x4F5C;&#x6765;&#x9010;&#x6E90;&#x7801;&#x884C;&#x6267;&#x884C;&#x3002;next&#x64CD;&#x4F5C;&#x4F1A;&#x786E;&#x5B9A;&#x5F53;&#x524D;&#x51FD;&#x6570;&#x8303;&#x56F4;&#xFF0C;&#x5E76;&#x4E3A;&#x51FD;&#x6570;&#x5185;&#x6240;&#x6709;&#x6307;&#x4EE4;&#x5730;&#x5740;&#x5BF9;&#x5E94;&#x7684;lineEntry.IsStmt&#x7684;&#x6307;&#x4EE4;&#x5730;&#x5740;&#x5904;&#x589E;&#x52A0;&#x4E00;&#x4E2A;&#x65AD;&#x70B9;&#xFF0C;12&#x884C;&#x4E5F;&#x4E0D;&#x4F8B;&#x5916;&#x3002;</p>
-<p>&#x6B64;&#x65F6;&#xFF0C;&#x5728;12&#x884C;&#x5C31;&#x51FA;&#x73B0;&#x4E86;&#x4E24;&#x4E2A;&#x521B;&#x5EFA;&#x903B;&#x8F91;&#x65AD;&#x70B9;&#x7684;&#x64CD;&#x4F5C;&#xFF0C;&#x4E00;&#x4E2A;&#x662F;&#x4EBA;&#x4E3A; <code>break 12</code>&#x8BBE;&#x7F6E;&#x7684;&#xFF0C;&#x4E00;&#x4E2A;&#x662F; <code>next</code> &#x9690;&#x5F0F;&#x521B;&#x5EFA;&#x7684;&#x3002;&#x8FD9;&#x91CC;&#x7684;&#x4E24;&#x4E2A;&#x903B;&#x8F91;&#x65AD;&#x70B9;&#xFF0C;&#x6700;&#x7EC8;&#x4E5F;&#x662F;&#x8981;&#x53BB;&#x8BBE;&#x7F6E;&#x7269;&#x7406;&#x65AD;&#x70B9;&#x7684;&#xFF0C;&#x4F46;&#x662F;&#x6211;&#x4EEC;&#x600E;&#x4E48;&#x660E;&#x786E;&#x8868;&#x793A;&#x8FD9;&#x4E2A;&#x5730;&#x5740;&#x5904;&#x5B9E;&#x9645;&#x4E0A;&#x662F;&#x6709;&#x4E24;&#x4E2A;&#x201C;&#x7269;&#x7406;&#x65AD;&#x70B9;&#x201D;&#x53D1;&#x751F;&#x4E86;&#x91CD;&#x53E0;&#x5462;&#xFF1F;</p>
-<pre><code class="lang-go">   <span class="hljs-number">10</span> <span class="hljs-keyword">for</span> {
-=&gt; <span class="hljs-number">11</span>     i++
-   <span class="hljs-number">12</span>     <span class="hljs-built_in">println</span>(i)
-   <span class="hljs-number">13</span> }
-</code></pre>
-<p>&#x91CD;&#x53E0;&#x610F;&#x5473;&#x7740;&#x4EC0;&#x4E48;&#x5462;&#xFF1F;&#x7269;&#x7406;&#x65AD;&#x70B9;&#x6700;&#x7EC8;&#x662F;&#x5426;&#x751F;&#x6548;&#xFF0C;&#x9700;&#x8981;&#x7EFC;&#x5408;&#x91CD;&#x53E0;&#x7684;&#x591A;&#x4E2A;&#x65AD;&#x70B9;&#x7684;&#x521B;&#x5EFA;&#x903B;&#x8F91;&#x3001;&#x65AD;&#x70B9;&#x6FC0;&#x6D3B;&#x6761;&#x4EF6;&#x6765;&#x5224;&#x65AD;&#x3002;&#x4E3E;&#x4E2A;&#x4F8B;&#x5B50;&#xFF0C;&#x6BD4;&#x5982;&#x67D0;&#x4E2A;&#x903B;&#x8F91;&#x65AD;&#x70B9;&#x547D;&#x4E2D;n&#x6B21;&#x540E;&#x624D;&#x89E6;&#x53D1;&#x6FC0;&#x6D3B;&#xFF0C;&#x6216;&#x8005;&#x547D;&#x4E2D;&#x8D85;&#x8FC7;m&#x6B21;&#x540E;&#x5C31;&#x4E0D;&#x518D;&#x6FC0;&#x6D3B;&#xFF0C;&#x8C03;&#x8BD5;&#x671F;&#x95F4;&#x6267;&#x884C;&#x5230;&#x6B64;&#x65AD;&#x70B9;&#x65F6;tracee&#x4E5F;&#x505C;&#x4E0B;&#x4E86;&#xFF0C;&#x4F46;&#x662F;tracer&#x53D1;&#x73B0;&#x6761;&#x4EF6;&#x4E0D;&#x6EE1;&#x8DB3;&#x65AD;&#x70B9;&#x6FC0;&#x6D3B;&#x6761;&#x4EF6;&#xFF0C;tracer&#x4FBF;&#x4F1A;&#x6267;&#x884C;PTRACE_CONT&#x64CD;&#x4F5C;&#x6062;&#x590D;tracee&#x6267;&#x884C;&#x3002;&#x4F46;&#x662F;&#xFF0C;&#x5047;&#x5982;&#x5F53;&#x524D;&#x65AD;&#x70B9;&#x4F4D;&#x7F6E;&#x6709;next&#x9690;&#x5F0F;&#x521B;&#x5EFA;&#x7684;&#x65AD;&#x70B9;&#xFF0C;&#x90A3;&#x4E48;&#x5B9E;&#x9645;&#x4E0A;&#x8FD9;&#x4E2A;&#x65AD;&#x70B9;&#x5904;&#x8FD8;&#x662F;&#x5E94;&#x8BE5;&#x505C;&#x4E0B;&#x6765;&#xFF0C;&#x56E0;&#x4E3A;next&#x64CD;&#x4F5C;&#x8BBE;&#x8BA1;&#x9884;&#x671F;&#x5C31;&#x662F;&#x5982;&#x6B64;&#xFF0C;&#x5B83;&#x6BD4;&#x6761;&#x4EF6;&#x65AD;&#x70B9;&#x7684;&#x6761;&#x4EF6;&#x5224;&#x65AD;&#x4F18;&#x5148;&#x7EA7;&#x8FD8;&#x8981;&#x9AD8;&#x3002;</p>
-<p>&#x90A3;&#x600E;&#x4E48;&#x63CF;&#x8FF0;&#x8FD9;&#x79CD;&#x540C;&#x4E00;&#x4E2A;&#x7269;&#x7406;&#x65AD;&#x70B9;&#x5904;&#x5B58;&#x5728;&#x591A;&#x4E2A;&#x65AD;&#x70B9;&#x7684;&#x91CD;&#x53E0;&#x5462;&#xFF1F;&#x8FD9;&#x5C31;&#x8981;&#x5F15;&#x5165; <code>Breaklet</code> &#x62BD;&#x8C61;&#x3002;</p>
-<p>OK&#xFF0C;&#x622A;&#x6B62;&#x5230;&#x8FD9;&#x91CC;&#xFF0C;&#x6211;&#x4EEC;&#x53EF;&#x4EE5;&#x629B;&#x51FA;&#x903B;&#x8F91;&#x65AD;&#x70B9;&#x3001;&#x7269;&#x7406;&#x65AD;&#x70B9;&#x3001;Breaklet&#x4E09;&#x8005;&#x7684;&#x5C42;&#x6B21;&#x5173;&#x7CFB;&#x4E86;&#xFF1A;</p>
-<pre><code class="lang-go"><span class="hljs-comment">// 1&#x4E2A;&#x903B;&#x8F91;&#x65AD;&#x70B9;&#x5305;&#x542B;&#x591A;&#x4E2A;&#x7269;&#x7406;&#x65AD;&#x70B9;&#xFF0C;&#x89E3;&#x51B3;&#x7684;&#x662F;&#x6CDB;&#x578B;&#x51FD;&#x6570;&#x3001;&#x51FD;&#x6570;&#x5185;&#x8054;&#x60C5;&#x51B5;&#x4E0B;&#xFF0C;</span>
-<span class="hljs-comment">// &#x4E00;&#x4E2A;&#x6E90;&#x7801;&#x4F4D;&#x7F6E;&#x5904;&#x6DFB;&#x52A0;&#x903B;&#x8F91;&#x65AD;&#x70B9;&#x5BF9;&#x5E94;&#x591A;&#x4E2A;&#x673A;&#x5668;&#x6307;&#x4EE4;&#x4F4D;&#x7F6E;&#x6DFB;&#x52A0;&#x7269;&#x7406;&#x65AD;&#x70B9;&#x7684;&#x95EE;&#x9898;</span>
-<span class="hljs-keyword">type</span> LogicalBreakpoint <span class="hljs-keyword">struct</span> {
-    breakpoints []*Breakpoint
-    ...
-}
-
-<span class="hljs-comment">// 1&#x4E2A;&#x7269;&#x7406;&#x591A;&#x70B9;&#x5305;&#x542B;&#x81F3;&#x5C11;1&#x4E2A;breaklets&#xFF0C;&#x89E3;&#x51B3;&#x7684;&#x662F;&#x63CF;&#x8FF0;&#x591A;&#x4E2A;&#x65AD;&#x70B9;&#x5728;&#x540C;&#x4E00;&#x4E2A;&#x7269;&#x7406;&#x5730;&#x5740;&#x5904;&#x91CD;&#x53E0;&#x7684;&#x95EE;&#x9898;</span>
+<p>&#x7528;&#x6237;&#x8BF4;&#x7684;&#x662F;&quot;&#x6E90;&#x7801;&#x4F4D;&#x7F6E;&quot;&#xFF0C;&#x673A;&#x5668;&#x8BA4;&#x7684;&#x662F;&quot;&#x6307;&#x4EE4;&#x5730;&#x5740;&quot;&#xFF0C;&#x4E2D;&#x95F4;&#x9694;&#x7740;&#x7F16;&#x8BD1;&#x5668;&#x7684;&#x4F18;&#x5316;&#x3002;&#x6700;&#x5178;&#x578B;&#x7684;&#x662F;&#x6CDB;&#x578B;&#xFF1A;<code>func Add[T ~int|~int64](a, b T) T</code> &#x88AB; <code>Add(1, 2)</code> &#x548C; <code>Add(int64(1), int64(2))</code> &#x4F7F;&#x7528;&#x540E;&#xFF0C;&#x4F1A;&#x4E3A;&#x6BCF;&#x79CD;&#x7C7B;&#x578B;&#x5404;&#x5B9E;&#x4F8B;&#x5316;&#x4E00;&#x4EFD;&#xFF0C;&#x540C;&#x4E00;&#x4E2A;&#x6E90;&#x7801;&#x884C;&#x5BF9;&#x5E94;&#x4E24;&#x4E2A;&#x5730;&#x5740;&#x3002;&#x5185;&#x8054;&#x540C;&#x7406;&#xFF1A;&#x5C0F;&#x51FD;&#x6570;&#x88AB;&#x5185;&#x8054;&#x5230;&#x591A;&#x4E2A;&#x8C03;&#x7528;&#x70B9;&#xFF0C;&#x51FD;&#x6570;&#x4F53;&#x5185;&#x7684;&#x540C;&#x4E00;&#x884C;&#x6307;&#x4EE4;&#x88AB;&#x590D;&#x5236;&#x591A;&#x4EFD;&#x3002;</p>
+<p>&#x7528;&#x6237;&#x5F53;&#x7136;&#x4E0D;&#x60F3;&#x7ED9;&#x6BCF;&#x4E2A;&#x526F;&#x672C;&#x5355;&#x72EC;&#x4E0B;&#x65AD;&#x70B9;&#xFF0C;&#x6240;&#x4EE5;&#x9700;&#x8981;&#x4E24;&#x5C42;&#x62BD;&#x8C61;&#xFF1A;<strong>&#x903B;&#x8F91;&#x65AD;&#x70B9;</strong>&#x662F;&#x7528;&#x6237;&#x770B;&#x5230;&#x7684;&#x90A3;&#x6761;&#x8BB0;&#x5F55;&#xFF0C;&#x5E26;&#x7F16;&#x53F7;&#x3001;&#x540D;&#x79F0;&#x3001;&#x4F4D;&#x7F6E;&#x63CF;&#x8FF0;&#x3001;&#x6761;&#x4EF6;&#x3001;&#x547D;&#x4E2D;&#x8BA1;&#x6570;&#xFF1B;<strong>&#x7269;&#x7406;&#x65AD;&#x70B9;</strong>&#x662F;&#x771F;&#x6B63;&#x5199;&#x8FDB;&#x76EE;&#x6807;&#x8FDB;&#x7A0B;&#x5185;&#x5B58;&#x7684;&#x4E00;&#x4E2A; <code>0xCC</code> &#x8865;&#x4E01;&#xFF0C;&#x6309;&#x6307;&#x4EE4;&#x5730;&#x5740;&#x7D22;&#x5F15;&#x3002;&#x4E24;&#x5C42;&#x5206;&#x522B;&#x843D;&#x5728; <code>pkg/proc</code> &#x4E0E; <code>pkg/target</code>&#xFF1A;</p>
+<pre><code class="lang-go"><span class="hljs-comment">// pkg/proc/breakpoints.go:48 &#x2014;&#x2014; &#x903B;&#x8F91;&#x65AD;&#x70B9;</span>
 <span class="hljs-keyword">type</span> Breakpoint <span class="hljs-keyword">struct</span> {
-    breaklets []*Breaklet
-    ...
+    ID       <span class="hljs-keyword">uint64</span>
+    Name     <span class="hljs-keyword">string</span>
+    Loc      <span class="hljs-keyword">string</span> <span class="hljs-comment">// locspec &#x539F;&#x6587;</span>
+    Addr     <span class="hljs-keyword">uint64</span> <span class="hljs-comment">// &#x89E3;&#x6790;&#x540E;&#x7684;&#x6307;&#x4EE4;&#x5730;&#x5740;&#xFF08;&#x5355;&#x5730;&#x5740;&#xFF09;</span>
+    File     <span class="hljs-keyword">string</span>
+    Line     <span class="hljs-keyword">int</span>
+    Cond     <span class="hljs-keyword">string</span>
+    Kind     BreakpointKind
+    HitCount <span class="hljs-keyword">uint64</span>
+    Enabled  <span class="hljs-keyword">bool</span>
 }
 
-<span class="hljs-comment">// Breaklet&#x8868;&#x793A;&#x591A;&#x4E2A;&#x5728;&#x540C;&#x4E00;&#x4E2A;&#x7269;&#x7406;&#x65AD;&#x70B9;&#x5904;&#x91CD;&#x53E0;&#x7684;&#x591A;&#x4E2A;&#x65AD;&#x70B9;&#x4E4B;&#x4E00;</span>
-<span class="hljs-keyword">type</span> Breaklet <span class="hljs-keyword">struct</span> {
-    <span class="hljs-comment">// &#x8868;&#x793A;&#x662F;&#x5426;&#x662F;&#x4E00;&#x4E2A;&#x6B65;&#x8FDB;&#x65AD;&#x70B9;&#xFF08;next&#x3001;step&#xFF09;</span>
-    Kind      BreakpointKind
-
-    <span class="hljs-comment">// &#x5F53;&#x524D;&#x7269;&#x7406;&#x65AD;&#x70B9;&#x5F52;&#x5C5E;&#x7684;&#x903B;&#x8F91;&#x65AD;&#x70B9;&#x7684;ID</span>
-    LogicalID <span class="hljs-keyword">int</span>
-
-    <span class="hljs-comment">// &#x5982;&#x679C;&#x4E0D;&#x4E3A;nil&#xFF0C;Cond&#x8868;&#x8FBE;&#x5F0F;&#x6C42;&#x503C;&#x4E3A;true&#x65F6;&#x8BE5;&#x65AD;&#x70B9;&#x624D;&#x4F1A;&#x6FC0;&#x6D3B;&#xFF0C;</span>
-    <span class="hljs-comment">// &#x4E0D;&#x6FC0;&#x6D3B;&#x7684;&#x610F;&#x601D;&#x5C31;&#x662F;&#x8C03;&#x8BD5;&#x5668;&#x4F1A;&#x53D1;&#x73B0;tracee&#x89E6;&#x53D1;&#x65AD;&#x70B9;&#x540E;&#xFF0C;&#x4F1A;&#x4E3B;&#x52A8;&#x6267;&#x884C;continue&#x8BA9;tracee&#x7EE7;&#x7EED;&#x6267;&#x884C;</span>
-    Cond      ast.Expr
-
-    <span class="hljs-comment">// &#x5F53;&#x8FD9;&#x4E2A;breaklet&#x7684;&#x6240;&#x6709;&#x6761;&#x4EF6;&#x90FD;&#x6EE1;&#x8DB3;&#x65F6;&#xFF0C;&#x89E6;&#x53D1;&#x8FD9;&#x4E2A;&#x56DE;&#x8C03;&#xFF0C;&#x8FD9;&#x4E2A;&#x56DE;&#x8C03;&#x903B;&#x8F91;&#x5141;&#x8BB8;&#x5305;&#x542B;&#x5E26;&#x526F;&#x4F5C;&#x7528;&#x7684;&#x903B;&#x8F91;&#xFF0C;</span>
-    <span class="hljs-comment">// &#x8FD4;&#x56DE;true&#x65F6;&#x8868;&#x793A;&#x8FD9;&#x4E2A;&#x65AD;&#x70B9;&#x662F;active&#x72B6;&#x6001;</span>
-    callback <span class="hljs-keyword">func</span>(th Thread, p *Target) (<span class="hljs-keyword">bool</span>, error)
-
-    ...
+<span class="hljs-comment">// pkg/target/breakpoint.go:11 &#x2014;&#x2014; &#x7269;&#x7406;&#x65AD;&#x70B9;</span>
+<span class="hljs-keyword">type</span> Breakpoint <span class="hljs-keyword">struct</span> {
+    ID      <span class="hljs-keyword">uint64</span>
+    Addr    <span class="hljs-keyword">uintptr</span>
+    Pos     <span class="hljs-keyword">string</span>
+    Orig    <span class="hljs-keyword">byte</span> <span class="hljs-comment">// &#x539F;&#x6307;&#x4EE4;&#x9996;&#x5B57;&#x8282;</span>
+    Enabled <span class="hljs-keyword">bool</span>
 }
 </code></pre>
-<p>Ok&#xFF0C;&#x7ED3;&#x5408;&#x4E0A;&#x9762;&#x4F2A;&#x4EE3;&#x7801;&#xFF0C;&#x73B0;&#x5728;&#x6211;&#x4EEC;&#x53EF;&#x4EE5;&#x7B80;&#x5355;&#x603B;&#x7ED3;&#x4E0B;&#xFF1A;</p>
+<p><strong>&#x8FD9;&#x91CC;&#x5FC5;&#x987B;&#x7EA0;&#x6B63;&#x4E00;&#x4E2A;&#x5E38;&#x89C1;&#x76F4;&#x89C9;&#x3002;</strong> &#x5F88;&#x591A;&#x6750;&#x6599;&#xFF08;&#x5305;&#x62EC; delve &#x7684;&#x8BBE;&#x8BA1;&#xFF09;&#x8BB2;&#x7684;&#x662F;&quot;1 &#x4E2A;&#x903B;&#x8F91;&#x65AD;&#x70B9; &#x2192; N &#x4E2A;&#x7269;&#x7406;&#x65AD;&#x70B9;&quot;&#xFF0C;&#x56E0;&#x4E3A;&#x4E00;&#x4E2A;&#x6E90;&#x7801;&#x4F4D;&#x7F6E;&#x53EF;&#x80FD;&#x5BF9;&#x5E94;&#x591A;&#x4E2A;&#x5730;&#x5740;&#x3002;godbgv2 &#x6B63;&#x597D;&#x76F8;&#x53CD;&#xFF1A;<code>Breakpoint.Addr</code> &#x662F;&#x5355;&#x4E2A; <code>uint64</code>&#xFF0C;<strong>&#x4E00;&#x4E2A;&#x903B;&#x8F91;&#x65AD;&#x70B9;&#x53EA;&#x5BF9;&#x5E94;&#x4E00;&#x4E2A;&#x7269;&#x7406;&#x65AD;&#x70B9;</strong>&#xFF1B;&#x591A;&#x5730;&#x5740;&#x88AB;&#x4E0A;&#x79FB;&#x5230;&#x521B;&#x5EFA;&#x9636;&#x6BB5;&#x2014;&#x2014;locspec &#x89E3;&#x6790;&#x51FA;&#x51E0;&#x4E2A;&#x5730;&#x5740;&#xFF0C;&#x5C31;&#x5EFA;&#x51E0;&#x6761;&#x903B;&#x8F91;&#x65AD;&#x70B9;&#xFF08;&#x5730;&#x5740;&#x5904;&#x5DF2;&#x6709;&#x65AD;&#x70B9;&#x65F6;&#x590D;&#x7528;&#xFF09;&#xFF0C;&#x6BCF;&#x6761;&#x5404;&#x5E26;&#x4E00;&#x4E2A;&#x7269;&#x7406;&#x65AD;&#x70B9;&#x3002;</p>
+<p>&#x521B;&#x5EFA;&#x5165;&#x53E3;&#x5728; <code>pkg/proc/location.go:99</code>&#xFF1A;&#x5148; <code>FindLocation</code>&#xFF0C;&#x547D;&#x540D;&#x65AD;&#x70B9;&#x82E5;&#x547D;&#x4E2D;&#x591A;&#x4E2A;&#x5730;&#x5740;&#x76F4;&#x63A5;&#x62D2;&#x7EDD;&#xFF0C;&#x7136;&#x540E;&#x9010;&#x5730;&#x5740; <code>createBreakpoint</code>&#xFF0C;&#x4EFB;&#x4E00;&#x5931;&#x8D25;&#x5C31;&#x56DE;&#x6EDA;&#x5DF2;&#x521B;&#x5EFA;&#x7684;&#xFF1A;</p>
+<pre><code class="lang-go">addrs, err := t.FindLocation(loc)
+<span class="hljs-comment">// &#x547D;&#x540D;&#x65AD;&#x70B9;&#x53EA;&#x80FD;&#x5BF9;&#x5E94;&#x4E00;&#x4E2A;&#x4F4D;&#x7F6E;&#xFF1A;&#x591A;&#x5730;&#x5740;&#x5171;&#x540D;&#x4F1A;&#x8BA9;&quot;&#x6309;&#x540D;&#x5F15;&#x7528;&quot;&#x4EA7;&#x751F;&#x6B67;&#x4E49;</span>
+<span class="hljs-keyword">if</span> name != <span class="hljs-string">&quot;&quot;</span> &amp;&amp; <span class="hljs-built_in">len</span>(addrs) &gt; <span class="hljs-number">1</span> {
+    <span class="hljs-keyword">return</span> <span class="hljs-literal">nil</span>, fmt.Errorf(<span class="hljs-string">&quot;breakpoint name %q cannot be used for %d locations&quot;</span>, name, <span class="hljs-built_in">len</span>(addrs))
+}
+bps := []*Breakpoint{}
+<span class="hljs-keyword">for</span> _, addr := <span class="hljs-keyword">range</span> addrs {
+    bp, err := t.createBreakpoint(addr, loc, UserBreakpoint)
+    <span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> {
+        <span class="hljs-keyword">for</span> _, created := <span class="hljs-keyword">range</span> bps { _, _ = t.ClearBreakpoint(created.ID) } <span class="hljs-comment">// &#x56DE;&#x6EDA;</span>
+        <span class="hljs-keyword">return</span> <span class="hljs-literal">nil</span>, err
+    }
+    bp.Name = name
+    bp.Cond = cond
+    bps = <span class="hljs-built_in">append</span>(bps, bp)
+}
+</code></pre>
+<p>&#x5B9E;&#x9645;&#x4F1A;&#x8FD4;&#x56DE;&#x591A;&#x4E2A;&#x5730;&#x5740;&#x7684; locspec &#x53EA;&#x6709; <code>/regexp/</code>&#xFF1A;&#x5B83;&#x904D;&#x5386; <code>ListFunctions</code>&#xFF0C;&#x628A;&#x6BCF;&#x4E2A;&#x5339;&#x914D;&#x51FD;&#x6570;&#x7684;&#x5165;&#x53E3;&#x90FD;&#x6536;&#x8FDB;&#x6765;&#xFF08;<code>pkg/proc/location.go:29</code>&#xFF09;&#xFF1B;&#x51FD;&#x6570;&#x540D;&#x3001;<code>file:line</code>&#x3001;<code>*addr</code>&#x3001;<code>+N/-N</code> &#x90FD;&#x662F;&#x4E00;&#x4E2A;&#x5730;&#x5740;&#x3002;&#x6240;&#x4EE5;&quot;&#x591A;&#x6761;&#x903B;&#x8F91;&#x65AD;&#x70B9;&quot;&#x6700;&#x5E38;&#x89C1;&#x7684;&#x6765;&#x6E90;&#x662F; <code>break /main\./</code> &#x8FD9;&#x79CD;&#x6279;&#x91CF;&#x4E0B;&#x65AD;&#x70B9;&#x3002;</p>
+<p>&#x8FD9;&#x4E5F;&#x89E3;&#x91CA;&#x4E86; godbgv2 &#x4E3A;&#x4EC0;&#x4E48;&#x4E0D;&#x505A;&quot;1:N&quot;&#xFF1A;&#x4F4D;&#x7F6E;&#x89E3;&#x6790;&#x5C42;&#x672C;&#x8EAB;&#x5C31;&#x662F;&quot;&#x4E00;&#x4E2A; locspec &#x2192; &#x4E00;&#x7EC4;&#x5730;&#x5740;&quot;&#xFF0C;&#x6BCF;&#x4E2A;&#x5730;&#x5740;&#x72EC;&#x7ACB;&#x6210;&#x4E00;&#x6761;&#x903B;&#x8F91;&#x65AD;&#x70B9;&#x5373;&#x53EF;&#xFF0C;&#x4E0D;&#x9700;&#x8981;&#x8BA9;&#x4E00;&#x6761;&#x903B;&#x8F91;&#x65AD;&#x70B9;&#x6301;&#x6709;&#x591A;&#x4E2A;&#x7269;&#x7406;&#x5730;&#x5740;&#x3002;&#x4EE3;&#x4EF7;&#x662F;&#x6CDB;&#x578B;&#x5B9E;&#x4F8B;&#x5316;&#x3001;&#x5185;&#x8054;&#x9020;&#x6210;&#x7684;&quot;&#x540C;&#x4E00;&#x6E90;&#x7801;&#x884C;&#x591A;&#x526F;&#x672C;&quot;&#x6CA1;&#x6709;&#x8986;&#x76D6;&#x2014;&#x2014;<code>LineToPC</code> &#x53EA;&#x8FD4;&#x56DE;&#x7B2C;&#x4E00;&#x6761;&#xFF0C;&#x5176;&#x4F59;&#x526F;&#x672C;&#x6CA1;&#x6709;&#x65AD;&#x70B9;&#x3002;&#x539F;&#x7406;&#x4E0A;&#x9700;&#x8981;&quot;&#x540C;&#x4E00;&#x903B;&#x8F91;&#x65AD;&#x70B9;&#x6302;&#x591A;&#x4E2A;&#x7269;&#x7406;&#x65AD;&#x70B9;&quot;&#xFF0C;godbgv2 &#x6CA1;&#x6709;&#x8D70;&#x5230;&#x90A3;&#x4E00;&#x6B65;&#x3002;</p>
+<p>&#x8FD8;&#x6709;&#x4E00;&#x5904;&#x7F16;&#x53F7;&#x9677;&#x9631;&#xFF1A;&#x903B;&#x8F91;&#x65AD;&#x70B9;&#x7684; <code>ID</code> &#x5728;&#x521B;&#x5EFA;&#x65F6;&#x53D6;&#x81EA;&#x7269;&#x7406;&#x65AD;&#x70B9;&#xFF08;<code>ID: phys.ID</code>&#xFF09;&#xFF0C;&#x4F46;<strong>&#x7269;&#x7406;&#x65AD;&#x70B9;&#x88AB;&#x8FD8;&#x539F;&#x540E;&#x91CD;&#x5EFA;&#x65F6;&#x7F16;&#x53F7;&#x4F1A;&#x53D8;&#xFF0C;&#x903B;&#x8F91;&#x65AD;&#x70B9;&#x7F16;&#x53F7;&#x4E0D;&#x53D8;</strong>&#x2014;&#x2014;&quot;&#x8D8A;&#x8FC7;&#x65AD;&#x70B9;&quot;&#x7684;&#x6D41;&#x7A0B;&#xFF08;&#x8FD8;&#x539F;&#x6307;&#x4EE4; &#x2192; &#x56DE;&#x9000; PC &#x2192; &#x5355;&#x6B65; &#x2192; &#x91CD;&#x65B0;&#x6253;&#x8865;&#x4E01;&#xFF09;&#x4F1A;&#x628A;&#x7269;&#x7406;&#x65AD;&#x70B9;&#x6574;&#x6761;&#x6458;&#x6389;&#x518D;&#x65B0;&#x5EFA;&#x3002;&#x56E0;&#x6B64;&#x6E05;&#x7406;&#x903B;&#x8F91;&#x65AD;&#x70B9;&#x65F6;&#x4E0D;&#x80FD;&#x62FF;&#x903B;&#x8F91;&#x7F16;&#x53F7;&#x67E5;&#x7269;&#x7406;&#x8868;&#xFF0C;&#x53EA;&#x80FD;&#x6309;&#x5730;&#x5740;&#x67E5;&#xFF08;<code>pkg/proc/breakpoints.go:172</code>&#xFF1A;<code>phys, ok := t.dbp.Breakpoints[uintptr(bp.Addr)]</code>&#xFF09;&#x3002;</p>
+<h3 id="&#x65AD;&#x70B9;&#x91CD;&#x53E0;&#x7BA1;&#x7406;&#xFF1A;breaklet">&#x65AD;&#x70B9;&#x91CD;&#x53E0;&#x7BA1;&#x7406;&#xFF1A;Breaklet</h3>
+<p>&#x73B0;&#x5728;&#x8003;&#x8651;&#xFF1A;<code>stepout</code> &#x7684;&#x8FD4;&#x56DE;&#x5730;&#x5740;&#xFF0C;&#x6070;&#x597D;&#x662F;&#x7528;&#x6237;&#x5DF2;&#x7ECF;&#x4E0B;&#x8FC7;&#x65AD;&#x70B9;&#x7684;&#x4F4D;&#x7F6E;&#xFF0C;&#x4F1A;&#x600E;&#x6837;&#xFF1F;</p>
+<p>&#x7269;&#x7406;&#x5C42;&#x9762;&#x53EA;&#x80FD;&#x6709;&#x4E00;&#x4E2A; <code>0xCC</code>&#x2014;&#x2014;&#x540C;&#x4E00;&#x4E2A;&#x5730;&#x5740;&#x4E0D;&#x80FD;&#x8865;&#x4E24;&#x6B21;&#x3002;&#x4F46;&#x8BED;&#x4E49;&#x4E0A;&#x6709;&#x4E24;&#x4E2A;&#x8BF7;&#x6C42;&#xFF1A;&#x7528;&#x6237;&#x65AD;&#x70B9;&#x8981;&#x6C42;&#x505C;&#x4E0B;&#x5E76;&#x4FDD;&#x6301;&#xFF1B;<code>stepout</code> &#x7684;&#x4E34;&#x65F6;&#x65AD;&#x70B9;&#x8981;&#x6C42;&#x505C;&#x4E0B;&#x3001;&#x7136;&#x540E;&#x88AB;&#x6E05;&#x7406;&#x3002;&#x5408;&#x5E76;&#x6210;&#x4E00;&#x6761;&#x903B;&#x8F91;&#x65AD;&#x70B9;&#xFF0C;<code>stepout</code> &#x6536;&#x5C3E;&#x65F6;&#x4F1A;&#x8FDE;&#x7528;&#x6237;&#x65AD;&#x70B9;&#x4E00;&#x8D77;&#x5220;&#xFF1B;&#x5404;&#x5EFA;&#x4E00;&#x6761;&#xFF0C;&#x53C8;&#x9700;&#x8981;&#x8BB0;&#x5F55;&quot;&#x8FD9;&#x4E2A;&#x5730;&#x5740;&#x4E0A;&#x7684;&#x8865;&#x4E01;&#x662F;&#x4E24;&#x6761;&#x65AD;&#x70B9;&#x5171;&#x7528;&#x7684;&quot;&#x3002;<code>Breaklet</code> &#x5C31;&#x662F;&#x8FD9;&#x672C;&#x767B;&#x8BB0;&#x7C3F;&#xFF08;<code>pkg/proc/breakpoints.go:38</code>&#xFF09;&#xFF1A;</p>
+<pre><code class="lang-go"><span class="hljs-keyword">type</span> Breaklet <span class="hljs-keyword">struct</span> {
+    Kind      BreakpointKind <span class="hljs-comment">// &#x8BE5;&#x903B;&#x8F91;&#x65AD;&#x70B9;&#x7684;&#x521B;&#x5EFA;&#x6765;&#x6E90;</span>
+    LogicalID <span class="hljs-keyword">uint64</span>         <span class="hljs-comment">// &#x5F52;&#x5C5E;&#x7684;&#x903B;&#x8F91;&#x65AD;&#x70B9;&#x7F16;&#x53F7;</span>
+    Cond      <span class="hljs-keyword">string</span>         <span class="hljs-comment">// &#x6FC0;&#x6D3B;&#x6761;&#x4EF6;&#xFF08;&#x5B57;&#x6BB5;&#x9884;&#x7559;&#xFF09;</span>
+}
+</code></pre>
+<p><code>Target.breaklets</code> &#x662F; <code>map[uint64][]*Breaklet</code>&#xFF08;<code>pkg/proc/target.go:16</code>&#xFF09;&#xFF0C;&#x952E;&#x662F;&#x5730;&#x5740;&#x3002;&#x521B;&#x5EFA;&#x65AD;&#x70B9;&#x65F6;&#x5148;&#x770B;&#x8BE5;&#x5730;&#x5740;&#x6709;&#x6CA1;&#x6709;&#x7269;&#x7406;&#x65AD;&#x70B9;&#xFF08;<code>pkg/proc/breakpoints.go:71</code>&#xFF0C;&#x8282;&#x9009;&#xFF09;&#xFF1A;</p>
+<pre><code class="lang-go"><span class="hljs-keyword">if</span> _, ok := t.dbp.Breakpoints[<span class="hljs-keyword">uintptr</span>(addr)]; ok {
+    <span class="hljs-keyword">if</span> canOverlap(kind) {
+        existing := t.breakpointByAddr(addr)
+        <span class="hljs-comment">// &#x6B65;&#x8FDB;&#x7C7B;&#x65AD;&#x70B9;&#xFF1A;&#x53EA;&#x767B;&#x8BB0;&#x91CD;&#x53E0;&#x5355;&#x5143;&#xFF0C;&#x590D;&#x7528;&#x7269;&#x7406;&#x65AD;&#x70B9;</span>
+        t.breaklets[addr] = <span class="hljs-built_in">append</span>(t.breaklets[addr],
+            &amp;Breaklet{Kind: kind, LogicalID: existing.ID})
+        <span class="hljs-keyword">return</span> &amp;Breakpoint{ID: existing.ID, Addr: addr, Kind: kind, Enabled: <span class="hljs-literal">true</span>}, <span class="hljs-literal">nil</span>
+    }
+    <span class="hljs-comment">// &#x7528;&#x6237;&#x65AD;&#x70B9;&#xFF1A;&#x590D;&#x7528;&#x65E2;&#x6709;&#x903B;&#x8F91;&#x65AD;&#x70B9;&#xFF08;&#x91CD;&#x590D; break &#x540C;&#x4E00;&#x4F4D;&#x7F6E;&#x662F;&#x5408;&#x6CD5;&#x7684;&#xFF09;</span>
+    <span class="hljs-keyword">if</span> bp := t.breakpointByAddr(addr); bp != <span class="hljs-literal">nil</span> {
+        <span class="hljs-keyword">return</span> bp, <span class="hljs-literal">nil</span>
+    }
+}
+</code></pre>
+<p>&#x6E05;&#x7406;&#x65F6;&#x5BF9;&#x79F0;&#xFF1A;&#x5148;&#x6458;&#x903B;&#x8F91;&#x8BB0;&#x5F55;&#x4E0E; Breaklet&#xFF0C;&#x53EA;&#x6709;&#x8BE5;&#x5730;&#x5740;&#x7684; Breaklet &#x5168;&#x90E8;&#x6458;&#x5B8C;&#xFF0C;&#x624D;&#x8FD8;&#x539F;&#x7269;&#x7406;&#x8865;&#x4E01;&#xFF08;<code>pkg/proc/breakpoints.go:157</code>&#xFF09;&#x3002;&#x8FD9;&#x5C31;&#x662F;&quot;&#x7269;&#x7406;&#x6307;&#x4EE4;&#x53EA; patch &#x4E00;&#x6B21;&#x3001;&#x903B;&#x8F91;&#x8BF7;&#x6C42;&#x5404;&#x7559;&#x4E00;&#x6761;&quot;&#x3002;</p>
+<p>&#x4F46; godbgv2 &#x7684;&#x91CD;&#x53E0;&#x53EA;&#x505A;&#x4E86;&#x4E00;&#x534A;&#xFF0C;&#x53E6;&#x4E00;&#x534A;&#x9700;&#x8981;&#x5982;&#x5B9E;&#x8BF4;&#x660E;&#xFF1A;</p>
 <ul>
-<li>&#x540C;&#x4E00;&#x4E2A;&#x903B;&#x8F91;&#x65AD;&#x70B9;&#x53EF;&#x80FD;&#x5BF9;&#x5E94;&#x7740;&#x591A;&#x4E2A;&#x7269;&#x7406;&#x65AD;&#x70B9;&#xFF0C;&#x56E0;&#x4E3A;Go&#x652F;&#x6301;&#x6CDB;&#x578B;&#x51FD;&#x6570;&#x3001;&#x51FD;&#x6570;&#x5185;&#x8054;&#xFF1B;</li>
-<li>&#x540C;&#x4E00;&#x4E2A;&#x7269;&#x7406;&#x65AD;&#x70B9;&#x53EF;&#x80FD;&#x6709;&#x591A;&#x4E2A;breaklets&#xFF0C;&#x56E0;&#x4E3A;&#x591A;&#x4E2A;&#x65AD;&#x70B9;&#x5728;&#x540C;&#x4E00;&#x4E2A;&#x7269;&#x7406;&#x65AD;&#x70B9;&#x5904;&#x4F1A;&#x51FA;&#x73B0;&#x91CD;&#x53E0;&#xFF1B;</li>
-<li>&#x6BCF;&#x4E2A;breaklet&#x8868;&#x793A;&#x5728;&#x540C;&#x4E00;&#x4E2A;&#x7269;&#x7406;&#x65AD;&#x70B9;&#x5904;&#x91CD;&#x53E0;&#x7684;&#x591A;&#x4E2A;&#x65AD;&#x70B9;&#x4E4B;&#x4E00;<ul>
-<li>&#x5B83;&#x6709;&#x72EC;&#x7ACB;&#x7684;&#x65AD;&#x70B9;&#x7C7B;&#x578B;Kind&#x6765;&#x533A;&#x5206;&#x6BCF;&#x4E2A;&#x65AD;&#x70B9;&#x6DFB;&#x52A0;&#x539F;&#x56E0;&#xFF1B;</li>
-<li>&#x5B83;&#x6709;&#x6807;&#x8BC6;&#x5B57;&#x6BB5;&#x4F53;&#x73B0;&#x5B83;&#x5B9E;&#x9645;&#x4E0A;&#x4ECE;&#x5C5E;&#x4E8E;&#x54EA;&#x4E00;&#x4E2A;&#x903B;&#x8F91;&#x65AD;&#x70B9;&#xFF1B;</li>
-<li>&#x6BCF;&#x4E2A;breaklet&#x6709;&#x81EA;&#x5DF1;&#x7684;&#x6FC0;&#x6D3B;&#x6761;&#x4EF6;&#xFF1B;</li>
-<li>&#x6BCF;&#x4E2A;breaklet&#x7684;&#x6240;&#x6709;&#x6761;&#x4EF6;&#x6EE1;&#x8DB3;&#x65F6;&#xFF0C;&#x6709;&#x81EA;&#x5DF1;&#x7684;callback&#x53EF;&#x4EE5;&#x89E6;&#x53D1;&#x6267;&#x884C;&#xFF1B;</li>
+<li><strong>&#x6CA1;&#x6709;&#x56DE;&#x8C03;&#xFF0C;&#x4E5F;&#x6CA1;&#x6709; per-breaklet &#x6761;&#x4EF6;&#x3002;</strong> <code>Breaklet.Cond</code> &#x662F;&#x4ECE;&#x672A;&#x8D4B;&#x503C;&#x7684;&#x9884;&#x7559;&#x5B57;&#x6BB5;&#xFF1B;&#x771F;&#x6B63;&#x7684;&#x6761;&#x4EF6;&#x5B58;&#x5728;&#x903B;&#x8F91;&#x65AD;&#x70B9;&#x7684; <code>Breakpoint.Cond</code> &#x4E0A;&#xFF08;&#x5B57;&#x7B26;&#x4E32;&#xFF09;&#xFF0C;&#x547D;&#x4E2D;&#x540E;&#x7531;&#x5BA2;&#x6237;&#x7AEF;&#x8C03; <code>Client.EvalCondition</code> &#x6C42;&#x503C;&#xFF0C;&#x4E0D;&#x6EE1;&#x8DB3;&#x5C31;&#x81EA;&#x52A8;&#x7EE7;&#x7EED;&#xFF08;<code>cmd/debug/continue.go:116</code>&#x3001;<code>pkg/service/debugger/debugger.go:323</code>&#xFF09;&#x3002;&#x5224;&#x5B9A;&#x65F6;&#x6309; <code>PC-1</code> &#x627E;&#x5230;&#x7684;&#x662F;&#x8BE5;&#x5730;&#x5740;&#x4E0A;&#x7684;<strong>&#x7B2C;&#x4E00;&#x6761;&#x903B;&#x8F91;&#x65AD;&#x70B9;</strong>&#xFF08;<code>cmd/debug/continue.go:160</code>&#xFF09;&#xFF0C;&#x4E0D;&#x4F1A;&#x904D;&#x5386;&#x91CD;&#x53E0;&#x7684;&#x591A;&#x4E2A; Breaklet &#x5206;&#x522B;&#x5224;&#x65AD;&#x3002;</li>
+<li><strong>&#x91CD;&#x53E0;&#x5206;&#x652F;&#x590D;&#x7528;&#x5DF2;&#x6709;&#x903B;&#x8F91;&#x65AD;&#x70B9;&#x7F16;&#x53F7;&#xFF0C;&#x4E0D;&#x65B0;&#x589E;&#x903B;&#x8F91;&#x65AD;&#x70B9;&#x3002;</strong> <code>LogicalID</code> &#x76F4;&#x63A5;&#x53D6; <code>existing.ID</code>&#xFF0C;&#x8FD4;&#x56DE;&#x7684; <code>Breakpoint</code> &#x4E5F;&#x6CA1;&#x6709;&#x52A0;&#x5165; <code>t.bps</code>&#x3002;&#x56E0;&#x6B64; <code>stepout</code> &#x6536;&#x5C3E;&#x65F6;&#x6309;&#x8FD9;&#x4E2A;&#x7F16;&#x53F7;&#x8C03; <code>ClearBreakpoint</code>&#xFF0C;&#x6458;&#x9664;&#x7684;&#x662F;&#x540C;&#x5740;&#x65E2;&#x6709;&#x65AD;&#x70B9;&#x7684;&#x903B;&#x8F91;&#x8BB0;&#x5F55;&#x4E0E;&#x5168;&#x90E8; Breaklet&#x3002;&#x5F53;&#x4E34;&#x65F6;&#x65AD;&#x70B9;&#x4E0E;&#x7528;&#x6237;&#x65AD;&#x70B9;&#x771F;&#x7684;&#x91CD;&#x53E0;&#x65F6;&#xFF0C;&quot;&#x53EA;&#x6E05;&#x7406;&#x81EA;&#x5DF1;&#x90A3;&#x4E00;&#x4EFD;&quot;&#x5E76;&#x6CA1;&#x6709;&#x505A;&#x5230;&#x3002;</li>
+<li><code>ToggleBreakpoint</code> &#x53EA;&#x7FFB;&#x903B;&#x8F91;&#x65AD;&#x70B9;&#x7684; <code>Enabled</code> &#x5E76;&#x8FD8;&#x539F;/&#x91CD;&#x5EFA;&#x7269;&#x7406;&#x8865;&#x4E01;&#xFF08;<code>pkg/proc/breakpoints.go:240</code>&#xFF09;&#xFF0C;&#x4E0D;&#x68C0;&#x67E5;&#x540C;&#x5740;&#x662F;&#x5426;&#x8FD8;&#x6709;&#x5176;&#x4ED6;&#x91CD;&#x53E0;&#x5355;&#x5143;&#x3002;</li>
 </ul>
-</li>
-</ul>
+<p>&#x5408;&#x8D77;&#x6765;&#x8BF4;&#x660E;&#xFF1A;Breaklet &#x89E3;&#x51B3;&#x4E86;&quot;&#x540C;&#x4E00;&#x5730;&#x5740;&#x53EA;&#x6709;&#x4E00;&#x4E2A;&#x8865;&#x4E01;&quot;&#x7684;<strong>&#x767B;&#x8BB0;</strong>&#x95EE;&#x9898;&#xFF0C;&#x6CA1;&#x6709;&#x89E3;&#x51B3;&quot;&#x591A;&#x4E2A;&#x8BF7;&#x6C42;&#x5404;&#x81EA;&#x5224;&#x5B9A;&#x3001;&#x5404;&#x81EA;&#x6E05;&#x7406;&quot;&#x7684;<strong>&#x4EF2;&#x88C1;</strong>&#x95EE;&#x9898;&#x3002;delve &#x7528; <code>callback func(...) (bool, error)</code> &#x8865;&#x7684;&#x6B63;&#x662F;&#x540E;&#x534A;&#x4EF6;&#x4E8B;&#xFF1B;godbgv2 &#x6CA1;&#x6709; callback&#xFF0C;&#x4E5F;&#x6CA1;&#x6709; <code>on &lt;bp&gt; &lt;cmd&gt;</code> &#x8FD9;&#x7C7B;&#x547D;&#x4E2D;&#x540E;&#x6267;&#x884C;&#x52A8;&#x4F5C;&#x7684;&#x673A;&#x5236;&#x3002;</p>
 <h3 id="&#x8F6F;&#x4EF6;&#x65AD;&#x70B9;-vs-&#x786C;&#x4EF6;&#x65AD;&#x70B9;">&#x8F6F;&#x4EF6;&#x65AD;&#x70B9; vs &#x786C;&#x4EF6;&#x65AD;&#x70B9;</h3>
-<p>&#x8C03;&#x8BD5;&#x5668;&#x5B9E;&#x73B0;&#x65AD;&#x70B9;&#x7684;&#x65B9;&#x5F0F;&#x4E3B;&#x8981;&#x6709;&#x4E24;&#x79CD;&#xFF1A;&#x8F6F;&#x4EF6;&#x65AD;&#x70B9;&#x548C;&#x786C;&#x4EF6;&#x65AD;&#x70B9;&#x3002;</p>
-<ul>
-<li>&#x8F6F;&#x4EF6;&#x65AD;&#x70B9;&#x662F;&#x901A;&#x8FC7;&#x65AD;&#x70B9;&#x6307;&#x4EE4;0xCC&#x8FDB;&#x884C;&#x6307;&#x4EE4;patch&#xFF0C;&#x8F6F;&#x4EF6;&#x65AD;&#x70B9;&#x76F8;&#x5BF9;&#x6765;&#x8BF4;&#x4F7F;&#x7528;&#x66F4;&#x666E;&#x904D;&#xFF0C;&#x517C;&#x5BB9;&#x6027;&#x66F4;&#x597D;&#xFF0C;&#x4F46;&#x4F1A;&#x4FEE;&#x6539;&#x76EE;&#x6807;&#x7A0B;&#x5E8F;&#x6307;&#x4EE4;&#x3002;</li>
-<li>&#x786C;&#x4EF6;&#x65AD;&#x70B9;&#x5219;&#x662F;&#x5229;&#x7528;CPU&#x63D0;&#x4F9B;&#x7684;&#x8C03;&#x8BD5;&#x5BC4;&#x5B58;&#x5668;&#xFF08;&#x5982;x86&#x7684;DR0-DR7&#xFF09;&#x6765;&#x5B9E;&#x73B0;&#x7684;&#xFF0C;&#x4E0D;&#x9700;&#x8981;&#x4FEE;&#x6539;&#x6307;&#x4EE4;&#xFF0C;&#x80FD;&#x76D1;&#x89C6;&#x4EE3;&#x7801;&#x6267;&#x884C;&#x548C;&#x6570;&#x636E;&#x8BBF;&#x95EE;&#xFF0C;&#x4F46;&#x8C03;&#x8BD5;&#x5BC4;&#x5B58;&#x5668;&#x6570;&#x91CF;&#x6709;&#x9650;&#x3002;</li>
-</ul>
-<h4 id="&#x8F6F;&#x4EF6;&#x65AD;&#x70B9;">&#x8F6F;&#x4EF6;&#x65AD;&#x70B9;</h4>
-<p>&#x4E0D;&#x540C;&#x5904;&#x7406;&#x5668;&#x67B6;&#x6784;&#x6709;&#x4E0D;&#x540C;&#x7684;&#x65AD;&#x70B9;&#x6307;&#x4EE4;&#xFF0C;&#x4EE5;x86&#x4E3A;&#x4F8B;&#xFF0C;&#x5176;&#x65AD;&#x70B9;&#x6307;&#x4EE4;&#x662F;0xCC&#xFF08;INT 3&#xFF09;&#x3002;
-&#x5F53;&#x5904;&#x7406;&#x5668;&#x6267;&#x884C;&#x4E86;&#x6307;&#x4EE4;0xCC&#x540E;&#xFF0C;&#x5904;&#x7406;&#x5668;&#x4F1A;&#x4EA7;&#x751F;#BP&#x5F02;&#x5E38;&#xFF08;&#x5411;&#x91CF;&#x53F7;3&#xFF0C;BreakpointException&#xFF09;&#xFF0C;&#x5185;&#x6838;&#x6355;&#x83B7;&#x8BE5;&#x5F02;&#x5E38;&#x5E76;&#x901A;&#x77E5;&#x8C03;&#x8BD5;&#x5668;&#x3002;</p>
-<h4 id="&#x786C;&#x4EF6;&#x65AD;&#x70B9;">&#x786C;&#x4EF6;&#x65AD;&#x70B9;</h4>
-<p>&#x4EE5;x86&#x67B6;&#x6784;&#x4E3A;&#x4F8B;&#xFF0C;&#x63D0;&#x4F9B;&#x4E86;4&#x4E2A;&#x65AD;&#x70B9;&#x5730;&#x5740;&#x5BC4;&#x5B58;&#x5668;(DR0-DR3)&#x3001;1&#x4E2A;&#x72B6;&#x6001;&#x5BC4;&#x5B58;&#x5668;(DR6)&#x3001;1&#x4E2A;&#x63A7;&#x5236;&#x5BC4;&#x5B58;&#x5668;(DR7)&#xFF0C;&#x6765;&#x652F;&#x6301;&#x786C;&#x4EF6;&#x65AD;&#x70B9;&#x3002;</p>
-<p>&#x5F53;&#x8BBE;&#x7F6E;&#x4E00;&#x4E2A;&#x786C;&#x4EF6;&#x65AD;&#x70B9;&#x65F6;&#xFF0C;&#x9700;&#x8981;&#x6267;&#x884C;&#x5982;&#x4E0B;&#x64CD;&#x4F5C;:</p>
-<ol>
-<li>&#x5C06;&#x65AD;&#x70B9;&#x5730;&#x5740;&#x5199;&#x5165;&#x67D0;&#x4E2A;&#x672A;&#x4F7F;&#x7528;&#x7684;DR0-DR3&#x5BC4;&#x5B58;&#x5668;</li>
-<li><p>&#x5728;DR7&#x4E2D;&#x8BBE;&#x7F6E;&#x5BF9;&#x5E94;&#x7684;&#x63A7;&#x5236;&#x4F4D;:</p>
-<ul>
-<li>L0-L3&#x4F4D;: &#x542F;&#x7528;&#x5BF9;&#x5E94;&#x7684;DR0-DR3&#x65AD;&#x70B9;(&#x7F6E;1&#x542F;&#x7528;)</li>
-<li>G0-G3&#x4F4D;: &#x5168;&#x5C40;&#x542F;&#x7528;&#x5BF9;&#x5E94;&#x65AD;&#x70B9;(&#x7F6E;1&#x542F;&#x7528;)</li>
-<li>R/W0-R/W3&#x4F4D;: &#x8BBE;&#x7F6E;&#x65AD;&#x70B9;&#x7C7B;&#x578B;<ul>
-<li>00: &#x6267;&#x884C;&#x65AD;&#x70B9;</li>
-<li>01: &#x6570;&#x636E;&#x5199;&#x5165;&#x65AD;&#x70B9;</li>
-<li>11: &#x6570;&#x636E;&#x8BFB;&#x5199;&#x65AD;&#x70B9;</li>
-</ul>
-</li>
-<li>LEN0-LEN3&#x4F4D;: &#x8BBE;&#x7F6E;&#x76D1;&#x89C6;&#x7684;&#x6570;&#x636E;&#x957F;&#x5EA6;(1/2/4/8&#x5B57;&#x8282;)</li>
-</ul>
-</li>
-</ol>
-<p>&#x5F53;&#x7A0B;&#x5E8F;&#x6267;&#x884C;&#x5230;&#x65AD;&#x70B9;&#x5730;&#x5740;&#x6216;&#x8BBF;&#x95EE;&#x76D1;&#x89C6;&#x7684;&#x5185;&#x5B58;&#x65F6;&#xFF0C;&#x5904;&#x7406;&#x5668;&#x4F1A;&#x4EA7;&#x751F;#DB&#x5F02;&#x5E38;(&#x5411;&#x91CF;&#x53F7;1, DebugException)&#xFF0C;&#x5185;&#x6838;&#x6355;&#x83B7;&#x8BE5;&#x5F02;&#x5E38;&#x5E76;&#x901A;&#x77E5;&#x8C03;&#x8BD5;&#x5668;&#x3002;</p>
-<h4 id="&#x5F02;&#x5E38;&#x5904;&#x7406;">&#x5F02;&#x5E38;&#x5904;&#x7406;</h4>
-<p>&#x65E0;&#x8BBA;&#x662F;&#x8F6F;&#x4EF6;&#x65AD;&#x70B9;&#x4EA7;&#x751F;&#x7684;#BP&#x5F02;&#x5E38;&#xFF0C;&#x8FD8;&#x662F;&#x786C;&#x4EF6;&#x65AD;&#x70B9;&#x4EA7;&#x751F;&#x7684;#DB&#x5F02;&#x5E38;&#xFF0C;&#x4EA7;&#x751F;&#x5F02;&#x5E38;&#x540E;&#xFF0C;&#x5904;&#x7406;&#x5668;&#x4F1A;&#x7ACB;&#x5373;&#x8F6C;&#x5165;&#x5BF9;&#x8BE5;&#x5F02;&#x5E38;&#x7684;&#x5904;&#x7406;&#x3002;&#x5177;&#x4F53;&#x6D41;&#x7A0B;&#x662F;&#xFF1A;&#x5904;&#x7406;&#x5668;&#x4ECE;&#x4E2D;&#x65AD;&#x63CF;&#x8FF0;&#x7B26;&#x8868;(IDT)&#x4E2D;&#x627E;&#x5230;&#x8BE5;&#x5F02;&#x5E38;&#x5BF9;&#x5E94;&#x7684;&#x5904;&#x7406;&#x7A0B;&#x5E8F;&#x5165;&#x53E3;&#x5730;&#x5740;&#xFF0C;&#x7136;&#x540E;&#x8DF3;&#x8F6C;&#x5230;&#x8BE5;&#x5F02;&#x5E38;&#x5904;&#x7406;&#x7A0B;&#x5E8F;&#x53BB;&#x6267;&#x884C;&#x3002;&#x8FD9;&#x91CC;&#x7684;IDT&#x662F;&#x5728;&#x5185;&#x6838;&#x542F;&#x52A8;&#x65F6;&#x8BBE;&#x7ACB;&#x7684;&#xFF0C;&#x6BCF;&#x4E2A;&#x5F02;&#x5E38;&#x5BF9;&#x5E94;&#x7684;&#x5904;&#x7406;&#x7A0B;&#x5E8F;&#x90FD;&#x662F;Linux&#x5185;&#x6838;&#x63D0;&#x4F9B;&#x7684;&#x3002;</p>
-<p>Linux&#x5185;&#x6838;&#x7684;&#x5F02;&#x5E38;&#x5904;&#x7406;&#x7A0B;&#x5E8F;&#x6267;&#x884C;&#x65F6;&#xFF0C;&#x4F1A;&#x751F;&#x6210;SIGTRAP&#x4FE1;&#x53F7;&#x53D1;&#x9001;&#x7ED9;tracee&#x3002;&#x6BD4;&#x8F83;&#x7279;&#x6B8A;&#x7684;&#x662F;&#xFF0C;SIGTRAP&#x4FE1;&#x53F7;&#x7684;&#x5904;&#x7406;&#x4E5F;&#x662F;&#x5185;&#x6838;&#x8D1F;&#x8D23;&#x7684;&#xFF0C;&#x5185;&#x6838;&#x4F1A;&#x8FDB;&#x4E00;&#x6B65;&#x901A;&#x77E5;tracer&#x3002;tracer&#x6B64;&#x65F6;&#x4E00;&#x822C;&#x5904;&#x4E8E;wait4&#x963B;&#x585E;&#x7B49;&#x5F85;&#x72B6;&#x6001;&#xFF0C;&#x7B49;&#x5185;&#x6838;&#x901A;&#x8FC7;SIGCHLD&#x4FE1;&#x53F7;&#x548C;__wake_up_parent&#x673A;&#x5236;&#x5524;&#x9192;tracer&#x540E;&#xFF0C;tracer&#x5C31;&#x53EF;&#x4EE5;&#x4F7F;&#x7528;ptrace&#x76F8;&#x5173;&#x64CD;&#x4F5C;&#x53BB;&#x83B7;&#x53D6;tracee&#x7684;&#x8FD0;&#x884C;&#x65F6;&#x72B6;&#x6001;&#x4E86;&#x3002;</p>
-<blockquote>
-<p><strong>&#x672F;&#x8BED;&#x6F84;&#x6E05;</strong>&#xFF1A;&#x4E25;&#x683C;&#x6765;&#x8BB2;&#xFF0C;&quot;&#x4E2D;&#x65AD;&quot;&#x8FD9;&#x4E2A;&#x672F;&#x8BED;&#x53EF;&#x4EE5;&#x6CDB;&#x6307;&#x5F02;&#x5E38;(exception)&#x3001;&#x9677;&#x9631;(trap)&#x3001;&#x5916;&#x90E8;&#x4E2D;&#x65AD;(interrupt)&#xFF0C;&#x4E5F;&#x53EF;&#x4EE5;&#x4E13;&#x6307;&#x5916;&#x90E8;&#x4E2D;&#x65AD;&#x3002;&#x5916;&#x90E8;&#x4E2D;&#x65AD;&#x662F;&#x5916;&#x8BBE;&#x901A;&#x8FC7;&#x4E2D;&#x65AD;&#x63A7;&#x5236;&#x5668;&#x8FDE;&#x63A5;&#x5230;CPU&#x7684;INTR&#x5F15;&#x811A;&#x4EA7;&#x751F;&#x7684;&#xFF0C;CPU&#x5728;&#x6BCF;&#x4E2A;&#x6307;&#x4EE4;&#x6267;&#x884C;&#x5468;&#x671F;&#x7ED3;&#x675F;&#x65F6;&#x901A;&#x8FC7;&#x4E2D;&#x65AD;&#x63A7;&#x5236;&#x5668;&#xFF08;&#x8D1F;&#x8D23;&#x4E2D;&#x65AD;&#x5C4F;&#x853D;&#x3001;&#x6309;&#x4F18;&#x5148;&#x7EA7;&#x626B;&#x63CF;&#x8BBE;&#x5907;&#x4E2D;&#x65AD;&#xFF09;&#x6765;&#x611F;&#x77E5;&#x63A5;&#x4E0B;&#x6765;&#x9700;&#x8981;&#x5904;&#x7406;&#x54EA;&#x4E2A;&#x5916;&#x8BBE;&#x7684;&#x4E2D;&#x65AD;&#x8BF7;&#x6C42;&#x3002;&#x5916;&#x90E8;&#x4E2D;&#x65AD;&#x7684;&#x5904;&#x7406;&#x662F;&#x5F02;&#x6B65;&#x7684;&#xFF0C;&#x800C;&#x4E0A;&#x8FF0;&#x63D0;&#x53CA;&#x7684;&#x8F6F;&#x4EF6;&#x65AD;&#x70B9;&#x901A;&#x8FC7;&#x5B89;&#x63D2;&#x6307;&#x4EE4;&#x6765;&#x751F;&#x6210;&#x5F02;&#x5E38;&#x5E76;&#x5904;&#x7406;&#x7684;&#x65B9;&#x5F0F;&#x662F;&#x540C;&#x6B65;&#x7684;&#x3002;</p>
-<p>-Exception&#xFF08;&#x5F02;&#x5E38;&#xFF09;&#xFF1A;&#x901A;&#x5E38;&#x7531;&#x7A0B;&#x5E8F;&#x9519;&#x8BEF;&#x6216;CPU&#x68C0;&#x6D4B;&#x5230;&#x7684;&#x7279;&#x6B8A;&#x60C5;&#x51B5;&#x4EA7;&#x751F;&#xFF08;&#x5982;&#x9664;&#x96F6;&#x3001;&#x65E0;&#x6548;&#x6307;&#x4EE4;&#x3001;&#x9875;&#x9519;&#x8BEF;&#x7B49;&#xFF09;&#xFF0C;&#x5411;&#x91CF;&#x53F7;0-31&#x3002;&#x5176;&#x5B9E;0-31&#x4E2D;&#x7684;&#x5F02;&#x5E38;&#x53EF;&#x4EE5;&#x7EC6;&#x5206;&#x4E3A;faults&#x53EF;&#x6062;&#x590D;&#x7684;&#x5F02;&#x5E38;, traps&#x8C03;&#x8BD5;&#x76F8;&#x5173;, aborts&#x4E0D;&#x53EF;&#x6062;&#x590D;&#x7684;&#x4E09;&#x5927;&#x7C7B;&#x3002;
--Trap&#xFF08;&#x9677;&#x9631;&#xFF09;&#xFF1A;&#x662F;&#x4E00;&#x79CD;&#x7279;&#x6B8A;&#x7684;&#x5F02;&#x5E38;&#xFF0C;&#x901A;&#x5E38;&#x7528;&#x4E8E;&#x8C03;&#x8BD5;&#xFF08;&#x5982;#DB, #BP&#xFF09;&#xFF0C;&#x9677;&#x9631;&#x5904;&#x7406;&#x540E;&#x4F1A;&#x8FD4;&#x56DE;&#x5230;&#x5F02;&#x5E38;&#x6307;&#x4EE4;&#x7684;&#x4E0B;&#x4E00;&#x6761;&#x3002;
--Interrupt&#xFF08;&#x4E2D;&#x65AD;&#xFF09;&#xFF1A;&#x901A;&#x5E38;&#x7531;&#x5916;&#x90E8;&#x8BBE;&#x5907;&#x4EA7;&#x751F;&#xFF08;&#x5982;&#x5B9A;&#x65F6;&#x5668;&#x3001;&#x952E;&#x76D8;&#x3001;&#x7F51;&#x5361;&#x7B49;&#xFF09;&#xFF0C;&#x5411;&#x91CF;&#x53F7;32&#x53CA;&#x4EE5;&#x4E0A;&#x3002;</p>
-</blockquote>
-<h3 id="&#x652F;&#x6301;&#x591A;&#x8FDB;&#x7A0B;&#x591A;&#x7EBF;&#x7A0B;&#x8C03;&#x8BD5;">&#x652F;&#x6301;&#x591A;&#x8FDB;&#x7A0B;+&#x591A;&#x7EBF;&#x7A0B;&#x8C03;&#x8BD5;</h3>
-<p>&#x5E76;&#x53D1;&#x7F16;&#x7A0B;&#x6A21;&#x578B;&#xFF0C;&#x5F53;&#x524D;&#x65E0;&#x5916;&#x4E4E;&#x591A;&#x8FDB;&#x7A0B;&#x3001;&#x591A;&#x7EBF;&#x7A0B;&#x3001;&#x534F;&#x7A0B;&#x8FD9;&#x51E0;&#x79CD;&#x7F16;&#x7A0B;&#x6A21;&#x578B;&#xFF0C;&#x4EE5;Go&#x4E3A;&#x4F8B;&#x5427;&#xFF0C;Go&#x66B4;&#x6F0F;&#x7ED9;&#x5F00;&#x53D1;&#x8005;&#x7684;&#x5E76;&#x53D1;&#x64CD;&#x4F5C;&#x662F;&#x57FA;&#x4E8E;goroutine&#x7684;&#xFF0C;&#x4F46;&#x662F;goroutine&#x6267;&#x884C;&#x6700;&#x7EC8;&#x8FD8;&#x662F;&#x4F9D;&#x8D56;&#x4E8E;thread&#x3002;&#x5BF9;Linux&#x800C;&#x8A00;&#xFF0C;thread&#x5B9E;&#x73B0;&#x5176;&#x5B9E;&#x662F;&#x8F7B;&#x91CF;&#x7EA7;&#x8FDB;&#x7A0B;LWP&#xFF0C;&#x6211;&#x4EEC;&#x53EF;&#x4EE5;&#x901A;&#x8FC7;&#x7CFB;&#x7EDF;&#x8C03;&#x7528;clone&#x7ED3;&#x5408;&#x4E00;&#x4E9B;&#x8D44;&#x6E90;&#x590D;&#x5236;&#x9009;&#x9879;&#x6765;&#x521B;&#x5EFA;&#x7EBF;&#x7A0B;&#x3002;&#x6709;&#x65F6;&#x6211;&#x4EEC;&#x4E5F;&#x4F1A;&#x5B9E;&#x73B0;&#x591A;&#x8FDB;&#x7A0B;&#x7A0B;&#x5E8F;&#xFF0C;&#x6BD4;&#x5982;&#x652F;&#x6301;&#x70ED;&#x91CD;&#x542F;&#x7684;&#x5FAE;&#x670D;&#x52A1;&#x6846;&#x67B6;&#x3002;OK&#xFF0C;&#x8C03;&#x8BD5;&#x5668;&#x5982;&#x679C;&#x80FD;&#x591F;&#x65B9;&#x4FBF;&#x5730;&#x652F;&#x6301;&#x5BF9;&#x591A;&#x8FDB;&#x7A0B;&#x3001;&#x591A;&#x7EBF;&#x7A0B;&#x3001;&#x534F;&#x7A0B;&#x8FDB;&#x884C;&#x8DDF;&#x8E2A;&#xFF0C;&#x90A3;&#x80AF;&#x5B9A;&#x662F;&#x975E;&#x5E38;&#x65B9;&#x4FBF;&#x7684;&#x3002;</p>
-<h4 id="tid-or-pid">tid or pid</h4>
-<p>&#x5BF9;&#x8C03;&#x8BD5;&#x5668;&#x800C;&#x8A00;&#xFF0C;&#x6240;&#x6709;&#x7684;&#x88AB;&#x8DDF;&#x8E2A;&#x5BF9;&#x8C61;tracee&#x90FD;&#x662F;&#x5C31;&#x7EBF;&#x7A0B;&#x8FD9;&#x4E2A;&#x8EAB;&#x4EFD;&#x6765;&#x8BF4;&#x7684;&#x3002;&#x7EBF;&#x7A0B;&#x96B6;&#x5C5E;&#x4E8E;&#x8FDB;&#x7A0B;&#xFF0C;<code>getpid()</code>&#x8FD4;&#x56DE;&#x7684;&#x662F;&#x6240;&#x5C5E;&#x8FDB;&#x7A0B;ID&#xFF0C;<code>syscall(SYS_gettid)</code>&#x8FD4;&#x56DE;&#x7684;&#x662F;&#x7EBF;&#x7A0B;ID&#xFF0C;&#x8FD9;&#x91CC;&#x7684;tid&#x5C31;&#x662F;&#x7EBF;&#x7A0B;&#x5BF9;&#x5E94;&#x7684;LWP&#x7684;pid&#x3002;ptrace&#x64CD;&#x4F5C;&#x7684;&#x53C2;&#x6570;pid&#xFF0C;&#x5176;&#x5B9E;&#x6307;&#x7684;&#x5C31;&#x662F;&#x7EBF;&#x7A0B;&#x5BF9;&#x5E94;&#x7684;&#x8F7B;&#x91CF;&#x7EA7;&#x8FDB;&#x7A0B;&#x7684;pid&#x3002;ps: <code>/proc/&lt;pid&gt;/tasks/</code> &#x4E0B;&#x662F;&#x8FDB;&#x7A0B;&#x5305;&#x542B;&#x7684;&#x7EBF;&#x7A0B;&#x7684;tid&#xFF08;&#x5BF9;&#x5E94;&#x7684;LWP&#x7684;pid&#xFF09;&#x3002;</p>
-<h4 id="&#x8C03;&#x8BD5;&#x56F0;&#x96BE;&#x70B9;">&#x8C03;&#x8BD5;&#x56F0;&#x96BE;&#x70B9;</h4>
-<p>&#x591A;&#x8FDB;&#x7A0B;&#x8C03;&#x8BD5;&#x3001;&#x591A;&#x7EBF;&#x7A0B;&#x8C03;&#x8BD5;&#x3001;&#x534F;&#x7A0B;&#x8C03;&#x8BD5;&#x7684;&#x56F0;&#x96BE;&#x70B9;&#xFF1A;</p>
-<ul>
-<li>&#x5F53;&#x7236;&#x8FDB;&#x7A0B;&#x521B;&#x5EFA;&#x5B50;&#x8FDB;&#x7A0B;&#x65F6;&#xFF0C;&#x5982;&#x4F55;&#x81EA;&#x52A8;&#x8DDF;&#x8E2A;&#x5B50;&#x8FDB;&#x7A0B;&#xFF0C;&#x5982;&#x679C;&#x9700;&#x8981;&#x624B;&#x52A8;&#x52A0;&#x65AD;&#x70B9;&#x8BA9;&#x5B50;&#x8FDB;&#x7A0B;&#x505C;&#x4E0B;&#x6765;&#xFF0C;&#x4F1A;&#x9519;&#x8FC7;&#x5408;&#x9002;&#x7684;&#x8C03;&#x8BD5;&#x65F6;&#x673A;&#xFF1B;</li>
-<li>&#x5F53;&#x8FDB;&#x7A0B;&#x5185;&#x90E8;&#x521B;&#x5EFA;&#x65B0;&#x7EBF;&#x7A0B;&#x65F6;&#xFF0C;&#x5982;&#x4F55;&#x81EA;&#x52A8;&#x8DDF;&#x8E2A;&#x65B0;&#x7EBF;&#x7A0B;&#xFF0C;&#x5982;&#x679C;&#x9700;&#x8981;&#x624B;&#x52A8;&#x52A0;&#x65AD;&#x70B9;&#x8BA9;&#x65B0;&#x7EBF;&#x7A0B;&#x505C;&#x4E0B;&#x6765;&#xFF0C;&#x4E5F;&#x4F1A;&#x9519;&#x8FC7;&#x5408;&#x9002;&#x7684;&#x8C03;&#x8BD5;&#x65F6;&#x673A;&#xFF1B;</li>
-<li>&#x5F53;&#x8DDF;&#x8E2A;&#x67D0;&#x4E2A;&#x534F;&#x7A0B;goroutine-10&#x65F6;&#xFF0C;continue&#x6062;&#x590D;&#x73B0;&#x6210;&#x6267;&#x884C;&#x540E;&#xFF0C;GMP&#x8C03;&#x5EA6;&#x5668;&#x53EF;&#x80FD;&#x4F1A;&#x8C03;&#x5EA6;&#x53E6;&#x4E00;&#x4E2A;goroutine-20&#x6765;&#x6267;&#x884C;&#x5E76;&#x505C;&#x5728;&#x65AD;&#x70B9;&#x5904;&#xFF0C;&#x4F46;&#x662F;&#x6211;&#x4EEC;&#x671F;&#x671B;&#x8DDF;&#x8E2A;&#x7684;&#x662F;goroutine-10&#xFF1B;</li>
-</ul>
-<p>&#x5BF9;&#x4E8E;&#x81EA;&#x52A8;&#x8DDF;&#x8E2A;&#x65B0;&#x8FDB;&#x7A0B;&#x3001;&#x65B0;&#x7EBF;&#x7A0B;&#xFF0C;&#x6211;&#x4EEC;&#x9700;&#x8981;&#x901A;&#x8FC7;&#x81EA;&#x52A8;&#x8DDF;&#x8E2A;&#x65B0;&#x521B;&#x5EFA;&#x7684;&#x8FDB;&#x7A0B;&#x3001;&#x7EBF;&#x7A0B;&#x3002;&#x5BF9;&#x4E8E;&#x8DDF;&#x8E2A;&#x7279;&#x5B9A;&#x534F;&#x7A0B;&#x6267;&#x884C;&#xFF0C;&#x6211;&#x4EEC;&#x53EF;&#x4EE5;&#x501F;&#x52A9;&#x6761;&#x4EF6;&#x65AD;&#x70B9;&#x7684;&#x65B9;&#x5F0F;&#xFF0C;&#x8C03;&#x8BD5;&#x5668;&#x53EF;&#x4EE5;&#x7ED9;&#x65AD;&#x70B9;&#x52A0;&#x6761;&#x4EF6; <code>break [--name|-n name] [locspec] [if condition]</code> &#x76F8;&#x5F53;&#x4E8E;&#x8C03;&#x8BD5;&#x5668;&#x5185;&#x90E8;&#x9690;&#x5F0F;&#x52A0;&#x4E2A;&#x6761;&#x4EF6; <code>cond runtime.curg.goid == &#x521B;&#x5EFA;&#x65AD;&#x70B9;&#x65F6;goid</code>&#x3002;&#x90FD;&#x53EF;&#x4EE5;&#x76F8;&#x5BF9;&#x7B80;&#x5355;&#x7684;&#x641E;&#x5B9A;&#x3002;</p>
-<h4 id="&#x65AD;&#x70B9;&#x4F20;&#x64AD;">&#x65AD;&#x70B9;&#x4F20;&#x64AD;</h4>
-<p>&#x6211;&#x4EEC;&#x9700;&#x8981;&#x8FDB;&#x4E00;&#x6B65;&#x601D;&#x8003;&#x7684;&#x662F;&#xFF0C;&#x65AD;&#x70B9;&#x7684;&#x7BA1;&#x7406;&#xFF0C;&#x662F;&#x5426;&#x9700;&#x8981;&#x9488;&#x5BF9;&#x7EBF;&#x7A0B;&#x6216;&#x8005;&#x8FDB;&#x7A0B;&#x7C92;&#x5EA6;&#x5355;&#x72EC;&#x8FDB;&#x884C;&#x7EF4;&#x62A4;&#x5462;&#xFF1F;&#x5047;&#x8BBE;&#x6211;&#x4EEC;&#x73B0;&#x5728;&#x6B63;&#x5728;&#x8C03;&#x8BD5;&#x7684;&#x662F;&#x8FDB;&#x7A0B;P1&#x7684;&#x7EBF;&#x7A0B;T1&#xFF0C;&#x8C03;&#x8BD5;&#x671F;&#x95F4;&#x6211;&#x4EEC;&#x521B;&#x5EFA;&#x4E86;&#x4E00;&#x4E9B;&#x65AD;&#x70B9;&#x3002;</p>
-<p>&#x601D;&#x8003;&#x4EE5;&#x4E0B;&#x95EE;&#x9898;&#xFF1A;</p>
-<ol>
-<li>&#x5F53;&#x6211;&#x4EEC;&#x5207;&#x6362;&#x5230;&#x8FDB;&#x7A0B;P1&#x7684;&#x7EBF;&#x7A0B;T2&#x53BB;&#x8DDF;&#x8E2A;&#x8C03;&#x8BD5;&#x7684;&#x65F6;&#x5019;&#xFF0C;&#x4F60;&#x5E0C;&#x671B;&#x8FD9;&#x4E9B;&#x65AD;&#x70B9;&#x5728;T2&#x7EE7;&#x7EED;&#x751F;&#x6548;&#x5417;&#xFF1F;</li>
-<li>&#x518D;&#x6216;&#x8005;&#x8FDB;&#x7A0B;P1 forkexec&#x521B;&#x5EFA;&#x4E86;&#x5B50;&#x8FDB;&#x7A0B;P2&#xFF0C;&#x4F60;&#x5E0C;&#x671B;&#x4E0A;&#x8FF0;&#x65AD;&#x70B9;&#x5728;P2&#x4E5F;&#x751F;&#x6548;&#x5417;&#xFF1F;</li>
-</ol>
-<p>&#x5BF9;&#x4E8E;&#x95EE;&#x9898;1&#xFF0C;&#x4ECE;&#x5B9E;&#x8DF5;&#x89D2;&#x5EA6;&#x6765;&#x8BF4;&#xFF0C;&#x5927;&#x5BB6;&#x662F;&#x503E;&#x5411;&#x4E8E;&#x6DFB;&#x52A0;&#x4E00;&#x4E2A;&#x65AD;&#x70B9;&#x540E;&#xFF0C;&#x8FD9;&#x4E2A;&#x65AD;&#x70B9;&#x5BF9;&#x5F53;&#x524D;&#x8FDB;&#x7A0B;&#x7684;&#x6240;&#x6709;&#x7EBF;&#x7A0B;&#x751F;&#x6548;&#xFF0C;&#x4F46;&#x662F;&#x6211;&#x4EEC;&#x53EF;&#x80FD;&#x66F4;&#x503E;&#x5411;&#x4E8E;&#x8DDF;&#x8E2A;&#x5F53;&#x524D;&#x7EBF;&#x7A0B;&#xFF0C;&#x6240;&#x4EE5;&#x66F4;&#x5E0C;&#x671B;&#x5F53;&#x524D;&#x7EBF;&#x7A0B;&#x8FD0;&#x884C;&#x5230;&#x65AD;&#x70B9;&#x540E;&#x505C;&#x4E0B;&#x6765;&#xFF0C;&#x800C;&#x4E0D;&#x662F;&#x5176;&#x4ED6;&#x7EBF;&#x7A0B;&#x8FD0;&#x884C;&#x5230;&#x65AD;&#x70B9;&#x540E;&#x5C31;&#x505C;&#x4E0B;&#x6765;&#x3002;</p>
-<p>&#x5BF9;&#x4E8E;&#x95EE;&#x9898;2&#xFF0C;&#x6709;&#x53EF;&#x80FD;&#x7236;&#x5B50;&#x8FDB;&#x7A0B;&#x8FD0;&#x884C;&#x7684;&#x4EE3;&#x7801;&#x662F;&#x5B8C;&#x5168;&#x4E00;&#x6837;&#x7684;&#xFF0C;&#x4E5F;&#x53EF;&#x80FD;&#x5B50;&#x8FDB;&#x7A0B;&#x901A;&#x8FC7;exec&#x66FF;&#x6362;&#x4E86;&#x53EF;&#x6267;&#x884C;&#x7684;&#x4EE3;&#x7801;&#xFF0C;&#x5BF9;&#x4E8E;&#x524D;&#x8005;&#xFF0C;&#x6211;&#x4EEC;&#x8FD8;&#x662F;&#x503E;&#x5411;&#x4E8E;&#x80FD;&#x591F;&#x81EA;&#x52A8;&#x5C06;&#x7236;&#x8FDB;&#x7A0B;&#x8BBE;&#x7F6E;&#x8FC7;&#x7684;&#x65AD;&#x70B9;&#xFF0C;&#x8BA9;&#x5B83;&#x5728;&#x5B50;&#x8FDB;&#x7A0B;&#x4E5F;&#x751F;&#x6548;&#x7684;&#x3002;</p>
-<p>&#x5BF9;&#x4E8E;&#x95EE;&#x9898;1&#xFF0C;&#x6211;&#x4EEC;&#x4E0D;&#x9700;&#x8981;&#x7279;&#x6B8A;&#x5904;&#x7406;&#xFF0C;&#x56E0;&#x4E3A;&#x540C;&#x4E00;&#x4E2A;&#x8FDB;&#x7A0B;&#x4E2D;&#x7684;&#x7EBF;&#x7A0B;&#x6267;&#x884C;&#x7684;&#x4EE3;&#x7801;&#x90FD;&#x662F;&#x76F8;&#x540C;&#x7684;&#xFF0C;&#x8BBE;&#x7F6E;&#x4E86;&#x65AD;&#x70B9;&#x4E4B;&#x540E;&#x5BF9;&#x6240;&#x6709;&#x7EBF;&#x7A0B;&#x90FD;&#x662F;&#x751F;&#x6548;&#x7684;&#x3002;&#x5BF9;&#x4E8E;&#x95EE;&#x9898;2&#xFF0C;&#x5C24;&#x5176;&#x662F;&#x7236;&#x5B50;&#x8FDB;&#x7A0B;&#x6267;&#x884C;&#x76F8;&#x540C;&#x4EE3;&#x7801;&#x7684;&#x60C5;&#x51B5;&#xFF0C;&#x6211;&#x4EEC;&#x662F;&#x5E0C;&#x671B;&#x80FD;&#x591F;&#x5C06;&#x7236;&#x8FDB;&#x7A0B;&#x4E2D;&#x7684;&#x65AD;&#x70B9;&#x7ED9;&#x4F20;&#x64AD;&#x5230;&#x5B50;&#x8FDB;&#x7A0B;&#xFF0C;&#x8BA9;&#x8FD9;&#x4E9B;&#x65AD;&#x70B9;&#x5728;&#x5B50;&#x8FDB;&#x7A0B;&#x4E2D;&#x4E5F;&#x751F;&#x6548;&#x7684;&#x3002;</p>
-<h4 id="stop-mode">Stop Mode</h4>
-<p>&#x5F53;&#x8FDB;&#x7A0B;&#x6267;&#x884C;&#x671F;&#x95F4;&#x547D;&#x4E2D;&#x65AD;&#x70B9;&#x65F6;&#xFF0C;&#x662F;&#x53EA;&#x8BA9;&#x547D;&#x4E2D;&#x65AD;&#x70B9;&#x7684;&#x7EBF;&#x7A0B;&#x505C;&#x4E0B;&#x6765;&#xFF0C;&#x8FD8;&#x662F;&#x8BA9;&#x5176;&#x5185;&#x90E8;&#x7684;&#x6240;&#x6709;&#x7EBF;&#x7A0B;&#x90FD;&#x505C;&#x4E0B;&#x6765;&#xFF1F;&#x8FD9;&#x5176;&#x5B9E;&#x5C31;&#x662F;&#x4E3B;&#x6D41;&#x8C03;&#x8BD5;&#x5668;&#x91C7;&#x7528;&#x7684;&#x4E24;&#x79CD;&#x63A7;&#x5236;&#x6A21;&#x5F0F;&#xFF1A;All-stop Mode &#x548C; Non-stop Mode&#x3002;&#x4F46;&#x662F;&#x4ECE;&#x5B9E;&#x8DF5;&#x6765;&#x770B;&#xFF0C;&#x5F53;&#x89E6;&#x53D1;&#x65AD;&#x70B9;&#x65F6;&#x80FD;&#x591F;&#x9ED8;&#x8BA4;&#x6682;&#x505C;&#x6574;&#x4E2A;&#x8FDB;&#x7A0B;&#x4E2D;&#x7684;&#x6240;&#x6709;&#x6D3B;&#x52A8;&#xFF08;All-stop Mode&#xFF09;&#xFF0C;&#x5BF9;&#x8C03;&#x8BD5;&#x6765;&#x8BF4;&#x662F;&#x66F4;&#x4FBF;&#x5229;&#x7684;&#xFF0C;&#x5F00;&#x53D1;&#x8005;&#x53EF;&#x4EE5;&#x6709;&#x66F4;&#x591A;&#x65F6;&#x95F4;&#x53BB;&#x89C2;&#x5BDF;&#x3002;</p>
-<p>ps&#xFF1A;&#x9ED8;&#x8BA4;&#x6682;&#x505C;&#x6574;&#x4E2A;&#x8FDB;&#x7A0B;&#x4E2D;&#x7684;&#x6240;&#x6709;&#x6D3B;&#x52A8;&#x6BD4;&#x8F83;&#x4FBF;&#x5229;&#xFF0C;&#x4F46;&#x662F;&#x4E5F;&#x8981;&#x540C;&#x65F6;&#x4F34;&#x4E4B;&#x4EE5;&#x63D0;&#x4F9B;&#x6062;&#x590D;&#x67D0;&#x4E2A;&#x7279;&#x5B9A;&#x8FDB;&#x7A0B;&#x3001;&#x7EBF;&#x7A0B;&#x7684;&#x6267;&#x884C;&#xFF0C;&#x8FD9;&#x5728;&#x8C03;&#x8BD5;&#x67D0;&#x51E0;&#x4E2A;&#x6709;&#x534F;&#x4F5C;&#x5173;&#x7CFB;&#x3001;&#x5E76;&#x53D1;&#x6267;&#x884C;&#x7684;&#x7EBF;&#x7A0B;&#x65F6;&#xFF0C;&#x662F;&#x975E;&#x5E38;&#x6709;&#x4EF7;&#x503C;&#x7684;&#x3002;</p>
-<h5 id="all-stop-mode">All-stop Mode</h5>
-<p>&#x5F53;&#x4E00;&#x4E2A;&#x7EBF;&#x7A0B;&#x547D;&#x4E2D;&#x65AD;&#x70B9;&#x65F6;&#xFF0C;&#x4E3B;&#x6D41;&#x8C03;&#x8BD5;&#x5668; (&#x5982; GDB, LLDB, Delve, Visual Studio Debugger &#x7B49;) &#x7684;&#x9ED8;&#x8BA4;&#x884C;&#x4E3A;&#x662F;&#x6682;&#x505C;&#x6574;&#x4E2A;&#x8FDB;&#x7A0B;&#xFF0C;&#x4E5F;&#x5C31;&#x662F;&#x6682;&#x505C;&#x6240;&#x6709;&#x5176;&#x4ED6;&#x7EBF;&#x7A0B;&#x3002;&#x8FD9;&#x79CD;&#x6A21;&#x5F0F;&#x901A;&#x5E38;&#x88AB;&#x79F0;&#x4E3A; &quot;All-Stop Mode&quot;&#x3002;</p>
-<p>&#x4E3A;&#x4EC0;&#x4E48;&#x66F4;&#x503E;&#x5411;&#x4E8E;&#x5C06;All-stop Mode&#x4F5C;&#x4E3A;&#x9ED8;&#x8BA4;&#x884C;&#x4E3A;&#xFF1F;&#x4E3B;&#x8981;&#x539F;&#x56E0;&#x662F;&#x4E3A;&#x4E86;&#x4FDD;&#x8BC1;&#x8C03;&#x8BD5;&#x4F1A;&#x8BDD;&#x7684;&#x4E00;&#x81F4;&#x6027;&#x548C;&#x53EF;&#x9884;&#x6D4B;&#x6027;&#xFF1A;</p>
-<ol>
-<li>&#x51BB;&#x7ED3;&#x72B6;&#x6001;&#xFF1A;&#x5F53;&#x60A8;&#x5728;&#x67D0;&#x4E2A;&#x65AD;&#x70B9;&#x505C;&#x4E0B;&#x6765;&#x65F6;&#xFF0C;&#x60A8;&#x5E0C;&#x671B;&#x68C0;&#x67E5;&#x7684;&#x662F;&#x7A0B;&#x5E8F;&#x5728;&#x201C;&#x90A3;&#x4E00;&#x4E2A;&#x77AC;&#x95F4;&#x201D;&#x7684;&#x5B8C;&#x6574;&#x72B6;&#x6001;&#x3002;&#x5982;&#x679C;&#x5176;&#x4ED6;&#x7EBF;&#x7A0B;&#x7EE7;&#x7EED;&#x8FD0;&#x884C;&#xFF0C;&#x5B83;&#x4EEC;&#x53EF;&#x80FD;&#x4F1A;&#x4FEE;&#x6539;&#x5185;&#x5B58;&#x3001;&#x6539;&#x53D8;&#x53D8;&#x91CF;&#x503C;&#x3001;&#x91CA;&#x653E;&#x8D44;&#x6E90;&#x7B49;&#x3002;&#x8FD9;&#x6837;&#x4E00;&#x6765;&#xFF0C;&#x60A8;&#x5728;&#x8C03;&#x8BD5;&#x5668;&#x4E2D;&#x770B;&#x5230;&#x7684;&#x6570;&#x636E;&#x53EF;&#x80FD;&#x5728;&#x60A8;&#x67E5;&#x770B;&#x5B83;&#x7684;&#x4E0B;&#x4E00;&#x79D2;&#x5C31;&#x5931;&#x6548;&#x4E86;&#xFF0C;&#x8FD9;&#x4F1A;&#x8BA9;&#x8C03;&#x8BD5;&#x53D8;&#x5F97;&#x51E0;&#x4E4E;&#x4E0D;&#x53EF;&#x80FD;&#x3002;</li>
-<li>&#x907F;&#x514D;&#x6570;&#x636E;&#x7ADE;&#x4E89;&#xFF1A;&#x8BA9;&#x5176;&#x4ED6;&#x7EBF;&#x7A0B;&#x7EE7;&#x7EED;&#x8FD0;&#x884C;&#x4F1A;&#x5F15;&#x5165;&#x65B0;&#x7684;&#x3001;&#x4EC5;&#x5728;&#x8C03;&#x8BD5;&#x65F6;&#x624D;&#x4F1A;&#x51FA;&#x73B0;&#x7684;&#x7ADE;&#x6001;&#x6761;&#x4EF6;&#xFF08;Race Condition&#xFF09;&#xFF0C;&#x6216;&#x8005;&#x63A9;&#x76D6;&#x6389;&#x60A8;&#x6B63;&#x5728;&#x8BD5;&#x56FE;&#x5BFB;&#x627E;&#x7684;&#x90A3;&#x4E2A;&#x7ADE;&#x6001;&#x6761;&#x4EF6;&#x3002;</li>
-<li>&#x53EF;&#x63A7;&#x7684;&#x6267;&#x884C;&#xFF1A;&#x5F53;&#x60A8;&#x5355;&#x6B65;&#x6267;&#x884C;&#xFF08;Step Over, Step Into&#xFF09;&#x4EE3;&#x7801;&#x65F6;&#xFF0C;&#x60A8;&#x671F;&#x671B;&#x53EA;&#x6709;&#x5F53;&#x524D;&#x7EBF;&#x7A0B;&#x6267;&#x884C;&#x4E00;&#x5C0F;&#x6B65;&#x3002;&#x5982;&#x679C;&#x5176;&#x4ED6;&#x7EBF;&#x7A0B;&#x5728;&#x540E;&#x53F0;&#x201C;&#x81EA;&#x7531;&#x98DE;&#x7FD4;&#x201D;&#xFF0C;&#x90A3;&#x4E48;&#x7A0B;&#x5E8F;&#x7684;&#x5168;&#x5C40;&#x72B6;&#x6001;&#x5728;&#x60A8;&#x6267;&#x884C;&#x4E00;&#x6B65;&#x4E4B;&#x540E;&#x53EF;&#x80FD;&#x4F1A;&#x53D1;&#x751F;&#x5929;&#x7FFB;&#x5730;&#x8986;&#x7684;&#x53D8;&#x5316;&#xFF0C;&#x8FD9;&#x8FDD;&#x80CC;&#x4E86;&#x5355;&#x6B65;&#x8C03;&#x8BD5;&#x7684;&#x521D;&#x8877;&#x3002;</li>
-</ol>
-<p>&#x5F53;&#x4E00;&#x4E2A;&#x7EBF;&#x7A0B;&#x56E0;&#x4E3A;&#x65AD;&#x70B9;&#xFF08;&#x901A;&#x5E38;&#x662F;&#x4E00;&#x4E2A;&#x7279;&#x6B8A;&#x7684;&#x9677;&#x9631;&#x6307;&#x4EE4;&#xFF0C;&#x5982; x86 &#x4E0A;&#x7684; INT 3&#xFF09;&#x800C;&#x6682;&#x505C;&#x65F6;&#xFF1A;</p>
-<ol>
-<li>CPU &#x4EA7;&#x751F;&#x4E00;&#x4E2A;&#x5F02;&#x5E38;&#x3002;</li>
-<li>&#x64CD;&#x4F5C;&#x7CFB;&#x7EDF;&#x5185;&#x6838;&#x6355;&#x83B7;&#x8FD9;&#x4E2A;&#x5F02;&#x5E38;&#xFF0C;&#x5E76;&#x901A;&#x77E5;&#x6B63;&#x5728;&#x76D1;&#x63A7;&#xFF08;trace&#xFF09;&#x8FD9;&#x4E2A;&#x8FDB;&#x7A0B;&#x7684;&#x8C03;&#x8BD5;&#x5668;&#x3002;</li>
-<li>&#x8C03;&#x8BD5;&#x5668;&#x63A5;&#x6536;&#x5230;&#x901A;&#x77E5;&#xFF0C;&#x6B64;&#x65F6;&#x5B83;&#x83B7;&#x5F97;&#x4E86;&#x63A7;&#x5236;&#x6743;&#x3002;</li>
-<li>&#x8C03;&#x8BD5;&#x5668;&#x4F1A;&#x7ACB;&#x5373;&#x901A;&#x8FC7;&#x64CD;&#x4F5C;&#x7CFB;&#x7EDF;&#x63A5;&#x53E3;&#xFF0C;&#x5411;&#x8BE5;&#x8FDB;&#x7A0B;&#x7684;&#x5176;&#x4ED6;&#x6240;&#x6709;&#x7EBF;&#x7A0B;&#x53D1;&#x9001;&#x4E00;&#x4E2A;&#x6682;&#x505C;&#x4FE1;&#x53F7;&#xFF08;&#x5982; SIGSTOP&#xFF09;&#xFF0C;&#x5C06;&#x5B83;&#x4EEC;&#x5168;&#x90E8;&#x201C;&#x51BB;&#x7ED3;&#x201D;&#x4F4F;&#x3002;</li>
-</ol>
-<h5 id="non-stop-mode">Non-stop Mode</h5>
-<p>&#x867D;&#x7136;&#x201C;All-stop&#x201D;&#x662F;&#x9ED8;&#x8BA4;&#x4E14;&#x6700;&#x5E38;&#x7528;&#x7684;&#x6A21;&#x5F0F;&#xFF0C;&#x4F46;&#x73B0;&#x4EE3;&#x8C03;&#x8BD5;&#x5668;&#x4E5F;&#x652F;&#x6301;&#x53E6;&#x4E00;&#x79CD;&#x9AD8;&#x7EA7;&#x6A21;&#x5F0F;&#xFF0C;&#x79F0;&#x4E3A; &quot;Non-stop Mode&quot;&#x3002;</p>
-<p>&#x5728; Non-stop &#x6A21;&#x5F0F;&#x4E0B;&#xFF0C;&#x5F53;&#x4E00;&#x4E2A;&#x7EBF;&#x7A0B;&#x547D;&#x4E2D;&#x65AD;&#x70B9;&#x65F6;&#xFF0C;&#x53EA;&#x6709;&#x8BE5;&#x7EBF;&#x7A0B;&#x88AB;&#x6682;&#x505C;&#xFF0C;&#x5176;&#x4ED6;&#x7EBF;&#x7A0B;&#x53EF;&#x4EE5;&#x7EE7;&#x7EED;&#x8FD0;&#x884C;&#x3002;&#x8C03;&#x8BD5;&#x5668;&#x53EF;&#x4EE5;&#x72EC;&#x7ACB;&#x5730;&#x63A7;&#x5236;&#x6BCF;&#x4E00;&#x4E2A;&#x7EBF;&#x7A0B;&#x7684;&#x6267;&#x884C;&#xFF08;&#x6682;&#x505C;&#x3001;&#x7EE7;&#x7EED;&#x3001;&#x5355;&#x6B65;&#x7B49;&#xFF09;&#x3002;</p>
-<p>&#x4EC0;&#x4E48;&#x65F6;&#x5019;&#x4F1A;&#x4F7F;&#x7528; Non-stop &#x6A21;&#x5F0F;&#xFF1F;&#x8FD9;&#x901A;&#x5E38;&#x7528;&#x4E8E;&#x4E00;&#x4E9B;&#x7279;&#x6B8A;&#x7684;&#x3001;&#x590D;&#x6742;&#x7684;&#x8C03;&#x8BD5;&#x573A;&#x666F;&#xFF1A;</p>
-<ul>
-<li>&#x5B9E;&#x65F6;&#x7CFB;&#x7EDF;&#xFF1A;&#x6BD4;&#x5982;&#x4E00;&#x4E2A;&#x7EBF;&#x7A0B;&#x8D1F;&#x8D23;UI&#x54CD;&#x5E94;&#xFF0C;&#x60A8;&#x4E0D;&#x5E0C;&#x671B;&#x56E0;&#x4E3A;&#x8C03;&#x8BD5;&#x540E;&#x53F0;&#x5DE5;&#x4F5C;&#x7EBF;&#x7A0B;&#x800C;&#x5BFC;&#x81F4;&#x6574;&#x4E2A;&#x754C;&#x9762;&#x5361;&#x6B7B;&#x3002;</li>
-<li>&#x76D1;&#x63A7;&#x7A0B;&#x5E8F;&#xFF1A;&#x4E00;&#x4E2A;&#x7EBF;&#x7A0B;&#x53EF;&#x80FD;&#x9700;&#x8981;&#x6301;&#x7EED;&#x5730;&#x54CD;&#x5E94;&#x5FC3;&#x8DF3;&#x6216;&#x5904;&#x7406;&#x7F51;&#x7EDC;&#x8BF7;&#x6C42;&#xFF0C;&#x6682;&#x505C;&#x5B83;&#x4F1A;&#x5BFC;&#x81F4;&#x8FDE;&#x63A5;&#x8D85;&#x65F6;&#x3002;</li>
-<li>&#x5206;&#x6790;&#x590D;&#x6742;&#x7684;&#x5E76;&#x53D1;&#x95EE;&#x9898;&#xFF1A;&#x60A8;&#x53EF;&#x80FD;&#x60F3;&#x89C2;&#x5BDF;&#x5F53;&#x4E00;&#x4E2A;&#x7EBF;&#x7A0B;&#x88AB;&#x201C;&#x5361;&#x4F4F;&#x201D;&#x65F6;&#xFF0C;&#x5176;&#x4ED6;&#x7EBF;&#x7A0B;&#x7684;&#x884C;&#x4E3A;&#x6A21;&#x5F0F;&#x3002;</li>
-</ul>
-<p>&#x5728; GDB &#x4E2D;&#xFF0C;&#x4F60;&#x53EF;&#x4EE5;&#x901A;&#x8FC7; <code>set non-stop on/off</code> &#x547D;&#x4EE4;&#x6765;&#x5207;&#x6362;&#x8FD9;&#x4E24;&#x79CD;&#x6A21;&#x5F0F;&#x3002;&#x4F46;&#x6BEB;&#x65E0;&#x7591;&#x95EE;&#xFF0C;Non-stop &#x6A21;&#x5F0F;&#x5BF9;&#x8C03;&#x8BD5;&#x8005;&#x7684;&#x5FC3;&#x667A;&#x8D1F;&#x62C5;&#x8FDC;&#x5927;&#x4E8E; All-stop &#x6A21;&#x5F0F;&#x3002;</p>
-<p>ps&#xFF1A;&#x540E;&#x7EED;&#x53EF;&#x4EE5;&#x770B;&#x5230;tinydbg&#x7684;&#x4E00;&#x4E9B;&#x8BBE;&#x8BA1;&#xFF0C;&#x4E3A;&#x540C;&#x65F6;&#x542F;&#x505C;&#x8FDB;&#x7A0B;&#x7EC4;&#x5185;&#x7684;&#x591A;&#x4E2A;&#x8FDB;&#x7A0B;&#x3001;&#x540C;&#x4E00;&#x4E2A;&#x8FDB;&#x7A0B;&#x5185;&#x7684;&#x591A;&#x4E2A;&#x7EBF;&#x7A0B;&#xFF0C;&#x63D0;&#x4F9B;&#x4E86;&#x652F;&#x6301;&#x3002;</p>
-<h3 id="put-it-together">Put it Together</h3>
-<p>OK&#xFF0C;&#x4E0A;&#x9762;&#x8FD9;&#x4E9B;&#x7EDF;&#x7B79;&#x8D77;&#x6765;&#xFF0C;&#x5C31;&#x662F;&#x73B0;&#x4EE3;&#x8C03;&#x8BD5;&#x5668;&#x65AD;&#x70B9;&#x7BA1;&#x7406;&#x7684;&#x5C42;&#x6B21;&#x7ED3;&#x6784;&#xFF0C;tinydbg&#x7684;&#x5B9E;&#x73B0;&#x4E5F;&#x501F;&#x9274;&#x4E86;&#x7C7B;&#x4F3C;&#x7684;&#x8BBE;&#x8BA1;&#x3002;</p>
-<pre><code class="lang-bash">TargetGroup (&#x8C03;&#x8BD5;&#x5668;&#x8DDF;&#x8E2A;&#x7684;&#x8FDB;&#x7A0B;&#x7EC4; debugger.Debugger.target)
-&#x251C;&#x2500;&#x2500; LogicalBreakpoints map[int]*LogicalBreakpoint  // &#x8C03;&#x8BD5;&#x5668;&#x7EF4;&#x62A4;&#x7684;&#x5168;&#x5C40;&#x903B;&#x8F91;&#x65AD;&#x70B9;
-&#x2514;&#x2500;&#x2500; targets []proc.Target (&#x8FDB;&#x7A0B;&#x7EC4;&#x4E2D;&#x7684;&#x591A;&#x4E2A;&#x8FDB;&#x7A0B;)
-    &#x251C;&#x2500;&#x2500; Target 1 (&#x8FDB;&#x7A0B;P1, &#x5305;&#x542B;&#x591A;&#x4E2A;threads)
-    &#x2502;   &#x2514;&#x2500;&#x2500; BreakpointMap (&#x6BCF;&#x4E2A;&#x8FDB;&#x7A0B;&#x7684;&#x65AD;&#x70B9;&#x6620;&#x5C04;)
-    &#x2502;       &#x251C;&#x2500;&#x2500; M map[uint64]*Breakpoint           // &#x7269;&#x7406;&#x65AD;&#x70B9;&#xFF08;&#x6309;&#x5730;&#x5740;&#x7D22;&#x5F15;&#xFF09;
-    |       |                 &#x251C;&#x2500;&#x2500; []*Breaklet      // &#x6BCF;&#x4E2A;&#x7269;&#x7406;&#x65AD;&#x70B9;&#x53C8;&#x5305;&#x542B;&#x4E86;&#x4E00;&#x7CFB;&#x5217;&#x7684;Breaklet&#xFF0C;
-    |       |                                         &#x6BCF;&#x4E2A;Breaklet&#x6709;&#x81EA;&#x5DF1;&#x7684;Kind,Cond,etc.
-    &#x2502;       &#x2514;&#x2500;&#x2500; Logical map[int]*LogicalBreakpoint // &#x903B;&#x8F91;&#x65AD;&#x70B9;&#xFF08;&#x5171;&#x4EAB;&#x5F15;&#x7528;&#xFF09;
-    &#x2514;&#x2500;&#x2500; Target 2 (&#x8FDB;&#x7A0B;P2, &#x5305;&#x542B;&#x591A;&#x4E2A;threads)
-        &#x2514;&#x2500;&#x2500; BreakpointMap (&#x6BCF;&#x4E2A;&#x8FDB;&#x7A0B;&#x7684;&#x65AD;&#x70B9;&#x6620;&#x5C04;)
-            &#x251C;&#x2500;&#x2500; M map[uint64]*Breakpoint           // &#x7269;&#x7406;&#x65AD;&#x70B9;&#xFF08;&#x6309;&#x5730;&#x5740;&#x7D22;&#x5F15;&#xFF09;
-            |                 &#x251C;&#x2500;&#x2500; []*Breaklet      // &#x6BCF;&#x4E2A;&#x7269;&#x7406;&#x65AD;&#x70B9;&#x53C8;&#x5305;&#x542B;&#x4E86;&#x4E00;&#x7CFB;&#x5217;&#x7684;Breaklet&#xFF0C;
-            |                                         &#x6BCF;&#x4E2A;Breaklet&#x6709;&#x81EA;&#x5DF1;&#x7684;Kind,Cond,etc.            
-            &#x2514;&#x2500;&#x2500; Logical map[int]*LogicalBreakpoint // &#x903B;&#x8F91;&#x65AD;&#x70B9;&#xFF08;&#x5171;&#x4EAB;&#x5F15;&#x7528;&#xFF09;
+<h4 id="&#x8F6F;&#x4EF6;&#x65AD;&#x70B9;&#xFF1A;&#x6539;&#x5199;&#x4E00;&#x6761;&#x6307;&#x4EE4;">&#x8F6F;&#x4EF6;&#x65AD;&#x70B9;&#xFF1A;&#x6539;&#x5199;&#x4E00;&#x6761;&#x6307;&#x4EE4;</h4>
+<p>x86 &#x7684;&#x65AD;&#x70B9;&#x6307;&#x4EE4;&#x662F; <code>0xCC</code>&#xFF08;<code>int3</code>&#xFF09;&#xFF0C;&#x6267;&#x884C;&#x5230;&#x5B83;&#x65F6; CPU &#x4EA7;&#x751F; <code>#BP</code> &#x5F02;&#x5E38;&#xFF08;&#x5411;&#x91CF; 3&#xFF09;&#xFF0C;&#x5185;&#x6838;&#x6355;&#x83B7;&#x540E;&#x5411; tracee &#x6295;&#x9012; <code>SIGTRAP</code> &#x5E76;&#x5524;&#x9192; tracer&#x3002;<code>pkg/target</code> &#x7684; <code>(*DebuggedProcess).AddBreakpoint</code> &#x5C31;&#x662F;&quot;&#x8BFB;&#x2014;&#x5B58;&#x2014;&#x6539;&quot;&#x4E09;&#x6B65;&#xFF08;<code>pkg/target/breakpoint.go:52</code>&#xFF09;&#xFF1A;</p>
+<pre><code class="lang-go"><span class="hljs-keyword">if</span> bp, ok := p.Breakpoints[addr]; ok {
+    <span class="hljs-keyword">return</span> toAPIBreakpoint(bp), <span class="hljs-literal">nil</span> <span class="hljs-comment">// &#x8BE5;&#x5730;&#x5740;&#x5DF2;&#x6709;&#x65AD;&#x70B9;</span>
+}
+orig := [<span class="hljs-number">1</span>]<span class="hljs-keyword">byte</span>{}
+n, err = syscall.PtracePeekText(pid, addr, orig[:]) <span class="hljs-comment">// &#x8BFB;&#x539F;&#x9996;&#x5B57;&#x8282;</span>
+breakpoint = newBreakPoint(addr, orig[<span class="hljs-number">0</span>], <span class="hljs-string">&quot;-&quot;</span>)
+p.Breakpoints[addr] = breakpoint
+n, err = syscall.PtracePokeText(pid, addr, []<span class="hljs-keyword">byte</span>{<span class="hljs-number">0xCC</span>}) <span class="hljs-comment">// &#x6539;&#x5199;&#x4E3A; int3</span>
 </code></pre>
-<p>tinydbg&#xFF0C;&#x5B83;&#x505A;&#x5230;&#x4E86;&#x8FD9;&#x4E9B;&#x65B9;&#x9762;&#xFF1A;</p>
-<ul>
-<li><strong>&#x8DDF;&#x8E2A;&#x8FDB;&#x7A0B;&#x7EC4;&#x7684;&#x591A;&#x8FDB;&#x7A0B;&#x4E0E;&#x591A;&#x7EBF;&#x7A0B;</strong>: &#x652F;&#x6301;&#x8DDF;&#x8E2A;&#x8FDB;&#x7A0B;&#x7EC4;&#x4E2D;&#x7684;&#x591A;&#x8FDB;&#x7A0B;&#x3001;&#x591A;&#x7EBF;&#x7A0B;&#xFF0C;&#x5E76;&#x652F;&#x6301;&#x5BF9;&#x5B83;&#x4EEC;&#x7684;&#x542F;&#x505C;&#x7B49;&#x8FDB;&#x884C;&#x7EDF;&#x4E00;&#x7BA1;&#x7406;&#xFF1B;</li>
-<li><strong>&#x903B;&#x8F91;&#x65AD;&#x70B9;&#x4E0E;&#x7269;&#x7406;&#x65AD;&#x70B9;&#x5C42;&#x6B21;&#x533A;&#x5206;</strong>&#xFF1A;1&#x4E2A;&#x903B;&#x8F91;&#x65AD;&#x70B9;&#x53EF;&#x4EE5;&#x5BF9;&#x5E94;&#x591A;&#x4E2A;&#x7269;&#x7406;&#x65AD;&#x70B9;&#xFF0C;&#x540C;1&#x4E2A;&#x7269;&#x7406;&#x65AD;&#x70B9;&#x5904;&#x5141;&#x8BB8;&#x5B58;&#x5728;&#x591A;&#x4E2A;&#x65AD;&#x70B9;&#x5728;&#x6B64;&#x5904;&#x91CD;&#x53E0;&#xFF1B;</li>
-<li><strong>&#x903B;&#x8F91;&#x65AD;&#x70B9;&#x5168;&#x5C40;&#x5171;&#x4EAB;&#xFF0C;&#x7EDF;&#x4E00;&#x7BA1;&#x7406;</strong>&#xFF1A;&#x6240;&#x6709;&#x65AD;&#x70B9;&#x90FD;&#x662F;&#x903B;&#x8F91;&#x65AD;&#x70B9;&#xFF0C;&#x5728; TargetGroup &#x7EA7;&#x522B;&#x7EDF;&#x4E00;&#x7BA1;&#x7406;&#xFF1B;
-  &#x4E5F;&#x56E0;&#x6B64;&#xFF0C;&#x903B;&#x8F91;&#x65AD;&#x70B9;&#x72B6;&#x6001;&#x4E5F;&#x505A;&#x5230;&#x4E86;&#x5168;&#x5C40;&#x5171;&#x4EAB;&#xFF0C;&#x5982;&#x65AD;&#x70B9;&#x547D;&#x4E2D;&#x8BA1;&#x6570;&#x7B49;&#x4FE1;&#x606F;&#x5728;&#x903B;&#x8F91;&#x65AD;&#x70B9;&#x7EA7;&#x522B;&#x7EF4;&#x62A4;&#xFF0C;&#x6240;&#x6709;&#x8FDB;&#x7A0B;&#x3001;&#x7EBF;&#x7A0B;&#x5171;&#x4EAB;&#xFF1B;</li>
-<li><strong>&#x81EA;&#x52A8;&#x65AD;&#x70B9;&#x4F20;&#x64AD;&#x673A;&#x5236;&#xFF0C;&#x8C03;&#x8BD5;&#x4FBF;&#x5229;</strong>&#xFF1A;&#x65B0;&#x8FDB;&#x7A0B;&#x3001;&#x65B0;&#x7EBF;&#x7A0B;&#x81EA;&#x52A8;&#x7EE7;&#x627F;&#x73B0;&#x6709;&#x7684;&#x65AD;&#x70B9;&#xFF1B;
-  &#x4E5F;&#x5141;&#x8BB8;&#x901A;&#x8FC7; follow-exec &#x548C;&#x6B63;&#x5219;&#x8868;&#x8FBE;&#x5F0F;&#x63A7;&#x5236;&#x65AD;&#x70B9;&#x4F20;&#x64AD;&#x8303;&#x56F4;&#xFF0C;&#x5982;&#x5B50;&#x8FDB;&#x7A0B;cmdline&#x5339;&#x914D;&#x6B63;&#x5219;&#x65F6;&#x624D;&#x7EE7;&#x627F;&#x65AD;&#x70B9;&#xFF1B;</li>
-<li><strong>&#x65AD;&#x70B9;&#x5B9E;&#x73B0;&#x7075;&#x6D3B;&#xFF0C;&#x57FA;&#x4E8E;&#x8F6F;&#x4EF6;&amp;&#x786C;&#x4EF6;</strong>&#xFF1A;&#x6839;&#x636E;&#x8C03;&#x8BD5;&#x573A;&#x666F;&#x53CA;&#x5F53;&#x65F6;&#x72B6;&#x6001;&#xFF0C;&#x9009;&#x62E9;&#x9002;&#x7528;&#x7684;&#x8F6F;&#x4EF6;&amp;&#x786C;&#x4EF6;&#x65AD;&#x70B9;&#x65B9;&#x6848;&#xFF1B;</li>
-<li><strong>&#x624B;&#x52A8;&#x521B;&#x5EFA;&amp;&#x9690;&#x5F0F;&#x521B;&#x5EFA;&#x5B8C;&#x7F8E;&#x534F;&#x4F5C;</strong>&#xFF1A;&#x901A;&#x8FC7;breaklets&#x89E3;&#x51B3;&#x8C03;&#x8BD5;&#x4EBA;&#x5458;&#x624B;&#x52A8;&#x521B;&#x5EFA;&#x7684;&#x65AD;&#x70B9;&#x3001;&#x5176;&#x4ED6;&#x8C03;&#x8BD5;&#x547D;&#x4EE4;&#x9690;&#x5F0F;&#x521B;&#x5EFA;&#x7684;&#x65AD;&#x70B9;&#x91CD;&#x53E0;&#x7684;&#x95EE;&#x9898;&#xFF1B;</li>
-<li><strong>Stop-all Mode&#x5E76;&#x652F;&#x6301;&#x5207;&#x6362;</strong>&#xFF1A;&#x5728;Stop-all Mode&#x8FD9;&#x79CD;&#x66F4;&#x76F4;&#x89C2;&#x7684;&#x573A;&#x666F;&#x4E0A;&#xFF0C;&#x652F;&#x6301;threads/goroutines&#x5207;&#x6362;&#xFF0C;&#x66F4;&#x597D;&#x9002;&#x5E94;&#x5E76;&#x53D1;&#x8C03;&#x8BD5;&#x573A;&#x666F;&#xFF1B;</li>
-</ul>
-<p>&#x8FD9;&#x4F7F;&#x5F97;&#x5B83;&#x6210;&#x4E3A;&#x4E86;&#x4E00;&#x4E2A;&#x975E;&#x5E38;&#x5B9E;&#x7528;&#x7684;Go&#x8C03;&#x8BD5;&#x5668;&#xFF0C;&#x5B83;&#x4E5F;&#x6210;&#x4E3A;&#x4E86;&#x73B0;&#x4EE3;&#x8C03;&#x8BD5;&#x5668;&#x8BBE;&#x8BA1;&#x5B9E;&#x73B0;&#x7684;&#x5178;&#x578B;&#x4EE3;&#x8868;&#xFF0C;&#x81F4;&#x656C; go-delve/delve &#x7684;&#x8D21;&#x732E;&#x8005;&#x4EEC;&#x3002;</p>
+<p><code>int3</code> &#x662F;&#x9677;&#x9631;&#x7C7B;&#x5F02;&#x5E38;&#xFF1A;CPU &#x6267;&#x884C;&#x5B8C;&#x5B83;&#x4E4B;&#x540E;&#xFF0C;<strong>&#x538B;&#x6808;&#x7684;&#x8FD4;&#x56DE;&#x5730;&#x5740;&#x6307;&#x5411;&#x65AD;&#x70B9;&#x5730;&#x5740; +1</strong>&#x3002;&#x6240;&#x4EE5;&#x7EBF;&#x7A0B;&#x505C;&#x4E0B;&#x65F6; <code>PC</code> &#x662F; <code>addr+1</code>&#xFF0C;&#x6574;&#x4E2A;&#x8C03;&#x8BD5;&#x5668;&#x5230;&#x5904;&#x90FD;&#x8981;&#x8BB0;&#x4F4F;&#x8FD9;&#x4E2A; <code>+1</code>&#xFF1A;&#x5224;&#x65AD;&quot;&#x7EBF;&#x7A0B;&#x505C;&#x5728;&#x54EA;&#x4E2A;&#x65AD;&#x70B9;&quot;&#x8981;&#x67E5; <code>PC-1</code>&#xFF08;<code>pkg/target/breakpoint.go:186</code>&#xFF09;&#xFF1B;&#x5C55;&#x793A;&#x6E90;&#x7801;&#x4F4D;&#x7F6E;&#x65F6;&#x5148;&#x6309; <code>PC</code> &#x67E5;&#x884C;&#x53F7;&#x3001;&#x5931;&#x8D25;&#x518D;&#x6309; <code>PC-1</code>&#xFF08;<code>cmd/debug/location.go:16</code>&#xFF09;&#xFF1B;&#x6E05;&#x7406;&#x65AD;&#x70B9;&#x65F6;&#x8981;&#x5148;&#x628A;&#x505C;&#x5728;&#x65AD;&#x70B9;&#x4E0A;&#x7684;&#x7EBF;&#x7A0B; <code>PC</code> &#x51CF; 1&#xFF0C;&#x5426;&#x5219;&#x6062;&#x590D;&#x6267;&#x884C;&#x4F1A;&#x8DF3;&#x8FC7;&#x88AB; <code>0xCC</code> &#x8986;&#x76D6;&#x7684;&#x6307;&#x4EE4;&#x3002;&#x6E05;&#x7406;&#x987A;&#x5E8F;&#x5728;&#x4EE3;&#x7801;&#x91CC;&#x5199;&#x5F97;&#x5F88;&#x6E05;&#x695A;&#xFF08;<code>pkg/target/breakpoint.go:96</code>&#xFF09;&#xFF1A;<strong>&#x5148;&#x56DE;&#x9000;&#x7EBF;&#x7A0B; PC&#xFF0C;&#x518D;&#x8FD8;&#x539F;&#x6307;&#x4EE4;</strong>&#x2014;&#x2014;&#x56E0;&#x4E3A;&#x8FD8;&#x539F;&#x4F1A;&#x6458;&#x6389;&#x65AD;&#x70B9;&#x7D22;&#x5F15;&#xFF0C;&#x4E4B;&#x540E;&#x518D;&#x627E;&quot;&#x505C;&#x5728;&#x65AD;&#x70B9;&#x5904;&#x7684;&#x7EBF;&#x7A0B;&quot;&#x5C31;&#x627E;&#x4E0D;&#x5230;&#x4E86;&#x3002;</p>
+<p>&quot;&#x8D8A;&#x8FC7;&#x65AD;&#x70B9;&quot;&#x662F;&#x8FD9;&#x5957;&#x673A;&#x5236;&#x7684;&#x65E5;&#x5E38;&#x7528;&#x6CD5;&#xFF1A;&#x7528;&#x6237; <code>continue</code> &#x65F6;&#x7EBF;&#x7A0B;&#x6B63;&#x505C;&#x5728;&#x65AD;&#x70B9;&#x4E0A;&#xFF0C;&#x5FC5;&#x987B;&#x5148;&#x5904;&#x7406;&#x6389;&#xFF0C;&#x5426;&#x5219;&#x6062;&#x590D;&#x6267;&#x884C;&#x4F1A;&#x7ACB;&#x523B;&#x518D;&#x6B21;&#x89E6;&#x53D1;&#x3002;&#x987A;&#x5E8F;&#x662F;&#x56DB;&#x6B65;&#x2014;&#x2014;&#x56DE;&#x9000; PC&#x3001;&#x8FD8;&#x539F;&#x6307;&#x4EE4;&#x3001;&#x5355;&#x6B65;&#x6267;&#x884C;&#x4E00;&#x6761;&#x6307;&#x4EE4;&#x3001;&#x91CD;&#x65B0;&#x6253;&#x8865;&#x4E01;&#xFF08;<code>cmd/debug/continue.go:47</code>&#xFF09;&#xFF1A;</p>
+<pre><code class="lang-go">regs.SetPC(regs.PC() - <span class="hljs-number">1</span>) <span class="hljs-comment">// &#x56DE;&#x9000; PC</span>
+Client.WriteRegs(tid, regs)
+
+<span class="hljs-keyword">if</span> _, cleared := bpCleared[bpAddr]; !cleared {
+    Client.RestoreInstruction(bpAddr) <span class="hljs-comment">// &#x8FD8;&#x539F;&#x9996;&#x5B57;&#x8282;&#xFF08;&#x591A;&#x7EBF;&#x7A0B;&#x53BB;&#x91CD;&#xFF09;</span>
+    bpCleared[bpAddr] = <span class="hljs-keyword">struct</span>{}{}
+}
+Client.Step(tid)             <span class="hljs-comment">// &#x5355;&#x6B65;&#x8D8A;&#x8FC7;&#x8FD9;&#x6761;&#x6307;&#x4EE4;</span>
+Client.AddBreakpoint(bpAddr) <span class="hljs-comment">// &#x91CD;&#x65B0;&#x6253;&#x8865;&#x4E01;</span>
+</code></pre>
+<p>&#x591A;&#x7EBF;&#x7A0B;&#x4E0B;&quot;&#x8FD8;&#x539F;&#x53EA;&#x9700;&#x4E00;&#x6B21;&quot;&#xFF08;<code>bpCleared</code> &#x53BB;&#x91CD;&#xFF09;&#xFF0C;&#x4F46;&quot;&#x56DE;&#x9000; PC&quot;&#x548C;&quot;&#x5355;&#x6B65;&quot;&#x5FC5;&#x987B;&#x9010;&#x7EBF;&#x7A0B;&#x505A;&#xFF0C;&#x56E0;&#x4E3A;&#x53EF;&#x80FD;&#x591A;&#x4E2A;&#x7EBF;&#x7A0B;&#x90FD;&#x505C;&#x5728;&#x540C;&#x4E00;&#x4E2A;&#x65AD;&#x70B9;&#x4E0A;&#x3002;</p>
+<h4 id="&#x786C;&#x4EF6;&#x65AD;&#x70B9;&#xFF1A;&#x8C03;&#x8BD5;&#x5BC4;&#x5B58;&#x5668;">&#x786C;&#x4EF6;&#x65AD;&#x70B9;&#xFF1A;&#x8C03;&#x8BD5;&#x5BC4;&#x5B58;&#x5668;</h4>
+<p>x86 &#x63D0;&#x4F9B; 4 &#x4E2A;&#x8C03;&#x8BD5;&#x5730;&#x5740;&#x5BC4;&#x5B58;&#x5668; <code>DR0-DR3</code>&#x3001;1 &#x4E2A;&#x72B6;&#x6001;&#x5BC4;&#x5B58;&#x5668; <code>DR6</code>&#x3001;1 &#x4E2A;&#x63A7;&#x5236;&#x5BC4;&#x5B58;&#x5668; <code>DR7</code>&#x3002;&#x8BBE;&#x7F6E;&#x6267;&#x884C;&#x65AD;&#x70B9;&#x6216;&#x6570;&#x636E;&#x76D1;&#x89C6;&#x70B9;&#x65F6;&#xFF0C;&#x628A;&#x5730;&#x5740;&#x5199;&#x8FDB;&#x67D0;&#x4E2A;&#x7A7A;&#x95F2;&#x7684; <code>DR0-DR3</code>&#xFF0C;&#x518D;&#x5728; <code>DR7</code> &#x91CC;&#x914D;&#x7F6E;&#x69FD;&#x4F4D;&#xFF1A;<code>L0-L3</code>&#xFF08;&#x5C40;&#x90E8;&#x4F7F;&#x80FD;&#xFF0C;&#x4F4D; 0/2/4/6&#xFF09;&#x3001;<code>R/W0-R/W3</code>&#xFF08;&#x4F4D; 16/20/24/28&#xFF0C;<code>00</code> &#x6267;&#x884C;&#x3001;<code>01</code> &#x5199;&#x3001;<code>11</code> &#x8BFB;&#x5199;&#xFF09;&#x3001;<code>LEN0-LEN3</code>&#xFF08;&#x4F4D; 18/22/26/30&#xFF0C;&#x76D1;&#x89C6;&#x957F;&#x5EA6;&#xFF09;&#x3002;&#x547D;&#x4E2D;&#x540E; <code>DR6</code> &#x7684; <code>B0-B3</code> &#x7F6E;&#x4F4D;&#xFF0C;&#x6307;&#x660E;&#x662F;&#x54EA;&#x4E2A;&#x69FD;&#x4F4D;&#x89E6;&#x53D1;&#xFF0C;<strong>&#x8BFB;&#x5B8C;&#x5FC5;&#x987B;&#x6E05;&#x96F6;</strong>&#xFF0C;&#x5426;&#x5219;&#x6062;&#x590D;&#x6267;&#x884C;&#x4F1A;&#x7ACB;&#x523B;&#x518D;&#x6B21;&#x89E6;&#x53D1;&#x3002;</p>
+<p>&#x8BBF;&#x95EE;&#x65B9;&#x5F0F;&#x5F88;&#x7279;&#x6B8A;&#xFF1A;&#x8C03;&#x8BD5;&#x5BC4;&#x5B58;&#x5668;&#x5C5E;&#x4E8E;&#x5185;&#x6838;&#x4FDD;&#x5B58;&#x7684;&#x7EBF;&#x7A0B;&#x4E0A;&#x4E0B;&#x6587;&#xFF0C;<code>ptrace</code> &#x6CA1;&#x6709;&#x4E13;&#x95E8;&#x8BF7;&#x6C42;&#xFF0C;&#x53EA;&#x80FD;&#x7528; <code>PTRACE_PEEKUSER/POKEUSER</code> &#x8BFB;&#x5199; <code>struct user</code> &#x91CC;&#x7684; <code>u_debugreg</code>&#x3002;godbgv2 &#x5728; <code>pkg/target/hwbreakpoint.go:31</code> &#x786C;&#x7F16;&#x7801;&#x504F;&#x79FB; <code>848</code>&#xFF08;&#x5E38;&#x91CF; <code>debugRegOffset</code>&#xFF09;&#xFF0C;&#x5E76;&#x81EA;&#x5DF1;&#x58F0;&#x660E;&#x4E86;&#x4E24;&#x4E2A;&#x8BF7;&#x6C42;&#x7801;&#xFF08;<code>:26</code>&#xFF09;&#xFF1A;<code>ptracePeekUser = 3</code>&#x3001;<code>ptracePokeUser = 6</code>&#x3002;</p>
+<p><code>SetWatchpoint</code> &#x5206;&#x914D;&#x69FD;&#x4F4D;&#x540E;&#xFF0C;&#x5BF9;<strong>&#x6BCF;&#x4E2A;&#x88AB;&#x8DDF;&#x8E2A;&#x7EBF;&#x7A0B;</strong>&#x90FD;&#x5199;&#x4E00;&#x904D; DR &#x4E0E; DR7&#xFF08;&#x8C03;&#x8BD5;&#x5BC4;&#x5B58;&#x5668;&#x662F;&#x7EBF;&#x7A0B;&#x7EA7;&#x72B6;&#x6001;&#xFF09;&#xFF0C;DR7 &#x5728;&#x5F53;&#x524D;&#x503C;&#x4E0A;&#x6309;&#x4F4D;&#x6216;&#xFF0C;&#x907F;&#x514D;&#x8986;&#x76D6;&#x5176;&#x4ED6;&#x69FD;&#x4F4D;&#xFF08;<code>pkg/target/hwbreakpoint.go:65</code>&#xFF0C;&#x8282;&#x9009;&#xFF09;&#xFF1A;</p>
+<pre><code class="lang-go">slot, ok := p.freeWatchSlot()
+<span class="hljs-keyword">if</span> !ok {
+    <span class="hljs-keyword">return</span> <span class="hljs-literal">nil</span>, fmt.Errorf(<span class="hljs-string">&quot;no free debug register (DR0-DR3 all in use)&quot;</span>)
+}
+dr7, err := p.currentDR7()           <span class="hljs-comment">// &#x8BFB;&#x5F53;&#x524D; DR7</span>
+dr7 |= <span class="hljs-number">1</span> &lt;&lt; (slot * <span class="hljs-number">2</span>)               <span class="hljs-comment">// &#x5C40;&#x90E8;&#x4F7F;&#x80FD; Ln</span>
+dr7 |= <span class="hljs-keyword">uint64</span>(mode) &lt;&lt; (<span class="hljs-number">16</span> + slot*<span class="hljs-number">4</span>) <span class="hljs-comment">// R/Wn</span>
+dr7 |= <span class="hljs-number">0</span>b11 &lt;&lt; (<span class="hljs-number">18</span> + slot*<span class="hljs-number">4</span>)         <span class="hljs-comment">// LENn</span>
+<span class="hljs-keyword">for</span> _, thread := <span class="hljs-keyword">range</span> p.Threads {
+    p.setDebugRegister(thread.Tid, slot, <span class="hljs-keyword">uint64</span>(addr))
+    p.setDebugRegister(thread.Tid, <span class="hljs-number">7</span>, dr7)
+}
+</code></pre>
+<p><code>LENn</code> &#x56FA;&#x5B9A;&#x5199; <code>0b11</code>&#xFF1B;&#x6309; Intel SDM &#x7684;&#x7F16;&#x7801;&#xFF08;<code>00</code>=1&#x3001;<code>01</code>=2&#x3001;<code>10</code>=8&#x3001;<code>11</code>=4 &#x5B57;&#x8282;&#xFF09;&#xFF0C;&#x8FD9;&#x91CC;&#x76D1;&#x89C6;&#x7684;&#x662F; 4 &#x5B57;&#x8282;&#xFF08;&#x6E90;&#x7801;&#x6CE8;&#x91CA;&#x5199;&#x4F5C;&quot;8 &#x5B57;&#x8282;&quot;&#xFF0C;&#x4E0E;&#x7F16;&#x7801;&#x8868;&#x4E0D;&#x7B26;&#xFF0C;&#x8BFB;&#x8005;&#x4EE5;&#x7F16;&#x7801;&#x8868;&#x4E3A;&#x51C6;&#xFF09;&#x3002;&#x5BF9; <code>watch -w</code> &#x5173;&#x5FC3;&#x7684;&quot;&#x8FD9;&#x4E2A;&#x5730;&#x5740;&#x88AB;&#x5199;&#x4E86;&quot;&#x6765;&#x8BF4;&#xFF0C;4 &#x5B57;&#x8282;&#x7C92;&#x5EA6;&#x5DF2;&#x7ECF;&#x591F;&#x7528;&#x3002;</p>
+<p>godbgv2 &#x628A;&#x6267;&#x884C;&#x65AD;&#x70B9;&#xFF08;<code>R/W=00</code>&#xFF09;&#x7559;&#x7ED9;&#x8F6F;&#x4EF6;&#x65AD;&#x70B9;&#xFF0C;&#x786C;&#x4EF6;&#x65AD;&#x70B9;&#x53EA;&#x7528;&#x4E8E; <code>watch</code>&#xFF1A;<code>WatchMode</code> &#x91CC;&#x5B9A;&#x4E49;&#x4E86; <code>WatchExecute</code>&#xFF0C;&#x4F46;&#x547D;&#x4EE4;&#x5C42;&#x53EA;&#x5F00;&#x653E; <code>write</code>/<code>read</code>/<code>readwrite</code>&#xFF08;<code>pkg/service/debugger/debugger.go:198</code>&#xFF09;&#x3002;x86 &#x6CA1;&#x6709;&#x771F;&#x6B63;&#x7684;&quot;&#x53EA;&#x8BFB;&#x6570;&#x636E;&quot;&#x76D1;&#x89C6;&#xFF0C;<code>read</code> &#x6309; <code>readwrite</code> &#x5904;&#x7406;&#x3002;&#x547D;&#x4E2D;&#x8DEF;&#x5F84;&#x4E5F;&#x4E0D;&#x540C;&#xFF1A;<code>watch</code> &#x4E0D;&#x7ECF;&#x8FC7; <code>0xCC</code>&#xFF0C;&#x800C;&#x662F; <code>Continue</code> &#x6536;&#x5230; <code>SIGTRAP</code> &#x540E;&#x8BFB; <code>DR6</code> &#x5224;&#x65AD;&#x662F;&#x4E0D;&#x662F;&#x76D1;&#x89C6;&#x70B9;&#xFF08;<code>pkg/target/continue.go:197</code>&#x3001;<code>pkg/target/hwbreakpoint.go:113</code>&#xFF09;&#x3002;&#x8C03;&#x8BD5;&#x5BC4;&#x5B58;&#x5668;&#x8FD8;&#x4F9D;&#x8D56;&#x5185;&#x6838;&#x652F;&#x6301;&#xFF1A;WSL2 &#x5BF9; <code>PTRACE_POKEUSER</code> &#x5199; <code>u_debugreg</code> &#x8FD4;&#x56DE; <code>EIO</code>&#xFF0C;godbgv2 &#x4F1A;&#x7FFB;&#x8BD1;&#x6210;&quot;hardware watchpoint not supported by kernel&quot;&#xFF08;<code>pkg/target/hwbreakpoint.go:86</code>&#xFF09;&#x3002;</p>
+<table>
+<thead>
+<tr>
+<th>&#x7EF4;&#x5EA6;</th>
+<th>&#x8F6F;&#x4EF6;&#x65AD;&#x70B9;</th>
+<th>&#x786C;&#x4EF6;&#x65AD;&#x70B9;</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>&#x5B9E;&#x73B0;</td>
+<td>&#x6307;&#x4EE4;&#x9996;&#x5B57;&#x8282;&#x6539;&#x5199;&#x4E3A; <code>0xCC</code></td>
+<td>&#x8C03;&#x8BD5;&#x5BC4;&#x5B58;&#x5668; <code>DR0-DR3</code></td>
+</tr>
+<tr>
+<td>&#x89E6;&#x53D1;</td>
+<td><code>#BP</code>&#xFF08;&#x5411;&#x91CF; 3&#xFF09;</td>
+<td><code>#DB</code>&#xFF08;&#x5411;&#x91CF; 1&#xFF09;</td>
+</tr>
+<tr>
+<td>&#x6570;&#x91CF;</td>
+<td>&#x4E0D;&#x53D7;&#x9650;</td>
+<td>&#x6700;&#x591A; 4 &#x4E2A;</td>
+</tr>
+<tr>
+<td>&#x80FD;&#x5426;&#x76D1;&#x89C6;&#x6570;&#x636E;</td>
+<td>&#x4E0D;&#x80FD;</td>
+<td>&#x80FD;&#xFF08;&#x5199;&#x3001;&#x8BFB;&#x5199;&#xFF09;</td>
+</tr>
+<tr>
+<td>&#x526F;&#x4F5C;&#x7528;</td>
+<td>&#x6539;&#x5199;&#x76EE;&#x6807;&#x8FDB;&#x7A0B;&#x5185;&#x5B58;</td>
+<td>&#x4E0D;&#x6539;&#x5185;&#x5B58;&#xFF0C;&#x6539;&#x7EBF;&#x7A0B;&#x4E0A;&#x4E0B;&#x6587;</td>
+</tr>
+<tr>
+<td>godbgv2 &#x4E2D;&#x7684;&#x7528;&#x9014;</td>
+<td><code>break</code>&#x3001;<code>trace</code></td>
+<td><code>watch</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="&#x591A;&#x8FDB;&#x7A0B;&#x591A;&#x7EBF;&#x7A0B;&#x8C03;&#x8BD5;">&#x591A;&#x8FDB;&#x7A0B;+&#x591A;&#x7EBF;&#x7A0B;&#x8C03;&#x8BD5;</h3>
+<p>&#x5BF9;&#x8C03;&#x8BD5;&#x5668;&#x800C;&#x8A00;&#xFF0C;&#x88AB;&#x8DDF;&#x8E2A;&#x5BF9;&#x8C61;&#x59CB;&#x7EC8;&#x662F;<strong>&#x7EBF;&#x7A0B;</strong>&#x3002;Linux &#x7684;&#x7EBF;&#x7A0B;&#x662F;&#x8F7B;&#x91CF;&#x7EA7;&#x8FDB;&#x7A0B;&#xFF08;LWP&#xFF09;&#xFF0C;<code>getpid()</code> &#x8FD4;&#x56DE;&#x8FDB;&#x7A0B; ID&#xFF0C;<code>syscall(SYS_gettid)</code> &#x8FD4;&#x56DE;&#x7EBF;&#x7A0B; ID&#xFF1B;<code>ptrace</code> &#x7684; <code>pid</code> &#x53C2;&#x6570;&#x6307;&#x7684;&#x5176;&#x5B9E;&#x662F; LWP &#x7684; pid&#xFF0C;<code>/proc/&lt;pid&gt;/task/</code> &#x4E0B;&#x6BCF;&#x4E00;&#x9879;&#x5C31;&#x662F;&#x4E00;&#x4E2A;&#x7EBF;&#x7A0B;&#x3002;</p>
+<p>godbgv2 &#x53EA;&#x8DDF;&#x8E2A;&#x4E00;&#x4E2A;&#x8FDB;&#x7A0B;&#xFF0C;&#x4F46;&#x7EBF;&#x7A0B;&#x6570;&#x91CF;&#x52A8;&#x6001;&#x53D8;&#x5316;&#xFF1A;&#x8FDB;&#x7A0B;&#x542F;&#x52A8;&#x540E; Go &#x8FD0;&#x884C;&#x65F6;&#x4F1A;&#x521B;&#x5EFA; GC worker&#x3001;sysmon &#x7B49;&#x7EBF;&#x7A0B;&#xFF1B;&#x8C03;&#x8BD5;&#x5668;&#x7528; <code>PTRACE_O_TRACECLONE</code> &#x81EA;&#x52A8;&#x8DDF;&#x8E2A; clone &#x51FA;&#x6765;&#x7684;&#x65B0;&#x7EBF;&#x7A0B;&#xFF0C;&#x6536;&#x5230; <code>PTRACE_EVENT_CLONE</code> &#x65F6;&#x628A;&#x65B0; tid &#x52A0;&#x5165; <code>DebuggedProcess.Threads</code>&#xFF08;<code>pkg/target/continue.go:43</code>&#x3001;<code>pkg/target/thread.go:65</code>&#xFF09;&#x3002;&#x8FD9;&#x662F;&#x5185;&#x90E8;&#x4E8B;&#x4EF6;&#xFF0C;&#x5904;&#x7406;&#x5B8C;&#x8981;&#x8BA9;&#x514B;&#x9686;&#x8005;&#x7EE7;&#x7EED;&#x8DD1;&#xFF0C;&#x4E0D;&#x80FD;&#x5F53;&#x6210;&#x7528;&#x6237;&#x53EF;&#x89C1;&#x7684;&#x505C;&#x6B62;&#x4E0A;&#x62A5;&#x3002;</p>
+<h4 id="&#x4E3A;&#x4EC0;&#x4E48;&#x662F;-all-stop">&#x4E3A;&#x4EC0;&#x4E48;&#x662F; all-stop</h4>
+<p>&#x67D0;&#x4E2A;&#x7EBF;&#x7A0B;&#x547D;&#x4E2D;&#x65AD;&#x70B9;&#x540E;&#xFF0C;&#x8C03;&#x8BD5;&#x5668;&#x53EF;&#x4EE5;&#x53EA;&#x505C;&#x8FD9;&#x4E2A;&#x7EBF;&#x7A0B;&#xFF08;non-stop&#xFF09;&#xFF0C;&#x4E5F;&#x53EF;&#x4EE5;&#x505C;&#x6389;&#x6574;&#x4E2A;&#x8FDB;&#x7A0B;&#xFF08;all-stop&#xFF09;&#x3002;godbgv2 &#x53EA;&#x6709; all-stop&#xFF0C;&#x8FD9;&#x4E5F;&#x662F; gdb&#x3001;lldb&#x3001;delve &#x7684;&#x9ED8;&#x8BA4;&#x884C;&#x4E3A;&#x3002;&#x7406;&#x7531;&#x6709;&#x4E09;&#x6761;&#xFF1A;</p>
+<ol>
+<li><strong>&#x72B6;&#x6001;&#x4E00;&#x81F4;</strong>&#x3002;&#x7528;&#x6237;&#x505C;&#x4E0B;&#x6765;&#x60F3;&#x770B;&quot;&#x90A3;&#x4E00;&#x77AC;&#x95F4;&quot;&#x7684;&#x5B8C;&#x6574;&#x72B6;&#x6001;&#xFF1B;&#x5176;&#x4ED6;&#x7EBF;&#x7A0B;&#x82E5;&#x7EE7;&#x7EED;&#x8DD1;&#xFF0C;&#x53EF;&#x80FD;&#x6539;&#x5185;&#x5B58;&#x3001;&#x6539;&#x53D8;&#x91CF;&#x3001;&#x91CA;&#x653E;&#x8D44;&#x6E90;&#xFF0C;&#x770B;&#x5230;&#x7684;&#x6570;&#x636E;&#x4E0B;&#x4E00;&#x79D2;&#x5C31;&#x5931;&#x6548;&#x3002;</li>
+<li><strong>&#x907F;&#x514D;&#x8C03;&#x8BD5;&#x5F15;&#x5165;&#x7684;&#x7ADE;&#x6001;</strong>&#x3002;&#x8BA9;&#x5176;&#x4ED6;&#x7EBF;&#x7A0B;&#x7EE7;&#x7EED;&#x8DD1;&#x4F1A;&#x5236;&#x9020;&#x53EA;&#x5728;&#x8C03;&#x8BD5;&#x65F6;&#x51FA;&#x73B0;&#x7684;&#x7ADE;&#x6001;&#xFF0C;&#x6216;&#x63A9;&#x76D6;&#x6B63;&#x5728;&#x627E;&#x7684;&#x90A3;&#x4E2A;&#x7ADE;&#x6001;&#x3002;</li>
+<li><strong>&#x5355;&#x6B65;&#x53EF;&#x63A7;</strong>&#x3002;&#x5355;&#x6B65;&#x65F6;&#x7528;&#x6237;&#x9884;&#x671F;&quot;&#x53EA;&#x6709;&#x5F53;&#x524D;&#x7EBF;&#x7A0B;&#x8D70;&#x4E86;&#x4E00;&#x6B65;&quot;&#xFF0C;&#x5176;&#x4ED6;&#x7EBF;&#x7A0B;&#x540E;&#x53F0;&#x81EA;&#x7531;&#x6267;&#x884C;&#x4F1A;&#x8BA9;&#x5168;&#x5C40;&#x72B6;&#x6001;&#x9762;&#x76EE;&#x5168;&#x975E;&#x3002;</li>
+</ol>
+<h4 id="tgkillsigstop-&#x6302;&#x8D77;&#x7B56;&#x7565;">tgkill(SIGSTOP) &#x6302;&#x8D77;&#x7B56;&#x7565;</h4>
+<p><code>Continue</code> &#x7684;&#x6D41;&#x7A0B;&#x662F;&#xFF1A;<code>PtraceCont</code> &#x6062;&#x590D;&#x5168;&#x90E8;&#x7EBF;&#x7A0B;&#xFF0C;<code>waitAny</code> &#x7B49;&#x4EFB;&#x610F;&#x7EBF;&#x7A0B;&#x505C;&#x6B62;&#xFF0C;&#x518D; <code>suspendOtherThreads</code> &#x6302;&#x8D77;&#x5176;&#x4F59;&#x7EBF;&#x7A0B;&#xFF08;<code>pkg/target/continue.go:17</code>&#x3001;<code>:212</code>&#xFF09;&#xFF1A;</p>
+<pre><code class="lang-go"><span class="hljs-keyword">for</span> _, thread := <span class="hljs-keyword">range</span> p.Threads { <span class="hljs-comment">// &#x6062;&#x590D;&#x5168;&#x90E8;&#x7EBF;&#x7A0B;</span>
+    p.ExecPtrace(<span class="hljs-keyword">func</span>() error { <span class="hljs-keyword">return</span> syscall.PtraceCont(thread.Tid, <span class="hljs-number">0</span>) })
+}
+<span class="hljs-keyword">if</span> err := p.suspendOtherThreads(wpid); err != <span class="hljs-literal">nil</span> { <span class="hljs-comment">// all-stop</span>
+    <span class="hljs-keyword">return</span> <span class="hljs-literal">nil</span>, err
+}
+</code></pre>
+<p>&#x6302;&#x8D77;&#x7528; <code>tgkill(SIGSTOP)</code> &#x800C;&#x4E0D;&#x662F; <code>PTRACE_SINGLESTEP</code>&#xFF08;<code>pkg/target/suspend.go:19</code>&#xFF0C;&#x8282;&#x9009;&#xFF09;&#xFF1A;</p>
+<pre><code class="lang-go">syscall.Tgkill(p.Process.Pid, tid, syscall.SIGSTOP)
+<span class="hljs-comment">// &#x77ED;&#x8F6E;&#x8BE2;&#x6D88;&#x8D39;&#x505C;&#x6B62;&#x4E8B;&#x4EF6;&#xFF1B;&#x5DF2;&#x505C;&#x6B62;&#x7684;&#x7EBF;&#x7A0B;&#x65E0;&#x4E8B;&#x4EF6;&#x53EF;&#x6D88;&#x8D39;&#xFF0C;&#x7A0D;&#x540E;&#x76F4;&#x63A5;&#x8FD4;&#x56DE;</span>
+<span class="hljs-keyword">for</span> i := <span class="hljs-number">0</span>; i &lt; <span class="hljs-number">50</span>; i++ {
+    _, _, err := p.waitFastNoBlock(tid)
+    time.Sleep(<span class="hljs-number">10</span> * time.Millisecond)
+}
+</code></pre>
+<p>&#x8FD9;&#x4E24;&#x4E2A;&#x9009;&#x62E9;&#x90FD;&#x662F;&#x8E29;&#x5751;&#x4E4B;&#x540E;&#x5B9A;&#x4E0B;&#x6765;&#x7684;&#xFF1A;&#x963B;&#x585E;&#x5728; <code>futex</code> &#x91CC;&#x7684;&#x7EBF;&#x7A0B;&#x53EF;&#x80FD;&#x8FDF;&#x8FDF;&#x4E0D;&#x89E6;&#x53D1;&#x5355;&#x6B65;&#x9677;&#x9631;&#xFF0C;&#x7528; <code>PTRACE_SINGLESTEP</code> &#x6302;&#x8D77;&#x4F1A;&#x5361;&#x4F4F;&#x6574;&#x4E2A;&#x6D41;&#x7A0B;&#xFF1B;&#x5DF2;&#x7ECF;&#x505C;&#x6B62;&#x7684;&#x7EBF;&#x7A0B;&#x4E0D;&#x518D;&#x4EA7;&#x751F;&#x4E8B;&#x4EF6;&#xFF0C;&#x963B;&#x585E;&#x5F0F; <code>wait4</code> &#x4F1A;&#x6C38;&#x4E45;&#x6302;&#x8D77;&#x3002;</p>
+<p>&#x6302;&#x8D77;&#x5E26;&#x6765;&#x4E00;&#x4E2A;&#x526F;&#x4F5C;&#x7528;&#xFF1A;&#x8C03;&#x8BD5;&#x5668;&#x81EA;&#x5DF1;&#x53D1;&#x51FA;&#x7684; <code>SIGSTOP</code> &#x4E5F;&#x4F1A;&#x4F5C;&#x4E3A;&#x505C;&#x6B62;&#x4E8B;&#x4EF6;&#x56DE;&#x5230; <code>Continue</code> &#x7684;&#x7B49;&#x5F85;&#x5FAA;&#x73AF;&#x3002;&#x5982;&#x679C;&#x628A;&#x5B83;&#x5F53;&#x6210;&quot;&#x7A0B;&#x5E8F;&#x505C;&#x4E86;&quot;&#x4E0A;&#x62A5;&#xFF0C;&#x7528;&#x6237;&#x4F1A;&#x770B;&#x5230;&#x83AB;&#x540D;&#x5176;&#x5999;&#x7684;&#x505C;&#x6B62;&#x3002;&#x6240;&#x4EE5; <code>Continue</code> &#x5FC5;&#x987B;&#x8BFB; <code>siginfo</code>&#xFF0C;&#x6309; <code>(si_pid, si_code)</code> &#x533A;&#x5206;&#x4FE1;&#x53F7;&#x6765;&#x6E90;&#xFF08;<code>pkg/target/continue.go:162</code>&#xFF0C;&#x8282;&#x9009;&#xFF09;&#xFF1A;</p>
+<pre><code class="lang-go"><span class="hljs-keyword">switch</span> sig {
+<span class="hljs-keyword">case</span> syscall.SIGURG:
+    forward = <span class="hljs-literal">true</span> <span class="hljs-comment">// go &#x8FD0;&#x884C;&#x65F6;&#x5F02;&#x6B65;&#x62A2;&#x5360;&#xFF0C;&#x539F;&#x6837;&#x8F6C;&#x53D1;</span>
+<span class="hljs-keyword">case</span> syscall.SIGSTOP, syscall.SIGCONT:
+    sender, code := p.stopSiginfo(wpid)
+    <span class="hljs-keyword">if</span> (sender == <span class="hljs-keyword">int32</span>(os.Getpid()) &amp;&amp; code == siTKill) || sender == <span class="hljs-number">0</span> {
+        discard = <span class="hljs-literal">true</span> <span class="hljs-comment">// &#x81EA;&#x5DF1;&#x6302;&#x8D77;&#x7684; / &#x5185;&#x6838;&#x53D1;&#x8D77;&#x7684;&#x521D;&#x59CB;&#x505C;&#x6B62;</span>
+    }
+}
+</code></pre>
+<p>&#x547D;&#x4E2D; <code>forward</code> &#x6216; <code>discard</code> &#x65F6;&#xFF0C;&#x8C03;&#x8BD5;&#x5668;&#x7528; <code>PtraceCont(wpid, resumeSig)</code> &#x8BA9;&#x7EBF;&#x7A0B;&#x7EE7;&#x7EED;&#xFF0C;&#x7136;&#x540E; <code>continue</code> &#x56DE;&#x5230;&#x7B49;&#x5F85;&#x5FAA;&#x73AF;&#x3002;&#x56DB;&#x7C7B;&#x60C5;&#x5F62;&#xFF1A;<code>SIGURG</code>&#xFF08;Go &#x8FD0;&#x884C;&#x65F6;&#x62A2;&#x5360;&#xFF09;&#x8F6C;&#x53D1;&#x7ED9;&#x8FD0;&#x884C;&#x65F6;&#xFF1B;<code>SIGSTOP/SIGCONT</code> &#x4E14;&#x53D1;&#x9001;&#x8005;&#x662F;&#x8C03;&#x8BD5;&#x5668;&#x81EA;&#x8EAB;&#xFF08;<code>SI_TKILL</code>&#xFF0C;<code>siTKill = -6</code>&#xFF09;&#x4E22;&#x5F03;&#xFF1B;<code>si_pid == 0</code>&#xFF08;&#x5185;&#x6838;&#x53D1;&#x8D77;&#x7684;&#x521D;&#x59CB;&#x505C;&#x6B62;&#xFF0C;&#x5982; clone &#x540E;&#x65B0;&#x7EBF;&#x7A0B;&#x7684; <code>SIGSTOP</code>&#xFF09;&#x4E22;&#x5F03;&#xFF1B;&#x5176;&#x4F59;&#x4FE1;&#x53F7;&#xFF08;&#x5982;&#x5916;&#x90E8; <code>kill -INT</code>&#xFF09;&#x4F5C;&#x4E3A;&#x771F;&#x5B9E;&#x505C;&#x6B62;&#x4E0A;&#x62A5;&#x3002;&#x6700;&#x540E;&#x4E00;&#x6761; smoke &#x53EF;&#x9A8C;&#xFF1A;<code>ch9.2.23.txt</code> &#x7528;&#x5916;&#x90E8; <code>SIGINT</code> &#x6253;&#x65AD;&#x4E00;&#x4E2A;&#x6761;&#x4EF6;&#x4E0D;&#x6EE1;&#x8DB3;&#x3001;&#x6B63;&#x5728;&#x81EA;&#x52A8;&#x7EED;&#x8DD1;&#x7684;&#x8FDB;&#x7A0B;&#xFF0C;&#x8C03;&#x8BD5;&#x5668;&#x6B63;&#x786E;&#x62A5;&#x544A; <code>stopped: interrupt</code>&#x3002;</p>
+<h4 id="&#x65AD;&#x70B9;&#x4E3A;&#x4EC0;&#x4E48;&#x4E0D;&#x9700;&#x8981;&#x4F20;&#x64AD;">&#x65AD;&#x70B9;&#x4E3A;&#x4EC0;&#x4E48;&#x4E0D;&#x9700;&#x8981;&quot;&#x4F20;&#x64AD;&quot;</h4>
+<p>&#x591A;&#x8FDB;&#x7A0B;&#x8C03;&#x8BD5;&#x5668;&#x91CC;&#xFF0C;&quot;&#x7236;&#x8FDB;&#x7A0B;&#x7684;&#x65AD;&#x70B9;&#x8981;&#x4E0D;&#x8981;&#x5728;&#x5B50;&#x8FDB;&#x7A0B;&#x751F;&#x6548;&quot;&#x662F;&#x4E2A;&#x771F;&#x95EE;&#x9898;&#xFF0C;&#x9700;&#x8981;&#x65AD;&#x70B9;&#x8868;&#x590D;&#x5236;&#x548C; follow-exec &#x7B56;&#x7565;&#x3002;godbgv2 &#x6CA1;&#x6709;&#x8FD9;&#x4E2A;&#x95EE;&#x9898;&#xFF1A;&#x53EA;&#x6709;&#x4E00;&#x4E2A;&#x8FDB;&#x7A0B;&#xFF1B;<code>0xCC</code> &#x5199;&#x8FDB;<strong>&#x8FDB;&#x7A0B;&#x5730;&#x5740;&#x7A7A;&#x95F4;</strong>&#x7684;&#x4EE3;&#x7801;&#x9875;&#xFF0C;&#x540C;&#x8FDB;&#x7A0B;&#x6240;&#x6709;&#x7EBF;&#x7A0B;&#x5171;&#x4EAB;&#x540C;&#x4E00;&#x4EFD;&#x4EE3;&#x7801;&#xFF0C;&#x7269;&#x7406;&#x65AD;&#x70B9;&#x5929;&#x7136;&#x5BF9;&#x6240;&#x6709;&#x7EBF;&#x7A0B;&#x751F;&#x6548;&#xFF0C;&#x65B0; clone &#x7684;&#x7EBF;&#x7A0B;&#x4E5F;&#x81EA;&#x52A8;&#x751F;&#x6548;&#x3002;&#x6240;&#x4EE5;&#x65E2;&#x4E0D;&#x9700;&#x8981;&quot;&#x6309;&#x7EBF;&#x7A0B;&#x7EF4;&#x62A4;&#x65AD;&#x70B9;&#x8868;&quot;&#xFF0C;&#x4E5F;&#x4E0D;&#x9700;&#x8981;&quot;&#x65B0;&#x7EBF;&#x7A0B;&#x7EE7;&#x627F;&#x65AD;&#x70B9;&quot;&#x3002;&#x65AD;&#x70B9;&#x8868;&#x56E0;&#x6B64;&#x6302;&#x5728; <code>Target</code>&#xFF08;&#x8FDB;&#x7A0B;&#x7EA7;&#xFF09;&#x800C;&#x4E0D;&#x662F; <code>Thread</code> &#x4E0A;&#xFF0C;<code>Threads</code> &#x53EA;&#x7528;&#x4E8E;&#x6267;&#x884C;&#x63A7;&#x5236;&#x548C;&#x5BC4;&#x5B58;&#x5668;&#x8BFB;&#x5199;&#x3002;</p>
+<p>&#x81F3;&#x4E8E; non-stop &#x6A21;&#x5F0F;&#xFF0C;godbgv2 &#x6CA1;&#x6709;&#x5B9E;&#x73B0;&#xFF0C;&#x4E5F;&#x6CA1;&#x6709; <code>set non-stop</code> &#x4E4B;&#x7C7B;&#x7684;&#x5F00;&#x5173;&#x3002;&#x4EE3;&#x4EF7;&#x662F;&#x8C03;&#x8BD5;&#x5E76;&#x53D1;&#x7A0B;&#x5E8F;&#x65F6;&#x7C92;&#x5EA6;&#x8F83;&#x7C97;&#xFF1B;&#x4F46;&#x5BF9;&#x6559;&#x5B66;&#x5B9E;&#x73B0;&#x6765;&#x8BF4;&#xFF0C;&#x5B83;&#x628A;&quot;&#x7EBF;&#x7A0B;&#x72B6;&#x6001;&#x4E00;&#x81F4;&#x6027;&quot;&#x8FD9;&#x4E2A;&#x6700;&#x5BB9;&#x6613;&#x51FA;&#x9519;&#x7684;&#x7EF4;&#x5EA6;&#x4E00;&#x6B21;&#x6027;&#x6D88;&#x6389;&#x4E86;&#x3002;</p>
+<h3 id="delve-&#x505A;&#x8FC7;&#x3001;godbgv2-&#x6CA1;&#x505A;&#xFF1A;&#x8303;&#x56F4;&#x51B3;&#x7B56;">delve &#x505A;&#x8FC7;&#x3001;godbgv2 &#x6CA1;&#x505A;&#xFF1A;&#x8303;&#x56F4;&#x51B3;&#x7B56;</h3>
+<p>&#x524D;&#x9762;&#x53CD;&#x590D;&#x63D0;&#x5230;&quot;delve &#x6709;&#x3001;&#x8FD9;&#x91CC;&#x6CA1;&#x6709;&quot;&#x3002;&#x96C6;&#x4E2D;&#x5217;&#x4E00;&#x5F20;&#x8868;&#xFF0C;&#x660E;&#x786E;&#x8FD9;&#x662F;<strong>&#x8303;&#x56F4;&#x51B3;&#x7B56;</strong>&#xFF0C;&#x4E0D;&#x662F;&quot;&#x5F85;&#x529E;&#x6E05;&#x5355;&quot;&#xFF0C;&#x66F4;&#x4E0D;&#x662F;&quot;&#x5DF2;&#x5B9E;&#x73B0;&quot;&#xFF1A;</p>
+<table>
+<thead>
+<tr>
+<th>&#x80FD;&#x529B;</th>
+<th>delve</th>
+<th>godbgv2</th>
+<th>&#x8BF4;&#x660E;</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>&#x591A;&#x8FDB;&#x7A0B;&#x8DDF;&#x8E2A;</td>
+<td>&#x652F;&#x6301;</td>
+<td>&#x274C;</td>
+<td>&#x53EA; exec/attach &#x4E00;&#x4E2A;&#x8FDB;&#x7A0B;</td>
+</tr>
+<tr>
+<td>&#x65AD;&#x70B9;&#x4F20;&#x64AD; / follow-exec</td>
+<td>&#x652F;&#x6301;</td>
+<td>&#x274C;</td>
+<td>&#x5355;&#x8FDB;&#x7A0B;&#xFF0C;int3 &#x5929;&#x7136;&#x8986;&#x76D6;&#x6240;&#x6709;&#x7EBF;&#x7A0B;</td>
+</tr>
+<tr>
+<td>suspended &#x65AD;&#x70B9;</td>
+<td>&#x652F;&#x6301;</td>
+<td>&#x274C;</td>
+<td>&#x65E0;&quot;&#x65AD;&#x70B9;&#x6682;&#x65F6;&#x4E0D;&#x751F;&#x6548;&#x3001;&#x7A0D;&#x540E;&#x6062;&#x590D;&quot;&#x7684;&#x673A;&#x5236;</td>
+</tr>
+<tr>
+<td>Breaklet &#x56DE;&#x8C03; / <code>on &lt;bp&gt; &lt;cmd&gt;</code></td>
+<td>&#x652F;&#x6301;</td>
+<td>&#x274C;</td>
+<td>Breaklet &#x53EA;&#x8BB0; <code>Kind</code>/<code>LogicalID</code></td>
+</tr>
+<tr>
+<td>&#x547D;&#x4E2D;&#x6B21;&#x6570;&#x6761;&#x4EF6;&#xFF08;<code>-hitcount</code>&#xFF09;</td>
+<td>&#x652F;&#x6301;</td>
+<td>&#x274C;</td>
+<td>&#x6709;&#x8BA1;&#x6570;&#x5C55;&#x793A;&#xFF0C;&#x65E0;&#x6309;&#x6B21;&#x6570;&#x89E6;&#x53D1;</td>
+</tr>
+<tr>
+<td>trace &#x8FD4;&#x56DE;&#x70B9;</td>
+<td>&#x652F;&#x6301;</td>
+<td>&#x274C;</td>
+<td>&#x53EA;&#x5728;&#x51FD;&#x6570;&#x5165;&#x53E3;&#x8BBE;&#x8DDF;&#x8E2A;&#x70B9;</td>
+</tr>
+<tr>
+<td>&#x5E8F;&#x8A00;&#x7ED3;&#x675F;&#x8DF3;&#x8FC7;</td>
+<td>&#x652F;&#x6301;</td>
+<td>&#x274C;</td>
+<td>&#x89C1;&quot;&#x6808;&#x6269;&#x5BB9;&quot;&#x4E00;&#x8282;</td>
+</tr>
+<tr>
+<td>&#x6E90;&#x7801;&#x7EA7; <code>next</code> / <code>step</code></td>
+<td>&#x652F;&#x6301;</td>
+<td>&#x2705; / &#x2705;</td>
+<td>9.2.43/44 &#x5DF2;&#x5B9E;&#x73B0;&#xFF1B;&#x6307;&#x4EE4;&#x7EA7;&#x5355;&#x6B65;&#x4E3A; <code>step-instruction</code></td>
+</tr>
+<tr>
+<td>non-stop &#x6A21;&#x5F0F;</td>
+<td>&#x652F;&#x6301;</td>
+<td>&#x274C;</td>
+<td>&#x53EA;&#x6709; all-stop</td>
+</tr>
+</tbody>
+</table>
+<p>godbgv2 &#x5173;&#x5FC3;&#x7684;&#x662F;&#x628A;&quot;&#x5355;&#x8FDB;&#x7A0B;&#x3001;&#x65AD;&#x70B9;&#x8BED;&#x4E49;&#x6B63;&#x786E;&#x3001;&#x591A;&#x7EBF;&#x7A0B;&#x80FD; all-stop&quot;&#x8FD9;&#x6761;&#x4E3B;&#x7EBF;&#x8D70;&#x901A;&#xFF1A;&#x903B;&#x8F91;/&#x7269;&#x7406;&#x4E24;&#x5C42;&#x3001;5 &#x79CD; Kind&#x3001;Breaklet &#x767B;&#x8BB0;&#x3001;<code>0xCC</code> &#x8865;&#x4E01;&#x4E0E; PC &#x56DE;&#x9000;&#x3001;&#x786C;&#x4EF6; watch&#x3001;all-stop &#x6302;&#x8D77;&#x3002;&#x8FD9;&#x4E9B;&#x5728;&#x540E;&#x9762;&#x7684;&#x5C0F;&#x8282;&#x91CC;&#x9010;&#x4E2A;&#x547D;&#x4EE4;&#x5C55;&#x5F00;&#xFF1A;9.2.22 &#x8BB2; <code>break</code> &#x4E0E; <code>continue</code> &#x7684;&#x5B8C;&#x6574;&#x94FE;&#x8DEF;&#xFF0C;9.2.23 &#x8BB2;&#x6761;&#x4EF6;&#x4E0E;&#x547D;&#x4E2D;&#x8BA1;&#x6570;&#xFF0C;9.2.24 &#x8BB2; <code>breakpoints</code>/<code>clear</code>/<code>toggle</code>&#xFF0C;9.2.25 &#x4E0E; 9.2.26 &#x5206;&#x522B;&#x8BB2; <code>trace</code> &#x548C; <code>watch</code>&#x3002;</p>
+<h3 id="put-it-together">Put it Together</h3>
+<p>&#x628A;&#x4E0A;&#x9762;&#x7684;&#x6982;&#x5FF5;&#x53E0;&#x8D77;&#x6765;&#xFF0C;godbgv2 &#x7684;&#x65AD;&#x70B9;&#x4F53;&#x7CFB;&#x662F;&#x4E09;&#x5C42;&#xFF1A;</p>
+<pre><code class="lang-text">Target&#xFF08;pkg/proc&#xFF0C;&#x4E00;&#x4E2A;&#x88AB;&#x8C03;&#x8BD5;&#x8FDB;&#x7A0B;&#xFF09;
+&#x251C;&#x2500;&#x2500; bps []*Breakpoint                     &#x903B;&#x8F91;&#x65AD;&#x70B9;&#xFF1A;Loc/File/Line/Cond/Kind/HitCount/Enabled
+&#x251C;&#x2500;&#x2500; breaklets map[uint64][]*Breaklet      &#x5730;&#x5740; &#x2192; &#x91CD;&#x53E0;&#x5355;&#x5143;&#xFF08;Kind/LogicalID&#xFF09;
+&#x2514;&#x2500;&#x2500; dbp *target.DebuggedProcess
+    &#x251C;&#x2500;&#x2500; Breakpoints map[uintptr]*Breakpoint     &#x7269;&#x7406;&#x65AD;&#x70B9;&#xFF1A;Addr/Orig&#xFF08;0xCC &#x8865;&#x4E01;&#xFF09;
+    &#x251C;&#x2500;&#x2500; BreakpointsByID map[uint64]*Breakpoint  &#x7269;&#x7406;&#x65AD;&#x70B9;&#x6309;&#x7F16;&#x53F7;&#x7D22;&#x5F15;
+    &#x2514;&#x2500;&#x2500; Threads map[int]*Thread                 &#x7EBF;&#x7A0B;&#x96C6;&#x5408;&#xFF08;all-stop &#x8303;&#x56F4;&#xFF09;
+</code></pre>
+<p>&#x4E00;&#x6761; <code>break main.go:16</code> &#x7684;&#x8DEF;&#x5F84;&#xFF1A;</p>
+<pre><code class="lang-text">cmd/debug/break.go:65   Client.CreateBreakpoint(&quot;main.go:16&quot;, &quot;&quot;, &quot;&quot;)
+  &#x2192; debugger.CreateBreakpoint          &#xFF08;pkg/service/debugger/debugger.go:103&#xFF09;
+  &#x2192; proc.Target.CreateBreakpointByLoc  &#xFF08;pkg/proc/location.go:99&#xFF09;
+  &#x2192; FindLocation &#x2192; LineToPC             &#xFF08;&#x8FD4;&#x56DE; 0x4b3971&#xFF09;
+  &#x2192; createBreakpoint                    &#xFF08;&#x5EFA;&#x7ACB;&#x903B;&#x8F91;&#x65AD;&#x70B9; + Breaklet&#xFF09;
+  &#x2192; dbp.AddBreakpoint                   &#xFF08;PeekText &#x5B58; Orig&#xFF0C;PokeText &#x5199; 0xCC&#xFF09;
+</code></pre>
+<p>&#x4E00;&#x6B21;&#x547D;&#x4E2D;&#x7684;&#x8DEF;&#x5F84;&#xFF1A;</p>
+<pre><code class="lang-text">int3 &#x2192; #BP &#x2192; SIGTRAP &#x2192; wait4 &#x8FD4;&#x56DE;
+  &#x2192; Continue &#x6302;&#x8D77;&#x5176;&#x4F59;&#x7EBF;&#x7A0B;&#xFF0C;&#x8FD4;&#x56DE; StopInfo{PID, Reason}
+  &#x2192; debugger.Continue &#x6309; PC-1 &#x627E;&#x5230;&#x903B;&#x8F91;&#x65AD;&#x70B9;&#xFF0C;HitCount++
+  &#x2192; cmd/debug/continue.go&#xFF1A;findBreakpointAt(PC-1) &#x2192; checkAutoResume
+      &#x251C;&#x2500; &#x6761;&#x4EF6;&#x4E0D;&#x6EE1;&#x8DB3; &#x2192; &#x8D8A;&#x8FC7;&#x65AD;&#x70B9;&#xFF0C;&#x81EA;&#x52A8; continue
+      &#x251C;&#x2500; &#x8DDF;&#x8E2A;&#x70B9;     &#x2192; &#x6253;&#x5370;&#x4F4D;&#x7F6E;&#xFF0C;&#x81EA;&#x52A8; continue
+      &#x2514;&#x2500; &#x666E;&#x901A;&#x65AD;&#x70B9;   &#x2192; printLocation(PC, PC-1) &#x540E;&#x505C;&#x4E0B;
+</code></pre>
+<p>&#x4E09;&#x5C42;&#x5404;&#x7BA1;&#x4E00;&#x4EF6;&#x4E8B;&#xFF1A;&#x903B;&#x8F91;&#x65AD;&#x70B9;&#x7BA1;&quot;&#x7528;&#x6237;&#x8981;&#x4EC0;&#x4E48;&quot;&#xFF0C;&#x7269;&#x7406;&#x65AD;&#x70B9;&#x7BA1;&quot;&#x673A;&#x5668;&#x600E;&#x4E48;&#x505C;&quot;&#xFF0C;Breaklet &#x7BA1;&quot;&#x540C;&#x4E00;&#x5730;&#x5740;&#x4E0A;&#x90FD;&#x6709;&#x8C01;&#x5728;&#x8981;&quot;&#x3002;&#x547D;&#x4EE4;&#x5C42;&#x53EA;&#x7ECF; <code>api.Client</code> &#x8BBF;&#x95EE;&#x540E;&#x7AEF;&#xFF0C;&#x4E0D;&#x78B0; DWARF&#x3001;&#x4E0D;&#x78B0; ptrace&#x2014;&#x2014;&#x8FD9;&#x4E5F;&#x662F; 9.2.16 &#x4E4B;&#x540E;&#x5404;&#x8282;&#x4E00;&#x76F4;&#x9075;&#x5B88;&#x7684;&#x5206;&#x5C42;&#x3002;</p>
+<p>&#x4E00;&#x5904;&#x5B9E;&#x6D4B;&#x7EC6;&#x8282;&#x503C;&#x5F97;&#x8BB0;&#x4F4F;&#xFF1A;<code>break main.go:16</code> &#x547D;&#x4E2D;&#x540E;&#x5C55;&#x793A;&#x7684;&#x4F4D;&#x7F6E;&#x662F; <code>main.go:16</code>&#x3001;<code>pc: 0x4b3972</code>&#xFF0C;<code>pc</code> &#x6BD4;&#x65AD;&#x70B9;&#x5730;&#x5740;&#x5927; 1&#x3002;&#x8FD9;&#x5C31;&#x662F; <code>int3</code> &#x7559;&#x4E0B;&#x7684;&#x75D5;&#x8FF9;&#xFF0C;&#x4E5F;&#x662F;&#x6574;&#x8282;&#x53CD;&#x590D;&#x5F3A;&#x8C03; <code>PC-1</code> &#x7684;&#x539F;&#x56E0;&#x3002;</p>
 <h3 id="&#x672C;&#x8282;&#x5C0F;&#x7ED3;">&#x672C;&#x8282;&#x5C0F;&#x7ED3;</h3>
-<p>&#x672C;&#x6587;&#x56F4;&#x7ED5;&#x73B0;&#x4EE3;&#x8C03;&#x8BD5;&#x5668;&#xFF08;&#x4EE5; go-delve/delve &#x4E3A;&#x4F8B;&#xFF09;&#x4E2D;&#x65AD;&#x70B9;&#x7684;&#x7CBE;&#x7EC6;&#x5316;&#x7BA1;&#x7406;&#x5C55;&#x5F00;&#xFF0C;&#x7CFB;&#x7EDF;&#x68B3;&#x7406;&#x4E86;&#x903B;&#x8F91;&#x65AD;&#x70B9;&#x3001;&#x7269;&#x7406;&#x65AD;&#x70B9;&#x3001;Breaklet &#x7B49;&#x591A;&#x5C42;&#x6B21;&#x65AD;&#x70B9;&#x62BD;&#x8C61;&#xFF0C;&#x4EE5;&#x53CA;&#x5B83;&#x4EEC;&#x5728;&#x652F;&#x6301;&#x6CDB;&#x578B;&#x3001;&#x5185;&#x8054;&#x3001;&#x65AD;&#x70B9;&#x91CD;&#x53E0;&#x7B49;&#x590D;&#x6742;&#x573A;&#x666F;&#x4E0B;&#x7684;&#x4F5C;&#x7528;&#x3002;&#x6211;&#x4EEC;&#x8FD8;&#x4ECB;&#x7ECD;&#x4E86;&#x591A;&#x8FDB;&#x7A0B;&#x591A;&#x7EBF;&#x7A0B;&#x8C03;&#x8BD5;&#x65F6;&#x7684;&#x65AD;&#x70B9;&#x7684;&#x81EA;&#x52A8;&#x4F20;&#x64AD;&#x673A;&#x5236;&#x3001;&#x65AD;&#x70B9;&#x542F;&#x7528;&#x7B56;&#x7565;&#xFF08;&#x5982; follow-exec &#x53CA;&#x6B63;&#x5219;&#x8FC7;&#x6EE4;&#xFF09;&#x3001;Stop-all&#x4E0E;Non-stop Mode&#xFF0C;&#x4EE5;&#x53CA; next/stepin/stepout &#x7B49;&#x8C03;&#x8BD5;&#x547D;&#x4EE4;&#x80CC;&#x540E;&#x7684;&#x9690;&#x5F0F;&#x65AD;&#x70B9;&#x7BA1;&#x7406;&#x3002;&#x901A;&#x8FC7;&#x8FD9;&#x4E9B;&#x673A;&#x5236;&#xFF0C;&#x8C03;&#x8BD5;&#x5668;&#x80FD;&#x591F;&#x5728;&#x591A;&#x8FDB;&#x7A0B;&#x3001;&#x591A;&#x7EBF;&#x7A0B;&#x3001;&#x590D;&#x6742;&#x63A7;&#x5236;&#x6D41;&#x4E0B;&#xFF0C;&#x5B9E;&#x73B0;&#x7075;&#x6D3B;&#x3001;&#x7CBE;&#x51C6;&#x4E14;&#x9AD8;&#x6548;&#x7684;&#x65AD;&#x70B9;&#x63A7;&#x5236;&#xFF0C;&#x6781;&#x5927;&#x63D0;&#x5347;&#x4E86;&#x8C03;&#x8BD5;&#x7684;&#x4FBF;&#x5229;&#x6027;&#x3002;</p>
-<p>&#x672C;&#x6587;&#x4E3B;&#x8981;&#x805A;&#x7126;&#x4E8E;&#x65AD;&#x70B9;&#x7BA1;&#x7406;&#x7684;&#x539F;&#x7406;&#x548C;&#x8BBE;&#x8BA1;&#x601D;&#x60F3;&#xFF0C;&#x5C1A;&#x672A;&#x6DF1;&#x5165;&#x5230;&#x5177;&#x4F53;&#x7684;&#x5B9E;&#x73B0;&#x7EC6;&#x8282;&#x548C;&#x6E90;&#x7801;&#x5206;&#x6790;&#x3002;&#x4E0B;&#x4E00;&#x5C0F;&#x8282;&#x6211;&#x4EEC;&#x8FDB;&#x4E00;&#x6B65;&#x5256;&#x6790;&#x5B9E;&#x73B0;&#x65AD;&#x70B9;&#x7684;&#x4E00;&#x4E9B;&#x5173;&#x952E;&#x64CD;&#x4F5C;&#xFF0C;&#x5C06;&#x539F;&#x7406;&#x4E0E;&#x5B9E;&#x8DF5;&#x76F8;&#x7ED3;&#x5408;&#xFF0C;&#x66F4;&#x597D;&#x5730;&#x7406;&#x89E3;&#x548C;&#x638C;&#x63E1;&#x73B0;&#x4EE3;&#x8C03;&#x8BD5;&#x5668;&#x7684;&#x65AD;&#x70B9;&#x7BA1;&#x7406;&#x3002;</p>
+<p>&#x672C;&#x8282;&#x56F4;&#x7ED5; godbgv2 &#x7684;&#x771F;&#x5B9E;&#x5B9E;&#x73B0;&#xFF0C;&#x68B3;&#x7406;&#x4E86;&#x65AD;&#x70B9;&#x4ECE;&quot;&#x6E90;&#x7801;&#x4F4D;&#x7F6E;&quot;&#x843D;&#x5230;&quot;&#x6307;&#x4EE4;&#x8865;&#x4E01;&quot;&#x7684;&#x4E09;&#x5C42;&#x6A21;&#x578B;&#xFF1A;</p>
+<ul>
+<li><strong>&#x5B9A;&#x70B9;&#x505C;&#x8F66;</strong>&#x4F9D;&#x8D56; DWARF &#x7684; <code>is_stmt</code>&#xFF1B;godbgv2 &#x5728;&#x884C;&#x53F7;&#x8868;&#x89E3;&#x6790;&#x9636;&#x6BB5;&#x5C31;&#x4E22;&#x5F03;&#x975E;&#x8BED;&#x53E5;&#x884C;&#xFF0C;<code>LineToPC</code> &#x53D6;&#x7B2C;&#x4E00;&#x6761;&#x5339;&#x914D;&#x5730;&#x5740;&#x3002;&#x51FD;&#x6570;&#x5165;&#x53E3;&#x65AD;&#x70B9;&#x4F1A;&#x505C;&#x5728;&#x6808;&#x68C0;&#x67E5;&#x6307;&#x4EE4;&#x4E0A;&#xFF0C;&#x56E0;&#x4E3A; <code>Function.Entry</code> &#x5C31;&#x662F; <code>DW_AT_low_pc</code>&#xFF0C;&#x800C; prologue-end &#x4FE1;&#x606F;&#x88AB;&#x89E3;&#x6790;&#x540E;&#x4E22;&#x5F03;&#x2014;&#x2014;&#x8FD9;&#x662F;&#x5DF2;&#x77E5;&#x7F3A;&#x53E3;&#xFF0C;&#x89C4;&#x907F;&#x65B9;&#x5F0F;&#x662F;&#x6539;&#x7528;&#x5E8F;&#x8A00;&#x4E4B;&#x540E;&#x7684;&#x6E90;&#x7801;&#x884C;&#x3002;</li>
+<li><strong>&#x9690;&#x5F0F;&#x65AD;&#x70B9;</strong>&#x6709;&#x4E24;&#x4E2A;&#x771F;&#x5B9E;&#x751F;&#x4EA7;&#x8005;&#xFF1A;<code>next</code> &#x5728;&#x884C;&#x53F7;&#x5730;&#x5740;&#x4E0A;&#x8BBE; <code>NextBreakpoint</code>&#xFF08;9.2.43&#xFF09;&#xFF0C;<code>stepout</code> &#x5728; <code>CFA-8</code> &#x8FD4;&#x56DE;&#x5730;&#x5740;&#x5904;&#x8BBE; <code>StepBreakpoint</code>&#xFF08;9.2.39&#xFF09;&#x3002;5 &#x79CD; <code>BreakpointKind</code> &#x7528;&#x4F4D;&#x96C6;&#x8868;&#x8FBE;&#xFF0C;<code>steppingMask</code> &#x51B3;&#x5B9A;&#x54EA;&#x4E9B;&#x7C7B;&#x578B;&#x5141;&#x8BB8;&#x91CD;&#x53E0;&#x3002;</li>
+<li><strong>&#x903B;&#x8F91;&#x65AD;&#x70B9;&#x4E0E;&#x7269;&#x7406;&#x65AD;&#x70B9;</strong>&#x662F; 1:1&#xFF0C;&#x4E0D;&#x662F; 1:N&#xFF1A;&#x591A;&#x5730;&#x5740;&#x88AB;&#x4E0A;&#x79FB;&#x5230;&#x521B;&#x5EFA;&#x9636;&#x6BB5;&#xFF0C;<code>/regexp/</code> &#x547D;&#x4E2D;&#x51E0;&#x4E2A;&#x51FD;&#x6570;&#x5C31;&#x5EFA;&#x51E0;&#x6761;&#x903B;&#x8F91;&#x65AD;&#x70B9;&#x3002;&#x7269;&#x7406;&#x65AD;&#x70B9;&#x91CD;&#x5EFA;&#x540E;&#x7F16;&#x53F7;&#x4F1A;&#x53D8;&#xFF0C;&#x6E05;&#x7406;&#x53EA;&#x80FD;&#x6309;&#x5730;&#x5740;&#x67E5;&#x3002;</li>
+<li><strong>Breaklet</strong> &#x767B;&#x8BB0;&#x540C;&#x4E00;&#x5730;&#x5740;&#x4E0A;&#x7684;&#x91CD;&#x53E0;&#x8BF7;&#x6C42;&#xFF0C;&#x4FDD;&#x8BC1;&#x7269;&#x7406;&#x8865;&#x4E01;&#x53EA;&#x6253;&#x4E00;&#x6B21;&#xFF1B;&#x4F46;&#x6CA1;&#x6709; callback&#x3001;&#x6CA1;&#x6709; per-breaklet &#x6761;&#x4EF6;&#x3001;&#x91CD;&#x53E0;&#x6E05;&#x7406;&#x4E5F;&#x4E0D;&#x5F7B;&#x5E95;&#xFF0C;&#x8FD9;&#x4E9B;&#x662F;&#x8303;&#x56F4;&#x8FB9;&#x754C;&#x3002;</li>
+<li><strong>&#x8F6F;&#x4EF6;&#x65AD;&#x70B9;</strong>&#x6539;&#x5199; <code>0xCC</code>&#xFF0C;&#x547D;&#x4E2D;&#x65F6; <code>PC=&#x5730;&#x5740;+1</code>&#xFF0C;&#x8D8A;&#x8FC7;&#x65AD;&#x70B9;&#x8981;&#x56DE;&#x9000; PC &#x5E76;&#x8D70;&quot;&#x8FD8;&#x539F;&#x2192;&#x5355;&#x6B65;&#x2192;&#x91CD;&#x6253;&quot;&#xFF1B;<strong>&#x786C;&#x4EF6;&#x65AD;&#x70B9;</strong>&#x7528; <code>DR0-DR3/DR6/DR7</code>&#xFF0C;godbgv2 &#x53EA;&#x7528;&#x4E8E; <code>watch</code>&#xFF0C;&#x6700;&#x591A; 4 &#x4E2A;&#x4E14;&#x4F9D;&#x8D56;&#x5185;&#x6838;&#x652F;&#x6301;&#x3002;</li>
+<li><strong>&#x591A;&#x7EBF;&#x7A0B;</strong>&#x53EA;&#x6709; all-stop&#xFF1A;<code>tgkill(SIGSTOP)</code> &#x6302;&#x8D77;&#x5176;&#x4F59;&#x7EBF;&#x7A0B;&#xFF0C;&#x518D;&#x7528; <code>siginfo</code> &#x628A;&quot;&#x81EA;&#x5DF1;&#x6302;&#x8D77;&#x7684;&#x505C;&#x6B62;&quot;&#x4E0E;&quot;&#x5916;&#x90E8;&#x4FE1;&#x53F7;&quot;&#x533A;&#x5206;&#x5F00;&#x3002;&#x5355;&#x8FDB;&#x7A0B; + &#x5171;&#x4EAB;&#x4EE3;&#x7801;&#x9875;&#x610F;&#x5473;&#x7740;&#x65AD;&#x70B9;&#x4E0D;&#x9700;&#x8981;&#x4F20;&#x64AD;&#x3002;</li>
+</ul>
+<p>&#x4E0B;&#x4E00;&#x8282;&#xFF08;9.2.22&#xFF09;&#x6CBF;&#x7740; <code>break</code> &#x4E0E; <code>continue</code> &#x7684;&#x547D;&#x4EE4;&#x94FE;&#x8DEF;&#xFF0C;&#x628A;&#x672C;&#x8282;&#x7684;&#x4E09;&#x5C42;&#x6A21;&#x578B;&#x843D;&#x5230;&#x5177;&#x4F53;&#x4EE3;&#x7801;&#xFF1A;&#x65AD;&#x70B9;&#x600E;&#x4E48;&#x521B;&#x5EFA;&#x3001;&#x6267;&#x884C;&#x5230;&#x65AD;&#x70B9;&#x540E;&#x600E;&#x4E48;&#x8D8A;&#x8FC7;&#x3001;&#x505C;&#x4E0B;&#x6765;&#x7684;&#x4F4D;&#x7F6E;&#x600E;&#x4E48;&#x5C55;&#x793A;&#x3002;</p>
 
                                 
                                 </section>
@@ -2777,7 +3100,7 @@ body {
     <script>
         var gitbook = gitbook || [];
         gitbook.push(function() {
-            gitbook.page.hasChanged({"page":{"title":"9.2.21 godbg> breakpoint - part1: 断点精细化管理","level":"1.9.2.13","depth":3,"next":{"title":"9.2.22 godbg> breakpoint - part2: 添加断点+执行到断点","level":"1.9.2.14","depth":3,"path":"9-develop-sym-debugger/2-核心调试逻辑/22-debug_breakpoint_part2.md","ref":"9-develop-sym-debugger/2-核心调试逻辑/22-debug_breakpoint_part2.md","articles":[]},"previous":{"title":"9.2.20 godbg> disass","level":"1.9.2.12","depth":3,"path":"9-develop-sym-debugger/2-核心调试逻辑/20-debug_disassemble.md","ref":"9-develop-sym-debugger/2-核心调试逻辑/20-debug_disassemble.md","articles":[]},"dir":"ltr"},"config":{"gitbook":"*","theme":"default","variables":{},"plugins":["numbered-headings","github","intopic-toc","splitter","-lunr","-search","search-pro"],"pluginsConfig":{"disqus":{"shortName":"gitbookuse"},"github":{"url":"https://github.com/hitzhangjie/golang-debugger-book"},"intopic-toc":{"isCollapsed":false,"isScrollspyActive":false,"label":"本文目录","maxDepth":6,"mode":"nested","selector":".markdown-section h1, .markdown-section h2, .markdown-section h3, .markdown-section h4, .markdown-section h5, .markdown-section h6","visible":true},"splitter":{},"search-pro":{},"fontsettings":{"theme":"white","family":"sans","size":2},"highlight":{},"numbered-headings":{},"sharing":{"facebook":true,"twitter":true,"google":false,"weibo":false,"instapaper":false,"vk":false,"all":["facebook","google","twitter","weibo","instapaper"]},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56}},"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"}},"file":{"path":"9-develop-sym-debugger/2-核心调试逻辑/21-debug_breakpoint_part1.md","mtime":"2026-12-29T16:29:15.147Z","type":"markdown"},"gitbook":{"version":"3.2.3","time":"2026-12-29T16:29:36.169Z"},"basePath":"../..","book":{"language":""}});
+            gitbook.page.hasChanged({"page":{"title":"9.2.21 godbg> breakpoint - part1: 断点精细化管理","level":"1.9.2.13","depth":3,"next":{"title":"9.2.22 godbg> breakpoint - part2: 添加断点+执行到断点","level":"1.9.2.14","depth":3,"path":"9-develop-sym-debugger/2-核心调试逻辑/22-debug_breakpoint_part2.md","ref":"9-develop-sym-debugger/2-核心调试逻辑/22-debug_breakpoint_part2.md","articles":[]},"previous":{"title":"9.2.20 godbg> disass","level":"1.9.2.12","depth":3,"path":"9-develop-sym-debugger/2-核心调试逻辑/20-debug_disassemble.md","ref":"9-develop-sym-debugger/2-核心调试逻辑/20-debug_disassemble.md","articles":[]},"dir":"ltr"},"config":{"gitbook":"*","theme":"default","variables":{},"plugins":["numbered-headings","github","intopic-toc","splitter","-lunr","-search","search-pro"],"pluginsConfig":{"disqus":{"shortName":"gitbookuse"},"github":{"url":"https://github.com/hitzhangjie/golang-debugger-book"},"intopic-toc":{"isCollapsed":false,"isScrollspyActive":false,"label":"本文目录","maxDepth":6,"mode":"nested","selector":".markdown-section h1, .markdown-section h2, .markdown-section h3, .markdown-section h4, .markdown-section h5, .markdown-section h6","visible":true},"splitter":{},"search-pro":{},"fontsettings":{"theme":"white","family":"sans","size":2},"highlight":{},"numbered-headings":{},"sharing":{"facebook":true,"twitter":true,"google":false,"weibo":false,"instapaper":false,"vk":false,"all":["facebook","google","twitter","weibo","instapaper"]},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56}},"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"}},"file":{"path":"9-develop-sym-debugger/2-核心调试逻辑/21-debug_breakpoint_part1.md","mtime":"2026-12-29T17:42:03.723Z","type":"markdown"},"gitbook":{"version":"3.2.3","time":"2026-12-29T17:42:23.802Z"},"basePath":"../..","book":{"language":""}});
         });
     </script>
 </div>

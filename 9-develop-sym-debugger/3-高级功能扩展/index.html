@@ -68,7 +68,7 @@
     <link rel="next" href="100-howto_integrate_starlark.html" />
     
     
-    <link rel="prev" href="../2-核心调试逻辑/100-how_listfunctions_work.html" />
+    <link rel="prev" href="../2-核心调试逻辑/65-summary.html" />
     
 
     </head>
@@ -1366,7 +1366,7 @@
                 <a href="../2-核心调试逻辑/15-tinydbg_core.html">
             
                     
-                    9.2.15 godbg core
+                    9.2.15 godbg core（文件解析）
             
                 </a>
             
@@ -1392,7 +1392,7 @@
                 <a href="../2-核心调试逻辑/17-tinydbg_trace.html">
             
                     
-                    9.2.17 godbg trace
+                    9.2.17 godbg trace（后端）
             
                 </a>
             
@@ -1517,72 +1517,7 @@
             
         </li>
     
-        <li class="chapter " data-level="1.9.2.19" data-path="../2-核心调试逻辑/27-debug_continue.html">
-            
-                <a href="../2-核心调试逻辑/27-debug_continue.html">
-            
-                    
-                    9.2.27 godbg> continue
-            
-                </a>
-            
-
-            
-        </li>
-    
-        <li class="chapter " data-level="1.9.2.20" data-path="../2-核心调试逻辑/28-debug_next.html">
-            
-                <a href="../2-核心调试逻辑/28-debug_next.html">
-            
-                    
-                    9.2.28 godbg> next
-            
-                </a>
-            
-
-            
-        </li>
-    
-        <li class="chapter " data-level="1.9.2.21" data-path="../2-核心调试逻辑/29-debug_step.html">
-            
-                <a href="../2-核心调试逻辑/29-debug_step.html">
-            
-                    
-                    9.2.29 godbg> step
-            
-                </a>
-            
-
-            
-        </li>
-    
-        <li class="chapter " data-level="1.9.2.22" data-path="../2-核心调试逻辑/30-debug_pmem.html">
-            
-                <a href="../2-核心调试逻辑/30-debug_pmem.html">
-            
-                    
-                    9.2.30 godbg> pmem
-            
-                </a>
-            
-
-            
-        </li>
-    
-        <li class="chapter " data-level="1.9.2.23" data-path="../2-核心调试逻辑/31-debug_regs.html">
-            
-                <a href="../2-核心调试逻辑/31-debug_regs.html">
-            
-                    
-                    9.2.31 godbg> regs
-            
-                </a>
-            
-
-            
-        </li>
-    
-        <li class="chapter " data-level="1.9.2.24" data-path="../2-核心调试逻辑/32-debug_funcs.html">
+        <li class="chapter " data-level="1.9.2.19" data-path="../2-核心调试逻辑/32-debug_funcs.html">
             
                 <a href="../2-核心调试逻辑/32-debug_funcs.html">
             
@@ -1595,12 +1530,12 @@
             
         </li>
     
-        <li class="chapter " data-level="1.9.2.25" data-path="../2-核心调试逻辑/33-debug_vars.html">
+        <li class="chapter " data-level="1.9.2.20" data-path="../2-核心调试逻辑/33-debug_vars.html">
             
                 <a href="../2-核心调试逻辑/33-debug_vars.html">
             
                     
-                    9.2.33 godbg> vars
+                    9.2.33 godbg> print（一）变量定位
             
                 </a>
             
@@ -1608,7 +1543,7 @@
             
         </li>
     
-        <li class="chapter " data-level="1.9.2.26" data-path="../2-核心调试逻辑/34-debug_bt.html">
+        <li class="chapter " data-level="1.9.2.21" data-path="../2-核心调试逻辑/34-debug_bt.html">
             
                 <a href="../2-核心调试逻辑/34-debug_bt.html">
             
@@ -1621,12 +1556,51 @@
             
         </li>
     
-        <li class="chapter " data-level="1.9.2.27" data-path="../2-核心调试逻辑/100-debug_goroutines.html">
+        <li class="chapter " data-level="1.9.2.22" data-path="../2-核心调试逻辑/35-debug_list.html">
+            
+                <a href="../2-核心调试逻辑/35-debug_list.html">
+            
+                    
+                    9.2.35 godbg> list
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.23" data-path="../2-核心调试逻辑/36-debug_print.html">
+            
+                <a href="../2-核心调试逻辑/36-debug_print.html">
+            
+                    
+                    9.2.36 godbg> print（二）表达式求值
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.24" data-path="../2-核心调试逻辑/37-debug_set.html">
+            
+                <a href="../2-核心调试逻辑/37-debug_set.html">
+            
+                    
+                    9.2.37 godbg> set
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.25" data-path="../2-核心调试逻辑/100-debug_goroutines.html">
             
                 <a href="../2-核心调试逻辑/100-debug_goroutines.html">
             
                     
-                    9.2.38 goroutines：列举全部 goroutine
+                    9.2.38 godbg> goroutines
             
                 </a>
             
@@ -1634,12 +1608,25 @@
             
         </li>
     
-        <li class="chapter " data-level="1.9.2.28" data-path="../2-核心调试逻辑/100-multi-threads.html">
+        <li class="chapter " data-level="1.9.2.26" data-path="../2-核心调试逻辑/39-debug_stepout.html">
+            
+                <a href="../2-核心调试逻辑/39-debug_stepout.html">
+            
+                    
+                    9.2.39 godbg> stepout
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.27" data-path="../2-核心调试逻辑/100-multi-threads.html">
             
                 <a href="../2-核心调试逻辑/100-multi-threads.html">
             
                     
-                    9.2.40 goroutine 逻辑切换与多线程调试
+                    9.2.40 godbg> goroutine 逻辑切换
             
                 </a>
             
@@ -1647,12 +1634,311 @@
             
         </li>
     
-        <li class="chapter " data-level="1.9.2.29" data-path="../2-核心调试逻辑/100-how_listfunctions_work.html">
+        <li class="chapter " data-level="1.9.2.28" data-path="../2-核心调试逻辑/41-debug_threads.html">
             
-                <a href="../2-核心调试逻辑/100-how_listfunctions_work.html">
+                <a href="../2-核心调试逻辑/41-debug_threads.html">
             
                     
-                    9.2.100 how ListFunctions work
+                    9.2.41 godbg> threads/thread
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.29" data-path="../2-核心调试逻辑/42-debug_call.html">
+            
+                <a href="../2-核心调试逻辑/42-debug_call.html">
+            
+                    
+                    9.2.42 godbg> call
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.30" data-path="../2-核心调试逻辑/43-debug_next.html">
+            
+                <a href="../2-核心调试逻辑/43-debug_next.html">
+            
+                    
+                    9.2.43 godbg> next（源码级）
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.31" data-path="../2-核心调试逻辑/44-debug_step.html">
+            
+                <a href="../2-核心调试逻辑/44-debug_step.html">
+            
+                    
+                    9.2.44 godbg> step（源码级）
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.32" data-path="../2-核心调试逻辑/45-debug_step_instruction.html">
+            
+                <a href="../2-核心调试逻辑/45-debug_step_instruction.html">
+            
+                    
+                    9.2.45 godbg> step-instruction
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.33" data-path="../2-核心调试逻辑/46-debug_next_instruction.html">
+            
+                <a href="../2-核心调试逻辑/46-debug_next_instruction.html">
+            
+                    
+                    9.2.46 godbg> next-instruction
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.34" data-path="../2-核心调试逻辑/47-debug_core_command.html">
+            
+                <a href="../2-核心调试逻辑/47-debug_core_command.html">
+            
+                    
+                    9.2.47 godbg core：命令与只读会话
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.35" data-path="../2-核心调试逻辑/48-debug_args.html">
+            
+                <a href="../2-核心调试逻辑/48-debug_args.html">
+            
+                    
+                    9.2.48 godbg> args
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.36" data-path="../2-核心调试逻辑/49-debug_locals.html">
+            
+                <a href="../2-核心调试逻辑/49-debug_locals.html">
+            
+                    
+                    9.2.49 godbg> locals
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.37" data-path="../2-核心调试逻辑/50-debug_vars.html">
+            
+                <a href="../2-核心调试逻辑/50-debug_vars.html">
+            
+                    
+                    9.2.50 godbg> vars
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.38" data-path="../2-核心调试逻辑/51-debug_whatis.html">
+            
+                <a href="../2-核心调试逻辑/51-debug_whatis.html">
+            
+                    
+                    9.2.51 godbg> whatis
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.39" data-path="../2-核心调试逻辑/52-debug_ptype.html">
+            
+                <a href="../2-核心调试逻辑/52-debug_ptype.html">
+            
+                    
+                    9.2.52 godbg> ptype
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.40" data-path="../2-核心调试逻辑/53-debug_types.html">
+            
+                <a href="../2-核心调试逻辑/53-debug_types.html">
+            
+                    
+                    9.2.53 godbg> types
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.41" data-path="../2-核心调试逻辑/54-debug_frame.html">
+            
+                <a href="../2-核心调试逻辑/54-debug_frame.html">
+            
+                    
+                    9.2.54 godbg> frame
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.42" data-path="../2-核心调试逻辑/55-debug_up.html">
+            
+                <a href="../2-核心调试逻辑/55-debug_up.html">
+            
+                    
+                    9.2.55 godbg> up
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.43" data-path="../2-核心调试逻辑/56-debug_down.html">
+            
+                <a href="../2-核心调试逻辑/56-debug_down.html">
+            
+                    
+                    9.2.56 godbg> down
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.44" data-path="../2-核心调试逻辑/57-debug_deferred.html">
+            
+                <a href="../2-核心调试逻辑/57-debug_deferred.html">
+            
+                    
+                    9.2.57 godbg> deferred
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.45" data-path="../2-核心调试逻辑/58-debug_display.html">
+            
+                <a href="../2-核心调试逻辑/58-debug_display.html">
+            
+                    
+                    9.2.58 godbg> display
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.46" data-path="../2-核心调试逻辑/59-debug_config.html">
+            
+                <a href="../2-核心调试逻辑/59-debug_config.html">
+            
+                    
+                    9.2.59 godbg> config
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.47" data-path="../2-核心调试逻辑/60-debug_dump.html">
+            
+                <a href="../2-核心调试逻辑/60-debug_dump.html">
+            
+                    
+                    9.2.60 godbg> dump
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.48" data-path="../2-核心调试逻辑/61-debug_rebuild.html">
+            
+                <a href="../2-核心调试逻辑/61-debug_rebuild.html">
+            
+                    
+                    9.2.61 godbg> rebuild
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.49" data-path="../2-核心调试逻辑/62-debug_pmem_alias.html">
+            
+                <a href="../2-核心调试逻辑/62-debug_pmem_alias.html">
+            
+                    
+                    9.2.62 godbg> examinemem / x
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.50" data-path="../2-核心调试逻辑/63-debug_regs_alias.html">
+            
+                <a href="../2-核心调试逻辑/63-debug_regs_alias.html">
+            
+                    
+                    9.2.63 godbg> regs
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.51" data-path="../2-核心调试逻辑/65-summary.html">
+            
+                <a href="../2-核心调试逻辑/65-summary.html">
+            
+                    
+                    9.2.65 9.2 能力收口
             
                 </a>
             
@@ -1815,6 +2101,19 @@
             
                     
                     9.3.110 如何实现确定性调试
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.3.12" data-path="111-howto_smoke_testing.html">
+            
+                <a href="111-howto_smoke_testing.html">
+            
+                    
+                    9.3.111 冒烟测试机制
             
                 </a>
             
@@ -2333,24 +2632,151 @@
                                 
                                 <p><style>
 body {
-  counter-reset: h1 114;
+  counter-reset: h1 136;
 }
 </style></p>
 <h2 id="&#x9AD8;&#x7EA7;&#x529F;&#x80FD;&#x6269;&#x5C55;">&#x9AD8;&#x7EA7;&#x529F;&#x80FD;&#x6269;&#x5C55;</h2>
-<p>&#x5728;&#x524D;&#x9762;&#x7684;&#x7AE0;&#x8282;&#x4E2D;&#xFF0C;&#x6211;&#x4EEC;&#x8BE6;&#x7EC6;&#x4ECB;&#x7ECD;&#x4E86;&#x8C03;&#x8BD5;&#x5668;&#x7684;&#x6838;&#x5FC3;&#x529F;&#x80FD;&#x8BBE;&#x8BA1;&#x4E0E;&#x5B9E;&#x73B0;&#xFF0C;&#x5305;&#x62EC;&#x8FDB;&#x7A0B;&#x63A7;&#x5236;&#x3001;&#x65AD;&#x70B9;&#x7BA1;&#x7406;&#x3001;&#x8C03;&#x7528;&#x6808;&#x5206;&#x6790;&#x7B49;&#x57FA;&#x7840;&#x7279;&#x6027;&#x3002;&#x8FD9;&#x4E9B;&#x529F;&#x80FD;&#x6784;&#x6210;&#x4E86;&#x4E00;&#x4E2A;&#x8C03;&#x8BD5;&#x5668;&#x7684;&#x6838;&#x5FC3;&#x6846;&#x67B6;&#x3002;</p>
-<p>&#x7136;&#x800C;&#xFF0C;&#x8981;&#x6253;&#x9020;&#x4E00;&#x4E2A;&#x771F;&#x6B63;&#x5B9E;&#x7528;&#x7684;&#x8C03;&#x8BD5;&#x5668;&#xFF0C;&#x4EC5;&#x6709;&#x8FD9;&#x4E9B;&#x57FA;&#x7840;&#x529F;&#x80FD;&#x662F;&#x4E0D;&#x591F;&#x7684;&#x3002;&#x8FD8;&#x6709;&#x8BB8;&#x591A;&#x7EC6;&#x8282;&#x7279;&#x6027;&#x548C;&#x6269;&#x5C55;&#x529F;&#x80FD;&#xFF0C;&#x867D;&#x7136;&#x4E0D;&#x662F;&#x5FC5;&#x9700;&#x7684;&#xFF0C;&#x4F46;&#x80FD;&#x5927;&#x5927;&#x63D0;&#x5347;&#x8C03;&#x8BD5;&#x5668;&#x7684;&#x6613;&#x7528;&#x6027;&#x548C;&#x5B9E;&#x7528;&#x4EF7;&#x503C;&#x3002;&#x8FD9;&#x4E9B;&#x529F;&#x80FD;&#x5305;&#x62EC;:</p>
+<p>&#x5728;&#x524D;&#x9762;&#x7684;&#x7AE0;&#x8282;&#x4E2D;&#xFF0C;&#x6211;&#x4EEC;&#x8BE6;&#x7EC6;&#x4ECB;&#x7ECD;&#x4E86;&#x8C03;&#x8BD5;&#x5668;&#x7684;&#x6838;&#x5FC3;&#x529F;&#x80FD;&#x8BBE;&#x8BA1;&#x4E0E;&#x5B9E;&#x73B0;&#xFF0C;&#x5305;&#x62EC;&#x8FDB;&#x7A0B;&#x63A7;&#x5236;&#x3001;&#x65AD;&#x70B9;&#x7BA1;&#x7406;&#x3001;&#x8C03;&#x7528;&#x6808;&#x5206;&#x6790;&#x7B49;&#x57FA;&#x7840;&#x7279;&#x6027;&#x3002;&#x8FD9;&#x4E9B;&#x529F;&#x80FD;&#x6784;&#x6210;&#x4E86;&#x8C03;&#x8BD5;&#x5668;&#x7684;&#x6838;&#x5FC3;&#x6846;&#x67B6;&#x3002;&#x672C;&#x8282;&#x8BA8;&#x8BBA;&#x7684;&#x662F;&#x53E6;&#x4E00;&#x7C7B;&#x5185;&#x5BB9;&#xFF1A;&#x9AD8;&#x7EA7;&#x6269;&#x5C55;&#x529F;&#x80FD;&#x3002;&#x5B83;&#x4EEC;&#x4E0D;&#x662F;&#x8C03;&#x8BD5;&#x5668;&#x80FD;&#x7528;&#x7684;&#x524D;&#x63D0;&#xFF0C;&#x4F46;&#x76F4;&#x63A5;&#x5F71;&#x54CD;&#x5B83;&#x597D;&#x4E0D;&#x597D;&#x7528;&#x3001;&#x80FD;&#x4E0D;&#x80FD;&#x957F;&#x671F;&#x7EF4;&#x62A4;&#x3002;</p>
+<p>&#x9700;&#x8981;&#x5148;&#x4EA4;&#x4EE3;&#x4E00;&#x4E2A;&#x524D;&#x63D0;&#xFF1A;<strong>&#x672C;&#x8282;&#x8BA8;&#x8BBA;&#x7684; 12 &#x4E2A;&#x65B9;&#x5411;&#xFF0C;godbgv2 &#x57FA;&#x672C;&#x90FD;&#x6CA1;&#x6709;&#x5B9E;&#x73B0;</strong>&#x3002;&#x5176;&#x4E2D; starlark&#x3001;eBPF-based tracing&#x3001;rr &#x53CD;&#x5411;&#x8C03;&#x8BD5;&#x662F;&#x65E2;&#x5B9A;&#x7684;&#x8303;&#x56F4;&#x51B3;&#x7B56;&#xFF08;&#x1F6AB; &#x6709;&#x610F;&#x4E0D;&#x505A;&#xFF0C;&#x89C1; 9.2.00 &#x7684; ps &#x6BB5;&#xFF09;&#xFF0C;&#x5176;&#x4F59;&#x662F;&#x5C1A;&#x672A;&#x89C4;&#x5212;&#x7684;&#x7A7A;&#x767D;&#xFF08;&#x274C; &#x7F3A;&#x5931;&#xFF09;&#x3002;&#x6240;&#x4EE5;&#x672C;&#x8282;&#x7684;&#x5B9A;&#x4F4D;&#x662F;<strong>&#x6269;&#x5C55;&#x9605;&#x8BFB;</strong>&#xFF1A;&#x8BBE;&#x8BA1;&#x601D;&#x8DEF;&#x53EF;&#x4EE5;&#x8FC1;&#x79FB;&#x501F;&#x9274;&#xFF0C;&#x4EE3;&#x7801;&#x4E0D;&#x5E76;&#x5165; godbgv2&#x3002;</p>
+<h3 id="&#x80FD;&#x529B;&#x73B0;&#x72B6;">&#x80FD;&#x529B;&#x73B0;&#x72B6;</h3>
+<p>&#x8BB0;&#x53F7;&#x4E0E; <code>godbgv2/docs/FEATURE-MATRIX.md</code> &#x4FDD;&#x6301;&#x4E00;&#x81F4;&#xFF0C;&#x4E0D;&#x53E6;&#x521B;&#x8BCD;&#xFF1A;</p>
+<table>
+<thead>
+<tr>
+<th>&#x8BB0;&#x53F7;</th>
+<th>&#x542B;&#x4E49;</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>&#x2705;</td>
+<td>&#x5DF2;&#x5B9E;&#x73B0;&#x4E14;&#x63A5;&#x7EBF;&#x53EF;&#x7528;</td>
+</tr>
+<tr>
+<td>&#x26A0;&#xFE0F;</td>
+<td>&#x90E8;&#x5206;&#x5B9E;&#x73B0;&#xFF0C;&#x6216;&#x53EF;&#x7528;&#x4F46;&#x6709;&#x660E;&#x786E;&#x80FD;&#x529B;&#x8FB9;&#x754C;</td>
+</tr>
+<tr>
+<td>&#x1F17F;&#xFE0F;</td>
+<td>&#x8BA1;&#x5212;&#x5185;&#x7684;&#x6869; / &#x540E;&#x7AEF;&#x5DF2;&#x5B9E;&#x73B0;&#x4F46;&#x672A;&#x63A5;&#x7EBF;&#xFF08;&#x672C;&#x8282;&#x4E0D;&#x51FA;&#x73B0;&#xFF09;</td>
+</tr>
+<tr>
+<td>&#x1F6AB;</td>
+<td>&#x6709;&#x610F;&#x4E0D;&#x505A;&#xFF08;&#x4E66;&#x7A3F;&#x5DF2;&#x58F0;&#x660E;&#x4E3A;&#x8303;&#x56F4;&#x51B3;&#x7B56;&#xFF0C;&#x4E0D;&#x662F;&#x6B20;&#x503A;&#xFF09;</td>
+</tr>
+<tr>
+<td>&#x274C;</td>
+<td>&#x7F3A;&#x5931;&#xFF08;&#x5C1A;&#x672A;&#x89C4;&#x5212;&#xFF09;</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>&#x5C0F;&#x8282;</th>
+<th>&#x4E3B;&#x9898;</th>
+<th>godbgv2 &#x72B6;&#x6001;</th>
+<th>&#x8BF4;&#x660E;</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>9.3.100</td>
+<td>&#x96C6;&#x6210; starlark</td>
+<td>&#x1F6AB; &#x6709;&#x610F;&#x4E0D;&#x505A;</td>
+<td>9.2.00 &#x7684; ps &#x6BB5;&#x5DF2;&#x628A; starlark &#x5217;&#x4E3A;&#x8303;&#x56F4;&#x51B3;&#x7B56;&#xFF1B;&#x672C;&#x8282;&#x793A;&#x4F8B;&#x57FA;&#x4E8E; delve</td>
+</tr>
+<tr>
+<td>9.3.101</td>
+<td>&#x57FA;&#x4E8E; eBPF &#x8DDF;&#x8E2A;</td>
+<td>&#x1F6AB; &#x6709;&#x610F;&#x4E0D;&#x505A;</td>
+<td>godbgv2 &#x53EA;&#x505A; breakpoint-based tracing</td>
+</tr>
+<tr>
+<td>9.3.102</td>
+<td>&#x5B9E;&#x73B0;&#x8BED;&#x6CD5;&#x9AD8;&#x4EAE;</td>
+<td>&#x274C; &#x7F3A;&#x5931;</td>
+<td>&#x4EE3;&#x7801;&#x51FA;&#x81EA; delve &#x7684; colorize&#xFF1B;<code>pkg/terminal</code> &#x53EA;&#x6709; TabWriter/Printf/Errorf</td>
+</tr>
+<tr>
+<td>9.3.103</td>
+<td>&#x5B9E;&#x73B0;&#x5206;&#x9875;&#x8F93;&#x51FA;</td>
+<td>&#x274C; &#x7F3A;&#x5931;</td>
+<td>&#x53EA;&#x6709;&#x8BBE;&#x8BA1;&#x8BF4;&#x660E;&#xFF0C;&#x672A;&#x63A5;&#x7EBF;</td>
+</tr>
+<tr>
+<td>9.3.104</td>
+<td>&#x8BFB;&#x53D6;&#x5206;&#x79BB;&#x5B58;&#x50A8;&#x7684; DWARF &#x6570;&#x636E;</td>
+<td>&#x274C; &#x7F3A;&#x5931;</td>
+<td>&#x53EA;&#x652F;&#x6301;&#x5185;&#x5D4C; <code>.debug_*</code>&#xFF0C;&#x65E0; <code>.gnu_debuglink</code>/<code>.dwp</code> &#x67E5;&#x627E;</td>
+</tr>
+<tr>
+<td>9.3.105</td>
+<td>&#x81EA;&#x52A8;&#x63A8;&#x6D4B;&#x6E90;&#x6587;&#x4EF6;&#x8DEF;&#x5F84;&#x6620;&#x5C04;</td>
+<td>&#x274C; &#x7F3A;&#x5931;</td>
+<td>&#x6E90;&#x7801;&#x5C55;&#x793A;&#x76F4;&#x63A5;&#x7528; DWARF &#x8BB0;&#x5F55;&#x7684;&#x8DEF;&#x5F84;&#xFF0C;&#x65E0; substitute-path</td>
+</tr>
+<tr>
+<td>9.3.106</td>
+<td>&#x5B9E;&#x73B0;&#x76EE;&#x6807;&#x8FDB;&#x7A0B; IO &#x91CD;&#x5B9A;&#x5411;</td>
+<td>&#x274C; &#x7F3A;&#x5931;</td>
+<td>tracee &#x76F4;&#x63A5;&#x7EE7;&#x627F;&#x8C03;&#x8BD5;&#x5668;&#x7684; stdin/stdout/stderr</td>
+</tr>
+<tr>
+<td>9.3.107</td>
+<td>&#x652F;&#x6301;&#x7528;&#x6237;&#x504F;&#x597D;&#x914D;&#x7F6E;</td>
+<td>&#x26A0;&#xFE0F; &#x90E8;&#x5206;&#x5B9E;&#x73B0;</td>
+<td>9.2.59 &#x63D0;&#x4F9B;&#x4F1A;&#x8BDD;&#x7EA7; <code>config</code>&#xFF08;<code>max-string-len</code>&#xFF09;&#xFF1B;&#x65E0;&#x6301;&#x4E45;&#x5316;&#x914D;&#x7F6E;&#x6587;&#x4EF6;&#x4E0E;&#x5B8C;&#x6574;&#x914D;&#x7F6E;&#x9879;</td>
+</tr>
+<tr>
+<td>9.3.108</td>
+<td>&#x652F;&#x6301;&#x591A;&#x5BA2;&#x6237;&#x7AEF;&#x8C03;&#x8BD5;&#x6A21;&#x5F0F;</td>
+<td>&#x274C; &#x7F3A;&#x5931;</td>
+<td>&#x6240;&#x6709;&#x8FDE;&#x63A5;&#x5171;&#x4EAB;&#x540C;&#x4E00;&#x4E2A; <code>debugger.Debugger</code> &#x5355;&#x4F8B;</td>
+</tr>
+<tr>
+<td>9.3.109</td>
+<td>&#x652F;&#x6301;&#x8C03;&#x8BD5;&#x6D3B;&#x52A8;&#x8BB0;&#x5F55;&#x672C;&#xFF08;transcript&#xFF09;</td>
+<td>&#x274C; &#x7F3A;&#x5931;</td>
+<td>&#x53EA;&#x6709; <code>--init</code> &#x6279;&#x91CF;&#x56DE;&#x653E;&#xFF0C;&#x6CA1;&#x6709; transcript&#xFF0C;&#x4E5F;&#x6CA1;&#x6709;&#x901A;&#x7528;&#x7684; <code>source</code></td>
+</tr>
+<tr>
+<td>9.3.110</td>
+<td>&#x5982;&#x4F55;&#x5B9E;&#x73B0;&#x786E;&#x5B9A;&#x6027;&#x8C03;&#x8BD5;</td>
+<td>&#x1F6AB; &#x6709;&#x610F;&#x4E0D;&#x505A;</td>
+<td>&#x53CD;&#x5411;&#x8C03;&#x8BD5;&#x4F9D;&#x8D56; mozilla rr&#xFF0C;&#x4E0D;&#x63A5; rr &#x540E;&#x7AEF;</td>
+</tr>
+<tr>
+<td>9.3.111</td>
+<td>&#x5192;&#x70DF;&#x6D4B;&#x8BD5;&#x673A;&#x5236;</td>
+<td>&#x2705; &#x5DF2;&#x7531; 6.5 &#x843D;&#x5730;</td>
+<td>&#x673A;&#x5236;&#x5DF2;&#x5728; 6.5&#xFF08;tag <code>ch6.5</code>&#xFF09;&#xFF0C;111 &#x53EA;&#x505A;&#x7B26;&#x53F7;&#x7EA7;&#x4E0A;&#x91CF;&#x8BF4;&#x660E;&#xFF08;tag <code>ch9.3.111</code>&#xFF09;</td>
+</tr>
+</tbody>
+</table>
+<p>&#x4E00;&#x53E5;&#x8BDD;&#x6982;&#x62EC;&#xFF1A;12 &#x8282;&#x91CC; 1 &#x8282;&#xFF08;9.3.111&#xFF09;&#x662F;&#x65E2;&#x6709;&#x673A;&#x5236;&#x7684;&#x8BF4;&#x660E;&#xFF0C;3 &#x8282;&#x6709;&#x610F;&#x4E0D;&#x505A;&#xFF0C;1 &#x8282;&#xFF08;9.3.107&#xFF09;&#x90E8;&#x5206;&#x5B9E;&#x73B0;&#xFF0C;7 &#x8282;&#x5C1A;&#x672A;&#x89C4;&#x5212;&#x3002;</p>
+<h3 id="12-&#x8282;&#x5BFC;&#x89C8;">12 &#x8282;&#x5BFC;&#x89C8;</h3>
 <ul>
-<li>&#x96C6;&#x6210;&#x811A;&#x672C;&#x5F15;&#x64CE;(starlark)&#xFF0C;&#x652F;&#x6301;&#x7528;&#x6237;&#x7F16;&#x5199;&#x81EA;&#x52A8;&#x5316;&#x8C03;&#x8BD5;&#x811A;&#x672C;</li>
-<li>&#x57FA;&#x4E8E;eBPF&#x7684;&#x8F7B;&#x91CF;&#x7EA7;&#x8DDF;&#x8E2A;&#x529F;&#x80FD;&#xFF0C;&#x5B9E;&#x73B0;&#x4F4E;&#x5F00;&#x9500;&#x7684;&#x7A0B;&#x5E8F;&#x884C;&#x4E3A;&#x5206;&#x6790;</li>
-<li>&#x8BED;&#x6CD5;&#x9AD8;&#x4EAE;&#x663E;&#x793A;&#xFF0C;&#x63D0;&#x5347;&#x6E90;&#x7801;&#x9605;&#x8BFB;&#x4F53;&#x9A8C;</li>
-<li>&#x5206;&#x9875;&#x8F93;&#x51FA;&#x652F;&#x6301;&#xFF0C;&#x4F18;&#x5316;&#x5927;&#x91CF;&#x8C03;&#x8BD5;&#x4FE1;&#x606F;&#x7684;&#x5C55;&#x793A;</li>
-<li>&#x8BFB;&#x53D6;&#x5206;&#x79BB;&#x5B58;&#x50A8;&#x7684;&#x8C03;&#x8BD5;&#x4FE1;&#x606F;&#xFF0C;&#x652F;&#x6301;stripped&#x4E8C;&#x8FDB;&#x5236;&#x7684;&#x8C03;&#x8BD5;</li>
-<li>&#x81EA;&#x52A8;&#x63A8;&#x6D4B;&#x6E90;&#x7801;&#x8DEF;&#x5F84;&#x6620;&#x5C04;&#xFF0C;&#x7B80;&#x5316;&#x6E90;&#x7801;&#x5B9A;&#x4F4D;&#x914D;&#x7F6E;</li>
-<li>&#x76EE;&#x6807;&#x8FDB;&#x7A0B;IO&#x91CD;&#x5B9A;&#x5411;&#xFF0C;&#x7075;&#x6D3B;&#x63A7;&#x5236;&#x7A0B;&#x5E8F;&#x8F93;&#x5165;&#x8F93;&#x51FA;</li>
-<li>...</li>
+<li><strong>9.3.100 starlark</strong>&#xFF1A;&#x8BED;&#x8A00;&#x7279;&#x70B9; &#x2192; &#x5728; Go &#x7A0B;&#x5E8F;&#x91CC;&#x5D4C; REPL &#x2192; delve &#x7684; <code>dlv_command</code>/<code>cur_scope</code> &#x7ED1;&#x5B9A; &#x2192; <code>debug.star</code> &#x81EA;&#x52A8;&#x5316;&#x8C03;&#x8BD5;&#xFF1B;&#x793A;&#x4F8B;&#x4E0E;&#x5B9E;&#x73B0;&#x90FD;&#x5C5E;&#x4E8E; delve&#x3002;</li>
+<li><strong>9.3.101 eBPF &#x8DDF;&#x8E2A;</strong>&#xFF1A;breakpoint-based &#x4E0E; eBPF-based &#x7684;&#x53D6;&#x820D;&#x3001;eBPF &#x7A0B;&#x5E8F;&#x7684;&#x52A0;&#x8F7D;&#x4E0E;&#x6570;&#x636E;&#x56DE;&#x6536;&#xFF0C;&#x4EE5;&#x53CA; Go GMP &#x8C03;&#x5EA6;&#x4E0B;&#x6309; goid &#x5F52;&#x5E76; uprobe &#x4E8B;&#x4EF6;&#x7684;&#x96BE;&#x70B9;&#x3002;</li>
+<li><strong>9.3.102 &#x8BED;&#x6CD5;&#x9AD8;&#x4EAE;</strong>&#xFF1A;&#x7528; <code>go/ast</code> &#x505A; colorize&#xFF0C;&#x628A;&#x5173;&#x952E;&#x5B57;&#x3001;&#x6807;&#x8BC6;&#x7B26;&#x3001;&#x6CE8;&#x91CA;&#x7B49; token &#x6620;&#x5C04;&#x5230;&#x7EC8;&#x7AEF;&#x989C;&#x8272;&#xFF1B;&#x4EE3;&#x7801;&#x51FA;&#x81EA; delve&#xFF0C;&#x4E66;&#x4E2D;&#x9644;&#x4E86;&#x4FEE;&#x590D;&#xFF0C;&#x5C5E;&#x4E8E;&#x6269;&#x5C55;&#x9605;&#x8BFB;&#x3002;</li>
+<li><strong>9.3.103 &#x5206;&#x9875;&#x8F93;&#x51FA;</strong>&#xFF1A;<code>pagingWriter</code> &#x7684;&#x4E09;&#x79CD;&#x8F93;&#x51FA;&#x6A21;&#x5F0F;&#xFF08;&#x7EC8;&#x7AEF; / &#x5206;&#x9875;&#x5668; / &#x6587;&#x4EF6;&#xFF09;&#xFF0C;&#x4EE5;&#x53CA;&#x300C;&#x8F93;&#x51FA;&#x591A;&#x957F;&#x624D;&#x8F6C;&#x5206;&#x9875;&#x300D;&#x7684;&#x5224;&#x65AD;&#x3002;</li>
+<li><strong>9.3.104 &#x5206;&#x79BB; DWARF</strong>&#xFF1A;&#x4E3A;&#x4EC0;&#x4E48;&#x53D1;&#x884C;&#x7248;&#x8981;&#x628A;&#x8C03;&#x8BD5;&#x4FE1;&#x606F;&#x5265;&#x51FA;&#x53BB;&#xFF0C;<code>.gnu_debuglink</code>&#x3001;<code>.dwp</code> &#x7684;&#x547D;&#x540D;&#x4E0E;&#x67E5;&#x627E;&#x7EA6;&#x5B9A;&#xFF0C;&#x4EE5;&#x53CA;&#x8C03;&#x8BD5;&#x4FE1;&#x606F;&#x76EE;&#x5F55;&#x7684;&#x641C;&#x7D22;&#x987A;&#x5E8F;&#x3002;</li>
+<li><strong>9.3.105 &#x8DEF;&#x5F84;&#x6620;&#x5C04;</strong>&#xFF1A;&#x5BA2;&#x6237;&#x7AEF;&#x4E0E;&#x76EE;&#x6807;&#x673A;&#x6E90;&#x7801;&#x8DEF;&#x5F84;&#x4E0D;&#x4E00;&#x81F4;&#x7684;&#x4E24;&#x7C7B;&#x95EE;&#x9898;&#xFF0C;delve &#x7684; <code>substitutePath</code> &#x5982;&#x4F55;&#x6309;&#x6A21;&#x5757;&#x8DEF;&#x5F84;&#x7EDF;&#x8BA1;&#x51FA;&#x6620;&#x5C04;&#x3002;</li>
+<li><strong>9.3.106 &#x76EE;&#x6807;&#x8FDB;&#x7A0B; IO &#x91CD;&#x5B9A;&#x5411;</strong>&#xFF1A;<code>--tty</code> &#x4E0E;&#x91CD;&#x5B9A;&#x5411;&#x5230;&#x6587;&#x4EF6;/&#x7BA1;&#x9053;&#x4E24;&#x79CD;&#x601D;&#x8DEF;&#xFF0C;&#x89E3;&#x51B3;&#x4EA4;&#x4E92;&#x5F0F;&#x7A0B;&#x5E8F;&#x4E0E;&#x8C03;&#x8BD5;&#x5668; REPL &#x62A2;&#x540C;&#x4E00;&#x4E2A;&#x7EC8;&#x7AEF;&#x7684;&#x95EE;&#x9898;&#x3002;</li>
+<li><strong>9.3.107 &#x914D;&#x7F6E;&#x7CFB;&#x7EDF;</strong>&#xFF1A;&#x914D;&#x7F6E;&#x6587;&#x4EF6;&#x7684;&#x4F4D;&#x7F6E;&#x4E0E;&#x5206;&#x5C42;&#x3001;<code>cmds.Merge</code> &#x7684;&#x5408;&#x5E76;&#x65B9;&#x5F0F;&#xFF0C;&#x4EE5;&#x53CA; <code>config</code> &#x547D;&#x4EE4;&#x7684;&#x51E0;&#x79CD;&#x7528;&#x6CD5;&#x3002;</li>
+<li><strong>9.3.108 &#x591A;&#x5BA2;&#x6237;&#x7AEF;</strong>&#xFF1A;<code>--accept-multiclient</code> &#x7684;&#x7531;&#x6765;&#xFF0C;&#x5355;&#x5BA2;&#x6237;&#x7AEF;&#x4E0E;&#x591A;&#x5BA2;&#x6237;&#x7AEF;&#x6A21;&#x5F0F;&#x4E0B;&#x8FDE;&#x63A5;&#x751F;&#x547D;&#x5468;&#x671F;&#x548C;&#x9000;&#x51FA;&#x8BED;&#x4E49;&#x7684;&#x5DEE;&#x5F02;&#x3002;</li>
+<li><strong>9.3.109 transcript</strong>&#xFF1A;&#x628A;&#x4F1A;&#x8BDD;&#x8F93;&#x51FA;&#x540C;&#x65F6;&#x5199;&#x5230;&#x6587;&#x4EF6;&#xFF0C;<code>-t</code>/<code>-x</code>/<code>-off</code> &#x7684;&#x8BED;&#x4E49;&#xFF0C;&#x4EE5;&#x53CA;&#x5B83;&#x4E0E; <code>--init</code> &#x56DE;&#x653E;&#x7684;&#x65B9;&#x5411;&#x5DEE;&#x5F02;&#x3002;</li>
+<li><strong>9.3.110 &#x786E;&#x5B9A;&#x6027;&#x8C03;&#x8BD5;</strong>&#xFF1A;record &amp; replay &#x8981;&#x89E3;&#x51B3;&#x4EC0;&#x4E48;&#x95EE;&#x9898;&#xFF0C;mozilla rr &#x7684;&#x8BBE;&#x8BA1;&#x539F;&#x7406;&#x3001;&#x6280;&#x672F;&#x7EA6;&#x675F;&#x4E0E;&#x6027;&#x80FD;&#x6570;&#x636E;&#x3002;</li>
+<li><strong>9.3.111 &#x5192;&#x70DF;&#x6D4B;&#x8BD5;&#x673A;&#x5236;</strong>&#xFF1A;&#x811A;&#x672C; DSL&#xFF08;<code>@exec</code>/<code>@capture</code>/<code>=</code> &#x65AD;&#x8A00;&#xFF09;&#x4E0E; <code>make smoke S=ch9.2.40</code> &#x7684;&#x9A71;&#x52A8;&#x65B9;&#x5F0F;&#xFF1B;&#x673A;&#x5236;&#x672C;&#x8EAB;&#x5DF2;&#x5728; 6.5 &#x4E0E; <code>godbgv2/docs/SMOKE-HARNESS.md</code>&#xFF0C;&#x672C;&#x8282;&#x8BB2;&#x4E0A;&#x91CF;&#x5230;&#x7B26;&#x53F7;&#x7EA7;&#x547D;&#x4EE4;&#x4E4B;&#x540E;&#x7684;&#x53D6;&#x820D;&#x3002;</li>
 </ul>
-<p>&#x8FD9;&#x4E00;&#x7AE0;&#x8282;&#xFF0C;&#x6211;&#x4EEC;&#x5C06;&#x6DF1;&#x5165;&#x4ECB;&#x7ECD;&#x8FD9;&#x4E9B;&#x6269;&#x5C55;&#x529F;&#x80FD;&#x7684;&#x5B9E;&#x73B0;&#x539F;&#x7406;&#x548C;&#x5177;&#x4F53;&#x7EC6;&#x8282;&#x3002;&#x8FD9;&#x4E9B;&#x5185;&#x5BB9;&#x5C06;&#x5E2E;&#x52A9;&#x4F60;&#x6253;&#x9020;&#x4E00;&#x4E2A;&#x66F4;&#x52A0;&#x5B8C;&#x5584;&#x548C;&#x6613;&#x7528;&#x7684;&#x8C03;&#x8BD5;&#x5DE5;&#x5177;&#x3002;</p>
-<p>&#x8BA9;&#x6211;&#x4EEC;&#x5F00;&#x59CB;&#x63A2;&#x7D22;&#x8FD9;&#x4E9B;&#x6709;&#x8DA3;&#x4E14;&#x5B9E;&#x7528;&#x7684;&#x6269;&#x5C55;&#x7279;&#x6027;&#x3002;</p>
+<h3 id="&#x9605;&#x8BFB;&#x7EA6;&#x5B9A;">&#x9605;&#x8BFB;&#x7EA6;&#x5B9A;</h3>
+<ol>
+<li>&#x672C;&#x4E66;&#x81EA;&#x7814;&#x9879;&#x76EE;&#x7EDF;&#x4E00;&#x79F0; <strong>godbgv2</strong>&#xFF08;&#x4E8C;&#x8FDB;&#x5236;&#x540D; <code>godbg</code>&#xFF09;&#x3002;<strong>tinydbg</strong> &#x662F;&#x7B2C; 9 &#x7AE0;&#x65E9;&#x671F;&#x57FA;&#x4E8E; delve &#x88C1;&#x526A;&#x7684;&#x53C2;&#x8003;&#x5B9E;&#x73B0;&#xFF0C;&#x53EA;&#x4F5C;&#x5386;&#x53F2;&#x5BF9;&#x7167;&#x51FA;&#x73B0;&#x2014;&#x2014;&#x5B83;&#x51FA;&#x73B0;&#x8FC7;&#x7684;&#x5730;&#x65B9;&#xFF0C;&#x4E0D;&#x4EE3;&#x8868; godbgv2 &#x6709;&#x5BF9;&#x5E94;&#x80FD;&#x529B;&#x3002;</li>
+<li>&#x672C;&#x8282;&#x7684;&#x4EE3;&#x7801;&#x7247;&#x6BB5;&#x5206;&#x4E24;&#x7C7B;&#xFF1A;&#x80FD;&#x5728; godbgv2 &#x91CC;&#x7528; <code>git show &lt;tag&gt;:&lt;path&gt;</code> &#x590D;&#x6838;&#x7684;&#xFF0C;&#x548C;&#x8BBE;&#x8BA1;&#x793A;&#x610F; / &#x7B2C;&#x4E09;&#x65B9;&#x5B9E;&#x73B0;&#xFF08;delve&#x3001;rr&#xFF09;&#x3002;&#x540E;&#x8005;&#x4E00;&#x5F8B;&#x6807;&#x6CE8;&#x51FA;&#x5904;&#xFF0C;&#x4E0D;&#x4F5C;&#x4E3A;&#x672C;&#x4E66;&#x5B9E;&#x73B0;&#x3002;</li>
+<li>&#x6D89;&#x53CA;&#x7B2C;&#x4E09;&#x65B9;&#x4EE3;&#x7801;&#xFF08;&#x5982; 100 &#x7684; starlark &#x7ED1;&#x5B9A;&#x3001;102 &#x7684; colorize&#xFF09;&#x53EA;&#x8BB2;&#x505A;&#x6CD5;&#x4E0E;&#x51FA;&#x5904;&#xFF0C;&#x4E0D;&#x642C;&#x8FDB; godbgv2&#x3002;</li>
+<li>&#x6BCF;&#x8282;&#x5F00;&#x5934;&#x7684;&#x72B6;&#x6001;&#x6A2A;&#x5E45;&#x4E0E; <code>FEATURE-MATRIX</code> &#x7684;&#x8BB0;&#x53F7;&#x4E25;&#x683C;&#x4E00;&#x81F4;&#xFF1B;&#x672C;&#x8282; 12 &#x4E2A;&#x65B9;&#x5411;&#x53EA;&#x7528;&#x5230; &#x2705;/&#x1F6AB;/&#x274C;&#xFF0C;&#x6CA1;&#x6709;&#x8BA1;&#x5212;&#x5185;&#x7684;&#x6869;&#xFF0C;&#x56E0;&#x6B64;&#x4E0D;&#x51FA;&#x73B0; &#x1F17F;&#xFE0F;&#x3002;</li>
+</ol>
 
                                 
                                 </section>
@@ -2378,7 +2804,7 @@ body {
 
             
                 
-                <a href="../2-核心调试逻辑/100-how_listfunctions_work.html" class="navigation navigation-prev " aria-label="Previous page: 9.2.100 how ListFunctions work">
+                <a href="../2-核心调试逻辑/65-summary.html" class="navigation navigation-prev " aria-label="Previous page: 9.2.65 9.2 能力收口">
                     <i class="fa fa-angle-left"></i>
                 </a>
                 
@@ -2394,7 +2820,7 @@ body {
     <script>
         var gitbook = gitbook || [];
         gitbook.push(function() {
-            gitbook.page.hasChanged({"page":{"title":"9.3 高级功能扩展","level":"1.9.3","depth":2,"next":{"title":"9.3.100 集成starlark","level":"1.9.3.1","depth":3,"path":"9-develop-sym-debugger/3-高级功能扩展/100-howto_integrate_starlark.md","ref":"9-develop-sym-debugger/3-高级功能扩展/100-howto_integrate_starlark.md","articles":[]},"previous":{"title":"9.2.100 how ListFunctions work","level":"1.9.2.29","depth":3,"path":"9-develop-sym-debugger/2-核心调试逻辑/100-how_listfunctions_work.md","ref":"9-develop-sym-debugger/2-核心调试逻辑/100-how_listfunctions_work.md","articles":[]},"dir":"ltr"},"config":{"gitbook":"*","theme":"default","variables":{},"plugins":["numbered-headings","github","intopic-toc","splitter","-lunr","-search","search-pro"],"pluginsConfig":{"disqus":{"shortName":"gitbookuse"},"github":{"url":"https://github.com/hitzhangjie/golang-debugger-book"},"intopic-toc":{"isCollapsed":false,"isScrollspyActive":false,"label":"本文目录","maxDepth":6,"mode":"nested","selector":".markdown-section h1, .markdown-section h2, .markdown-section h3, .markdown-section h4, .markdown-section h5, .markdown-section h6","visible":true},"splitter":{},"search-pro":{},"fontsettings":{"theme":"white","family":"sans","size":2},"highlight":{},"numbered-headings":{},"sharing":{"facebook":true,"twitter":true,"google":false,"weibo":false,"instapaper":false,"vk":false,"all":["facebook","google","twitter","weibo","instapaper"]},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56}},"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"}},"file":{"path":"9-develop-sym-debugger/3-高级功能扩展/README.md","mtime":"2026-12-29T16:29:15.151Z","type":"markdown"},"gitbook":{"version":"3.2.3","time":"2026-12-29T16:29:36.169Z"},"basePath":"../..","book":{"language":""}});
+            gitbook.page.hasChanged({"page":{"title":"9.3 高级功能扩展","level":"1.9.3","depth":2,"next":{"title":"9.3.100 集成starlark","level":"1.9.3.1","depth":3,"path":"9-develop-sym-debugger/3-高级功能扩展/100-howto_integrate_starlark.md","ref":"9-develop-sym-debugger/3-高级功能扩展/100-howto_integrate_starlark.md","articles":[]},"previous":{"title":"9.2.65 9.2 能力收口","level":"1.9.2.51","depth":3,"path":"9-develop-sym-debugger/2-核心调试逻辑/65-summary.md","ref":"9-develop-sym-debugger/2-核心调试逻辑/65-summary.md","articles":[]},"dir":"ltr"},"config":{"gitbook":"*","theme":"default","variables":{},"plugins":["numbered-headings","github","intopic-toc","splitter","-lunr","-search","search-pro"],"pluginsConfig":{"disqus":{"shortName":"gitbookuse"},"github":{"url":"https://github.com/hitzhangjie/golang-debugger-book"},"intopic-toc":{"isCollapsed":false,"isScrollspyActive":false,"label":"本文目录","maxDepth":6,"mode":"nested","selector":".markdown-section h1, .markdown-section h2, .markdown-section h3, .markdown-section h4, .markdown-section h5, .markdown-section h6","visible":true},"splitter":{},"search-pro":{},"fontsettings":{"theme":"white","family":"sans","size":2},"highlight":{},"numbered-headings":{},"sharing":{"facebook":true,"twitter":true,"google":false,"weibo":false,"instapaper":false,"vk":false,"all":["facebook","google","twitter","weibo","instapaper"]},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56}},"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"}},"file":{"path":"9-develop-sym-debugger/3-高级功能扩展/README.md","mtime":"2026-12-29T17:42:03.728Z","type":"markdown"},"gitbook":{"version":"3.2.3","time":"2026-12-29T17:42:23.802Z"},"basePath":"../..","book":{"language":""}});
         });
     </script>
 </div>

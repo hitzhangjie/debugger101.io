@@ -4,7 +4,7 @@
     <head>
         <meta charset="UTF-8">
         <meta content="text/html; charset=utf-8" http-equiv="Content-Type">
-        <title>9.2.33 godbg> vars · GitBook</title>
+        <title>9.2.33 godbg> print（一）变量定位 · GitBook</title>
         <meta http-equiv="X-UA-Compatible" content="IE=edge" />
         <meta name="description" content="">
         <meta name="generator" content="GitBook 3.2.3">
@@ -1366,7 +1366,7 @@
                 <a href="15-tinydbg_core.html">
             
                     
-                    9.2.15 godbg core
+                    9.2.15 godbg core（文件解析）
             
                 </a>
             
@@ -1392,7 +1392,7 @@
                 <a href="17-tinydbg_trace.html">
             
                     
-                    9.2.17 godbg trace
+                    9.2.17 godbg trace（后端）
             
                 </a>
             
@@ -1517,72 +1517,7 @@
             
         </li>
     
-        <li class="chapter " data-level="1.9.2.19" data-path="27-debug_continue.html">
-            
-                <a href="27-debug_continue.html">
-            
-                    
-                    9.2.27 godbg> continue
-            
-                </a>
-            
-
-            
-        </li>
-    
-        <li class="chapter " data-level="1.9.2.20" data-path="28-debug_next.html">
-            
-                <a href="28-debug_next.html">
-            
-                    
-                    9.2.28 godbg> next
-            
-                </a>
-            
-
-            
-        </li>
-    
-        <li class="chapter " data-level="1.9.2.21" data-path="29-debug_step.html">
-            
-                <a href="29-debug_step.html">
-            
-                    
-                    9.2.29 godbg> step
-            
-                </a>
-            
-
-            
-        </li>
-    
-        <li class="chapter " data-level="1.9.2.22" data-path="30-debug_pmem.html">
-            
-                <a href="30-debug_pmem.html">
-            
-                    
-                    9.2.30 godbg> pmem
-            
-                </a>
-            
-
-            
-        </li>
-    
-        <li class="chapter " data-level="1.9.2.23" data-path="31-debug_regs.html">
-            
-                <a href="31-debug_regs.html">
-            
-                    
-                    9.2.31 godbg> regs
-            
-                </a>
-            
-
-            
-        </li>
-    
-        <li class="chapter " data-level="1.9.2.24" data-path="32-debug_funcs.html">
+        <li class="chapter " data-level="1.9.2.19" data-path="32-debug_funcs.html">
             
                 <a href="32-debug_funcs.html">
             
@@ -1595,12 +1530,12 @@
             
         </li>
     
-        <li class="chapter active" data-level="1.9.2.25" data-path="33-debug_vars.html">
+        <li class="chapter active" data-level="1.9.2.20" data-path="33-debug_vars.html">
             
                 <a href="33-debug_vars.html">
             
                     
-                    9.2.33 godbg> vars
+                    9.2.33 godbg> print（一）变量定位
             
                 </a>
             
@@ -1608,7 +1543,7 @@
             
         </li>
     
-        <li class="chapter " data-level="1.9.2.26" data-path="34-debug_bt.html">
+        <li class="chapter " data-level="1.9.2.21" data-path="34-debug_bt.html">
             
                 <a href="34-debug_bt.html">
             
@@ -1621,12 +1556,51 @@
             
         </li>
     
-        <li class="chapter " data-level="1.9.2.27" data-path="100-debug_goroutines.html">
+        <li class="chapter " data-level="1.9.2.22" data-path="35-debug_list.html">
+            
+                <a href="35-debug_list.html">
+            
+                    
+                    9.2.35 godbg> list
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.23" data-path="36-debug_print.html">
+            
+                <a href="36-debug_print.html">
+            
+                    
+                    9.2.36 godbg> print（二）表达式求值
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.24" data-path="37-debug_set.html">
+            
+                <a href="37-debug_set.html">
+            
+                    
+                    9.2.37 godbg> set
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.25" data-path="100-debug_goroutines.html">
             
                 <a href="100-debug_goroutines.html">
             
                     
-                    9.2.38 goroutines：列举全部 goroutine
+                    9.2.38 godbg> goroutines
             
                 </a>
             
@@ -1634,12 +1608,25 @@
             
         </li>
     
-        <li class="chapter " data-level="1.9.2.28" data-path="100-multi-threads.html">
+        <li class="chapter " data-level="1.9.2.26" data-path="39-debug_stepout.html">
+            
+                <a href="39-debug_stepout.html">
+            
+                    
+                    9.2.39 godbg> stepout
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.27" data-path="100-multi-threads.html">
             
                 <a href="100-multi-threads.html">
             
                     
-                    9.2.40 goroutine 逻辑切换与多线程调试
+                    9.2.40 godbg> goroutine 逻辑切换
             
                 </a>
             
@@ -1647,12 +1634,311 @@
             
         </li>
     
-        <li class="chapter " data-level="1.9.2.29" data-path="100-how_listfunctions_work.html">
+        <li class="chapter " data-level="1.9.2.28" data-path="41-debug_threads.html">
             
-                <a href="100-how_listfunctions_work.html">
+                <a href="41-debug_threads.html">
             
                     
-                    9.2.100 how ListFunctions work
+                    9.2.41 godbg> threads/thread
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.29" data-path="42-debug_call.html">
+            
+                <a href="42-debug_call.html">
+            
+                    
+                    9.2.42 godbg> call
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.30" data-path="43-debug_next.html">
+            
+                <a href="43-debug_next.html">
+            
+                    
+                    9.2.43 godbg> next（源码级）
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.31" data-path="44-debug_step.html">
+            
+                <a href="44-debug_step.html">
+            
+                    
+                    9.2.44 godbg> step（源码级）
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.32" data-path="45-debug_step_instruction.html">
+            
+                <a href="45-debug_step_instruction.html">
+            
+                    
+                    9.2.45 godbg> step-instruction
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.33" data-path="46-debug_next_instruction.html">
+            
+                <a href="46-debug_next_instruction.html">
+            
+                    
+                    9.2.46 godbg> next-instruction
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.34" data-path="47-debug_core_command.html">
+            
+                <a href="47-debug_core_command.html">
+            
+                    
+                    9.2.47 godbg core：命令与只读会话
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.35" data-path="48-debug_args.html">
+            
+                <a href="48-debug_args.html">
+            
+                    
+                    9.2.48 godbg> args
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.36" data-path="49-debug_locals.html">
+            
+                <a href="49-debug_locals.html">
+            
+                    
+                    9.2.49 godbg> locals
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.37" data-path="50-debug_vars.html">
+            
+                <a href="50-debug_vars.html">
+            
+                    
+                    9.2.50 godbg> vars
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.38" data-path="51-debug_whatis.html">
+            
+                <a href="51-debug_whatis.html">
+            
+                    
+                    9.2.51 godbg> whatis
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.39" data-path="52-debug_ptype.html">
+            
+                <a href="52-debug_ptype.html">
+            
+                    
+                    9.2.52 godbg> ptype
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.40" data-path="53-debug_types.html">
+            
+                <a href="53-debug_types.html">
+            
+                    
+                    9.2.53 godbg> types
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.41" data-path="54-debug_frame.html">
+            
+                <a href="54-debug_frame.html">
+            
+                    
+                    9.2.54 godbg> frame
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.42" data-path="55-debug_up.html">
+            
+                <a href="55-debug_up.html">
+            
+                    
+                    9.2.55 godbg> up
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.43" data-path="56-debug_down.html">
+            
+                <a href="56-debug_down.html">
+            
+                    
+                    9.2.56 godbg> down
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.44" data-path="57-debug_deferred.html">
+            
+                <a href="57-debug_deferred.html">
+            
+                    
+                    9.2.57 godbg> deferred
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.45" data-path="58-debug_display.html">
+            
+                <a href="58-debug_display.html">
+            
+                    
+                    9.2.58 godbg> display
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.46" data-path="59-debug_config.html">
+            
+                <a href="59-debug_config.html">
+            
+                    
+                    9.2.59 godbg> config
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.47" data-path="60-debug_dump.html">
+            
+                <a href="60-debug_dump.html">
+            
+                    
+                    9.2.60 godbg> dump
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.48" data-path="61-debug_rebuild.html">
+            
+                <a href="61-debug_rebuild.html">
+            
+                    
+                    9.2.61 godbg> rebuild
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.49" data-path="62-debug_pmem_alias.html">
+            
+                <a href="62-debug_pmem_alias.html">
+            
+                    
+                    9.2.62 godbg> examinemem / x
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.50" data-path="63-debug_regs_alias.html">
+            
+                <a href="63-debug_regs_alias.html">
+            
+                    
+                    9.2.63 godbg> regs
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.51" data-path="65-summary.html">
+            
+                <a href="65-summary.html">
+            
+                    
+                    9.2.65 9.2 能力收口
             
                 </a>
             
@@ -1815,6 +2101,19 @@
             
                     
                     9.3.110 如何实现确定性调试
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.3.12" data-path="../3-高级功能扩展/111-howto_smoke_testing.html">
+            
+                <a href="../3-高级功能扩展/111-howto_smoke_testing.html">
+            
+                    
+                    9.3.111 冒烟测试机制
             
                 </a>
             
@@ -2316,7 +2615,7 @@
     <!-- Title -->
     <h1>
         <i class="fa fa-circle-o-notch fa-spin"></i>
-        <a href="../.." >9.2.33 godbg> vars</a>
+        <a href="../.." >9.2.33 godbg> print（一）变量定位</a>
     </h1>
 </div>
 
@@ -2333,20 +2632,114 @@
                                 
                                 <p><style>
 body {
-  counter-reset: h1 109;
+  counter-reset: h1 104;
 }
-</style>
-&#x6253;&#x5370;&#x53D8;&#x91CF;&#xFF0C;&#x4EE5;print name&#x4E3A;&#x4F8B;&#xFF0C;&#x8FD9;&#x91CC;&#x9996;&#x5148;&#x9700;&#x8981;&#x68C0;&#x67E5;&#x6240;&#x6709;&#x7684;DIE&#xFF0C;&#x627E;&#x5230;name&#x5BF9;&#x5E94;&#x7684;DIE&#xFF0C;&#x7136;&#x540E;&#x627E;&#x5230;&#x5BF9;&#x5E94;&#x7684;Type DIE&#xFF0C;&#x7136;&#x540E;&#x518D;&#x7ED3;&#x5408;name&#x53D8;&#x91CF;&#x503C;&#x5728;&#x5185;&#x5B58;&#x4E2D;&#x7684;&#x5730;&#x5740;&#xFF0C;&#x7ED3;&#x5408;&#x8FD9;&#x91CC;&#x7684;Type DIE&#x7684;&#x63CF;&#x8FF0;&#x4FE1;&#x606F;&#x6765;&#x8BFB;&#x53D6;&#x5E76;&#x7406;&#x89E3;&#x5185;&#x5B58;&#x4E2D;&#x7684;&#x6570;&#x636E;&#x3002;&#x8FD9;&#x6837;&#x5C31;&#x5B8C;&#x6210;&#x4E86;&#x53D8;&#x91CF;name&#x6570;&#x636E;&#x7684;&#x8BFB;&#x53D6;&#x663E;&#x793A;&#x3002;</p>
-<p>&#x6211;&#x4EEC;&#x4F18;&#x5148;&#x5B9E;&#x73B0;&#x51E0;&#x4E2A;&#x7C7B;&#x578B;&#x7684;&#x53D8;&#x91CF;&#x7684;&#x8BFB;&#x53D6;&#x3002;</p>
+</style></p>
+<h2 id="print&#xFF08;&#x4E00;&#xFF09;&#xFF1A;&#x53D8;&#x91CF;&#x5B9A;&#x4F4D;&#x4E0E;&#x53D6;&#x503C;">print&#xFF08;&#x4E00;&#xFF09;&#xFF1A;&#x53D8;&#x91CF;&#x5B9A;&#x4F4D;&#x4E0E;&#x53D6;&#x503C;</h2>
+<h3 id="&#x5B9E;&#x73B0;&#x76EE;&#x6807;">&#x5B9E;&#x73B0;&#x76EE;&#x6807;</h3>
+<p><code>print</code> &#x662F;&#x8C03;&#x8BD5;&#x5668;&#x91CC;&#x6700;&#x5E38;&#x7528;&#x7684;&#x547D;&#x4EE4;&#x3002;godbgv2 &#x7684; <code>print</code> &#x63A5;&#x53D7;&#x4E00;&#x4E2A;&#x540D;&#x5B57;&#xFF0C;&#x628A;&#x5B83;&#x53D8;&#x6210;&#x4E00;&#x884C;&#x53EF;&#x8BFB;&#x7684;&#x7ED3;&#x679C;&#xFF1A;<code>godbg&gt; print i</code> &#x2192; <code>i = 0 (int)</code>&#x3002;&#x4ECE;&#x8F93;&#x5165;&#x5230;&#x8F93;&#x51FA;&#xFF0C;&#x8981;&#x56DE;&#x7B54;&#x4E09;&#x4E2A;&#x95EE;&#x9898;&#xFF1A;</p>
+<ol>
+<li><strong>&#x53D8;&#x91CF;&#x5728;&#x54EA;</strong>&#xFF1A;&#x540C;&#x4E00;&#x65F6;&#x523B;&#x53EF;&#x80FD;&#x6709;&#x591A;&#x4E2A;&#x540C;&#x540D; DIE&#xFF0C;&#x5148;&#x786E;&#x5B9A;&#x5F53;&#x524D; PC &#x6240;&#x5728;&#x51FD;&#x6570;&#x91CC;&#x7684;&#x54EA;&#x4E00;&#x4E2A;&#xFF0C;&#x518D;&#x8BFB;&#x5B83;&#x7684;&#x4F4D;&#x7F6E;&#x63CF;&#x8FF0; <code>DW_AT_location</code>&#xFF1B;</li>
+<li><strong>&#x5730;&#x5740;&#x600E;&#x4E48;&#x7B97;</strong>&#xFF1A;&#x4F4D;&#x7F6E;&#x63CF;&#x8FF0;&#x662F;&#x4E00;&#x6BB5; <code>DW_OP</code> &#x5B57;&#x8282;&#x7801;&#xFF0C;&#x8981;&#x5728;&#x6808;&#x673A;&#x4E0A;&#x6267;&#x884C;&#xFF0C;&#x8F93;&#x5165;&#x662F;&#x5F53;&#x524D;&#x7EBF;&#x7A0B;&#x7684;&#x5BC4;&#x5B58;&#x5668;&#x503C;&#x4E0E;&#x5F53;&#x524D;&#x5E27;&#x7684; CFA&#xFF1B;</li>
+<li><strong>&#x5185;&#x5B58;&#x600E;&#x4E48;&#x89E3;&#x91CA;</strong>&#xFF1A;&#x62FF;&#x5230;&#x5730;&#x5740;&#x540E;&#xFF0C;&#x6309; <code>DW_AT_type</code> &#x89E3;&#x6790;&#x51FA;&#x7684;&#x7C7B;&#x578B;&#x51B3;&#x5B9A;&#x8BFB;&#x51E0;&#x4E2A;&#x5B57;&#x8282;&#x3001;&#x600E;&#x4E48;&#x6E32;&#x67D3;&#x3002;</li>
+</ol>
+<p>&#x672C;&#x8282;&#x53EA;&#x8BB2;&#x8FD9;&#x6761;&quot;&#x540D;&#x5B57; &#x2192; &#x5730;&#x5740; &#x2192; &#x503C;&quot;&#x7684;&#x94FE;&#x8DEF;&#xFF1B;<code>print arr[1]</code>&#x3001;<code>print pt.X</code>&#x3001;<code>print len(s)</code> &#x8FD9;&#x7C7B;&#x8868;&#x8FBE;&#x5F0F;&#x80FD;&#x529B;&#x653E;&#x5728; 9.2.36&#xFF08;print &#x4E8C;&#xFF09;&#x3002;&#x6279;&#x91CF;&#x67E5;&#x770B;&#x53C2;&#x6570;&#x3001;&#x5C40;&#x90E8;&#x53D8;&#x91CF;&#x548C;&#x5305;&#x7EA7;&#x53D8;&#x91CF;&#x5206;&#x522B;&#x7531; 9.2.48 &#x7684; <code>args</code>&#x3001;9.2.49 &#x7684; <code>locals</code>&#x3001;9.2.50 &#x7684; <code>vars</code> &#x8D1F;&#x8D23;&#xFF1B;&#x7C7B;&#x578B;&#x67E5;&#x8BE2;&#x7531; 9.2.51 <code>whatis</code>&#x3001;9.2.52 <code>ptype</code>&#x3001;9.2.53 <code>types</code> &#x8D1F;&#x8D23;&#x3002;&#x672C;&#x7AE0;&#x65E9;&#x671F;&#x7A3F;&#x4EF6;&#x4EE5; tinydbg &#x4E3A;&#x53C2;&#x7167;&#xFF0C;&#x4EE3;&#x7801;&#x8DEF;&#x5F84;&#x73B0;&#x5DF2;&#x7EDF;&#x4E00;&#x5230; godbgv2&#x3002;</p>
+<h3 id="&#x57FA;&#x7840;&#x77E5;&#x8BC6;">&#x57FA;&#x7840;&#x77E5;&#x8BC6;</h3>
+<h4 id="&#x53D8;&#x91CF;-die&#xFF1A;&#x540D;&#x5B57;&#x3001;&#x7C7B;&#x578B;&#x3001;&#x4F4D;&#x7F6E;">&#x53D8;&#x91CF; DIE&#xFF1A;&#x540D;&#x5B57;&#x3001;&#x7C7B;&#x578B;&#x3001;&#x4F4D;&#x7F6E;</h4>
+<p>DWARF &#x91CC;&#x4E00;&#x4E2A;&#x5C40;&#x90E8;&#x53D8;&#x91CF;&#x662F;&#x4E00;&#x4E2A; <code>DW_TAG_variable</code> &#x6761;&#x76EE;&#xFF0C;&#x4E09;&#x4E2A;&#x5C5E;&#x6027;&#x51B3;&#x5B9A;&#x4E86;&#x672C;&#x8282;&#x5168;&#x90E8;&#x7684;&#x6D3B;&#xFF1A;<code>DW_AT_name</code>&#x3001;<code>DW_AT_type</code>&#xFF08;&#x7C7B;&#x578B; DIE &#x7684;&#x5F15;&#x7528;&#xFF09;&#x3001;<code>DW_AT_location</code>&#xFF08;&#x4F4D;&#x7F6E;&#x63CF;&#x8FF0;&#xFF09;&#x3002;&#x7F16;&#x7801;&#x7EC6;&#x8282;&#x89C1; <a href="../../8-dwarf/4-die/1-desc-data-type.html">8.4.1 DIE&#x63CF;&#x8FF0;&#x6570;&#x636E;&#x548C;&#x7C7B;&#x578B;</a> &#x4E0E; <a href="../../8-dwarf/4-die/2-desc-locations.html">8.4.2 &#x4F4D;&#x7F6E;&#x6570;&#x636E;</a>&#x3002;</p>
+<p>&#x4EE5; <code>_fixtures/loop</code>&#xFF08;go1.24.13&#xFF0C;<code>-N -l</code>&#xFF09;&#x4E3A;&#x4F8B;&#xFF0C;<code>main.main</code> &#x7684;&#x5C40;&#x90E8;&#x53D8;&#x91CF;&#x957F;&#x8FD9;&#x6837;&#xFF08;<code>readelf --debug-dump=info</code>&#xFF0C;&#x8282;&#x9009;&#xFF09;&#xFF1A;</p>
+<pre><code class="lang-text">&lt;1&gt;&lt;369f&gt;: DW_TAG_subprogram
+    DW_AT_name        : main.main
+    DW_AT_frame_base  : 1 byte block: 9c   (DW_OP_call_frame_cfa)
+ &lt;2&gt;&lt;36d0&gt;: DW_TAG_lexical_block
+    DW_AT_ranges      : 0x420
+ &lt;3&gt;&lt;36d5&gt;: DW_TAG_variable
+    DW_AT_name        : i
+    DW_AT_location    : 3 byte block: 91 98 7f   (DW_OP_fbreg: -104)
+</code></pre>
+<p>&#x4E24;&#x5904;&#x7EC6;&#x8282;&#x503C;&#x5F97;&#x8BB0;&#x4F4F;&#xFF1A;<code>i</code> &#x58F0;&#x660E;&#x5728; <code>for</code> &#x5FAA;&#x73AF;&#x91CC;&#xFF0C;&#x662F; <strong>lexical_block &#x7684;&#x5B50;&#x7EA7;</strong>&#x800C;&#x4E0D;&#x662F; subprogram &#x7684;&#x76F4;&#x63A5;&#x5B50;&#x7EA7;&#xFF1B;&#x5B83;&#x6CA1;&#x6709;&#x7EDD;&#x5BF9;&#x5730;&#x5740;&#xFF0C;&#x4F4D;&#x7F6E;&#x5199;&#x6210;&quot;&#x5E27;&#x57FA;&#x5740; &#x2212; 104&quot;&#xFF0C;&#x5E27;&#x57FA;&#x5740;&#x7531; <code>DW_AT_frame_base</code> &#x7ED9;&#x51FA;&#x2014;&#x2014;go &#x7ED9;&#x7684;&#x662F; <code>DW_OP_call_frame_cfa</code>&#xFF0C;&#x5373;&quot;&#x7528;&#x672C;&#x5E27;&#x7684; CFA&quot;&#x3002;</p>
+<p><strong>&#x4F4D;&#x7F6E;&#x7684;&#x4E24;&#x79CD;&#x5F62;&#x5F0F;&#x3002;</strong> class exprloc &#x662F;&#x4E00;&#x6BB5;&#x5185;&#x8054;&#x7684; <code>DW_OP</code> &#x8868;&#x8FBE;&#x5F0F;&#xFF1B;class loclistptr &#x662F; <code>.debug_loc</code> &#x4E2D;&#x7684;&#x504F;&#x79FB;&#xFF0C;&#x6307;&#x5411;&#x4E00;&#x7EC4;&quot;&#x5730;&#x5740;&#x533A;&#x95F4; &#x2192; &#x8868;&#x8FBE;&#x5F0F;&quot;&#x7684;&#x8BB0;&#x5F55;&#xFF0C;&#x53D8;&#x91CF;&#x5728;&#x5BC4;&#x5B58;&#x5668;&#x4E0E;&#x6808;&#x4E4B;&#x95F4;&#x642C;&#x5BB6;&#x65F6;&#x9760;&#x5B83;&#x63CF;&#x8FF0;&#x3002;&#x540C;&#x4E00;&#x4E2A;&#x4E8C;&#x8FDB;&#x5236;&#x91CC;&#x4E24;&#x79CD;&#x90FD;&#x4F1A;&#x51FA;&#x73B0;&#xFF1A;<code>-N -l</code> &#x7684;&#x7528;&#x6237;&#x4EE3;&#x7801;&#x57FA;&#x672C;&#x662F; <code>DW_OP_fbreg</code> &#x7684; exprloc&#xFF0C;runtime &#x91CC;&#x5927;&#x91CF;&#x53C2;&#x6570;&#x7528;&#x4F4D;&#x7F6E;&#x5217;&#x8868;&#xFF08;&#x5982; <code>sync.(*Map).Load</code> &#x7684; <code>m</code>&#xFF1A;<code>DW_AT_location: 0x0 (location list)</code>&#xFF09;&#x3002;</p>
+<h4 id="dwop-&#x6808;&#x673A;&#x4E0E;&#x5E27;&#x57FA;&#x5740;&#x7EA6;&#x5B9A;">DW_OP &#x6808;&#x673A;&#x4E0E;&#x5E27;&#x57FA;&#x5740;&#x7EA6;&#x5B9A;</h4>
+<p>&#x4F4D;&#x7F6E;&#x8868;&#x8FBE;&#x5F0F;&#x5728;&#x4E00;&#x4E2A;&#x6808;&#x673A;&#x4E0A;&#x6267;&#x884C;&#xFF08;DWARF v4 &#xA7;2.6&#xFF09;&#xFF1A;&#x64CD;&#x4F5C;&#x7801;&#x4ECE;&#x5B57;&#x8282;&#x6D41;&#x8BFB;&#x5165;&#xFF0C;&#x64CD;&#x4F5C;&#x6570;&#x4ECE;&#x6808;&#x4E0A;&#x53D6;&#x3001;&#x7ED3;&#x679C;&#x538B;&#x56DE;&#x3002;<code>pkg/dwarf/op.go</code> &#x5B9E;&#x73B0;&#x4E86;&#x6559;&#x5B66;&#x7248;&#x9700;&#x8981;&#x7684;&#x5B50;&#x96C6;&#xFF1A;<code>DW_OP_addr</code> / <code>const*</code> / <code>lit*</code> &#x538B;&#x5E38;&#x91CF;&#xFF1B;<code>DW_OP_reg*</code> / <code>breg*</code> &#x53D6;&#x5BC4;&#x5B58;&#x5668;&#x503C;&#xFF08;<code>breg7</code> &#x5373; <code>rsp+off</code>&#xFF09;&#xFF1B;<code>DW_OP_fbreg</code> &#x53D6;&#x5E27;&#x57FA;&#x5740;&#x52A0;&#x504F;&#x79FB;&#xFF1B;<code>DW_OP_call_frame_cfa</code> &#x53D6;&#x5F53;&#x524D;&#x5E27; CFA&#xFF1B;<code>DW_OP_deref</code> &#x5F39;&#x51FA;&#x5730;&#x5740;&#x8BFB; 8 &#x5B57;&#x8282;&#x538B;&#x56DE;&#xFF1B;<code>plus</code> / <code>plus_uconst</code> / <code>minus</code> &#x7B49;&#x505A;&#x6808;&#x4E0A;&#x8FD0;&#x7B97;&#x3002;</p>
+<p><code>DW_OP_fbreg</code> &#x7684;&#x5E27;&#x57FA;&#x5740;&#x4ECE;&#x54EA;&#x6765;&#xFF1F;DWARF &#x8BA9;&#x8C03;&#x8BD5;&#x5668;&#x5148;&#x6C42;&#x503C; <code>DW_AT_frame_base</code>&#x3002;godbgv2 &#x6CBF;&#x7528; ch8.4.2 &#x7684;&#x8BB2;&#x4E49;&#x7EA6;&#x5B9A;&#xFF1A;&#x628A;&#x6C42;&#x503C;&#x7ED3;&#x679C;&#x653E;&#x8FDB;&#x5BC4;&#x5B58;&#x5668;&#x8868;&#x7684;&#x4FDD;&#x7559;&#x69FD; <code>Regs[0x7fffffff]</code>&#xFF0C;<code>DW_OP_fbreg</code> &#x53EA;&#x4ECE;&#x8FD9;&#x4E2A;&#x69FD;&#x53D6;&#x503C;&#xFF08;<code>pkg/dwarf/op.go:332</code>&#xFF09;&#x3002;go &#x7684; <code>DW_AT_frame_base</code> &#x6052;&#x4E3A; <code>DW_OP_call_frame_cfa</code>&#xFF0C;&#x4E8E;&#x662F;&#x8FD9;&#x6761;&#x94FE;&#x6700;&#x7EC8;&#x843D;&#x5728;&quot;&#x672C;&#x5E27; CFA&quot;&#x4E0A;&#x2014;&#x2014;CFA &#x6765;&#x81EA; <code>.debug_frame</code> &#x7684; CFI &#x89C4;&#x5219;&#xFF0C;&#x662F; 9.2.34 &#x7684;&#x4E3B;&#x9898;&#x3002;</p>
+<h3 id="&#x4EE3;&#x7801;&#x5B9E;&#x73B0;">&#x4EE3;&#x7801;&#x5B9E;&#x73B0;</h3>
+<p>&#x6574;&#x6761;&#x94FE;&#x8DEF;&#xFF08;&#x6BCF;&#x4E00;&#x6B65;&#x540E;&#x9762;&#x662F;&#x6587;&#x4EF6;:&#x884C;&#xFF09;&#xFF1A;</p>
+<pre><code class="lang-text">godbg&gt; print i
+ &#x2514;&#x2500; cmd/debug/print.go:33                                            &#x5BA2;&#x6237;&#x7AEF;&#xFF1A;Client.PrintVariable + &#x683C;&#x5F0F;&#x5316;
+     &#x2514;&#x2500; pkg/service/api/client.go:143 &#x2192; pkg/service/debugger/debugger.go:414   &#x5951;&#x7EA6; &#x2192; &#x95E8;&#x9762;&#xFF1A;PrintVariable
+         &#x2514;&#x2500; pkg/proc/variables.go:400 &#x2192; pkg/proc/eval.go:49 &#x2192; :631             EvalExpression &#x2192; Eval &#x2192; variableLookup
+             &#x2514;&#x2500; pkg/proc/variables.go:52 &#x2192; :69 / :226                          EvalVariable &#x2192; &#x5B9A;&#x4F4D; + &#x53D6;&#x503C;
+</code></pre>
+<p>&#x5BA2;&#x6237;&#x7AEF;&#x53EA;&#x505A;&#x4E24;&#x4EF6;&#x4E8B;&#xFF1A;&#x8C03;&#x5951;&#x7EA6;&#x3001;&#x683C;&#x5F0F;&#x5316;&#xFF08;<code>cmd/debug/print.go:33</code> &#x7684; <code>v, err := Client.PrintVariable(args[0])</code>&#xFF0C;&#x968F;&#x540E; <code>fmt.Printf(&quot;%s = %s (%s)\n&quot;, v.Name, v.Value, v.Type)</code>&#xFF09;&#x3002;&#x5951;&#x7EA6; <code>PrintVariable(name string) (*Variable, error)</code> &#x628A;&#x7ED3;&#x679C;&#x6536;&#x655B;&#x6210;&#x56DB;&#x4E2A;&#x5B57;&#x6BB5;&#xFF08;<code>pkg/service/api/types.go:104</code>&#xFF09;&#xFF1A;<code>Name</code>&#x3001;<code>Addr</code>&#xFF08;&#x6C42;&#x503C;&#x51FA;&#x7684;&#x53D8;&#x91CF;&#x5730;&#x5740;&#xFF09;&#x3001;<code>Type</code>&#xFF08;&#x7C7B;&#x578B;&#x540D;&#xFF09;&#x3001;<code>Value</code>&#xFF08;&#x6E32;&#x67D3;&#x540E;&#x7684;&#x503C;&#xFF09;&#x3002;&#x95E8;&#x9762;&#xFF08;<code>debugger.go:414</code>&#xFF09;&#x8D1F;&#x8D23;&#x628A; <code>proc.Variable</code> &#x7FFB;&#x8BD1;&#x6210;&#x8FD9;&#x56DB;&#x4E2A;&#x5B57;&#x6BB5;&#xFF1A;</p>
+<pre><code class="lang-go">v, err := d.t.EvalExpression(name)
+<span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> {
+    <span class="hljs-keyword">return</span> <span class="hljs-literal">nil</span>, err
+}
+<span class="hljs-keyword">return</span> &amp;api.Variable{
+    Name:  v.Name,
+    Addr:  v.Addr,
+    Type:  v.Type.String(),
+    Value: v.String(),
+}, <span class="hljs-literal">nil</span>
+</code></pre>
+<p>&#x4ECE; ch9.2.36 &#x8D77;&#xFF0C;&#x95E8;&#x9762;&#x7EDF;&#x4E00;&#x8D70; <code>EvalExpression</code>&#x3002;&#x5BF9;&#x88F8;&#x6807;&#x8BC6;&#x7B26;&#xFF0C;&#x5B83;&#x5185;&#x90E8;&#x7ECF; <code>variableLookup</code> &#x843D;&#x5230; <code>EvalVariable</code>&#xFF0C;&#x672C;&#x8282;&#x8BB2;&#x7684;&#x5B9A;&#x4F4D;&#x94FE;&#x8DEF;&#x5C31;&#x5728;&#x8FD9;&#x4E00;&#x5C42;&#xFF1B;&#x57FA;&#x672C;&#x7C7B;&#x578B;&#x7684;&#x503C;&#x6765;&#x81EA; <code>Variable.Value</code>&#xFF0C;&#x590D;&#x5408;&#x7C7B;&#x578B;&#x7684;&#x6E32;&#x67D3;&#x7ED3;&#x679C;&#x6765;&#x81EA; <code>Variable.Str</code>&#xFF0C;<code>Addr</code> &#x5219;&#x539F;&#x6837;&#x5E26;&#x8FDB;&#x5951;&#x7EA6;&#x3002;</p>
+<h4 id="&#x627E;-die&#xFF1A;&#x5148;&#x5F53;&#x524D;&#x51FD;&#x6570;&#xFF0C;&#x518D;&#x5168;&#x5C40;">&#x627E; DIE&#xFF1A;&#x5148;&#x5F53;&#x524D;&#x51FD;&#x6570;&#xFF0C;&#x518D;&#x5168;&#x5C40;</h4>
+<p><code>EvalVariableAddr</code> &#x5148;&#x786E;&#x5B9A;&quot;&#x5728;&#x54EA;&#x627E;&quot;&#xFF1A;&#x8BFB;&#x5F53;&#x524D;&#x8C03;&#x8BD5;&#x4E0A;&#x4E0B;&#x6587;&#x7684;&#x5BC4;&#x5B58;&#x5668;&#xFF08;&#x9009;&#x4E2D;&#x7EBF;&#x7A0B;&#x4F18;&#x5148;&#xFF0C;&#x5176;&#x6B21;&#x9009;&#x4E2D; goroutine&#xFF0C;&#x5426;&#x5219;&#x5F53;&#x524D;&#x4E8B;&#x4EF6;&#x7EBF;&#x7A0B;&#xFF09;&#xFF0C;&#x53D6; PC&#xFF1B;&#x65AD;&#x70B9;&#x547D;&#x4E2D;&#x65F6; PC &#x505C;&#x5728; <code>int3</code> &#x4E4B;&#x540E;&#xFF0C;&#x67E5;&#x8BE2;&#x8981;&#x7528; <code>effectivePC</code> &#x56DE;&#x9000;&#x4E00;&#x4E2A;&#x5B57;&#x8282;&#xFF08;<code>variables.go:81</code>&#xFF0C;9.2.34 &#x7EC6;&#x8BF4;&#xFF09;&#x3002;&#x7136;&#x540E;&#x6309; PC &#x53CD;&#x67E5;&#x51FD;&#x6570;&#xFF08;<code>t.bi.FuncForPC(pc)</code>&#xFF09;&#xFF0C;&#x518D;&#x8C03; <code>reader.FindVariable(fn.Name, name)</code>&#xFF08;<code>variables.go:98</code>&#xFF09;&#x3002;</p>
+<p><code>FindVariable</code>&#xFF08;<code>pkg/dwarf/reader.go:70</code>&#xFF09;&#x5148;&#x6309;&#x540D;&#x5B57;&#x627E;&#x5230; <code>DW_TAG_subprogram</code>&#xFF0C;&#x518D;&#x4ECE;&#x5B83;&#x7684;&#x504F;&#x79FB;&#x5F00;&#x59CB;&#x6DF1;&#x5EA6;&#x4F18;&#x5148;&#x904D;&#x5386;&#x6574;&#x68F5;&#x5B50;&#x6811;&#xFF0C;&#x8FD4;&#x56DE;&#x7B2C;&#x4E00;&#x4E2A; <code>DW_AT_name</code> &#x5339;&#x914D;&#x7684; <code>DW_TAG_variable</code>&#x3002;<strong>&#x5B83;&#x4E0D;&#x6309; lexical_block &#x7684;&#x5730;&#x5740;&#x8303;&#x56F4;&#x8FC7;&#x6EE4;</strong>&#xFF0C;&#x8FD9;&#x4E2A;&#x53D6;&#x820D;&#x5728;&quot;&#x80FD;&#x529B;&#x8FB9;&#x754C;&quot;&#x91CC;&#x518D;&#x63D0;&#x3002;&#x5C40;&#x90E8;&#x53D8;&#x91CF;&#x627E;&#x4E0D;&#x5230;&#x65F6;&#x9000;&#x5230;&#x5168;&#x5C40;&#x53D8;&#x91CF;&#xFF1A;&#x5E26;&#x5305;&#x524D;&#x7F00;&#x7684;&#x540D;&#x5B57;&#xFF08;<code>runtime.allgs</code>&#xFF09;&#x7528; <code>FindGlobalVariable</code>&#xFF0C;&#x4E0D;&#x5E26;&#x524D;&#x7F00;&#x7684;&#x7528; <code>FindGlobalVariableInPC</code> &#x9650;&#x5B9A;&#x5230; PC &#x6240;&#x5728;&#x7684;&#x7F16;&#x8BD1;&#x5355;&#x5143;&#xFF0C;&#x907F;&#x514D;&#x4E0D;&#x540C;&#x5305;&#x7684;&#x540C;&#x540D;&#x5168;&#x5C40;&#x53D8;&#x91CF;&#x649E;&#x8F66;&#xFF08;<code>variables.go:104</code>&#xFF09;&#x3002;</p>
+<h4 id="&#x4F4D;&#x7F6E;-&#x2192;-&#x5730;&#x5740;">&#x4F4D;&#x7F6E; &#x2192; &#x5730;&#x5740;</h4>
+<p>&#x7C7B;&#x578B;&#x5148;&#x89E3;&#x6790;&#xFF1A;<code>reader.TypeOfEntry(entry)</code> &#x987A;&#x7740; <code>DW_AT_type</code> &#x6784;&#x5EFA;&#x6559;&#x5B66;&#x7C7B;&#x578B;&#x6A21;&#x578B;&#xFF08;<code>BasicType</code> / <code>PointerType</code> / <code>StructType</code> / <code>ArrayType</code>&#xFF09;&#x3002;&#x7136;&#x540E;&#x5904;&#x7406;&#x4F4D;&#x7F6E;&#x63CF;&#x8FF0;&#xFF08;<code>variables.go:120</code>&#xFF0C;&#x7701;&#x7565;&#x4E86;&#x9519;&#x8BEF;&#x5904;&#x7406;&#xFF09;&#xFF1A;</p>
+<pre><code class="lang-go"><span class="hljs-keyword">switch</span> v := entry.Val(stddwarf.AttrLocation).(<span class="hljs-keyword">type</span>) {
+<span class="hljs-keyword">case</span> []<span class="hljs-keyword">byte</span>: <span class="hljs-comment">// class exprloc</span>
+    expr = v
+<span class="hljs-keyword">case</span> <span class="hljs-keyword">int64</span>: <span class="hljs-comment">// class loclistptr&#xFF1A;&#x504F;&#x79FB;&#x6307;&#x5411; .debug_loc &#x4E2D;&#x7684;&#x4F4D;&#x7F6E;&#x5217;&#x8868;</span>
+    locs, err := godbgdwarf.ParseLoclist(data, <span class="hljs-number">8</span>)
+    e := locs.EntryFor(pc)
+    expr = e.Expr
+}
+</code></pre>
+<p><code>ParseLoclist</code>&#xFF08;<code>pkg/dwarf/loclist.go:45</code>&#xFF09;&#x6309; DWARF v4 &#xA7;7.7.3 &#x89E3;&#x6790; <code>.debug_loc</code>&#xFF1A;&#x6BCF;&#x6761;&#x8BB0;&#x5F55;&#x662F;&quot;&#x8D77;&#x6B62;&#x5730;&#x5740; + &#x8868;&#x8FBE;&#x5F0F;&#x957F;&#x5EA6; + &#x8868;&#x8FBE;&#x5F0F;&quot;&#xFF0C;&#x4EE5;&#x4E24;&#x4E2A; 0 &#x5730;&#x5740;&#x7ED3;&#x675F;&#xFF1B;&#x67D0;&#x6761;&#x8BB0;&#x5F55;&#x7684;&#x8D77;&#x59CB;&#x5730;&#x5740;&#x5168; 1 &#x8868;&#x793A;<strong>&#x57FA;&#x5740;&#x9009;&#x62E9;</strong>&#xFF0C;&#x4E4B;&#x540E;&#x5404;&#x6761;&#x8BB0;&#x5F55;&#x91CC;&#x7684;&#x5730;&#x5740;&#x662F;&#x76F8;&#x5BF9;&#x8BE5;&#x57FA;&#x5740;&#x7684;&#x504F;&#x79FB;&#xFF08;go &#x94FE;&#x63A5;&#x5668;&#x7528;&#x8FD9;&#x79CD;&#x5199;&#x6CD5;&#x7701;&#x6389; 8 &#x5B57;&#x8282;&#x7EDD;&#x5BF9;&#x5730;&#x5740;&#xFF09;&#x3002;<code>EntryFor</code> &#x53EA;&#x662F;&#x7EBF;&#x6027;&#x627E;&#x8986;&#x76D6; <code>pc</code> &#x7684;&#x533A;&#x95F4;&#x3002;</p>
+<p>&#x63A5;&#x7740;&#x51C6;&#x5907;&#x8FD0;&#x884C;&#x65F6;&#x4E0A;&#x4E0B;&#x6587;&#x3002;CFA &#x7531; <code>cfaForPC</code> &#x67E5; <code>.debug_frame</code> &#x5F97;&#x5230;&#xFF08;<code>variables.go:183</code>&#xFF09;&#xFF1B;&#x5BC4;&#x5B58;&#x5668;&#x8868;&#x628A; <code>syscall.PtraceRegs</code> &#x6620;&#x5C04;&#x4E3A; DWARF &#x7F16;&#x53F7;&#xFF08;x86-64&#xFF1A;<code>rax</code>=0&#x3001;<code>rbp</code>=6&#x3001;<code>rsp</code>=7&#x3001;<code>rip</code>=16&#xFF0C;<code>variables.go:372</code>&#xFF09;&#xFF1B;&#x5E27;&#x57FA;&#x5740;&#x6C42;&#x503C;&#x540E;&#x5199;&#x8FDB;&#x4FDD;&#x7559;&#x69FD; <code>Regs[0x7fffffff]</code>&#xFF1A;</p>
+<pre><code class="lang-go">fbCtx := &amp;godbgdwarf.OpContext{Regs: dregs, Mem: t.readTargetMemory, CFA: cfa}
+<span class="hljs-keyword">if</span> fb, err := fbCtx.Eval(fbExpr); err == <span class="hljs-literal">nil</span> {
+    dregs[<span class="hljs-number">0x7fffffff</span>] = fb
+}
+</code></pre>
+<p>&#x6700;&#x540E;&#x6267;&#x884C;&#x4F4D;&#x7F6E;&#x8868;&#x8FBE;&#x5F0F;&#xFF1A;<code>ctx := &amp;godbgdwarf.OpContext{Regs: dregs, Mem: t.readTargetMemory, CFA: cfa}</code>&#xFF0C;<code>addr, err := ctx.Eval(expr)</code>&#xFF08;<code>variables.go:168</code>&#xFF09;&#x3002;&#x5BF9; <code>i</code> &#x6765;&#x8BF4;&#x5C31;&#x662F; <code>DW_OP_fbreg(-104)</code> &#x2192; <code>CFA - 104</code>&#x3002;</p>
+<h4 id="&#x5730;&#x5740;-&#x2192;-&#x503C;">&#x5730;&#x5740; &#x2192; &#x503C;</h4>
+<p><code>fillVariableValue</code>&#xFF08;<code>variables.go:226</code>&#xFF09;&#x6309;&#x7C7B;&#x578B;&#x5206;&#x6D3E;&#xFF1A;</p>
 <ul>
-<li>string&#xFF0C;&#x5F53;&#x524D;&#x5DF2;&#x5B9E;&#x73B0;</li>
-<li>int&#xFF0C;TODO</li>
-<li>[]int&#xFF0C;TODO</li>
-<li>struct{}&#xFF0C;TODO</li>
+<li>&#x57FA;&#x672C;&#x7C7B;&#x578B;&#x4E0E;&#x6307;&#x9488;&#xFF1A;&#x6309; <code>ByteSize</code> &#x8BFB;&#x5185;&#x5B58;&#x3001;&#x5C0F;&#x7AEF;&#x62FC;&#x6210; <code>Value</code>&#xFF1B;&#x6E32;&#x67D3;&#x65F6; <code>String()</code>&#xFF08;<code>variables.go:19</code>&#xFF09;&#x6309; <code>DW_ATE_boolean</code> / <code>DW_ATE_signed</code> &#x8F93;&#x51FA; <code>true</code>/<code>false</code> &#x6216;&#x6709;&#x7B26;&#x53F7;&#x5341;&#x8FDB;&#x5236;&#xFF0C;&#x5176;&#x4F59;&#x6309;&#x65E0;&#x7B26;&#x53F7;&#x5341;&#x8FDB;&#x5236;&#xFF1B;</li>
+<li><code>string</code>&#xFF1A;Go &#x7684; string &#x5728; DWARF &#x91CC;&#x662F;&#x7ED3;&#x6784;&#x4F53; <code>{str *uint8; len int}</code>&#xFF0C;&#x8BFB;&#x6307;&#x9488;&#x4E0E;&#x957F;&#x5EA6;&#xFF0C;&#x518D;&#x8BFB; <code>len</code> &#x5B57;&#x8282;&#x5E76; <code>strconv.Quote</code>&#xFF1B;</li>
+<li>&#x5207;&#x7247; <code>[]T</code>&#xFF1A;&#x7ED3;&#x6784;&#x4F53; <code>{array *T; len int; cap int}</code>&#xFF0C;&#x8BFB;&#x6307;&#x9488;&#x4E0E; <code>len</code> &#x540E;&#x9010;&#x5143;&#x7D20;&#x6E32;&#x67D3;&#x6210; <code>[10 20 30]</code>&#xFF1B;</li>
+<li>&#x7ED3;&#x6784;&#x4F53;&#x4E0E;&#x6570;&#x7EC4;&#xFF1A;&#x6309; <code>DW_AT_data_member_location</code> &#x7684;&#x504F;&#x79FB;&#x9010;&#x5B57;&#x6BB5;/&#x9010;&#x5143;&#x7D20;&#x9012;&#x5F52;&#x6E32;&#x67D3;&#xFF0C;&#x5F97;&#x5230; <code>{X: 1, Y: 2}</code>&#x3002;string &#x4E0E;&#x5207;&#x7247;&#x5728; DWARF &#x91CC;&#x6CA1;&#x6709;&#x4E13;&#x95E8;&#x7684; tag&#xFF0C;&#x90FD;&#x8D70; <code>*StructType</code> &#x5206;&#x652F;&#x3001;&#x9760;&#x7C7B;&#x578B;&#x540D;&#xFF08;<code>string</code>&#x3001;<code>[]</code> &#x524D;&#x7F00;&#xFF09;&#x533A;&#x5206;&#x3002;</li>
 </ul>
-<p>&#x6211;&#x4EEC;&#x8FD8;&#x60F3;&#x6DFB;&#x52A0;&#x4E00;&#x4E2A;gdb&#x4E2D;&#x7684;&#x975E;&#x5E38;&#x6709;&#x7528;&#x7684;&#x8C03;&#x8BD5;&#x547D;&#x4EE4;ptype&#xFF0C;&#x6BD4;&#x5982;ptype name&#xFF0C;name&#x5176;&#x5B9E;&#x662F;&#x4E00;&#x4E2A;&#x53D8;&#x91CF;&#x540D;&#xFF0C;&#x8FD9;&#x4E2A;&#x65F6;&#x5019;&#x4F1A;&#x6253;&#x5370;&#x51FA;name&#x8FD9;&#x4E2A;&#x53D8;&#x91CF;&#x7684;&#x7C7B;&#x578B;&#xFF0C;&#x5982;&#x679C;name&#x662F;string&#x5219;&#x663E;&#x793A;stringheader&#x7684;&#x8BE6;&#x7EC6;&#x4FE1;&#x606F;&#xFF0C;&#x800C;&#x4E0D;&#x53EA;&#x662F;&#x663E;&#x793A;string&#xFF0C;&#x8FD9;&#x6837;&#x5BF9;&#x5927;&#x5BB6;&#x5B66;&#x4E60;&#x66F4;&#x53CB;&#x597D;&#x4E00;&#x70B9;&#x3002;</p>
-<p>&#x5F53;&#x7136;&#x4E5F;&#x53EF;&#x4EE5;print name&#x7684;&#x65F6;&#x5019;&#x663E;&#x793A;&#x4E3A;&#xFF1A;string: &quot;zhangjie&quot;&#xFF0C;&#x8868;&#x793A;name&#x662F;string&#x7C7B;&#x578B;&#xFF0C;value&#x662F;&quot;zhangjie&quot;&#xFF0C;&#x800C;ptype name&#x7684;&#x65F6;&#x5019;&#x5219;&#x663E;&#x793A;stringheader&#x7684;&#x4FE1;&#x606F;&#x3002;</p>
-<p>TODO &#x4EFB;&#x52A1;&#x4F18;&#x5148;&#x7EA7;&#xFF1A;&#x9AD8;</p>
+<h3 id="&#x6267;&#x884C;&#x6D4B;&#x8BD5;">&#x6267;&#x884C;&#x6D4B;&#x8BD5;</h3>
+<p>&#x5148;&#x65AD;&#x5728; <code>loop</code> &#x7684;&#x5FAA;&#x73AF;&#x4F53;&#xFF08;<code>main.go:16</code>&#xFF09;&#xFF0C;<code>print</code> &#x4E24;&#x4E2A;&#x5C40;&#x90E8;&#x53D8;&#x91CF;&#xFF08;&#x8DEF;&#x5F84;&#x524D;&#x7F00; <code>/home/.../godbgv2</code> &#x5DF2;&#x7701;&#x7565;&#xFF09;&#xFF1A;</p>
+<pre><code class="lang-bash">$ ./godbg <span class="hljs-built_in">exec</span> _fixtures/loop
+process 1906573 launched, stopped by SIGTRAP
+godbg&gt; <span class="hljs-built_in">break</span> main.go:16
+breakpoint 1 added at 0x4b3971 (&#x2026;/examples/debuggee/loop/main.go:16)
+godbg&gt; <span class="hljs-built_in">continue</span>
+thread 1906573 status: stopped: trace/breakpoint <span class="hljs-built_in">trap</span>
+&gt; &#x2026;/examples/debuggee/loop/main.go:16 (pc: 0x4b3972)
+godbg&gt; <span class="hljs-built_in">print</span> i
+i = 0 (int)
+godbg&gt; <span class="hljs-built_in">print</span> pid
+pid = 1906573 (int)
+</code></pre>
+<p>&#xFF08;<code>continue</code> &#x4E4B;&#x540E;&#x7701;&#x7565;&#x4E86; <code>stop all threads now</code> / <code>continue ok</code> &#x4E24;&#x884C;&#x5E38;&#x89C4;&#x63D0;&#x793A;&#x3002;&#xFF09;</p>
+<p>&#x6362; <code>_fixtures/vars</code> &#x770B;&#x590D;&#x5408;&#x7C7B;&#x578B;&#xFF0C;&#x65AD;&#x5728; <code>main.go:28</code>&#xFF1A;<code>print arr</code> &#x2192; <code>arr = [10 20 30] ([]int)</code>&#xFF0C;<code>print s</code> &#x2192; <code>s = &quot;hello&quot; (string)</code>&#xFF0C;<code>print pt</code> &#x2192; <code>pt = {X: 1, Y: 2} (main.Point)</code>&#x3002;<code>pt</code> &#x7684; <code>{X: 1, Y: 2}</code> &#x6B63;&#x662F; <code>main.Point</code> &#x4E24;&#x4E2A;&#x5B57;&#x6BB5;&#x6309; <code>DW_AT_data_member_location</code> &#x504F;&#x79FB;&#x8BFB;&#x51FA;&#x6765;&#x7684;&#x3002;&#x8FD9;&#x4E24;&#x7EC4;&#x8F93;&#x51FA;&#x90FD;&#x7531;&#x5192;&#x70DF;&#x811A;&#x672C;&#x56FA;&#x5316;&#x6210;&#x65AD;&#x8A00;&#xFF1A;<code>bash scripts/smoke.sh ch9.2.33</code> &#x6253;&#x5370; <code>smoke: running testdata/script/ch9.2.33.txt</code> &#x540E;&#x4EE5; <code>smoke: all passed</code> &#x7ED3;&#x675F;&#x3002;</p>
+<p>&#x60F3;&#x9A8C;&#x8BC1;&quot;&#x5730;&#x5740;&#x7B97;&#x5BF9;&#x4E86;&#x6CA1;&#x6709;&quot;&#xFF0C;&#x53EF;&#x4EE5;&#x628A;&#x4E2D;&#x95F4;&#x91CF;&#x6253;&#x51FA;&#x6765;&#xFF08;&#x4EE5;&#x4E0B;&#x662F;&#x4E00;&#x6B21;&#x8FD0;&#x884C;&#x7684;&#x5B9E;&#x6D4B;&#xFF0C;&#x6808;&#x5730;&#x5740;&#x6BCF;&#x6B21;&#x8FD0;&#x884C;&#x90FD;&#x4E0D;&#x540C;&#xFF09;&#xFF1A;<code>i</code> &#x7684;&#x4F4D;&#x7F6E;&#x662F; <code>CFA-104</code>&#xFF0C;<code>pregs</code> &#x8BFB;&#x51FA; <code>Rsp = 0xc0000c0ee0</code>&#xFF0C;&#x6309; <code>.debug_frame</code> &#x7684;&#x89C4;&#x5219;&#x5F97; <code>CFA = rsp+152 = 0xc0000c0f78</code>&#xFF0C;&#x4E8E;&#x662F; <code>i</code> &#x5728; <code>0xc0000c0f10</code>&#xFF1B;&#x540C;&#x4E00;&#x65F6;&#x523B;&#x7528; <code>pmem</code> &#x8BFB;&#x8FD9;&#x6BB5;&#x6808;&#xFF0C;<code>0xc0000c0f10</code> &#x5904;&#x662F; 0&#xFF0C;&#x4E0E; <code>print i</code> &#x7684; 0 &#x4E00;&#x81F4;&#x3002;CFA &#x662F;&#x600E;&#x4E48;&#x6765;&#x7684;&#xFF0C;&#x89C1;&#x4E0B;&#x4E00;&#x8282;&#x3002;</p>
+<h3 id="&#x672C;&#x8282;&#x5C0F;&#x7ED3;">&#x672C;&#x8282;&#x5C0F;&#x7ED3;</h3>
+<p><code>print</code> &#x7684;&#x53D8;&#x91CF;&#x5B9A;&#x4F4D;&#x94FE;&#x8DEF;&#x53EF;&#x4EE5;&#x6982;&#x62EC;&#x6210;&#x56DB;&#x6B65;&#xFF1A;&#x7531; PC &#x53CD;&#x67E5;&#x51FD;&#x6570;&#xFF0C;&#x5728;&#x51FD;&#x6570;&#x7684; DIE &#x5B50;&#x6811;&#x91CC;&#x627E;&#x5230;&#x540C;&#x540D; <code>DW_TAG_variable</code>&#xFF08;&#x627E;&#x4E0D;&#x5230;&#x518D;&#x67E5;&#x5168;&#x5C40;&#x53D8;&#x91CF;&#xFF09;&#xFF1B;&#x89E3;&#x6790; <code>DW_AT_type</code> &#x5F97;&#x5230;&#x7C7B;&#x578B;&#x6A21;&#x578B;&#xFF1B;&#x53D6; <code>DW_AT_location</code>&#xFF08;exprloc &#x6216; loclist&#xFF09;&#xFF0C;&#x5728;&#x5BC4;&#x5B58;&#x5668; + CFA + &#x5E27;&#x57FA;&#x5740;&#x6784;&#x6210;&#x7684;&#x4E0A;&#x4E0B;&#x6587;&#x91CC;&#x8DD1; <code>DW_OP</code> &#x6808;&#x673A;&#xFF0C;&#x5F97;&#x5230;&#x5730;&#x5740;&#xFF1B;&#x6309;&#x7C7B;&#x578B;&#x8BFB;&#x5185;&#x5B58;&#x5E76;&#x6E32;&#x67D3;&#xFF0C;<code>Name</code> / <code>Addr</code> / <code>Type</code> / <code>Value</code> &#x7ECF;&#x5951;&#x7EA6;&#x8FD4;&#x56DE;&#x7ED9;&#x5BA2;&#x6237;&#x7AEF;&#x3002;</p>
+<p>&#x80FD;&#x529B;&#x8FB9;&#x754C;&#xFF08;&#x8BFB;&#x4EE3;&#x7801;&#x65F6;&#x5BB9;&#x6613;&#x8E29;&#x5230;&#x7684;&#xFF09;&#xFF1A;</p>
+<ul>
+<li><strong>&#x4F5C;&#x7528;&#x57DF;</strong>&#xFF1A;<code>FindVariable</code> &#x53EA;&#x6309;&#x540D;&#x5B57;&#x53D6; DIE &#x5E8F;&#x904D;&#x5386;&#x5230;&#x7684;&#x7B2C;&#x4E00;&#x4E2A;&#x540C;&#x540D;&#x53D8;&#x91CF;&#xFF0C;&#x4E0D;&#x6309; lexical_block &#x7684;&#x8303;&#x56F4;&#x8FC7;&#x6EE4;&#xFF1B;&#x6709; shadowing &#x65F6;&#x53EF;&#x80FD;&#x8BFB;&#x5230;&#x5916;&#x5C42;&#x90A3;&#x4E2A;&#x53D8;&#x91CF;&#x7684;&#x69FD;&#x4F4D;&#xFF1B;</li>
+<li><strong>&#x7C7B;&#x578B;&#x6A21;&#x578B;</strong>&#xFF1A;&#x53EA;&#x8986;&#x76D6; <code>base_type</code> / <code>pointer_type</code> / <code>struct_type</code> / <code>array_type</code> / <code>typedef</code>&#xFF0C;map&#x3001;interface&#x3001;chan&#x3001;func &#x7B49;&#x4F1A;&#x5F97;&#x5230; <code>unsupported type tag</code>&#xFF1B;&#x6570;&#x7EC4;&#x4E0E;&#x5207;&#x7247;&#x7684;&#x5143;&#x7D20;&#x5FC5;&#x987B;&#x662F;&#x57FA;&#x672C;&#x7C7B;&#x578B;&#xFF08;<code>array/slice of composite type not supported</code>&#xFF09;&#xFF1B;</li>
+<li><strong>&#x590D;&#x5408;&#x7C7B;&#x578B;&#x6E32;&#x67D3;</strong>&#xFF1A;&#x6307;&#x9488;&#x5B57;&#x6BB5;&#x53EA;&#x6253;&#x5370;&#x5730;&#x5740;&#xFF0C;&#x4E0D;&#x5C55;&#x5F00;&#x6307;&#x5411;&#x7684;&#x5BF9;&#x8C61;&#xFF08;&#x90A3;&#x8981; <code>print *ptr</code>&#xFF0C;&#x89C1; 9.2.36&#xFF09;&#xFF1B;&#x4F4D;&#x7F6E;&#x8868;&#x8FBE;&#x5F0F;&#x82E5;&#x53EA;&#x542B; <code>DW_OP_reg*</code>&#xFF08;&#x53D8;&#x91CF;&#x8FD8;&#x5728;&#x5BC4;&#x5B58;&#x5668;&#x91CC;&#xFF09;&#xFF0C;&#x6559;&#x5B66;&#x7248;&#x53EA;&#x628A;&#x7ED3;&#x679C;&#x8BB0;&#x8FDB; <code>Pieces</code> &#x800C;&#x4E0D;&#x5165;&#x6808;&#xFF0C;&#x6700;&#x7EC8;&#x62A5; <code>expression produced no result</code>&#xFF1B;</li>
+<li><strong>&#x5E27;&#x4E0A;&#x4E0B;&#x6587;</strong>&#xFF1A;<code>print</code> &#x4E0E; <code>locals</code>/<code>args</code> &#x90FD;&#x6309;&#x5F53;&#x524D;&#x9009;&#x4E2D;&#x5E27;&#x6C42;&#x503C;&#xFF1B;<code>frame</code>/<code>up</code>/<code>down</code>&#xFF08;9.2.54&#x2013;56&#xFF09;&#x53EF;&#x4EE5;&#x5207;&#x6362;&#x5E27;&#xFF0C;&#x4F46;&#x9009;&#x5E27;&#x4E0D;&#x4F1A;&#x6539;&#x53D8;&#x76EE;&#x6807;&#x8FDB;&#x7A0B;&#x6267;&#x884C;&#x72B6;&#x6001;&#x3002;</li>
+</ul>
+<p>&#x5EF6;&#x4F38;&#xFF1A;&#x7C7B;&#x578B;&#x6A21;&#x578B;&#x7684;&#x5B57;&#x6BB5;&#x3001;&#x5C3A;&#x5BF8;&#x4E0E;&#x65B9;&#x6CD5;&#x96C6;&#x5DF2;&#x7ECF;&#x901A;&#x8FC7; <code>ptype</code>/<code>whatis</code>/<code>types</code>&#xFF08;9.2.51&#x2013;53&#xFF09;&#x63A5;&#x5230;&#x524D;&#x7AEF;&#xFF1B;&#x5B83;&#x4EEC;&#x4ECD;&#x53D7;&#x6559;&#x5B66;&#x7C7B;&#x578B;&#x6A21;&#x578B;&#x9650;&#x5236;&#xFF08;map/interface/&#x51FD;&#x6570;&#x7C7B;&#x578B;&#x4E0D;&#x5B8C;&#x6574;&#xFF09;&#xFF0C;&#x8FB9;&#x754C;&#x89C1;&#x8FD9;&#x4E09;&#x8282;&#x3002;</p>
 
                                 
                                 </section>
@@ -2390,7 +2783,7 @@ body {
     <script>
         var gitbook = gitbook || [];
         gitbook.push(function() {
-            gitbook.page.hasChanged({"page":{"title":"9.2.33 godbg> vars","level":"1.9.2.25","depth":3,"next":{"title":"9.2.34 godbg> bt","level":"1.9.2.26","depth":3,"path":"9-develop-sym-debugger/2-核心调试逻辑/34-debug_bt.md","ref":"9-develop-sym-debugger/2-核心调试逻辑/34-debug_bt.md","articles":[]},"previous":{"title":"9.2.32 godbg> funcs","level":"1.9.2.24","depth":3,"path":"9-develop-sym-debugger/2-核心调试逻辑/32-debug_funcs.md","ref":"9-develop-sym-debugger/2-核心调试逻辑/32-debug_funcs.md","articles":[]},"dir":"ltr"},"config":{"gitbook":"*","theme":"default","variables":{},"plugins":["numbered-headings","github","intopic-toc","splitter","-lunr","-search","search-pro"],"pluginsConfig":{"disqus":{"shortName":"gitbookuse"},"github":{"url":"https://github.com/hitzhangjie/golang-debugger-book"},"intopic-toc":{"isCollapsed":false,"isScrollspyActive":false,"label":"本文目录","maxDepth":6,"mode":"nested","selector":".markdown-section h1, .markdown-section h2, .markdown-section h3, .markdown-section h4, .markdown-section h5, .markdown-section h6","visible":true},"splitter":{},"search-pro":{},"fontsettings":{"theme":"white","family":"sans","size":2},"highlight":{},"numbered-headings":{},"sharing":{"facebook":true,"twitter":true,"google":false,"weibo":false,"instapaper":false,"vk":false,"all":["facebook","google","twitter","weibo","instapaper"]},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56}},"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"}},"file":{"path":"9-develop-sym-debugger/2-核心调试逻辑/33-debug_vars.md","mtime":"2026-12-29T16:29:15.147Z","type":"markdown"},"gitbook":{"version":"3.2.3","time":"2026-12-29T16:29:36.169Z"},"basePath":"../..","book":{"language":""}});
+            gitbook.page.hasChanged({"page":{"title":"9.2.33 godbg> print（一）变量定位","level":"1.9.2.20","depth":3,"next":{"title":"9.2.34 godbg> bt","level":"1.9.2.21","depth":3,"path":"9-develop-sym-debugger/2-核心调试逻辑/34-debug_bt.md","ref":"9-develop-sym-debugger/2-核心调试逻辑/34-debug_bt.md","articles":[]},"previous":{"title":"9.2.32 godbg> funcs","level":"1.9.2.19","depth":3,"path":"9-develop-sym-debugger/2-核心调试逻辑/32-debug_funcs.md","ref":"9-develop-sym-debugger/2-核心调试逻辑/32-debug_funcs.md","articles":[]},"dir":"ltr"},"config":{"gitbook":"*","theme":"default","variables":{},"plugins":["numbered-headings","github","intopic-toc","splitter","-lunr","-search","search-pro"],"pluginsConfig":{"disqus":{"shortName":"gitbookuse"},"github":{"url":"https://github.com/hitzhangjie/golang-debugger-book"},"intopic-toc":{"isCollapsed":false,"isScrollspyActive":false,"label":"本文目录","maxDepth":6,"mode":"nested","selector":".markdown-section h1, .markdown-section h2, .markdown-section h3, .markdown-section h4, .markdown-section h5, .markdown-section h6","visible":true},"splitter":{},"search-pro":{},"fontsettings":{"theme":"white","family":"sans","size":2},"highlight":{},"numbered-headings":{},"sharing":{"facebook":true,"twitter":true,"google":false,"weibo":false,"instapaper":false,"vk":false,"all":["facebook","google","twitter","weibo","instapaper"]},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56}},"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"}},"file":{"path":"9-develop-sym-debugger/2-核心调试逻辑/33-debug_vars.md","mtime":"2026-12-29T17:42:03.724Z","type":"markdown"},"gitbook":{"version":"3.2.3","time":"2026-12-29T17:42:23.802Z"},"basePath":"../..","book":{"language":""}});
         });
     </script>
 </div>

@@ -1366,7 +1366,7 @@
                 <a href="15-tinydbg_core.html">
             
                     
-                    9.2.15 godbg core
+                    9.2.15 godbg core（文件解析）
             
                 </a>
             
@@ -1392,7 +1392,7 @@
                 <a href="17-tinydbg_trace.html">
             
                     
-                    9.2.17 godbg trace
+                    9.2.17 godbg trace（后端）
             
                 </a>
             
@@ -1517,72 +1517,7 @@
             
         </li>
     
-        <li class="chapter " data-level="1.9.2.19" data-path="27-debug_continue.html">
-            
-                <a href="27-debug_continue.html">
-            
-                    
-                    9.2.27 godbg> continue
-            
-                </a>
-            
-
-            
-        </li>
-    
-        <li class="chapter " data-level="1.9.2.20" data-path="28-debug_next.html">
-            
-                <a href="28-debug_next.html">
-            
-                    
-                    9.2.28 godbg> next
-            
-                </a>
-            
-
-            
-        </li>
-    
-        <li class="chapter " data-level="1.9.2.21" data-path="29-debug_step.html">
-            
-                <a href="29-debug_step.html">
-            
-                    
-                    9.2.29 godbg> step
-            
-                </a>
-            
-
-            
-        </li>
-    
-        <li class="chapter " data-level="1.9.2.22" data-path="30-debug_pmem.html">
-            
-                <a href="30-debug_pmem.html">
-            
-                    
-                    9.2.30 godbg> pmem
-            
-                </a>
-            
-
-            
-        </li>
-    
-        <li class="chapter " data-level="1.9.2.23" data-path="31-debug_regs.html">
-            
-                <a href="31-debug_regs.html">
-            
-                    
-                    9.2.31 godbg> regs
-            
-                </a>
-            
-
-            
-        </li>
-    
-        <li class="chapter " data-level="1.9.2.24" data-path="32-debug_funcs.html">
+        <li class="chapter " data-level="1.9.2.19" data-path="32-debug_funcs.html">
             
                 <a href="32-debug_funcs.html">
             
@@ -1595,12 +1530,12 @@
             
         </li>
     
-        <li class="chapter " data-level="1.9.2.25" data-path="33-debug_vars.html">
+        <li class="chapter " data-level="1.9.2.20" data-path="33-debug_vars.html">
             
                 <a href="33-debug_vars.html">
             
                     
-                    9.2.33 godbg> vars
+                    9.2.33 godbg> print（一）变量定位
             
                 </a>
             
@@ -1608,7 +1543,7 @@
             
         </li>
     
-        <li class="chapter " data-level="1.9.2.26" data-path="34-debug_bt.html">
+        <li class="chapter " data-level="1.9.2.21" data-path="34-debug_bt.html">
             
                 <a href="34-debug_bt.html">
             
@@ -1621,12 +1556,51 @@
             
         </li>
     
-        <li class="chapter " data-level="1.9.2.27" data-path="100-debug_goroutines.html">
+        <li class="chapter " data-level="1.9.2.22" data-path="35-debug_list.html">
+            
+                <a href="35-debug_list.html">
+            
+                    
+                    9.2.35 godbg> list
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.23" data-path="36-debug_print.html">
+            
+                <a href="36-debug_print.html">
+            
+                    
+                    9.2.36 godbg> print（二）表达式求值
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.24" data-path="37-debug_set.html">
+            
+                <a href="37-debug_set.html">
+            
+                    
+                    9.2.37 godbg> set
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.25" data-path="100-debug_goroutines.html">
             
                 <a href="100-debug_goroutines.html">
             
                     
-                    9.2.38 goroutines：列举全部 goroutine
+                    9.2.38 godbg> goroutines
             
                 </a>
             
@@ -1634,12 +1608,25 @@
             
         </li>
     
-        <li class="chapter " data-level="1.9.2.28" data-path="100-multi-threads.html">
+        <li class="chapter " data-level="1.9.2.26" data-path="39-debug_stepout.html">
+            
+                <a href="39-debug_stepout.html">
+            
+                    
+                    9.2.39 godbg> stepout
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.27" data-path="100-multi-threads.html">
             
                 <a href="100-multi-threads.html">
             
                     
-                    9.2.40 goroutine 逻辑切换与多线程调试
+                    9.2.40 godbg> goroutine 逻辑切换
             
                 </a>
             
@@ -1647,12 +1634,311 @@
             
         </li>
     
-        <li class="chapter " data-level="1.9.2.29" data-path="100-how_listfunctions_work.html">
+        <li class="chapter " data-level="1.9.2.28" data-path="41-debug_threads.html">
             
-                <a href="100-how_listfunctions_work.html">
+                <a href="41-debug_threads.html">
             
                     
-                    9.2.100 how ListFunctions work
+                    9.2.41 godbg> threads/thread
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.29" data-path="42-debug_call.html">
+            
+                <a href="42-debug_call.html">
+            
+                    
+                    9.2.42 godbg> call
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.30" data-path="43-debug_next.html">
+            
+                <a href="43-debug_next.html">
+            
+                    
+                    9.2.43 godbg> next（源码级）
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.31" data-path="44-debug_step.html">
+            
+                <a href="44-debug_step.html">
+            
+                    
+                    9.2.44 godbg> step（源码级）
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.32" data-path="45-debug_step_instruction.html">
+            
+                <a href="45-debug_step_instruction.html">
+            
+                    
+                    9.2.45 godbg> step-instruction
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.33" data-path="46-debug_next_instruction.html">
+            
+                <a href="46-debug_next_instruction.html">
+            
+                    
+                    9.2.46 godbg> next-instruction
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.34" data-path="47-debug_core_command.html">
+            
+                <a href="47-debug_core_command.html">
+            
+                    
+                    9.2.47 godbg core：命令与只读会话
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.35" data-path="48-debug_args.html">
+            
+                <a href="48-debug_args.html">
+            
+                    
+                    9.2.48 godbg> args
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.36" data-path="49-debug_locals.html">
+            
+                <a href="49-debug_locals.html">
+            
+                    
+                    9.2.49 godbg> locals
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.37" data-path="50-debug_vars.html">
+            
+                <a href="50-debug_vars.html">
+            
+                    
+                    9.2.50 godbg> vars
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.38" data-path="51-debug_whatis.html">
+            
+                <a href="51-debug_whatis.html">
+            
+                    
+                    9.2.51 godbg> whatis
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.39" data-path="52-debug_ptype.html">
+            
+                <a href="52-debug_ptype.html">
+            
+                    
+                    9.2.52 godbg> ptype
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.40" data-path="53-debug_types.html">
+            
+                <a href="53-debug_types.html">
+            
+                    
+                    9.2.53 godbg> types
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.41" data-path="54-debug_frame.html">
+            
+                <a href="54-debug_frame.html">
+            
+                    
+                    9.2.54 godbg> frame
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.42" data-path="55-debug_up.html">
+            
+                <a href="55-debug_up.html">
+            
+                    
+                    9.2.55 godbg> up
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.43" data-path="56-debug_down.html">
+            
+                <a href="56-debug_down.html">
+            
+                    
+                    9.2.56 godbg> down
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.44" data-path="57-debug_deferred.html">
+            
+                <a href="57-debug_deferred.html">
+            
+                    
+                    9.2.57 godbg> deferred
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.45" data-path="58-debug_display.html">
+            
+                <a href="58-debug_display.html">
+            
+                    
+                    9.2.58 godbg> display
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.46" data-path="59-debug_config.html">
+            
+                <a href="59-debug_config.html">
+            
+                    
+                    9.2.59 godbg> config
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.47" data-path="60-debug_dump.html">
+            
+                <a href="60-debug_dump.html">
+            
+                    
+                    9.2.60 godbg> dump
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.48" data-path="61-debug_rebuild.html">
+            
+                <a href="61-debug_rebuild.html">
+            
+                    
+                    9.2.61 godbg> rebuild
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.49" data-path="62-debug_pmem_alias.html">
+            
+                <a href="62-debug_pmem_alias.html">
+            
+                    
+                    9.2.62 godbg> examinemem / x
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.50" data-path="63-debug_regs_alias.html">
+            
+                <a href="63-debug_regs_alias.html">
+            
+                    
+                    9.2.63 godbg> regs
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.51" data-path="65-summary.html">
+            
+                <a href="65-summary.html">
+            
+                    
+                    9.2.65 9.2 能力收口
             
                 </a>
             
@@ -1815,6 +2101,19 @@
             
                     
                     9.3.110 如何实现确定性调试
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.3.12" data-path="../3-高级功能扩展/111-howto_smoke_testing.html">
+            
+                <a href="../3-高级功能扩展/111-howto_smoke_testing.html">
+            
+                    
+                    9.3.111 冒烟测试机制
             
                 </a>
             
@@ -2336,12 +2635,103 @@ body {
   counter-reset: h1 99;
 }
 </style></p>
-<h2 id="condition">Condition</h2>
+<h2 id="breakpoint---part3-&#x6761;&#x4EF6;&#x65AD;&#x70B9;">Breakpoint - part3: &#x6761;&#x4EF6;&#x65AD;&#x70B9;</h2>
+<p>part2 &#x8BB2;&#x5B8C;&#x4E86;&quot;&#x6DFB;&#x52A0;&#x65AD;&#x70B9; &#x2192; &#x7EE7;&#x7EED;&#x6267;&#x884C; &#x2192; &#x547D;&#x4E2D;&#x505C;&#x4E0B;&quot;&#xFF0C;&#x4F46;&quot;&#x547D;&#x4E2D;&#x5C31;&#x505C;&quot;&#x5BF9;&#x5FAA;&#x73AF;&#x4F53;&#x91CC;&#x7684;&#x65AD;&#x70B9;&#x51E0;&#x4E4E;&#x6CA1;&#x7528;&#xFF1A;&#x6BCF;&#x8F6E;&#x90FD;&#x505C;&#x3002;&#x6761;&#x4EF6;&#x65AD;&#x70B9;&#x628A;&quot;&#x505C;&#x4E0D;&#x505C;&quot;&#x4ECE;&#x65AD;&#x70B9;&#x7684;<strong>&#x4F4D;&#x7F6E;</strong>&#x8F6C;&#x79FB;&#x5230;&#x65AD;&#x70B9;&#x81EA;&#x8EAB;&#x643A;&#x5E26;&#x7684;&#x4E00;&#x4E2A;&#x5E03;&#x5C14;&#x8868;&#x8FBE;&#x5F0F;&#x4E0A;&#x3002;&#x672C;&#x8282;&#x770B;&#x4E24;&#x6761;&#x547D;&#x4EE4;&#xFF08;<code>break ... if</code>&#x3001;<code>condition</code>&#xFF09;&#x3001;&#x4E00;&#x6B21;&#x5224;&#x5B9A;&#xFF08;<code>EvalCondition</code>&#xFF09;&#x548C;&#x4E00;&#x5904;&#x6700;&#x5BB9;&#x6613;&#x8BEF;&#x8BFB;&#x7684;&#x8BA1;&#x6570;&#xFF08;<code>hit</code>&#xFF09;&#x3002;</p>
 <h3 id="&#x5B9E;&#x73B0;&#x76EE;&#x6807;">&#x5B9E;&#x73B0;&#x76EE;&#x6807;</h3>
+<p>&#x4F1A;&#x8BDD;&#x91CC;&#x4E24;&#x79CD;&#x5199;&#x6CD5;&#xFF0C;&#x5916;&#x52A0;&#x4E00;&#x6761;&#x67E5;&#x770B;&#x547D;&#x4EE4;&#xFF1A;</p>
+<pre><code class="lang-text">godbg&gt; break main.go:16 if i == 2
+breakpoint 1 added at 0x4b3971 (&#x2026;/debuggee/loop/main.go:16), cond &quot;i == 2&quot;
+godbg&gt; condition 1                      # &#x7701;&#x7565;&#x8868;&#x8FBE;&#x5F0F;&#xFF1A;&#x6E05;&#x9664;&#x6761;&#x4EF6;
+breakpoint 1 condition cleared
+</code></pre>
+<p>&#x8981;&#x8FBE;&#x5230;&#x4E09;&#x4EF6;&#x4E8B;&#xFF1A;<strong>&#x521B;&#x5EFA;&#x65F6;&#x5E26;&#x6761;&#x4EF6;</strong>&#xFF08;<code>break &lt;locspec&gt; if &lt;cond&gt;</code>&#xFF0C;<code>if</code> &#x4E4B;&#x540E;&#x6574;&#x6BB5;&#x90FD;&#x662F;&#x6761;&#x4EF6;&#xFF09;&#xFF1B;<strong>&#x4E8B;&#x540E;&#x589E;&#x5220;&#x6539;</strong>&#xFF08;<code>condition &lt;id&gt; [&lt;expr&gt;]</code>&#xFF0C;&#x7A7A;&#x5373;&#x6E05;&#x9664;&#xFF09;&#xFF1B;<strong>&#x547D;&#x4E2D;&#x540E;&#x6309;&#x6761;&#x4EF6;&#x51B3;&#x5B9A;&#x505C;&#x4E0D;&#x505C;</strong>&#xFF08;&#x4E0D;&#x6EE1;&#x8DB3;&#x5C31;&#x81EA;&#x52A8;&#x8D8A;&#x8FC7;&#x3001;&#x7EE7;&#x7EED;&#x8DD1;&#xFF0C;&#x4E0B;&#x4E00;&#x8F6E;&#x518D;&#x5224;&#xFF1B;&#x6EE1;&#x8DB3;&#x624D;&#x505C;&#x4E0B;&#xFF0C;<code>breakpoints</code> &#x663E;&#x793A;&#x6761;&#x4EF6;&#x4E0E;&#x547D;&#x4E2D;&#x6B21;&#x6570;&#xFF09;&#x3002;</p>
+<p>&#x94FE;&#x8DEF;&#x53EA;&#x6709;&#x4E24;&#x6761;&#xFF1A;</p>
+<pre><code class="lang-text">&#x521B;&#x5EFA;&#xFF1A;break &#x2026; if c &#x2192; Client.CreateBreakpoint(loc, c, name) &#x2192; Target.CreateBreakpointByLoc &#x2192; bp.Cond = c
+&#x5224;&#x5B9A;&#xFF1A;Continue &#x2192; StopInfo &#x2192; checkAutoResume &#x2192; findBreakpointAt(PC-1) &#x2192; Client.EvalCondition
+      &#x2192; Target.EvalCondition&#xFF08;&#x8981;&#x6C42; DW_ATE_boolean&#xFF09;
+      &#x4E0D;&#x6EE1;&#x8DB3; &#x2192; passOverStop&#xFF08;&#x8FD8;&#x539F;&#x2192;PC-1&#x2192;&#x5355;&#x6B65;&#x2192;&#x91CD;&#x6253;&#x8865;&#x4E01;&#xFF09;&#x2192; &#x518D; Continue&#xFF1B;&#x6EE1;&#x8DB3; &#x2192; &#x505C;&#x5728;&#x65AD;&#x70B9;&#x5904;
+</code></pre>
+<p>&#x5173;&#x952E;&#x5728;&#x6700;&#x540E;&#x4E24;&#x6B65;&#xFF1A;<strong>&#x5224;&#x5B9A;&#x4E0D;&#x5728;&#x540E;&#x7AEF;&#x81EA;&#x52A8;&#x5B8C;&#x6210;</strong>&#x3002;&#x540E;&#x7AEF;&#x7167;&#x5E38;&#x8FD4;&#x56DE;&#x505C;&#x6B62;&#x4E8B;&#x4EF6;&#xFF0C;&#x524D;&#x7AEF;&#x7684; <code>continue</code> &#x547D;&#x4EE4;&#x81EA;&#x5DF1;&#x95EE;&#x4E00;&#x53E5;&quot;&#x8BE5;&#x505C;&#x5417;&quot;&#xFF0C;&#x518D;&#x51B3;&#x5B9A;&#x662F;&#x5426;&#x7EED;&#x8DD1;&#x3002;</p>
 <h3 id="&#x57FA;&#x7840;&#x77E5;&#x8BC6;">&#x57FA;&#x7840;&#x77E5;&#x8BC6;</h3>
+<h4 id="&#x6761;&#x4EF6;&#x65AD;&#x70B9;--&#x666E;&#x901A;&#x65AD;&#x70B9;--&#x4E00;&#x4E2A;&#x5B57;&#x7B26;&#x4E32;">&#x6761;&#x4EF6;&#x65AD;&#x70B9; = &#x666E;&#x901A;&#x65AD;&#x70B9; + &#x4E00;&#x4E2A;&#x5B57;&#x7B26;&#x4E32;</h4>
+<p>&#x7269;&#x7406;&#x5C42;&#x6CA1;&#x6709;&quot;&#x6761;&#x4EF6;&#x65AD;&#x70B9;&quot;&#x8FD9;&#x79CD;&#x4E1C;&#x897F;&#xFF1A;&#x5730;&#x5740;&#x4E0A;&#x4ECD;&#x662F; <code>0xCC</code>&#xFF0C;&#x547D;&#x4E2D;&#x4ECD;&#x662F;&#x4E00;&#x6B21; <code>SIGTRAP</code>&#x3002;&#x533A;&#x522B;&#x5168;&#x5728;&#x903B;&#x8F91;&#x5C42;&#x2014;&#x2014;<code>proc.Breakpoint</code> &#x591A;&#x4E00;&#x4E2A; <code>Cond string</code>&#xFF08;<code>pkg/proc/breakpoints.go:55</code>&#xFF09;&#xFF0C;&#x547D;&#x4E2D;&#x540E;&#x62FF;&#x5B83;&#x6C42;&#x503C;&#x3002;</p>
+<h4 id="&#x8C01;&#x6765;&#x5224;&#xFF1A;&#x540E;&#x7AEF;&#x5224;-vs-&#x524D;&#x7AEF;&#x5224;">&#x8C01;&#x6765;&#x5224;&#xFF1A;&#x540E;&#x7AEF;&#x5224; vs &#x524D;&#x7AEF;&#x5224;</h4>
+<p>delve &#x628A;&#x6761;&#x4EF6;&#x6302;&#x5728; breaklet &#x4E0A;&#xFF0C;&#x547D;&#x4E2D;&#x65F6;&#x7531;&#x540E;&#x7AEF;&#x56DE;&#x8C03;&#x5224;&#x5B9A;&#xFF0C;<code>continue</code> &#x53EA;&#x8FD4;&#x56DE;&quot;&#x771F;&#x505C;&quot;&#x3002;godbgv2 &#x9009;&#x4E86;&#x53E6;&#x4E00;&#x6761;&#x8DEF;&#xFF1A;&#x540E;&#x7AEF;&#x4FDD;&#x6301;&quot;&#x7167;&#x5B9E;&#x6C47;&#x62A5;&#x505C;&#x6B62;&quot;&#xFF0C;&#x524D;&#x7AEF;&#x4E0D;&#x4FE1;&quot;&#x505C;&#x4E86;&quot;&#xFF0C;&#x518D;&#x6C42;&#x503C;&#x4E00;&#x6B21;&#x3002;&#x597D;&#x5904;&#x662F; <code>Continue</code> &#x8BED;&#x4E49;&#x5355;&#x4E00;&#x3001;<code>EvalCondition</code> &#x6210;&#x4E3A;&#x4E00;&#x6761;&#x53EF;&#x590D;&#x7528;&#x7684;&#x72EC;&#x7ACB; RPC&#xFF08;<code>print</code> &#x8D70;&#x7684;&#x662F;&#x540C;&#x4E00;&#x4E2A;&#x6C42;&#x503C;&#x5668;&#xFF09;&#xFF1B;&#x4EE3;&#x4EF7;&#x662F;&#x6BCF;&#x6B21;&quot;&#x5047;&#x547D;&#x4E2D;&quot;&#x591A;&#x4E00;&#x6B21;&#x5F80;&#x8FD4;&#xFF0C;&#x4E14;&#x81EA;&#x52A8;&#x7EED;&#x8DD1;&#x903B;&#x8F91;&#x843D;&#x5728;&#x5BA2;&#x6237;&#x7AEF;&#x2014;&#x2014;&#x6362;&#x4E2A; RPC &#x5BA2;&#x6237;&#x7AEF;&#xFF0C;&#x6761;&#x4EF6;&#x65AD;&#x70B9;&#x5C31;&#x9000;&#x5316;&#x6210;&#x666E;&#x901A;&#x65AD;&#x70B9;&#x3002;</p>
+<h4 id="bool-&#x5728;-dwarf-&#x91CC;&#x957F;&#x4EC0;&#x4E48;&#x6837;">bool &#x5728; DWARF &#x91CC;&#x957F;&#x4EC0;&#x4E48;&#x6837;</h4>
+<p>DWARF v4 &#x6CA1;&#x6709;&#x72EC;&#x7ACB;&#x7684; bool DIE&#xFF0C;&#x6309; &#xA7;5.1 &#x7EA6;&#x5B9A;&#x4EE5;&#x57FA;&#x7840;&#x7C7B;&#x578B;&#x52A0; <code>DW_ATE_boolean</code> &#x7F16;&#x7801;&#x8868;&#x793A;&#x3002;&#x6240;&#x4EE5; <code>EvalCondition</code> &#x5224;&#x7684;&#x4E0D;&#x662F;&quot;&#x503C;&#x662F;&#x5426;&#x4E3A; 0/1&quot;&#xFF0C;&#x800C;&#x662F;&quot;&#x7C7B;&#x578B;&#x662F;&#x4E0D;&#x662F;&#x5E03;&#x5C14;&quot;&#xFF1A;<code>1 == 1</code> &#x7684;&#x7ED3;&#x679C;&#x5E26; <code>boolType</code>&#xFF08;<code>eval.go:43</code>&#xFF09;&#xFF0C;<code>1 + 1</code> &#x7684;&#x7ED3;&#x679C;&#x5E26;&#x6574;&#x578B;&#xFF0C;&#x76F4;&#x63A5;&#x62A5;&#x9519;&#xFF0C;&#x800C;&#x4E0D;&#x662F;&#x88AB;&#x5F53;&#x6210;&quot;&#x975E;&#x96F6;&#x5373;&#x771F;&quot;&#x3002;</p>
+<h4 id="hit-n-&#x4E0D;&#x662F;-delve-&#x7684;-hitcond"><code>hit: N</code> &#x4E0D;&#x662F; delve &#x7684; HitCond</h4>
+<p><code>Breakpoint.HitCount</code>&#xFF08;<code>breakpoints.go:57</code>&#xFF09;&#x662F;&quot;&#x8FD9;&#x4E2A;&#x65AD;&#x70B9;&#x505C;&#x4F4F;&#x8FC7;&#x591A;&#x5C11;&#x6B21;&quot;&#xFF0C;&#x5728;&#x670D;&#x52A1;&#x7AEF; <code>Continue</code> &#x8FD4;&#x56DE;&#x65F6;&#x7D2F;&#x52A0;&#xFF08;<code>debugger.go:332-339</code>&#xFF09;&#x3002;&#x5B83;&#x4E0D;&#x662F; delve &#x91CC; <code>HitCond</code>/<code>HitCondPerG</code> &#x90A3;&#x79CD;&quot;&#x547D;&#x4E2D;&#x591A;&#x5C11;&#x6B21;&#x624D;&#x505C;&quot;&#x7684;&#x4E0A;&#x9650;&#x4E0E; per-goroutine &#x8BA1;&#x6570;&#x2014;&#x2014;godbgv2 &#x6CA1;&#x6709; <code>-hitcount</code>/<code>-per-g-hitcount</code>&#x3002;&#x6700;&#x8981;&#x7D27;&#x7684;&#x5DEE;&#x522B;&#x662F;&#x987A;&#x5E8F;&#xFF1A;<strong>&#x5148;&#x8BA1;&#x6570;&#x3001;&#x540E;&#x6C42;&#x503C;</strong>&#xFF0C;&#x6761;&#x4EF6;&#x4E0D;&#x6EE1;&#x8DB3;&#x3001;&#x88AB;&#x81EA;&#x52A8;&#x8D8A;&#x8FC7;&#x7684;&#x547D;&#x4E2D;&#x540C;&#x6837; +1&#x3002;</p>
 <h3 id="&#x4EE3;&#x7801;&#x5B9E;&#x73B0;">&#x4EE3;&#x7801;&#x5B9E;&#x73B0;</h3>
+<h4 id="&#x521B;&#x5EFA;&#x65F6;&#x5E26;&#x6761;&#x4EF6;&#xFF1A;break--if">&#x521B;&#x5EFA;&#x65F6;&#x5E26;&#x6761;&#x4EF6;&#xFF1A;<code>break ... if</code></h4>
+<p><code>cmd/debug/break.go:38-46</code>&#xFF08;&#x7701;&#x7565; <code>args[1] != &quot;if&quot;</code> &#x7684; usage &#x68C0;&#x67E5;&#xFF09;&#xFF1A;<code>if</code> &#x4E4B;&#x540E;&#x7684;&#x6574;&#x6BB5; join &#x6210;&#x6761;&#x4EF6;&#xFF0C;&#x6240;&#x4EE5; <code>if i == 2 &amp;&amp; i &lt; 5</code> &#x4E0D;&#x9700;&#x8981;&#x5F15;&#x53F7;&#x3002;</p>
+<pre><code class="lang-go">loc := args[<span class="hljs-number">0</span>]
+cond := <span class="hljs-string">&quot;&quot;</span>
+<span class="hljs-keyword">if</span> <span class="hljs-built_in">len</span>(args) &gt; <span class="hljs-number">1</span> {
+    cond = strings.Join(args[<span class="hljs-number">2</span>:], <span class="hljs-string">&quot; &quot;</span>)   <span class="hljs-comment">// if &#x4E4B;&#x540E;&#x7684;&#x6574;&#x6BB5;&#x90FD;&#x662F;&#x6761;&#x4EF6;</span>
+}
+</code></pre>
+<p>cond &#x7ECF; <code>Client.CreateBreakpoint(spec, cond, name)</code> &#x4E0B;&#x5230; <code>CreateBreakpointByLoc</code>&#xFF0C;&#x5728; <code>bp.Cond = cond</code>&#xFF08;<code>location.go:126</code>&#xFF09;&#x5904;&#x843D;&#x5230;&#x903B;&#x8F91;&#x65AD;&#x70B9;&#x4E0A;&#xFF1B;&#x6210;&#x529F;&#x540E; <code>break.go:77-79</code> &#x628A; <code>, cond &quot;&#x2026;&quot;</code> &#x56DE;&#x663E;&#x51FA;&#x6765;&#x3002;</p>
+<h4 id="&#x8BBE;&#x7F6E;&#x6E05;&#x9664;&#xFF1A;condition">&#x8BBE;&#x7F6E;/&#x6E05;&#x9664;&#xFF1A;<code>condition</code></h4>
+<p><code>cmd/debug/condition.go:31-55</code>&#xFF1A;<code>args[0]</code> &#x7528; <code>strconv.ParseUint</code> &#x8F6C;&#x7F16;&#x53F7;&#xFF0C;&#x56E0;&#x6B64;<strong>&#x53EA;&#x8BA4;&#x6570;&#x5B57;</strong>&#xFF08;&#x547D;&#x540D;&#x65AD;&#x70B9;&#x4E5F;&#x5F97;&#x8BB0;&#x7F16;&#x53F7;&#xFF09;&#xFF1B;<code>args[1:]</code> join &#x6210;&#x8868;&#x8FBE;&#x5F0F;&#xFF0C;&#x7A7A;&#x4E32;&#x5373;&#x6E05;&#x9664;&#x3002;&#x4E0B;&#x884C; <code>Client.SetBreakpointCondition</code> &#x2192; <code>Debugger.SetBreakpointCondition</code>&#xFF08;<code>debugger.go:152</code>&#xFF09;&#x2192; <code>Target.SetBreakpointCondition</code>&#xFF08;<code>breakpoints.go:218</code>&#xFF09;&#xFF0C;&#x505A;&#x7684;&#x53EA;&#x662F;&#x7ED9; <code>bp.Cond</code> &#x8D4B;&#x503C;&#x6216;&#x6E05;&#x7A7A;&#xFF1A;&#x4E0D;&#x52A8;&#x7269;&#x7406;&#x65AD;&#x70B9;&#xFF0C;&#x4E5F;&#x4E0D;&#x52A8;&#x5DF2;&#x6709;&#x8BA1;&#x6570;&#x3002;</p>
+<h4 id="&#x547D;&#x4E2D;&#x540E;&#x7684;&#x5224;&#x5B9A;&#x4E0E;&#x81EA;&#x52A8;&#x7EED;&#x8DD1;">&#x547D;&#x4E2D;&#x540E;&#x7684;&#x5224;&#x5B9A;&#x4E0E;&#x81EA;&#x52A8;&#x7EED;&#x8DD1;</h4>
+<p><code>cmd/debug/continue.go:116-147</code> &#x662F;&#x672C;&#x8282;&#x7684;&#x6838;&#x5FC3;&#xFF08;&#x7701;&#x7565;&#x9519;&#x8BEF;&#x8FD4;&#x56DE;&#xFF09;&#xFF1A;</p>
+<pre><code class="lang-go">bp := findBreakpointAt(stop.PID)
+<span class="hljs-keyword">if</span> bp == <span class="hljs-literal">nil</span> { <span class="hljs-keyword">return</span> <span class="hljs-literal">false</span>, <span class="hljs-literal">nil</span> }
+<span class="hljs-keyword">if</span> bp.Cond != <span class="hljs-string">&quot;&quot;</span> {
+    ok, err := Client.EvalCondition(bp.Cond)
+    <span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> { <span class="hljs-keyword">return</span> <span class="hljs-literal">false</span>, <span class="hljs-comment">/* condition %q eval error */</span> }
+    <span class="hljs-keyword">if</span> !ok {
+        fmt.Printf(<span class="hljs-string">&quot;breakpoint %d condition %q not satisfied, auto continue\n&quot;</span>, bp.ID, bp.Cond)
+        <span class="hljs-keyword">if</span> err := passOverStop(); err != <span class="hljs-literal">nil</span> { <span class="hljs-keyword">return</span> <span class="hljs-literal">false</span>, err }
+        <span class="hljs-keyword">return</span> <span class="hljs-literal">true</span>, <span class="hljs-literal">nil</span>
+    }
+}
+</code></pre>
+<p><code>findBreakpointAt</code>&#xFF08;<code>continue.go:160</code>&#xFF09;&#x8BFB;&#x7EBF;&#x7A0B;&#x5BC4;&#x5B58;&#x5668;&#xFF0C;&#x6309; <code>PC-1</code> &#x5728;&#x65AD;&#x70B9;&#x8868;&#x91CC;&#x627E;&#x2014;&#x2014;<code>int3</code> &#x5DF2;&#x6267;&#x884C;&#xFF0C;PC &#x6307;&#x5411;&#x4E0B;&#x4E00;&#x6761;&#x6307;&#x4EE4;&#x3002;&#x627E;&#x4E0D;&#x5230;&#x5C31;&#x8BF4;&#x660E;&#x4E0D;&#x662F;&#x65AD;&#x70B9;&#x5F15;&#x8D77;&#x7684;&#x505C;&#x6B62;&#xFF08;&#x6BD4;&#x5982;&#x6536;&#x5230; SIGINT&#xFF09;&#xFF0C;&#x4E0D;&#x5F52;&#x6761;&#x4EF6;&#x65AD;&#x70B9;&#x7BA1;&#x3002;<code>passOverStop</code> &#x590D;&#x7528; part2 &#x7684;&#x56DB;&#x6B65;&#xFF1A;&#x8FD8;&#x539F;&#x6307;&#x4EE4; &#x2192; &#x56DE;&#x9000; PC &#x2192; &#x5355;&#x6B65; &#x2192; &#x91CD;&#x6253;&#x8865;&#x4E01;&#xFF1B;&#x8D8A;&#x8FC7;&#x540E; <code>continueRun</code> &#x7684; <code>for</code> &#x5FAA;&#x73AF;&#x518D;&#x8C03;&#x4E00;&#x6B21; <code>Continue</code>&#x3002;</p>
+<p>&#x6C42;&#x503C;&#x672C;&#x8EAB;&#x5728; <code>pkg/proc/eval.go:616</code>&#xFF1A;</p>
+<pre><code class="lang-go"><span class="hljs-keyword">func</span> (t *Target) EvalCondition(expr <span class="hljs-keyword">string</span>) (<span class="hljs-keyword">bool</span>, error) {
+    v, err := Eval(expr, t.conditionLookup, t.readTargetMemorySize)
+    ...
+    bt, ok := v.Type.(*dwarf.BasicType)
+    <span class="hljs-keyword">if</span> !ok || bt.Encoding != dwarf.DW_ATE_boolean {
+        <span class="hljs-keyword">return</span> <span class="hljs-literal">false</span>, fmt.Errorf(<span class="hljs-string">&quot;condition %q is not a boolean expression&quot;</span>, expr)
+    }
+    <span class="hljs-keyword">return</span> v.Uint != <span class="hljs-number">0</span>, <span class="hljs-literal">nil</span>
+}
+</code></pre>
+<p>&#x6807;&#x8BC6;&#x7B26;&#x600E;&#x4E48;&#x53D8;&#x6210;&#x53D8;&#x91CF;&#x7684;&#x503C;&#xFF1F;<code>conditionLookup</code>&#xFF08;<code>eval.go:644</code>&#xFF09;&#x6BD4; <code>print</code> &#x591A;&#x4E00;&#x9053;&#x9650;&#x5236;&#xFF1A;&#x53EA;&#x653E;&#x884C; <code>BasicType</code>&#xFF0C;&#x590D;&#x5408;&#x7C7B;&#x578B;&#x76F4;&#x63A5;&#x62A5; <code>not supported in condition</code>&#x3002;&#x6C42;&#x503C;&#x7528;&#x7684;&#x5BC4;&#x5B58;&#x5668;&#x4E0E;&#x5185;&#x5B58;&#x4E0A;&#x4E0B;&#x6587;&#x7531; <code>Registers()</code> &#x7ED9;&#x51FA;&#xFF08;<code>pkg/proc/goroutines.go:288</code>&#xFF09;&#xFF0C;&#x4F18;&#x5148;&#x7EA7;&#x662F;&#xFF1A;<code>thread</code> &#x9009;&#x4E2D;&#x7684;&#x7EBF;&#x7A0B; &gt; <code>goroutine</code> &#x9009;&#x4E2D;&#x7684; goroutine&#xFF08;&#x6302;&#x8D77;&#x65F6;&#x7528; <code>g.sched</code> &#x5408;&#x6210;&#xFF09;&gt; &#x5F53;&#x524D;&#x4E8B;&#x4EF6;&#x7EBF;&#x7A0B;&#x3002;&#x4E5F;&#x5C31;&#x662F;&#x8BF4;&#x6761;&#x4EF6;&#x662F;&#x5BF9;<strong>&#x5F53;&#x524D;&#x8C03;&#x8BD5;&#x4E0A;&#x4E0B;&#x6587;</strong>&#x6C42;&#x503C;&#xFF0C;&#x672A;&#x5FC5;&#x662F;&#x547D;&#x4E2D;&#x7684;&#x90A3;&#x4E2A;&#x7EBF;&#x7A0B;&#x3002;</p>
+<h4 id="&#x547D;&#x4E2D;&#x8BA1;&#x6570;">&#x547D;&#x4E2D;&#x8BA1;&#x6570;</h4>
+<p><code>Debugger.Continue</code>&#xFF08;<code>debugger.go:324-341</code>&#xFF09;&#x5728; <code>Continue</code> &#x8FD4;&#x56DE;&#x540E;&#x7ACB;&#x523B;&#x67E5;&quot;&#x505C;&#x6B62;&#x7EBF;&#x7A0B;&#x662F;&#x5426;&#x505C;&#x5728;&#x65AD;&#x70B9;&#x4E0A;&quot;&#xFF0C;&#x662F;&#x5219; <code>NoteBreakpointHit(addr)</code> &#x2192; <code>bp.HitCount++</code>&#xFF08;<code>breakpoints.go:231-235</code>&#xFF09;&#x3002;<code>breakpoints</code> &#x547D;&#x4EE4;&#x53EA;&#x5728; <code>HitCount &gt; 0</code> &#x65F6;&#x8FFD;&#x52A0; <code>, hit:N</code>&#xFF08;<code>cmd/debug/breakpoints.go:34</code>&#xFF09;&#x3002;</p>
 <h3 id="&#x6267;&#x884C;&#x6D4B;&#x8BD5;">&#x6267;&#x884C;&#x6D4B;&#x8BD5;</h3>
+<p>&#x8C03;&#x8BD5;&#x76EE;&#x6807;&#x662F; <code>_fixtures/loop</code>&#xFF08;<code>-N -l</code> &#x6784;&#x5EFA;&#xFF0C;&#x975E; PIE&#xFF09;&#xFF0C;<code>main.go:16</code> &#x4E3A;&#x5FAA;&#x73AF;&#x4F53;&#x7684; <code>fmt.Printf</code>&#xFF0C;&#x843D;&#x5728; <code>0x4b3971</code>&#xFF1B;&#x6E90;&#x7801;&#x7EDD;&#x5BF9;&#x8DEF;&#x5F84;&#x524D;&#x7F00;&#x4EE5; <code>&#x2026;</code> &#x7701;&#x7565;&#x3002;&#x8FD9;&#x91CC;&#x523B;&#x610F;&#x7528;&#x5FAA;&#x73AF;&#x4F53;&#x800C;&#x975E;&#x51FD;&#x6570;&#x5165;&#x53E3;&#xFF0C;&#x7406;&#x7531;&#x89C1; 9.2.21&#x3002;</p>
+<p>&#x6761;&#x4EF6;&#x5728;&#x7B2C;&#x4E09;&#x8F6E;&#x624D;&#x6210;&#x7ACB;&#xFF0C;&#x524D;&#x4E24;&#x8F6E;&#x81EA;&#x52A8;&#x8D8A;&#x8FC7;&#xFF1A;</p>
+<pre><code class="lang-text">godbg&gt; break main.go:16 if i == 2
+breakpoint 1 added at 0x4b3971 (&#x2026;/debuggee/loop/main.go:16), cond &quot;i == 2&quot;
+godbg&gt; continue
+pid: 2101, loop: 0
+pid: 2101, loop: 1
+breakpoint 1 condition &quot;i == 2&quot; not satisfied, auto continue
+thread 2101 stopped at breakpoint 0x4b3971
+restored breakpoint at 0x4b3971
+breakpoint 1 condition &quot;i == 2&quot; not satisfied, auto continue
+thread 2101 stopped at breakpoint 0x4b3971
+restored breakpoint at 0x4b3971
+thread 2101 status: stopped: trace/breakpoint trap
+&gt; &#x2026;/debuggee/loop/main.go:16 (pc: 0x4b3972)
+godbg&gt; breakpoints
+breakpoint[1] addr:0x4b3971, loc:&#x2026;/debuggee/loop/main.go:16, cond:&quot;i == 2&quot;, hit:3
+</code></pre>
+<p>&#xFF08;<code>pid: &#x2026; loop: N</code> &#x662F;&#x88AB;&#x8C03;&#x8BD5;&#x8FDB;&#x7A0B;&#x81EA;&#x5DF1;&#x6253;&#x5370;&#x7684;&#xFF1B;<code>stop all threads now</code>/<code>continue ok</code> &#x4E4B;&#x7C7B;&#x6536;&#x5C3E;&#x884C;&#x4ECE;&#x7565;&#x3002;&#xFF09;&#x4E24;&#x6761; <code>not satisfied</code> &#x5BF9;&#x5E94; i=0&#x3001;i=1&#xFF0C;i=2 &#x65F6;&#x505C;&#x4E0B;&#xFF1B;<code>hit:3</code> &#x6B63;&#x662F;&#x4E09;&#x6B21;&#x505C;&#x6B62;&#xFF0C;&#x5176;&#x4E2D;&#x4E24;&#x6B21;&#x88AB;&#x6761;&#x4EF6;&#x8FC7;&#x6EE4;&#x2014;&#x2014;&#x8FD9;&#x5C31;&#x662F;&quot;&#x5148;&#x8BA1;&#x6570;&#x3001;&#x540E;&#x6C42;&#x503C;&quot;&#x7684;&#x76F4;&#x63A5;&#x8BC1;&#x636E;&#x3002;<code>condition 1</code> &#x6E05;&#x9664;&#x540E;&#x8BA1;&#x6570;&#x4FDD;&#x7559;&#xFF0C;<code>breakpoints</code> &#x53EA;&#x5269; <code>..., hit:3</code>&#xFF08;&#x4E0D;&#x518D;&#x6709; <code>cond:</code>&#xFF09;&#x3002;</p>
+<p>&#x6052;&#x5047;&#x6761;&#x4EF6;&#x5219;&#x6C38;&#x4E0D;&#x6EE1;&#x8DB3;&#xFF0C;<code>not satisfied, auto continue</code> &#x4F1A;&#x4E00;&#x76F4;&#x91CD;&#x590D;&#xFF0C;&#x53EA;&#x80FD;&#x9760;&#x5916;&#x90E8;&#x4FE1;&#x53F7;&#x6216;&#x53E6;&#x4E00;&#x4E2A;&#x65AD;&#x70B9;&#x6536;&#x5C3E;&#x2014;&#x2014;smoke &#x811A;&#x672C;&#x7528; SIGINT&#xFF0C;&#x81EA;&#x5B9A;&#x4E49;&#x811A;&#x672C;&#x91CC;&#x518D;&#x653E;&#x4E00;&#x6761; <code>break main.go:17</code> &#x4E5F;&#x80FD;&#x8BA9; <code>continue</code> &#x8FD4;&#x56DE;&#x3002;</p>
+<p>&#x8FB9;&#x754C;&#x540C;&#x6837;&#x662F;&#x5B9E;&#x6D4B;&#x51FA;&#x6765;&#x7684;&#x2014;&#x2014;&#x9519;&#x8BEF;&#x53D1;&#x751F;&#x5728;<strong>&#x547D;&#x4E2D;&#x6C42;&#x503C;&#x65F6;</strong>&#xFF0C;&#x4E0D;&#x5728;&#x8BBE;&#x6761;&#x4EF6;&#x65F6;&#xFF0C;&#x56E0;&#x4E3A; <code>condition</code> &#x53EA;&#x5B58;&#x5B57;&#x7B26;&#x4E32;&#x3001;&#x4E0D;&#x505A;&#x68C0;&#x67E5;&#xFF1A;</p>
+<pre><code class="lang-text">godbg&gt; break main.go:16 if 5
+Error: breakpoint 1 condition &quot;5&quot; eval error: condition &quot;5&quot; is not a boolean expression
+godbg&gt; break main.go:28 if pt.X == 1        # &#x6362; _fixtures/vars
+Error: breakpoint 1 condition &quot;pt.X == 1&quot; eval error: variable &quot;pt&quot; has composite type main.Point, not supported in condition (&#x6559;&#x5B66;&#x7248;&#x80FD;&#x529B;&#x8FB9;&#x754C;)
+</code></pre>
+<p>&#x81EA;&#x52A8;&#x5316;&#x515C;&#x5E95;&#xFF1A;<code>./scripts/smoke.sh ch9.2.23</code> &#x8F93;&#x51FA; <code>smoke: running testdata/script/ch9.2.23.txt</code> &#x540E;&#x4EE5; <code>smoke: all passed</code> &#x7ED3;&#x675F;&#xFF08;&#x8986;&#x76D6; <code>break &#x2026; if</code>&#x3001;<code>hit:1</code>&#x3001;<code>condition 1 1 == 2</code>&#x3001;<code>not satisfied, auto continue</code>&#x3001;SIGINT &#x6536;&#x5C3E;&#x4E0E;&#x6E05;&#x6761;&#x4EF6;&#xFF09;&#xFF1B;<code>go test ./pkg/proc -run TestEvalCondition</code> &#x7528;&#x8868;&#x9A71;&#x52A8;&#x8986;&#x76D6; <code>1 == 1</code>&#x3001;<code>1 == 2</code>&#x3001;<code>1 + 1</code>&#xFF08;&#x62A5;&#x9519;&#xFF09;&#x3001;<code>i == 5</code> &#x7B49;&#x7528;&#x4F8B;&#x3002;</p>
 <h3 id="&#x672C;&#x8282;&#x5C0F;&#x7ED3;">&#x672C;&#x8282;&#x5C0F;&#x7ED3;</h3>
+<p>&#x6761;&#x4EF6;&#x65AD;&#x70B9;&#x6CA1;&#x6709;&#x65B0;&#x589E;&#x4EFB;&#x4F55;&#x7269;&#x7406;&#x673A;&#x5236;&#xFF1A;<code>Cond</code> &#x662F;&#x903B;&#x8F91;&#x65AD;&#x70B9;&#x4E0A;&#x7684;&#x5B57;&#x7B26;&#x4E32;&#xFF0C;<code>EvalCondition</code> &#x662F;&#x6C42;&#x503C;&#x5668;&#x7684;&#x4E00;&#x4E2A;&#x5E03;&#x5C14;&#x51FA;&#x53E3;&#xFF0C;&#x771F;&#x6B63;&#x7684;&#x65B0;&#x903B;&#x8F91;&#x53EA;&#x6709; <code>checkAutoResume</code> &#x91CC;&#x90A3;&#x51E0;&#x884C;&quot;&#x4E0D;&#x6EE1;&#x8DB3;&#x5C31; <code>passOverStop</code> &#x518D; <code>continue</code>&quot;&#x3002;&#x8FD9;&#x8BA9;&#x540E;&#x7AEF;&#x4FDD;&#x6301;&#x7B80;&#x5355;&#x3001;&#x6C42;&#x503C;&#x5668;&#x53EF;&#x590D;&#x7528;&#xFF0C;&#x4EE3;&#x4EF7;&#x662F;&#x81EA;&#x52A8;&#x7EED;&#x8DD1;&#x5C5E;&#x4E8E;&#x5BA2;&#x6237;&#x7AEF;&#x884C;&#x4E3A;&#xFF08;&#x5176;&#x4ED6; RPC &#x5BA2;&#x6237;&#x7AEF;&#x62FF;&#x5230;&#x7684;&#x662F;&#x539F;&#x59CB;&#x505C;&#x6B62;&#xFF09;&#xFF0C;&#x5E76;&#x4E14; <code>hit</code> &#x4F1A;&#x5305;&#x542B;&#x88AB;&#x6761;&#x4EF6;&#x8FC7;&#x6EE4;&#x6389;&#x7684;&#x547D;&#x4E2D;&#x3002;&#x8868;&#x8FBE;&#x5F0F;&#x8FB9;&#x754C;&#x4E5F;&#x5F88;&#x786C;&#xFF1A;&#x53EA;&#x6709;&#x57FA;&#x7840;&#x7C7B;&#x578B;&#x4E4B;&#x95F4;&#x7684;&#x6BD4;&#x8F83;&#x4E0E;&#x903B;&#x8F91;&#x8FD0;&#x7B97;&#xFF0C;&#x5B57;&#x7B26;&#x4E32;&#x3001;map&#x3001;&#x5207;&#x7247;&#x4E00;&#x5F8B;&#x62A5;&#x9519;&#x2014;&#x2014;&#x8FD9;&#x662F;&#x6C42;&#x503C;&#x5668;&#xFF08;9.2.18&#xFF09;&#x7684;&#x6559;&#x5B66;&#x5B50;&#x96C6;&#x5728;&#x6761;&#x4EF6;&#x573A;&#x666F;&#x4E0B;&#x7684;&#x76F4;&#x63A5;&#x6295;&#x5F71;&#x3002;</p>
 
                                 
                                 </section>
@@ -2385,7 +2775,7 @@ body {
     <script>
         var gitbook = gitbook || [];
         gitbook.push(function() {
-            gitbook.page.hasChanged({"page":{"title":"9.2.23 godbg> breakpoint - part3: 条件断点+执行到断点","level":"1.9.2.15","depth":3,"next":{"title":"9.2.24 godbg> breakpoint - part4: 其他断点相关命令","level":"1.9.2.16","depth":3,"path":"9-develop-sym-debugger/2-核心调试逻辑/24-debug_breakpoint_part4.md","ref":"9-develop-sym-debugger/2-核心调试逻辑/24-debug_breakpoint_part4.md","articles":[]},"previous":{"title":"9.2.22 godbg> breakpoint - part2: 添加断点+执行到断点","level":"1.9.2.14","depth":3,"path":"9-develop-sym-debugger/2-核心调试逻辑/22-debug_breakpoint_part2.md","ref":"9-develop-sym-debugger/2-核心调试逻辑/22-debug_breakpoint_part2.md","articles":[]},"dir":"ltr"},"config":{"gitbook":"*","theme":"default","variables":{},"plugins":["numbered-headings","github","intopic-toc","splitter","-lunr","-search","search-pro"],"pluginsConfig":{"disqus":{"shortName":"gitbookuse"},"github":{"url":"https://github.com/hitzhangjie/golang-debugger-book"},"intopic-toc":{"isCollapsed":false,"isScrollspyActive":false,"label":"本文目录","maxDepth":6,"mode":"nested","selector":".markdown-section h1, .markdown-section h2, .markdown-section h3, .markdown-section h4, .markdown-section h5, .markdown-section h6","visible":true},"splitter":{},"search-pro":{},"fontsettings":{"theme":"white","family":"sans","size":2},"highlight":{},"numbered-headings":{},"sharing":{"facebook":true,"twitter":true,"google":false,"weibo":false,"instapaper":false,"vk":false,"all":["facebook","google","twitter","weibo","instapaper"]},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56}},"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"}},"file":{"path":"9-develop-sym-debugger/2-核心调试逻辑/23-debug_breakpoint_part3.md","mtime":"2026-12-29T16:29:15.147Z","type":"markdown"},"gitbook":{"version":"3.2.3","time":"2026-12-29T16:29:36.169Z"},"basePath":"../..","book":{"language":""}});
+            gitbook.page.hasChanged({"page":{"title":"9.2.23 godbg> breakpoint - part3: 条件断点+执行到断点","level":"1.9.2.15","depth":3,"next":{"title":"9.2.24 godbg> breakpoint - part4: 其他断点相关命令","level":"1.9.2.16","depth":3,"path":"9-develop-sym-debugger/2-核心调试逻辑/24-debug_breakpoint_part4.md","ref":"9-develop-sym-debugger/2-核心调试逻辑/24-debug_breakpoint_part4.md","articles":[]},"previous":{"title":"9.2.22 godbg> breakpoint - part2: 添加断点+执行到断点","level":"1.9.2.14","depth":3,"path":"9-develop-sym-debugger/2-核心调试逻辑/22-debug_breakpoint_part2.md","ref":"9-develop-sym-debugger/2-核心调试逻辑/22-debug_breakpoint_part2.md","articles":[]},"dir":"ltr"},"config":{"gitbook":"*","theme":"default","variables":{},"plugins":["numbered-headings","github","intopic-toc","splitter","-lunr","-search","search-pro"],"pluginsConfig":{"disqus":{"shortName":"gitbookuse"},"github":{"url":"https://github.com/hitzhangjie/golang-debugger-book"},"intopic-toc":{"isCollapsed":false,"isScrollspyActive":false,"label":"本文目录","maxDepth":6,"mode":"nested","selector":".markdown-section h1, .markdown-section h2, .markdown-section h3, .markdown-section h4, .markdown-section h5, .markdown-section h6","visible":true},"splitter":{},"search-pro":{},"fontsettings":{"theme":"white","family":"sans","size":2},"highlight":{},"numbered-headings":{},"sharing":{"facebook":true,"twitter":true,"google":false,"weibo":false,"instapaper":false,"vk":false,"all":["facebook","google","twitter","weibo","instapaper"]},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56}},"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"}},"file":{"path":"9-develop-sym-debugger/2-核心调试逻辑/23-debug_breakpoint_part3.md","mtime":"2026-12-29T17:42:03.723Z","type":"markdown"},"gitbook":{"version":"3.2.3","time":"2026-12-29T17:42:23.802Z"},"basePath":"../..","book":{"language":""}});
         });
     </script>
 </div>

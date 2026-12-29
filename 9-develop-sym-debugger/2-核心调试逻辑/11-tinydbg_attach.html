@@ -1366,7 +1366,7 @@
                 <a href="15-tinydbg_core.html">
             
                     
-                    9.2.15 godbg core
+                    9.2.15 godbg core（文件解析）
             
                 </a>
             
@@ -1392,7 +1392,7 @@
                 <a href="17-tinydbg_trace.html">
             
                     
-                    9.2.17 godbg trace
+                    9.2.17 godbg trace（后端）
             
                 </a>
             
@@ -1517,72 +1517,7 @@
             
         </li>
     
-        <li class="chapter " data-level="1.9.2.19" data-path="27-debug_continue.html">
-            
-                <a href="27-debug_continue.html">
-            
-                    
-                    9.2.27 godbg> continue
-            
-                </a>
-            
-
-            
-        </li>
-    
-        <li class="chapter " data-level="1.9.2.20" data-path="28-debug_next.html">
-            
-                <a href="28-debug_next.html">
-            
-                    
-                    9.2.28 godbg> next
-            
-                </a>
-            
-
-            
-        </li>
-    
-        <li class="chapter " data-level="1.9.2.21" data-path="29-debug_step.html">
-            
-                <a href="29-debug_step.html">
-            
-                    
-                    9.2.29 godbg> step
-            
-                </a>
-            
-
-            
-        </li>
-    
-        <li class="chapter " data-level="1.9.2.22" data-path="30-debug_pmem.html">
-            
-                <a href="30-debug_pmem.html">
-            
-                    
-                    9.2.30 godbg> pmem
-            
-                </a>
-            
-
-            
-        </li>
-    
-        <li class="chapter " data-level="1.9.2.23" data-path="31-debug_regs.html">
-            
-                <a href="31-debug_regs.html">
-            
-                    
-                    9.2.31 godbg> regs
-            
-                </a>
-            
-
-            
-        </li>
-    
-        <li class="chapter " data-level="1.9.2.24" data-path="32-debug_funcs.html">
+        <li class="chapter " data-level="1.9.2.19" data-path="32-debug_funcs.html">
             
                 <a href="32-debug_funcs.html">
             
@@ -1595,12 +1530,12 @@
             
         </li>
     
-        <li class="chapter " data-level="1.9.2.25" data-path="33-debug_vars.html">
+        <li class="chapter " data-level="1.9.2.20" data-path="33-debug_vars.html">
             
                 <a href="33-debug_vars.html">
             
                     
-                    9.2.33 godbg> vars
+                    9.2.33 godbg> print（一）变量定位
             
                 </a>
             
@@ -1608,7 +1543,7 @@
             
         </li>
     
-        <li class="chapter " data-level="1.9.2.26" data-path="34-debug_bt.html">
+        <li class="chapter " data-level="1.9.2.21" data-path="34-debug_bt.html">
             
                 <a href="34-debug_bt.html">
             
@@ -1621,12 +1556,51 @@
             
         </li>
     
-        <li class="chapter " data-level="1.9.2.27" data-path="100-debug_goroutines.html">
+        <li class="chapter " data-level="1.9.2.22" data-path="35-debug_list.html">
+            
+                <a href="35-debug_list.html">
+            
+                    
+                    9.2.35 godbg> list
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.23" data-path="36-debug_print.html">
+            
+                <a href="36-debug_print.html">
+            
+                    
+                    9.2.36 godbg> print（二）表达式求值
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.24" data-path="37-debug_set.html">
+            
+                <a href="37-debug_set.html">
+            
+                    
+                    9.2.37 godbg> set
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.25" data-path="100-debug_goroutines.html">
             
                 <a href="100-debug_goroutines.html">
             
                     
-                    9.2.38 goroutines：列举全部 goroutine
+                    9.2.38 godbg> goroutines
             
                 </a>
             
@@ -1634,12 +1608,25 @@
             
         </li>
     
-        <li class="chapter " data-level="1.9.2.28" data-path="100-multi-threads.html">
+        <li class="chapter " data-level="1.9.2.26" data-path="39-debug_stepout.html">
+            
+                <a href="39-debug_stepout.html">
+            
+                    
+                    9.2.39 godbg> stepout
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.27" data-path="100-multi-threads.html">
             
                 <a href="100-multi-threads.html">
             
                     
-                    9.2.40 goroutine 逻辑切换与多线程调试
+                    9.2.40 godbg> goroutine 逻辑切换
             
                 </a>
             
@@ -1647,12 +1634,311 @@
             
         </li>
     
-        <li class="chapter " data-level="1.9.2.29" data-path="100-how_listfunctions_work.html">
+        <li class="chapter " data-level="1.9.2.28" data-path="41-debug_threads.html">
             
-                <a href="100-how_listfunctions_work.html">
+                <a href="41-debug_threads.html">
             
                     
-                    9.2.100 how ListFunctions work
+                    9.2.41 godbg> threads/thread
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.29" data-path="42-debug_call.html">
+            
+                <a href="42-debug_call.html">
+            
+                    
+                    9.2.42 godbg> call
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.30" data-path="43-debug_next.html">
+            
+                <a href="43-debug_next.html">
+            
+                    
+                    9.2.43 godbg> next（源码级）
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.31" data-path="44-debug_step.html">
+            
+                <a href="44-debug_step.html">
+            
+                    
+                    9.2.44 godbg> step（源码级）
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.32" data-path="45-debug_step_instruction.html">
+            
+                <a href="45-debug_step_instruction.html">
+            
+                    
+                    9.2.45 godbg> step-instruction
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.33" data-path="46-debug_next_instruction.html">
+            
+                <a href="46-debug_next_instruction.html">
+            
+                    
+                    9.2.46 godbg> next-instruction
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.34" data-path="47-debug_core_command.html">
+            
+                <a href="47-debug_core_command.html">
+            
+                    
+                    9.2.47 godbg core：命令与只读会话
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.35" data-path="48-debug_args.html">
+            
+                <a href="48-debug_args.html">
+            
+                    
+                    9.2.48 godbg> args
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.36" data-path="49-debug_locals.html">
+            
+                <a href="49-debug_locals.html">
+            
+                    
+                    9.2.49 godbg> locals
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.37" data-path="50-debug_vars.html">
+            
+                <a href="50-debug_vars.html">
+            
+                    
+                    9.2.50 godbg> vars
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.38" data-path="51-debug_whatis.html">
+            
+                <a href="51-debug_whatis.html">
+            
+                    
+                    9.2.51 godbg> whatis
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.39" data-path="52-debug_ptype.html">
+            
+                <a href="52-debug_ptype.html">
+            
+                    
+                    9.2.52 godbg> ptype
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.40" data-path="53-debug_types.html">
+            
+                <a href="53-debug_types.html">
+            
+                    
+                    9.2.53 godbg> types
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.41" data-path="54-debug_frame.html">
+            
+                <a href="54-debug_frame.html">
+            
+                    
+                    9.2.54 godbg> frame
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.42" data-path="55-debug_up.html">
+            
+                <a href="55-debug_up.html">
+            
+                    
+                    9.2.55 godbg> up
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.43" data-path="56-debug_down.html">
+            
+                <a href="56-debug_down.html">
+            
+                    
+                    9.2.56 godbg> down
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.44" data-path="57-debug_deferred.html">
+            
+                <a href="57-debug_deferred.html">
+            
+                    
+                    9.2.57 godbg> deferred
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.45" data-path="58-debug_display.html">
+            
+                <a href="58-debug_display.html">
+            
+                    
+                    9.2.58 godbg> display
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.46" data-path="59-debug_config.html">
+            
+                <a href="59-debug_config.html">
+            
+                    
+                    9.2.59 godbg> config
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.47" data-path="60-debug_dump.html">
+            
+                <a href="60-debug_dump.html">
+            
+                    
+                    9.2.60 godbg> dump
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.48" data-path="61-debug_rebuild.html">
+            
+                <a href="61-debug_rebuild.html">
+            
+                    
+                    9.2.61 godbg> rebuild
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.49" data-path="62-debug_pmem_alias.html">
+            
+                <a href="62-debug_pmem_alias.html">
+            
+                    
+                    9.2.62 godbg> examinemem / x
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.50" data-path="63-debug_regs_alias.html">
+            
+                <a href="63-debug_regs_alias.html">
+            
+                    
+                    9.2.63 godbg> regs
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.51" data-path="65-summary.html">
+            
+                <a href="65-summary.html">
+            
+                    
+                    9.2.65 9.2 能力收口
             
                 </a>
             
@@ -1815,6 +2101,19 @@
             
                     
                     9.3.110 如何实现确定性调试
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.3.12" data-path="../3-高级功能扩展/111-howto_smoke_testing.html">
+            
+                <a href="../3-高级功能扩展/111-howto_smoke_testing.html">
+            
+                    
+                    9.3.111 冒烟测试机制
             
                 </a>
             
@@ -2337,568 +2636,538 @@ body {
 }
 </style></p>
 <h2 id="attach">Attach</h2>
-<h3 id="&#x5B9E;&#x73B0;&#x76EE;&#x6807;&#xFF1A;tinydbg-attach-pid">&#x5B9E;&#x73B0;&#x76EE;&#x6807;&#xFF1A;<code>tinydbg attach &lt;pid&gt;</code></h3>
-<p>&#x672C;&#x8282;&#x4ECB;&#x7ECD;attach&#x8FD9;&#x4E2A;&#x542F;&#x52A8;&#x8C03;&#x8BD5;&#x7684;&#x547D;&#x4EE4;&#xFF1A;<code>tinydbg attach &lt;pid&gt; [executable] [flags]</code>&#xFF0C;attach&#x64CD;&#x4F5C;&#x5C06;&#x6302;&#x4F4F;&#x76EE;&#x6807;&#x8FDB;&#x7A0B;&#x3001;&#x8BA9;&#x76EE;&#x6807;&#x8FDB;&#x7A0B;&#x505C;&#x4E0B;&#x6765;&#x3002;</p>
-<p>&#x4E0E;&#x6307;&#x4EE4;&#x7EA7;&#x8C03;&#x8BD5;&#x5668;godbg attach&#x76F8;&#x6BD4;&#xFF0C;&#x8FD9;&#x91CC;&#x7684;&#x7B26;&#x53F7;&#x7EA7;&#x8C03;&#x8BD5;&#x5668;&#x5B9E;&#x73B0;tinydbg attach&#x589E;&#x52A0;&#x4E86;&#x66F4;&#x591A;&#x9009;&#x9879;&#xFF0C;&#x6765;&#x652F;&#x6301;&#x66F4;&#x52A0;&#x53CB;&#x597D;&#x5730;&#x8C03;&#x8BD5;&#x3002;</p>
-<pre><code class="lang-bash">$ tinydbg <span class="hljs-built_in">help</span> attach
-Attach to an already running process and begin debugging it.
-
-This <span class="hljs-built_in">command</span> will cause Delve to take control of an already running process, and
-begin a new debug session.  When exiting the debug session you will have the
-option to <span class="hljs-built_in">let</span> the process <span class="hljs-built_in">continue</span> or <span class="hljs-built_in">kill</span> it.
-
+<h3 id="&#x5B9E;&#x73B0;&#x76EE;&#x6807;&#xFF1A;godbg-attach-pid">&#x5B9E;&#x73B0;&#x76EE;&#x6807;&#xFF1A;<code>godbg attach &lt;pid&gt;</code></h3>
+<p><code>godbg attach &lt;pid&gt;</code> &#x8DDF;&#x8E2A;&#x4E00;&#x4E2A;&#x5DF2;&#x7ECF;&#x5728;&#x8FD0;&#x884C;&#x7684;&#x8FDB;&#x7A0B;&#xFF1A;&#x7B49;&#x5B83;&#x7684;&#x5168;&#x90E8;&#x7EBF;&#x7A0B;&#x505C;&#x4E0B;&#x6765;&#x4E4B;&#x540E;&#x8FDB;&#x5165;&#x8C03;&#x8BD5;&#x4F1A;&#x8BDD;&#xFF1B;&#x4F1A;&#x8BDD;&#x7ED3;&#x675F;&#x65F6;&#x4E0D;&#x6740;&#x5B83;&#xFF0C;&#x800C;&#x662F;&#x89E3;&#x9664;&#x8DDF;&#x8E2A;&#x3001;&#x8BA9;&#x5B83;&#x7EE7;&#x7EED;&#x8DD1;&#x3002;</p>
+<p>&#x7B2C; 6.2 &#x8282;&#x5DF2;&#x7ECF;&#x7528;&#x540C;&#x4E00;&#x6761;&#x547D;&#x4EE4;&#x8BB2;&#x8FC7; <code>PTRACE_ATTACH</code>/<code>SIGSTOP</code> &#x7684;&#x5185;&#x6838;&#x8DEF;&#x5F84;&#x3002;&#x672C;&#x8282;&#x5728;&#x7B26;&#x53F7;&#x7EA7;&#x8C03;&#x8BD5;&#x5668;&#x91CC;&#x91CD;&#x8BB2;&#x8FD9;&#x6761;&#x547D;&#x4EE4;&#xFF0C;&#x5173;&#x6CE8;&#x4E09;&#x4EF6;&#x4E8B;&#xFF1A;&#x547D;&#x4EE4;&#x5C42;&#x7684;&#x4E00;&#x6B21; <code>Client.Attach</code> &#x4E3A;&#x4EC0;&#x4E48;&#x662F;&#x771F;&#x6B63;&#x7684; RPC&#xFF1B;&#x76EE;&#x6807;&#x5C42;&#x4E3A;&#x4E86;&quot;&#x505C;&#x7A33;&quot;&#x548C;&quot;&#x505C;&#x5168;&quot;&#x505A;&#x4E86;&#x4EC0;&#x4E48;&#xFF1B;attach &#x62FF;&#x5230; pid &#x4E4B;&#x540E;&#x7B26;&#x53F7;&#x5C42;&#x600E;&#x4E48;&#x5EFA;&#x7ACB;&#xFF08;<code>runtime.firstmoduledata</code> &#x7684;&#x89E3;&#x6790;&#x662F; tag <code>ch9.2.11</code> &#x7684;&#x771F;&#x6B63;&#x589E;&#x91CF;&#xFF09;&#x3002;</p>
+<p>&#x547D;&#x4EE4;&#x5F62;&#x6001;&#x53EA;&#x6709;&#x4E00;&#x4E2A;&#x4F4D;&#x7F6E;&#x53C2;&#x6570;&#x548C;&#x4E00;&#x4E2A;&#x672C;&#x5730;&#x9009;&#x9879;&#xFF1A;</p>
+<pre><code class="lang-bash">$ godbg attach --help
 Usage:
-  tinydbg attach pid [executable] [flags]
+  godbg attach &lt;pid&gt; [--waitfor] [flags]
 
 Flags:
-      --continue                 Continue the debugged process on start.
-  -h, --help                     <span class="hljs-built_in">help</span> <span class="hljs-keyword">for</span> attach
-      --waitfor string           Wait <span class="hljs-keyword">for</span> a process with a name beginning with this prefix
-      --waitfor-duration <span class="hljs-built_in">float</span>   Total time to <span class="hljs-built_in">wait</span> <span class="hljs-keyword">for</span> a process
-      --waitfor-interval <span class="hljs-built_in">float</span>   Interval between checks of the process list, <span class="hljs-keyword">in</span> millisecond (default 1)
+  -h, --help      <span class="hljs-built_in">help</span> <span class="hljs-keyword">for</span> attach
+      --waitfor   &#x7B49;&#x5F85;&#x76EE;&#x6807;&#x8FDB;&#x7A0B;&#x51FA;&#x73B0;&#x540E;&#x518D;&#x8DDF;&#x8E2A;&#xFF08;ch9.2.12&#xFF09;
 
 Global Flags:
-      --accept-multiclient               Allows a headless server to accept multiple client connections via JSON-RPC.
-      --allow-non-terminal-interactive   Allows interactive sessions of Delve that don<span class="hljs-string">&apos;t have a terminal as stdin, stdout and stderr
-      --headless                         Run debug server only, in headless mode. Server will accept JSON-RPC client connections.
-      --init string                      Init file, executed by the terminal client.
-  -l, --listen string                    Debugging server listen address. Prefix with &apos;</span>unix:<span class="hljs-string">&apos; to use a unix domain socket. (default &quot;127.0.0.1:0&quot;)
-      --log                              Enable debugging server logging.
-      --log-dest string                  Writes logs to the specified file or file descriptor (see &apos;</span>dlv <span class="hljs-built_in">help</span> <span class="hljs-built_in">log</span><span class="hljs-string">&apos;).
-      --log-output string                Comma separated list of components that should produce debug output (see &apos;</span>dlv <span class="hljs-built_in">help</span> <span class="hljs-built_in">log</span><span class="hljs-string">&apos;)
-</span></code></pre>
-<p>&#x6211;&#x4EEC;&#x89E3;&#x91CA;&#x4E0B;&#x4E0A;&#x9762;&#x7684;attach&#x547D;&#x4EE4;&#x9009;&#x9879;&#xFF1A;</p>
-<ol>
-<li>tinydbg attach pid&#xFF0C;&#x8FD9;&#x4E2A;&#x6CA1;&#x6709;&#x4EC0;&#x4E48;&#x7591;&#x95EE;&#xFF0C;&#x6302;&#x4F4F;&#x6B63;&#x5728;&#x6267;&#x884C;&#x7684;&#x8FDB;&#x7A0B;id==pid&#x7684;&#x8FDB;&#x7A0B;&#xFF1B;</li>
-<li>--waitfor, --waitfor-duration, --waitfor-interval&#xFF0C;&#x7B49;&#x4E00;&#x4E2A;&#x8FDB;&#x7A0B;&#x540D;&#x524D;&#x7F00;&#x4E3A;xxx&#x7684;&#x8FDB;&#x7A0B;&#x8D77;&#x6765;&#x3001;&#x7136;&#x540E;&#x6302;&#x4F4F;&#xFF0C;&#x8BE6;&#x89C1; <a href="12-tinydbg_attach_waitfor.html">waitfor&#x8BBE;&#x8BA1;</a>&#x3002;</li>
-<li>--accept-multiclient&#xFF0C;&#x8FD9;&#x4E2A;&#x662F;&#x4E3A;&#x4E86;&#x5141;&#x8BB8;&#x540C;&#x4E00;&#x4E2A;debugger backend&#x53EF;&#x4EE5;&#x670D;&#x52A1;&#x4E8E;&#x591A;&#x4E2A;debugger client&#xFF0C;&#x53EF;&#x4EE5;&#x540C;&#x65F6;&#x8C03;&#x8BD5;&#xFF0C;&#x6216;&#x8005;&#x5148;&#x540E;&#x8C03;&#x8BD5;&#xFF0C;&#x8BE6;&#x89C1; <a href="../3-&#x9AD8;&#x7EA7;&#x529F;&#x80FD;&#x6269;&#x5C55;/108-howto_accept_multiclient.html">multiclient&#x8BBE;&#x8BA1;</a>&#x3002;</li>
-<li>--allow-non-terminal-interactive&#xFF0C;&#x5982;&#x679C;&#x60A8;&#x60F3;&#x5728;CI/CD&#x6216;&#x8005;&#x81EA;&#x52A8;&#x5316;&#x8C03;&#x8BD5;&#x6D41;&#x7A0B;&#x4E2D;&#x6267;&#x884C;&#x4E0A;&#x8FF0;&#x975E;&#x57FA;&#x4E8E;&#x63A7;&#x5236;&#x7EC8;&#x7AEF;&#x7684;&#x8C03;&#x8BD5;&#xFF1B;</li>
-<li>--headless&#xFF0C;&#x542F;&#x52A8;&#x4E00;&#x4E2A;debugger backend&#x5E76;&#x4F5C;&#x4E3A;&#x670D;&#x52A1;&#x5668;&#x6A21;&#x5F0F;&#x8FD0;&#x884C;&#xFF1B;</li>
-<li>--listen&#xFF0C;&#x542F;&#x52A8;debugger backend&#x5E76;&#x4F5C;&#x4E3A;&#x670D;&#x52A1;&#x5668;&#x6A21;&#x5F0F;&#x8FD0;&#x884C;&#xFF0C;&#x540C;&#x65F6;&#x6307;&#x5B9A;&#x670D;&#x52A1;&#x5668;&#x7684;&#x76D1;&#x542C;&#x5730;&#x5740;&#xFF1B;</li>
-<li>--log, --log-output&#xFF0C;--log-dest, &#x662F;&#x5426;&#x542F;&#x7528;&#x670D;&#x52A1;&#x7AEF;&#x65E5;&#x5FD7;&#xFF0C;&#x542F;&#x52A8;&#x54EA;&#x4E9B;&#x5C42;&#x6B21;&#x7684;&#x65E5;&#x5FD7;&#xFF0C;&#x65E5;&#x5FD7;&#x8F93;&#x51FA;&#x5230;&#x54EA;&#x91CC;&#xFF0C;&#x8BE6;&#x89C1; <a href="../1-&#x67B6;&#x6784;&#x8BBE;&#x8BA1;/6-&#x65E5;&#x5FD7;&#x7CFB;&#x7EDF;&#x8BBE;&#x8BA1;">&#x65E5;&#x5FD7;&#x7CFB;&#x7EDF;&#x8BBE;&#x8BA1;</a>&#x3002;</li>
-</ol>
-<p>OK&#xFF0C;&#x6211;&#x4EEC;&#x4E00;&#x8D77;&#x6765;&#x770B;&#x770B;Attach&#x7684;&#x8BE6;&#x7EC6;&#x8BBE;&#x8BA1;&#x5B9E;&#x73B0;&#x3002;</p>
-<h3 id="&#x57FA;&#x7840;&#x77E5;&#x8BC6;">&#x57FA;&#x7840;&#x77E5;&#x8BC6;</h3>
-<p>&#x5728;&#x7B2C;&#x516D;&#x7AE0;&#x6307;&#x4EE4;&#x7EA7;&#x8C03;&#x8BD5;&#x5668;&#x5F00;&#x53D1;&#x8FC7;&#x7A0B;&#x4E2D;&#xFF0C;&#x6211;&#x4EEC;&#x7ED3;&#x5408;Linux&#x5185;&#x6838;&#x6E90;&#x7801;&#x975E;&#x5E38;&#x8BE6;&#x7EC6;&#x5730;&#x4ECB;&#x7ECD;&#x4E86;syscall.PtraceAttach(...)&#x7684;&#x5904;&#x7406;&#x8FC7;&#x7A0B;&#xFF0C;&#x5982;&#x679C;&#x60A8;&#x5DF2;&#x7ECF;&#x5FD8;&#x8BB0;&#x4E86;&#x8FD9;&#x91CC;&#x7684;&#x7EC6;&#x8282;&#xFF0C;&#x53EF;&#x4EE5;&#x56DE;&#x53BB;&#x518D;&#x770B;&#x770B;&#x76F8;&#x5E94;&#x5185;&#x5BB9;&#x3002;&#x8FD9;&#x91CC;&#x6211;&#x4EEC;&#x4EC5;&#x901A;&#x8FC7;&#x4E00;&#x5F20;&#x65F6;&#x5E8F;&#x56FE;&#x5BF9;&#x5173;&#x952E;&#x5904;&#x7406;&#x903B;&#x8F91;&#x8FDB;&#x884C;&#x603B;&#x7ED3;&#x3002;</p>
-<p>FIXME: &#x8FD9;&#x4E2A;&#x56FE;&#x6709;&#x95EE;&#x9898;&#xFF0C;&#x53C2;&#x8003;&#x7B2C;6&#x7AE0;start+attach&#x7684;put it together&#x90E8;&#x5206;&#x603B;&#x7ED3;&#x3002;</p>
-<p align="center">
-<img alt="tinydbg attach" src="assets/how_attach_works.png">
-</p>
-
-<p>&#x5927;&#x81F4;&#x5904;&#x7406;&#x8FC7;&#x7A0B;&#xFF1A;</p>
+      --headless            headless &#x6A21;&#x5F0F;&#xFF1A;&#x4F5C;&#x4E3A;&#x8C03;&#x8BD5;&#x670D;&#x52A1;&#x7AEF;&#x8FD0;&#x884C;&#xFF08;ch9.2.16&#xFF09;
+      --init string         startup script file to replay (batch mode)
+      --listen string       headless &#x6A21;&#x5F0F;&#x7684;&#x76D1;&#x542C;&#x5730;&#x5740;&#xFF08;ch9.2.16&#xFF09; (default <span class="hljs-string">&quot;127.0.0.1:0&quot;</span>)
+      --log                 <span class="hljs-built_in">enable</span> debug logging
+      --log-output string   write logs to file instead of stderr
+  -v, --verbose             show verbose info
+</code></pre>
+<p>&#x8FD9;&#x5F20;&#x8868;&#x91CC;&#x6709;&#x51E0;&#x70B9;&#x503C;&#x5F97;&#x5148;&#x8BB0;&#x4F4F;&#xFF1A;</p>
 <ul>
-<li>&#x7528;&#x6237;&#x5728;&#x524D;&#x7AEF;&#x8F93;&#x5165; <code>attach &lt;pid&gt;</code> &#x547D;&#x4EE4;&#x3002;</li>
-<li>&#x524D;&#x7AEF;&#x901A;&#x8FC7; json-rpc&#xFF08;&#x8FDC;&#x7A0B;&#xFF09;&#x6216; net.Pipe&#xFF08;&#x672C;&#x5730;&#xFF09;&#x5C06; attach &#x8BF7;&#x6C42;&#x53D1;&#x9001;&#x7ED9;&#x540E;&#x7AEF;&#x3002;</li>
-<li>&#x540E;&#x7AEF;&#x89E3;&#x6790;&#x8BF7;&#x6C42;&#xFF0C;&#x8C03;&#x7528;&#x7CFB;&#x7EDF;API&#xFF08;&#x5982; ptrace &#x6216;&#x7B49;&#x6548;&#x673A;&#x5236;&#xFF09;&#x9644;&#x52A0;&#x5230;&#x76EE;&#x6807;&#x8FDB;&#x7A0B;&#x3002;</li>
-<li>&#x540E;&#x7AEF;&#x521D;&#x59CB;&#x5316;&#x8C03;&#x8BD5;&#x4E0A;&#x4E0B;&#x6587;&#xFF08;&#x5982;&#x7B26;&#x53F7;&#x8868;&#x3001;&#x65AD;&#x70B9;&#x3001;&#x7EBF;&#x7A0B;&#x4FE1;&#x606F;&#x7B49;&#xFF09;&#x3002;</li>
-<li>&#x8FD4;&#x56DE; attach &#x7ED3;&#x679C;&#xFF0C;&#x524D;&#x7AEF;&#x8FDB;&#x5165;&#x8C03;&#x8BD5;&#x4F1A;&#x8BDD;&#x3002;</li>
+<li><code>&lt;pid&gt;</code> &#x662F;&#x552F;&#x4E00;&#x7684;&#x4F4D;&#x7F6E;&#x53C2;&#x6570;&#x3002;&#x4E0D;&#x5B58;&#x5728;&#x7B2C;&#x4E8C;&#x4E2A;&#x53EF;&#x6267;&#x884C;&#x6587;&#x4EF6;&#x53C2;&#x6570;&#x2014;&#x2014;&#x76EE;&#x6807;&#x5DF2;&#x7ECF;&#x5728;&#x8DD1;&#xFF0C;&#x7B26;&#x53F7;&#x6587;&#x4EF6;&#x8DEF;&#x5F84;&#x6765;&#x81EA; <code>/proc/&lt;pid&gt;/exe</code>&#x3002;</li>
+<li><code>--waitfor</code> &#x662F;&#x5E03;&#x5C14;&#x5F00;&#x5173;&#xFF0C;&#x7B49;&#x7684;&#x662F;&quot;&#x8FD9;&#x4E2A; pid &#x5BF9;&#x5E94;&#x7684;&#x8FDB;&#x7A0B;&#x51FA;&#x73B0;&quot;&#xFF0C;&#x4E0D;&#x662F;&#x8FDB;&#x7A0B;&#x540D;&#x524D;&#x7F00;&#xFF1B;&#x8F6E;&#x8BE2;&#x95F4;&#x9694;&#x5199;&#x6B7B;&#x5728;&#x4EE3;&#x7801;&#x91CC;&#xFF08;100ms&#xFF09;&#xFF0C;&#x6CA1;&#x6709;&#x65F6;&#x957F;&#x3001;&#x95F4;&#x9694;&#x9009;&#x9879;&#x3002;&#x5B83;&#x4E5F;&#x4E0D;&#x89E3;&#x9664;&quot;&#x5FC5;&#x987B;&#x7ED9; pid&quot;&#x7684;&#x7EA6;&#x675F;&#x3002;</li>
+<li>&#x6CA1;&#x6709;&quot;attach &#x4E4B;&#x540E;&#x7ACB;&#x5373;&#x6062;&#x590D;&#x6267;&#x884C;&quot;&#x7684;&#x5F00;&#x5173;&#xFF0C;&#x4E5F;&#x6CA1;&#x6709;&#x591A;&#x5BA2;&#x6237;&#x7AEF;&#x5E76;&#x53D1;&#x7684;&#x5F00;&#x5173;&#x2014;&#x2014;<code>main</code> &#x91CC;&#x53EA;&#x6709;&#x4E00;&#x4E2A;&#x95E8;&#x9762;&#x5B9E;&#x4F8B;&#x3001;&#x4E00;&#x6761; RPC &#x7BA1;&#x9053;&#x3002;</li>
+<li><code>--init</code>&#x3001;<code>--headless</code>&#x3001;<code>--listen</code>&#x3001;<code>--log</code>&#x3001;<code>--log-output</code>&#x3001;<code>-v</code> &#x662F;&#x6839;&#x547D;&#x4EE4;&#x7684;&#x6301;&#x4E45;&#x9009;&#x9879;&#xFF0C;&#x6240;&#x6709;&#x8FDB;&#x7A0B;&#x7EA7;&#x547D;&#x4EE4;&#x5171;&#x7528;&#x3002;</li>
+</ul>
+<p>&#x5386;&#x53F2;&#x53E3;&#x5F84;&#x4EA4;&#x4EE3;&#x4E00;&#x53E5;&#xFF1A;&#x672C;&#x4E66;&#x65E9;&#x671F;&#x7248;&#x672C;&#x8FD9;&#x4E00;&#x8282;&#x4EE5; tinydbg&#xFF08;delve &#x7684;&#x88C1;&#x526A;&#x7248;&#xFF09;&#x4E3A;&#x793A;&#x8303;&#xFF0C;&#x547D;&#x4EE4;&#x4E0E;&#x4EE3;&#x7801;&#x8DEF;&#x5F84;&#x90FD;&#x6765;&#x81EA;&#x90A3;&#x4E2A;&#x5B9E;&#x73B0;&#xFF1B;&#x672C;&#x8282;&#x8D77;&#x7EDF;&#x4E00;&#x6309; <code>godbgv2</code> &#x7684;&#x73B0;&#x884C;&#x4EE3;&#x7801;&#x63CF;&#x8FF0;&#x3002;&#x5206;&#x5DE5;&#x4E0A;&#xFF0C;ptrace &#x7EC6;&#x8282;&#x4E0E; attach &#x5931;&#x8D25;&#x539F;&#x56E0;&#x5728; 6.2 &#x548C;&#x9644;&#x5F55; 12.5&#xFF0C;&quot;Start &#x540E;&#x7ACB;&#x523B; Attach &#x5148;&#x7B49;&#x5230; SIGTRAP&quot;&#x5728;&#x9644;&#x5F55; 12.9&#xFF0C;&#x7EBF;&#x7A0B;&#x81EA;&#x52A8;&#x8DDF;&#x8E2A;&#x5728; 6.18.1&#x2013;6.18.3&#xFF0C;<code>--waitfor</code> &#x7684;&#x7B49;&#x5F85;&#x7B56;&#x7565;&#x5728; 9.2.12&#xFF0C;RPC &#x88C5;&#x914D;&#x4E0E; headless &#x5728; 9.2.16&#xFF0C;&#x4F1A;&#x8BDD;&#x5FAA;&#x73AF;&#x5728; 9.2.01&#x3002;</p>
+<h3 id="&#x57FA;&#x7840;&#x77E5;&#x8BC6;">&#x57FA;&#x7840;&#x77E5;&#x8BC6;</h3>
+<h4 id="attach-&#x4E0E;-exec&#xFF1A;&#x4E24;&#x79CD;&#x5EFA;&#x7ACB;&#x8DDF;&#x8E2A;&#x5173;&#x7CFB;&#x7684;&#x65B9;&#x5F0F;">attach &#x4E0E; exec&#xFF1A;&#x4E24;&#x79CD;&#x5EFA;&#x7ACB;&#x8DDF;&#x8E2A;&#x5173;&#x7CFB;&#x7684;&#x65B9;&#x5F0F;</h4>
+<p>&#x5DEE;&#x522B;&#x4E0D;&#x6B62;&#x662F;&#x7CFB;&#x7EDF;&#x8C03;&#x7528;&#x4E0D;&#x540C;&#xFF0C;&#x800C;&#x662F;&quot;tracee &#x662F;&#x8C01;&#x7684;&quot;&#x8FD9;&#x4E2A;&#x6839;&#x672C;&#x95EE;&#x9898;&#xFF1A;</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th><code>godbg exec</code> / <code>godbg debug</code></th>
+<th><code>godbg attach &lt;pid&gt;</code></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>tracee &#x6765;&#x6E90;</td>
+<td>&#x8C03;&#x8BD5;&#x5668; <code>fork</code>+<code>exec</code> &#x521B;&#x5EFA;</td>
+<td>&#x5DF2;&#x7ECF;&#x72EC;&#x7ACB;&#x8FD0;&#x884C;&#xFF0C;&#x8C03;&#x8BD5;&#x5668;&#x534A;&#x8DEF;&#x63A5;&#x624B;</td>
+</tr>
+<tr>
+<td>&#x5EFA;&#x7ACB;&#x8DDF;&#x8E2A;</td>
+<td>&#x5B50;&#x8FDB;&#x7A0B; <code>PTRACE_TRACEME</code>&#xFF0C;exec &#x65F6;&#x505C;&#x4F4F;</td>
+<td><code>PTRACE_ATTACH</code>&#xFF0C;&#x5185;&#x6838;&#x6295;&#x9012; <code>SIGSTOP</code></td>
+</tr>
+<tr>
+<td>&#x9996;&#x6B21;&#x505C;&#x6B62;&#x4FE1;&#x53F7;</td>
+<td><code>SIGTRAP</code>&#xFF08;exec &#x4E8B;&#x4EF6;&#xFF09;</td>
+<td><code>SIGSTOP</code>&#xFF08;attach &#x4E8B;&#x4EF6;&#xFF09;</td>
+</tr>
+<tr>
+<td>&#x9996;&#x6B21;&#x505C;&#x6B62;&#x4F4D;&#x7F6E;</td>
+<td>&#x7A0B;&#x5E8F;&#x5165;&#x53E3;&#xFF08;&#x5B9E;&#x6D4B;&#x505C;&#x5728; <code>_rt0_amd64_linux</code>&#xFF09;</td>
+<td>&#x5404;&#x7EBF;&#x7A0B;&#x5F53;&#x524D;&#x6240;&#x5728;&#x4F4D;&#x7F6E;&#xFF08;&#x5B9E;&#x6D4B;&#x591A;&#x5728; <code>runtime.futex</code>&#xFF09;</td>
+</tr>
+<tr>
+<td>&#x7B26;&#x53F7;&#x4ECE;&#x54EA;&#x91CC;&#x6765;</td>
+<td>&#x542F;&#x52A8;&#x547D;&#x4EE4;&#x91CC;&#x7684;&#x4E8C;&#x8FDB;&#x5236;</td>
+<td><code>/proc/&lt;pid&gt;/exe</code></td>
+</tr>
+<tr>
+<td>&#x4F1A;&#x8BDD;&#x7ED3;&#x675F;&#x5584;&#x540E;</td>
+<td><code>kill</code> &#x6389; tracee</td>
+<td><code>detach</code>&#xFF0C;&#x8BA9; tracee &#x7EE7;&#x7EED;&#x8FD0;&#x884C;</td>
+</tr>
+</tbody>
+</table>
+<p>&#x6700;&#x540E;&#x4E00;&#x884C;&#x662F;&#x672C;&#x8282;&#x53CD;&#x590D;&#x5F3A;&#x8C03;&#x7684;&#x8BED;&#x4E49;&#x5DEE;&#x522B;&#xFF1A;exec/debug &#x7684; tracee &#x662F;&#x8C03;&#x8BD5;&#x5668;&#x521B;&#x5EFA;&#x7684;&#xFF0C;&#x6740;&#x6389;&#x5B83;&#x662F;&quot;&#x6E05;&#x7406;&#x81EA;&#x5DF1;&#x7684;&#x4EA7;&#x7269;&quot;&#xFF1B;attach &#x7684; tracee &#x672C;&#x6765;&#x5C31;&#x5C5E;&#x4E8E;&#x522B;&#x4EBA;&#xFF0C;&#x8C03;&#x8BD5;&#x5668;&#x53EA;&#x662F;&#x4E34;&#x65F6;&#x63A5;&#x7BA1;&#xFF0C;&#x9000;&#x51FA;&#x65F6;&#x5FC5;&#x987B;&#x89E3;&#x5F00; ptrace link&#xFF0C;&#x5426;&#x5219;&#x7B49;&#x4E8E;&#x628A;&#x522B;&#x4EBA;&#x7684;&#x8FDB;&#x7A0B;&#x5F04;&#x505C;&#x4E86;&#x3002;<code>cmd/debug/exit.go</code> &#x7684; <code>Cleanup</code> &#x5C31;&#x662F;&#x6309;&#x8FD9;&#x4E2A;&#x533A;&#x522B;&#x5206;&#x652F;&#x7684;&#x3002;</p>
+<h4 id="&#x4E00;&#x6B21;-attach-&#x7684;&#x5B8C;&#x6574;&#x65F6;&#x5E8F;">&#x4E00;&#x6B21; attach &#x7684;&#x5B8C;&#x6574;&#x65F6;&#x5E8F;</h4>
+<p>&#x7B2C; 6.2 &#x8282;&#x7684;&#x65F6;&#x5E8F;&#x56FE;&#x63CF;&#x8FF0;&quot;&#x547D;&#x4EE4; &#x2192; <code>PTRACE_ATTACH</code> &#x2192; &#x4F1A;&#x8BDD;&quot;&#xFF0C;&#x672C;&#x8282;&#x6362;&#x6210;&#x7B26;&#x53F7;&#x7EA7;&#x8C03;&#x8BD5;&#x5668;&#x7684;&#x5206;&#x5C42;&#x89C6;&#x89D2;&#xFF0C;&#x628A; RPC &#x8FB9;&#x754C;&#x548C;&#x7B26;&#x53F7;&#x5C42;&#x90FD;&#x753B;&#x51FA;&#x6765;&#xFF1A;</p>
+<pre><code class="lang-text">$ godbg attach 12345
+        &#x2502;
+        &#x25BC;
+main.main                                  &#x8FDB;&#x7A0B;&#x542F;&#x52A8;&#x65F6;&#x7684;&#x4E00;&#x6B21;&#x6027;&#x88C5;&#x914D;
+  &#x251C;&#x2500; debugger.New()                        &#x540E;&#x7AEF;&#x95E8;&#x9762;&#xFF08;&#x6B64;&#x523B;&#x8FD8;&#x6CA1;&#x6709;&#x76EE;&#x6807;&#x8FDB;&#x7A0B;&#xFF09;
+  &#x251C;&#x2500; service.WireLocal(dbg)                net.Pipe &#x4E0A;&#x7684;&#x8FDB;&#x7A0B;&#x5185; RPC
+  &#x2502;    &#x251C;&#x2500; rpc.NewServer(dbg) + go rpc.Accept  &#x2190; &#x670D;&#x52A1;&#x7AEF;&#x534F;&#x7A0B;
+  &#x2502;    &#x2514;&#x2500; rpc.NewJSONClient(cli) &#x2192; rpc.Client &#x2192; cmd.Client
+  &#x2514;&#x2500; cmd.Execute() &#x2192; attachCmd.RunE
+        &#x2502;  &#x2460; &#x89E3;&#x6790; pid  &#x2461; --waitfor &#x65F6;&#x8F6E;&#x8BE2; Kill(pid, 0)
+        &#x25BC;
+Client.Attach(pid)                         api.Client &#x5951;&#x7EA6;&#x65B9;&#x6CD5;&#xFF08;&#x4E00;&#x6B21; RPC&#xFF09;
+        &#x2502;   &#x2500;&#x2500; net.Pipe&#xFF08;&#x672C;&#x5730;&#xFF09;/ TCP&#xFF08;headless&#xFF09;&#xFF0C;JSON-RPC &#x7F16;&#x89E3;&#x7801; &#x2500;&#x2500;
+        &#x25BC;
+rpc.Client.Attach &#x2192; &quot;Debugger.Attach&quot;
+        &#x25BC;
+rpc.serverImpl.Attach &#x2192; debugger.Debugger.Attach
+        &#x25BC;
+target.AttachTargetProcess(pid)
+  &#x251C;&#x2500; checkPid + PTRACE_ATTACH
+  &#x251C;&#x2500; &#x5FAA;&#x73AF; wait&#xFF0C;&#x76F4;&#x5230;&#x7B49;&#x5230; attach &#x4EA7;&#x751F;&#x7684; SIGSTOP
+  &#x251C;&#x2500; &#x8BFB; /proc/&lt;pid&gt;/{comm,cmdline}
+  &#x2514;&#x2500; &#x679A;&#x4E3E; /proc/&lt;pid&gt;/task/*&#xFF0C;&#x9010;&#x4E2A; PTRACE_ATTACH&#xFF08;all-stop&#xFF09;
+        &#x25BC;
+proc.NewTarget(dbp)                        &#x7B26;&#x53F7;&#x5C42;
+  &#x251C;&#x2500; NewBinaryInfo(&quot;/proc/&lt;pid&gt;/exe&quot;)      ELF + &#x60F0;&#x6027; DWARF
+  &#x2514;&#x2500; &#xFF08;&#x6309;&#x9700;&#xFF09;ModuleData() &#x2192; runtime.firstmoduledata / runtime.moduledata
+        &#x25BC;
+reply.Tids &#x2192; attachCmd &#x6253;&#x5370; &#x2192; PostRun &#x2192; startDebugSession &#x2192; godbg&gt;
+</code></pre>
+<p>&#x88AB; RPC &#x8FD9;&#x4E00;&#x6B65;&#x5207;&#x5F00;&#x7684;&#x4E24;&#x534A;&#xFF0C;&#x6B63;&#x597D;&#x5BF9;&#x5E94;&quot;&#x547D;&#x4EE4;&#x5C42;&#x53EA;&#x770B; <code>api.Client</code>&quot;&#x548C;&quot;&#x670D;&#x52A1;&#x5C42;&#x53EA;&#x770B; <code>debugger.Debugger</code>&quot;&#x8FD9;&#x4E24;&#x6761;&#x67B6;&#x6784;&#x7EA6;&#x675F;&#x3002;</p>
+<h4 id="&#x4E3A;&#x4EC0;&#x4E48;-wait-&#x8981;&#x5FAA;&#x73AF;">&#x4E3A;&#x4EC0;&#x4E48; wait &#x8981;&#x5FAA;&#x73AF;</h4>
+<p><code>PTRACE_ATTACH</code> &#x7684; man &#x624B;&#x518C;&#x6709;&#x4E00;&#x53E5;&#x5173;&#x952E;&#x7684;&#x8BDD;&#xFF1A;tracee &#x4F1A;&#x88AB;&#x6295;&#x9012; <code>SIGSTOP</code>&#xFF0C;&#x4F46;<strong>&#x4E0D;&#x4FDD;&#x8BC1;</strong> <code>ptrace</code> &#x8C03;&#x7528;&#x8FD4;&#x56DE;&#x65F6;&#x5B83;&#x5DF2;&#x7ECF;&#x505C;&#x4E0B;&#x6765;&#xFF0C;tracer &#x5FC5;&#x987B;&#x81EA;&#x5DF1; <code>wait</code>&#x3002;&quot;attach &#x4E4B;&#x540E; wait &#x4E00;&#x6B21;&#x3001;&#x68C0;&#x67E5;&#x662F;&#x4E0D;&#x662F; SIGSTOP&quot;&#x591A;&#x6570;&#x60C5;&#x51B5;&#x80FD;&#x8DD1;&#xFF0C;&#x4F46;&#x6709;&#x4E00;&#x79CD;&#x60C5;&#x51B5;&#x4F1A;&#x7FFB;&#x8F66;&#xFF1A;&#x5982;&#x679C; attach &#x6070;&#x597D;&#x843D;&#x5728;&#x76EE;&#x6807;&#x8FDB;&#x7A0B; execve &#x7684;&#x7A97;&#x53E3;&#x91CC;&#xFF0C;&#x5185;&#x6838;&#x4F1A;&#x5148;&#x6295;&#x9012;&#x4E00;&#x4E2A; post-exec &#x7684; <code>SIGTRAP</code>&#xFF08;<code>si_code=SI_USER</code>&#xFF09;&#xFF0C;&#x7B2C;&#x4E00;&#x6B21; <code>wait</code> &#x7B49;&#x5230;&#x7684;&#x662F;&#x5B83;&#x800C;&#x4E0D;&#x662F; <code>SIGSTOP</code>&#x3002;godbgv2 &#x73B0;&#x5728;&#x4E0D;&#x8D4C;&quot;&#x7B2C;&#x4E00;&#x6B21;&#x5C31;&#x662F; SIGSTOP&quot;&#xFF0C;&#x800C;&#x662F;&#x5FAA;&#x73AF;&#x7B49;&#x5230;&#x771F;&#x6B63;&#x7684; attach <code>SIGSTOP</code>&#xFF1B;&#x4E2D;&#x9014;&#x7B49;&#x5230;&#x7684;&#x5176;&#x4ED6;&#x4FE1;&#x53F7;&#x7528; <code>PTRACE_CONT</code>&#xFF08;signal &#x53C2;&#x6570;&#x4F20; 0&#xFF09;&#x4E22;&#x6389;&#xFF0C;&#x65E2;&#x4E0D;&#x653E;&#x884C;&#x6574;&#x4E2A;&#x8FDB;&#x7A0B;&#xFF0C;&#x4E5F;&#x4E0D;&#x8BA9;&#x8BE5;&#x4FE1;&#x53F7;&#x6309;&#x9ED8;&#x8BA4;&#x52A8;&#x4F5C;&#x6740;&#x6389; tracee&#x3002;&#x5B8C;&#x6574;&#x6392;&#x67E5;&#x8FC7;&#x7A0B;&#x5728;&#x9644;&#x5F55; 12.9&#xFF0C;&#x5BF9;&#x5E94;&#x63D0;&#x4EA4;&#x662F; <code>5a97db3</code>&#xFF08;PR #3&#xFF09;&#x3002;</p>
+<h4 id="&#x7EBF;&#x7A0B;&#xFF1A;&#x4E00;&#x6B21;-ptraceattach-&#x53EA;&#x80FD;&#x505C;&#x4E00;&#x4E2A;&#x7EBF;&#x7A0B;">&#x7EBF;&#x7A0B;&#xFF1A;&#x4E00;&#x6B21; <code>PTRACE_ATTACH</code> &#x53EA;&#x80FD;&#x505C;&#x4E00;&#x4E2A;&#x7EBF;&#x7A0B;</h4>
+<p>Linux &#x7684;&#x7EBF;&#x7A0B;&#x662F;&#x8F7B;&#x91CF;&#x7EA7;&#x8FDB;&#x7A0B;&#xFF08;LWP&#xFF09;&#xFF0C;<code>ptrace(PTRACE_ATTACH, pid)</code> &#x91CC;&#x7684; pid &#x6307;&#x5411;&#x7EBF;&#x7A0B;&#x7EC4;&#x91CC;&#x7684;&#x67D0;&#x4E00;&#x4E2A; LWP&#x3002;&#x53EA; attach &#x4E3B;&#x7EBF;&#x7A0B;&#xFF0C;&#x5176;&#x4F59;&#x7EBF;&#x7A0B;&#x7167;&#x8DD1;&#x2014;&#x2014;&#x8FD9;&#x6B63;&#x662F;&#x7B2C; 6.2 &#x8282;&quot;&#x591A;&#x7EBF;&#x7A0B;&#x7A0B;&#x5E8F; attach &#x540E;&#x8FD8;&#x5728;&#x8F93;&#x51FA;&quot;&#x7684;&#x539F;&#x56E0;&#xFF1A;&#x6267;&#x884C; <code>main.main</code> &#x7684; main goroutine &#x5E76;&#x4E0D;&#x7ED1;&#x5B9A;&#x5728;&#x4E3B;&#x7EBF;&#x7A0B;&#x4E0A;&#x3002;&#x8981;&#x505A;&#x5230; all-stop&#xFF0C;&#x5FC5;&#x987B;&#x5148;&#x679A;&#x4E3E; <code>/proc/&lt;pid&gt;/task/</code> &#x4E0B;&#x7684;&#x5168;&#x90E8; tid &#x9010;&#x4E2A; <code>PTRACE_ATTACH</code>&#xFF0C;&#x518D;&#x7ED9;&#x6BCF;&#x4E2A;&#x7EBF;&#x7A0B;&#x8BBE;&#x7F6E; <code>PTRACE_O_TRACECLONE</code> &#x7B49;&#x9009;&#x9879;&#xFF0C;&#x5426;&#x5219; attach &#x4E4B;&#x540E;&#x65B0;&#x521B;&#x5EFA;&#x7684;&#x7EBF;&#x7A0B;&#x4E0D;&#x4F1A;&#x8FDB;&#x5165;&#x7BA1;&#x63A7;&#x8303;&#x56F4;&#xFF08;&#x524D;&#x8005;&#x89C1; 6.18.1&#xFF0C;&#x540E;&#x8005;&#x89C1; 6.18.2&#xFF0C;&#x5185;&#x6838;&#x673A;&#x5236;&#x89C1;&#x9644;&#x5F55; 12.2&#xFF09;&#x3002;</p>
+<h4 id="&#x7B26;&#x53F7;&#x5C42;&#xFF1A;attach-&#x53EA;&#x7ED9;&#x5F97;&#x51FA;&#x4E00;&#x4E2A;-pid">&#x7B26;&#x53F7;&#x5C42;&#xFF1A;attach &#x53EA;&#x7ED9;&#x5F97;&#x51FA;&#x4E00;&#x4E2A; pid</h4>
+<p>exec/debug &#x7684;&#x7B26;&#x53F7;&#x6765;&#x6E90;&#x662F;&#x660E;&#x786E;&#x7684;&#xFF1A;&#x547D;&#x4EE4;&#x884C;&#x5199;&#x7740;&#x8981;&#x8C03;&#x8BD5;&#x54EA;&#x4E2A;&#x4E8C;&#x8FDB;&#x5236;&#x3002;attach &#x53EA;&#x6709; pid&#xFF0C;&#x6240;&#x4EE5;&#x7B26;&#x53F7;&#x5C42;&#x53EA;&#x80FD;&#x4ECE; <code>/proc/&lt;pid&gt;/exe</code> &#x6253;&#x5F00;&#x76EE;&#x6807;&#x7A0B;&#x5E8F;&#xFF0C;&#x518D;&#x8BFB;&#x5B83;&#x7684; ELF &#x4E0E; DWARF&#x3002;&#x7531;&#x6B64;&#x6709;&#x4E24;&#x4E2A;&#x5FC5;&#x987B;&#x5199;&#x6E05;&#x7684;&#x8FB9;&#x754C;&#xFF1A;</p>
+<ul>
+<li>attach &#x6210;&#x529F;&#x4E0D;&#x7B49;&#x4E8E;&#x7B26;&#x53F7;&#x53EF;&#x7528;&#x3002;&#x5BF9; strip &#x8FC7;&#x7684;&#x3001;&#x975E; Go &#x7684;&#x7A0B;&#x5E8F;&#xFF08;&#x6BD4;&#x5982; <code>/bin/sleep</code>&#xFF09;&#x4E5F;&#x80FD; attach&#x3001;&#x4E5F;&#x80FD;&#x8BA9;&#x5B83;&#x505C;&#x4E0B;&#x6765;&#xFF0C;&#x4F46; <code>threads</code> &#x53EA;&#x80FD;&#x6253;&#x5370;&#x6BCF;&#x4E2A;&#x7EBF;&#x7A0B;&#x7684; PC&#xFF0C;&#x6CA1;&#x6709;&#x51FD;&#x6570;&#x540D;&#x548C;&#x6E90;&#x7801;&#x884C;&#x2014;&#x2014;ELF &#x91CC;&#x6CA1;&#x6709; DWARF&#x3002;</li>
+<li>&#x7B26;&#x53F7;&#x5C42;&#x91CC;&#x7684;&#x5730;&#x5740;&#x662F;&#x94FE;&#x63A5;&#x65F6;&#x5730;&#x5740;&#x3002;&#x9ED8;&#x8BA4;&#x6784;&#x5EFA;&#x7684;&#x975E; PIE Go &#x7A0B;&#x5E8F;&#xFF08;<code>text</code> &#x4ECE; <code>0x401000</code> &#x8D77;&#xFF09;&#x94FE;&#x63A5;&#x65F6;&#x5730;&#x5740;&#x5C31;&#x662F;&#x8FD0;&#x884C;&#x65F6;&#x5730;&#x5740;&#xFF1B;PIE &#x76EE;&#x6807;&#x8FD8;&#x9700;&#x8981;&#x53E0;&#x52A0;&#x52A0;&#x8F7D;&#x57FA;&#x5740;&#xFF0C;&#x800C;&#x8FD9;&#x4E00;&#x7248; <code>NewBinaryInfo</code> &#x91CC;&#x7684; <code>staticBase</code> &#x53EA;&#x662F;&#x5047;&#x5B9A;&#x503C;&#xFF08;<code>0x555555554000</code>&#xFF09;&#xFF0C;&#x52A0;&#x8F7D;&#x57FA;&#x5740;&#x7684;&#x786E;&#x5B9A;&#x89C1; 7.5 &#x4E0E;&#x9644;&#x5F55; 12.8&#x3002;&#x56E0;&#x6B64;&#x672C;&#x8282;&#x5B9E;&#x9A8C;&#x90FD;&#x7528; <code>make fixtures</code> &#x4EA7;&#x51FA;&#x7684;&#x9ED8;&#x8BA4;&#x975E; PIE &#x76EE;&#x6807;&#x3002;</li>
 </ul>
 <h3 id="&#x4EE3;&#x7801;&#x5B9E;&#x73B0;">&#x4EE3;&#x7801;&#x5B9E;&#x73B0;</h3>
-<p>attach&#x64CD;&#x4F5C;&#x4F5C;&#x4E3A;&#x6211;&#x4EEC;&#x7B2C;&#x4E00;&#x4E2A;&#x4ECB;&#x7ECD;&#x7684;&#x8C03;&#x8BD5;&#x547D;&#x4EE4;&#x5B9E;&#x73B0;&#xFF0C;&#x6211;&#x4EEC;&#x6709;&#x5FC5;&#x8981;&#x5728;&#x6B64;&#x8BE6;&#x7EC6;&#x5730;&#x628A;&#x8C03;&#x8BD5;&#x5668;&#x524D;&#x540E;&#x7AEF;&#x4EA4;&#x4E92;&#x7684;&#x5168;&#x6D41;&#x7A0B;&#x4ECB;&#x7ECD;&#x4E00;&#x904D;&#xFF0C;&#x4ECB;&#x7ECD;&#x540E;&#x7EED;&#x8C03;&#x8BD5;&#x547D;&#x4EE4;&#x7684;&#x65F6;&#x5019;&#xFF0C;&#x6211;&#x4EEC;&#x5C31;&#x4E0D;&#x4F1A;&#x518D;&#x8FD9;&#x4E48;&#x91CD;&#x590D;&#x5730;&#x3001;&#x8BE6;&#x7EC6;&#x5730;&#x4ECB;&#x7ECD;&#x4E86;&#x3002;&#x6240;&#x4EE5;&#x8BF7;&#x8BFB;&#x8005;&#x670B;&#x53CB;&#x4EEC;&#x8010;&#x5FC3;&#x3002;</p>
-<h4 id="shell&#x4E2D;&#x6267;&#x884C;-tinydbg-attach-pid">Shell&#x4E2D;&#x6267;&#x884C; <code>tinydbg attach &lt;pid&gt;</code></h4>
-<p>&#x9996;&#x5148;&#xFF0C;&#x7528;&#x6237;&#x6267;&#x884C;&#x547D;&#x4EE4; <code>tinydbg attach &lt;pid&gt;</code>&#xFF0C;tinydbg&#x4E3B;&#x7A0B;&#x5E8F;&#x662F;&#x4E00;&#x4E2A;&#x57FA;&#x4E8E;spf13/cobra&#x7684;&#x547D;&#x4EE4;&#x884C;&#x7A0B;&#x5E8F;&#xFF1A;</p>
-<p>file: path-to/tinydbg/main.go</p>
-<pre><code class="lang-go"><span class="hljs-keyword">package</span> main
+<h4 id="&#x88C5;&#x914D;&#xFF1A;main-&#x5148;&#x5EFA;-rpc&#xFF0C;&#x518D;&#x6267;&#x884C;&#x547D;&#x4EE4;">&#x88C5;&#x914D;&#xFF1A;<code>main</code> &#x5148;&#x5EFA; RPC&#xFF0C;&#x518D;&#x6267;&#x884C;&#x547D;&#x4EE4;</h4>
+<p>attach &#x547D;&#x4EE4;&#x672C;&#x8EAB;&#x4E0D;&#x8D1F;&#x8D23;&#x88C5;&#x914D;&#x3002;<code>main</code> &#x5728; <code>cmd.Execute()</code> &#x4E4B;&#x524D;&#x5C31;&#x628A;&#x95E8;&#x9762;&#x548C;&#x7BA1;&#x9053;&#x51C6;&#x5907;&#x597D;&#xFF0C;&#x5E76;&#x628A;&#x5BA2;&#x6237;&#x7AEF;&#x6CE8;&#x5165; <code>cmd</code> &#x5305;&#xFF08;<code>main.go</code>&#xFF09;&#xFF1A;</p>
+<pre><code class="lang-go"><span class="hljs-keyword">func</span> main() {
+    <span class="hljs-keyword">go</span> processSignals()
 
-<span class="hljs-keyword">import</span> (
-  ...
-
-    <span class="hljs-string">&quot;github.com/hitzhangjie/tinydbg/cmds&quot;</span>
-    <span class="hljs-string">&quot;github.com/hitzhangjie/tinydbg/pkg/logflags&quot;</span>
-    <span class="hljs-string">&quot;github.com/hitzhangjie/tinydbg/pkg/version&quot;</span>
-)
-
-<span class="hljs-comment">// Build is the git sha of this binaries build.</span>
-<span class="hljs-comment">//</span>
-<span class="hljs-comment">// note: we can pass -ldflags &quot;-X main.Build=v0.0.1&quot; to set the build version when building.</span>
-<span class="hljs-keyword">var</span> Build <span class="hljs-keyword">string</span> = <span class="hljs-string">&quot;v0.0.1&quot;</span>
-
-<span class="hljs-keyword">func</span> main() {
-    <span class="hljs-comment">// current demo only supports linux/amd64</span>
-    <span class="hljs-keyword">if</span> runtime.GOOS != <span class="hljs-string">&quot;linux&quot;</span> || runtime.GOARCH != <span class="hljs-string">&quot;amd64&quot;</span> {
-        fmt.Fprintf(os.Stderr, <span class="hljs-string">&quot;WARNING: tinydbg only supports linux/amd64&quot;</span>)
+    <span class="hljs-comment">// ch9.2.16&#xFF1A;&#x672C;&#x5730;&#x6A21;&#x5F0F;&#x4E5F;&#x7ECF;&#x8FDB;&#x7A0B;&#x5185; RPC &#x4E0E;&#x670D;&#x52A1;&#x7AEF;&#x901A;&#x4FE1;&#x2014;&#x2014;</span>
+    <span class="hljs-comment">// &#x524D;&#x540E;&#x7AEF;&#x5206;&#x79BB;&#x7684;&#x67B6;&#x6784;&#x8FB9;&#x754C;&#x5728;&#x4F20;&#x8F93;&#x5C42;&#xFF0C;&#x800C;&#x975E;&#x8FDB;&#x7A0B;&#x8FB9;&#x754C;</span>
+    dbg := debugger.New()
+    client, err := service.WireLocal(dbg)
+    <span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> {
+        fmt.Fprintf(os.Stderr, <span class="hljs-string">&quot;wire local: %v\n&quot;</span>, err)
         os.Exit(<span class="hljs-number">1</span>)
     }
+    cmd.Client = client
 
-    <span class="hljs-comment">// this build version will be dumped when generating the core file</span>
-    <span class="hljs-keyword">if</span> Build != <span class="hljs-string">&quot;&quot;</span> {
-        version.DelveVersion.Build = Build
-    }
-
-    <span class="hljs-comment">// if cgo used, pass &quot;-O0 -g&quot; to disable optimization and enable debugging symbols</span>
-    <span class="hljs-keyword">const</span> cgoCflagsEnv = <span class="hljs-string">&quot;CGO_CFLAGS&quot;</span>
-    <span class="hljs-keyword">if</span> os.Getenv(cgoCflagsEnv) == <span class="hljs-string">&quot;&quot;</span> {
-        os.Setenv(cgoCflagsEnv, <span class="hljs-string">&quot;-O0 -g&quot;</span>)
-    } <span class="hljs-keyword">else</span> {
-        logflags.WriteCgoFlagsWarning()
-    }
-
-    cmds.New().Execute()
+    <span class="hljs-comment">// &#x53E6;&#x5916;&#x6CE8;&#x5165; cmd.ServeHeadless&#xFF1A;headless &#x6A21;&#x5F0F;&#x7684;&#x670D;&#x52A1;&#x7AEF;&#x88C5;&#x914D;&#xFF08;&#x89C1; ch9.2.16&#xFF09;</span>
+    cmd.Execute()
 }
 </code></pre>
-<p>&#x65E2;&#x7136;&#x662F;spf13/cobra&#x7BA1;&#x7406;&#x7684;&#x547D;&#x4EE4;&#x884C;&#x7A0B;&#x5E8F;&#xFF0C;&#x90A3;&#x5B83;&#x7684;&#x5B50;&#x547D;&#x4EE4;&#x6CE8;&#x518C;&#x903B;&#x8F91;&#x662F;&#x5927;&#x540C;&#x5C0F;&#x5F02;&#x7684;&#xFF0C;&#x5B83;&#x5E94;&#x8BE5;&#x6709;&#x4E2A;&#x5BF9;&#x5E94;&#x7684;attach subcmd&#x3002;</p>
-<p>see: path-to/tinydbg/cmds/cmd_root.go</p>
-<pre><code class="lang-go"><span class="hljs-comment">// New returns an initialized command tree.</span>
-<span class="hljs-keyword">func</span> New() *cobra.Command {
-    <span class="hljs-comment">// Config setup and load.</span>
-    <span class="hljs-comment">//</span>
-    <span class="hljs-comment">// Delay reporting errors about configuration loading delayed until after the</span>
-    <span class="hljs-comment">// server is started so that the &quot;server listening at&quot; message is always</span>
-    <span class="hljs-comment">// the first thing emitted. Also, logflags hasn&apos;t been set up yet at this point.</span>
-    conf, loadConfErr = config.LoadConfig()
-    buildFlagsDefault := <span class="hljs-string">&quot;&quot;</span>
-
-    <span class="hljs-comment">// Main dlv root command.</span>
-    rootCommand = &amp;cobra.Command{
-        Use:   <span class="hljs-string">&quot;tinydbg&quot;</span>,
-        Short: <span class="hljs-string">&quot;tinydbg is a lightweight debugger trimmed from Delve (Dlv) for the Go programming language.&quot;</span>,
-        Long:  longDesc,
+<p>&#x4E09;&#x4E2A;&#x6CE8;&#x5165;&#x70B9;&#x5404;&#x89E3;&#x51B3;&#x4E00;&#x4EF6;&#x4E8B;&#xFF1A;<code>cmd.Client = client</code> &#x628A; <code>api.Client</code> &#x7684;&#x5B9E;&#x73B0;&#x4EA4;&#x7ED9;&#x547D;&#x4EE4;&#x5C42;&#xFF08;<code>cmd/client.go</code> &#x91CC;&#x53EA;&#x6709;&#x4E00;&#x4E2A; <code>var Client api.Client</code>&#xFF09;&#xFF1B;<code>cmd.ServeHeadless</code> &#x8BA9; <code>cmd</code> &#x4E0D;&#x5FC5; import &#x670D;&#x52A1;&#x7AEF;&#x5305;&#x5C31;&#x80FD;&#x5728; <code>--headless</code> &#x5206;&#x652F;&#x8D77;&#x670D;&#x52A1;&#xFF1B;<code>debugger.New()</code> &#x521B;&#x5EFA;&#x7684;&#x95E8;&#x9762;&#x6B64;&#x523B;&#x8FD8;&#x6CA1;&#x6709;&#x76EE;&#x6807;&#x8FDB;&#x7A0B;&#xFF0C;&#x76EE;&#x6807;&#x8FDB;&#x7A0B;&#x8981;&#x7B49; <code>Attach</code> &#x6216; <code>Launch</code> &#x4E4B;&#x540E;&#x624D;&#x6709;&#x3002;</p>
+<p><code>WireLocal</code> &#x53EA;&#x6709;&#x5341;&#x884C;&#xFF0C;&#x5B83;&#x628A;&quot;&#x76D1;&#x542C;/&#x8FDE;&#x63A5;&quot;&#x8FD9;&#x5BF9;&#x52A8;&#x4F5C;&#x5728;&#x8FDB;&#x7A0B;&#x5185;&#x7528; <code>net.Pipe</code> &#x6A21;&#x62DF;&#x51FA;&#x6765;&#xFF08;<code>pkg/service/wire.go</code>&#xFF09;&#xFF1A;</p>
+<pre><code class="lang-go"><span class="hljs-keyword">func</span> WireLocal(dbg *debugger.Debugger) (api.Client, error) {
+    ln, cli, err := NewListenerPipe()
+    <span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> {
+        <span class="hljs-keyword">return</span> <span class="hljs-literal">nil</span>, err
     }
-  ...
-  rootCommand.AddCommand(attachCommand)
-    rootCommand.AddCommand(connectCommand)
-  ...
+    server := rpc.NewServer(dbg)
+    <span class="hljs-keyword">go</span> rpc.Accept(server, ln)
+    <span class="hljs-keyword">return</span> rpc.NewClientFrom(rpc.NewJSONClient(cli)), <span class="hljs-literal">nil</span>
 }
 </code></pre>
-<p>&#x6211;&#x4EEC;&#x770B;&#x5230;&#x4E86;&#x8FD9;&#x91CC;&#x7684;attachCommand&#x7684;&#x6CE8;&#x518C;&#xFF0C;&#x5F53;&#x6267;&#x884C; <code>tinydbg attach</code> &#x65F6;&#x5B9E;&#x9645;&#x4E0A;&#x6267;&#x884C;&#x7684;&#x53E5;&#x5F0F;attachCommand.Run&#x65B9;&#x6CD5;&#x3002;</p>
-<p>see: path-to/tinydbg/cmds/cmd_attach.go</p>
-<pre><code class="lang-go"><span class="hljs-comment">// &apos;attach&apos; subcommand.</span>
-<span class="hljs-keyword">var</span> attachCommand = &amp;cobra.Command{
-    Use:   <span class="hljs-string">&quot;attach pid [executable]&quot;</span>,
-    Short: <span class="hljs-string">&quot;Attach to running process and begin debugging.&quot;</span>,
-    Long: <span class="hljs-string">`Attach to an already running process and begin debugging it.
+<p><code>NewListenerPipe</code> &#x7528; <code>net.Pipe()</code> &#x9020;&#x4E00;&#x5BF9;&#x540C;&#x6B65;&#x8FDE;&#x63A5;&#xFF0C;&#x518D;&#x5305;&#x4E00;&#x4E2A;&#x53EA;&#x80FD; <code>Accept</code> &#x4E00;&#x6B21;&#x7684; <code>listenerPipe</code>&#xFF1A;&#x670D;&#x52A1;&#x7AEF;&#x534F;&#x7A0B;&#x4ECE; <code>ln</code> &#x63A5;&#x53D7;&#x90A3;&#x6761;&#x552F;&#x4E00;&#x8FDE;&#x63A5;&#xFF0C;&#x5BA2;&#x6237;&#x7AEF;&#x62FF; <code>cli</code> &#x5EFA; JSON-RPC &#x5BA2;&#x6237;&#x7AEF;&#x3002;&#x6240;&#x4EE5; <code>cmd.Client</code> &#x4ECE;&#x4E00;&#x5F00;&#x59CB;&#x5C31;&#x662F; RPC &#x5BA2;&#x6237;&#x7AEF;&#xFF0C;attach &#x53EA;&#x662F;&#x8FD9;&#x6761;&#x7BA1;&#x9053;&#x4E0A;&#x7684;&#x7B2C;&#x4E00;&#x4E2A;&#x7528;&#x6237;&#x3002;</p>
+<h4 id="&#x547D;&#x4EE4;&#x5C42;&#xFF1A;attachcmd">&#x547D;&#x4EE4;&#x5C42;&#xFF1A;<code>attachCmd</code></h4>
+<p><code>cmd/attach.go</code> &#x4E00;&#x5171; 62 &#x884C;&#xFF0C;&#x547D;&#x4EE4;&#x5B9A;&#x4E49;&#x3001;<code>RunE</code>&#x3001;<code>PostRun</code>&#x3001;<code>init</code> &#x4E0E; <code>processExists</code> &#x90FD;&#x5728;&#x91CC;&#x9762;&#xFF1A;</p>
+<pre><code class="lang-go"><span class="hljs-keyword">var</span> attachCmd = &amp;cobra.Command{
+    Use:   <span class="hljs-string">&quot;attach &lt;pid&gt; [--waitfor]&quot;</span>,
+    Short: <span class="hljs-string">&quot;&#x8DDF;&#x8E2A;&#x6B63;&#x5728;&#x8FD0;&#x884C;&#x7684;&#x8FDB;&#x7A0B;&quot;</span>,
+    Long:  <span class="hljs-string">`&#x8DDF;&#x8E2A;&#x6B63;&#x5728;&#x8FD0;&#x884C;&#x7684;&#x8FDB;&#x7A0B;&#xFF08;--waitfor&#xFF1A;&#x7B49;&#x5F85;&#x76EE;&#x6807;&#x8FDB;&#x7A0B;&#x51FA;&#x73B0;&#x540E;&#x518D;&#x8DDF;&#x8E2A;&#xFF09;`</span>,
+    RunE: <span class="hljs-keyword">func</span>(cmd *cobra.Command, args []<span class="hljs-keyword">string</span>) error {
+        <span class="hljs-keyword">if</span> <span class="hljs-built_in">len</span>(args) != <span class="hljs-number">1</span> {
+            <span class="hljs-keyword">return</span> errors.New(<span class="hljs-string">&quot;&#x53C2;&#x6570;&#x9519;&#x8BEF;&quot;</span>)
+        }
+        pid, err := strconv.Atoi(args[<span class="hljs-number">0</span>])
+        <span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> {
+            <span class="hljs-keyword">return</span> fmt.Errorf(<span class="hljs-string">&quot;invalid pid %q: %v&quot;</span>, args[<span class="hljs-number">0</span>], err)
+        }
 
-This command will cause Delve to take control of an already running process, and
-begin a new debug session.  When exiting the debug session you will have the
-option to let the process continue or kill it.
-`</span>,
-    PersistentPreRunE: <span class="hljs-keyword">func</span>(cmd *cobra.Command, args []<span class="hljs-keyword">string</span>) error {
-        <span class="hljs-keyword">if</span> <span class="hljs-built_in">len</span>(args) == <span class="hljs-number">0</span> &amp;&amp; attachWaitFor == <span class="hljs-string">&quot;&quot;</span> {
-            <span class="hljs-keyword">return</span> errors.New(<span class="hljs-string">&quot;you must provide a PID&quot;</span>)
+        <span class="hljs-comment">// --waitfor&#xFF1A;&#x76EE;&#x6807;&#x8FDB;&#x7A0B;&#x53EF;&#x80FD;&#x5C1A;&#x672A;&#x542F;&#x52A8;&#xFF0C;&#x8F6E;&#x8BE2;&#x7B49;&#x5F85;&#x5176;&#x51FA;&#x73B0;&#xFF08;ch9.2.12&#xFF09;</span>
+        <span class="hljs-keyword">if</span> waitfor, _ := cmd.Flags().GetBool(<span class="hljs-string">&quot;waitfor&quot;</span>); waitfor {
+            fmt.Printf(<span class="hljs-string">&quot;waiting for process %d to appear...\n&quot;</span>, pid)
+            <span class="hljs-keyword">for</span> !processExists(pid) {
+                time.Sleep(<span class="hljs-number">100</span> * time.Millisecond)
+            }
+        }
+
+        <span class="hljs-comment">// attach &#x5230;&#x8FD0;&#x884C;&#x4E2D;&#x7684;&#x8FDB;&#x7A0B;&#x53CA;&#x5176;&#x5168;&#x90E8;&#x7EBF;&#x7A0B;&#xFF0C;&#x7B49;&#x5F85;&#x5176;&#x56E0; SIGSTOP &#x800C;&#x505C;&#x6B62;</span>
+        tids, err := Client.Attach(pid)
+        <span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> {
+            <span class="hljs-keyword">return</span> err
+        }
+        fmt.Printf(<span class="hljs-string">&quot;process %d attached, stopped by SIGSTOP\n&quot;</span>, pid)
+        <span class="hljs-keyword">for</span> _, tid := <span class="hljs-keyword">range</span> tids {
+            fmt.Printf(<span class="hljs-string">&quot;thread %d attached\n&quot;</span>, tid)
         }
         <span class="hljs-keyword">return</span> <span class="hljs-literal">nil</span>
     },
-    Run: attachCmd,
-    ValidArgsFunction: <span class="hljs-keyword">func</span>(cmd *cobra.Command, args []<span class="hljs-keyword">string</span>, toComplete <span class="hljs-keyword">string</span>) ([]<span class="hljs-keyword">string</span>, cobra.ShellCompDirective) {
-        <span class="hljs-keyword">if</span> <span class="hljs-built_in">len</span>(args) != <span class="hljs-number">1</span> {
-            <span class="hljs-keyword">return</span> <span class="hljs-literal">nil</span>, cobra.ShellCompDirectiveNoFileComp
-        }
-        <span class="hljs-keyword">return</span> <span class="hljs-literal">nil</span>, cobra.ShellCompDirectiveDefault
+    PostRun: <span class="hljs-keyword">func</span>(cmd *cobra.Command, args []<span class="hljs-keyword">string</span>) {
+        <span class="hljs-comment">// &#x4F1A;&#x8BDD;&#x9000;&#x51FA;&#xFF08;&#x542B; --init &#x6279;&#x91CF;&#x56DE;&#x653E;&#x7ED3;&#x675F;&#xFF09;&#x65F6;&#x7EDF;&#x4E00;&#x5584;&#x540E;&#xFF0C;&#x89C1; session.go</span>
+        startDebugSession(cmd)
     },
 }
+</code></pre>
+<p>&#x51E0;&#x4E2A;&#x7EC6;&#x8282;&#xFF1A;&#x53C2;&#x6570;&#x6821;&#x9A8C;&#x5199;&#x5728; <code>RunE</code> &#x91CC;&#x800C;&#x4E0D;&#x662F; <code>Args</code> &#x5B57;&#x6BB5;&#x91CC;&#xFF0C;&#x6240;&#x4EE5;&#x9519;&#x8BEF;&#x4FE1;&#x606F;&#x662F;&#x4E2D;&#x6587;&#x7684;&quot;&#x53C2;&#x6570;&#x9519;&#x8BEF;&quot;&#xFF1B;<code>processExists</code> &#x662F; <code>syscall.Kill(pid, 0) == nil</code>&#xFF08;&#x4FE1;&#x53F7; 0 &#x4E0D;&#x6295;&#x9012;&#xFF0C;&#x53EA;&#x505A;&#x5B58;&#x5728;&#x6027;&#x4E0E;&#x6743;&#x9650;&#x68C0;&#x67E5;&#xFF09;&#x3002;<code>Client.Attach(pid)</code> &#x8FD4;&#x56DE; <code>[]int</code>&#x2014;&#x2014;<strong>&#x5168;&#x90E8;</strong>&#x88AB;&#x8DDF;&#x8E2A;&#x5230;&#x7684;&#x7EBF;&#x7A0B; id&#xFF0C;&#x7B7E;&#x540D;&#x4ECE;&#x65E9;&#x671F;&#x7248;&#x672C;&#x7684; <code>error</code> &#x53D8;&#x6210; <code>([]int, error)</code>&#xFF0C;&#x5C31;&#x662F; 6.18.1 all-stop &#x6539;&#x9020;&#x7684;&#x7ED3;&#x679C;&#x3002;<code>PostRun</code> &#x53EA;&#x5728; <code>RunE</code> &#x8FD4;&#x56DE; nil &#x4E4B;&#x540E;&#x6267;&#x884C;&#xFF0C;attach &#x5931;&#x8D25;&#x4E0D;&#x4F1A;&#x8FDB;&#x4F1A;&#x8BDD;&#x3002;</p>
+<h4 id="&#x4E00;&#x6B21;-rpc-&#x5F80;&#x8FD4;">&#x4E00;&#x6B21; RPC &#x5F80;&#x8FD4;</h4>
+<p>&#x5951;&#x7EA6;&#x65B9;&#x6CD5;&#x53EA;&#x6709;&#x4E00;&#x4E2A;&#x7B7E;&#x540D;&#xFF08;<code>pkg/service/api/client.go</code>&#xFF09;&#xFF1A;<code>Attach(pid int) ([]int, error)</code>&#x2014;&#x2014;&#x8FD4;&#x56DE;&#x7684;&#x662F;&#x5168;&#x90E8;&#x88AB;&#x8DDF;&#x8E2A;&#x5230;&#x7684;&#x7EBF;&#x7A0B; id&#x3002;&#x5982;&#x679C;&#x5728;&#x8FD9;&#x4E00;&#x7248;&#x7684; <code>pkg/service/rpc/client.go</code> &#x91CC;&#x641C;&#x7D22; <code>Attach</code>&#xFF0C;&#x4F1A;&#x770B;&#x5230;&#x5B83;&#x662F;&#x5B9E;&#x5B9E;&#x5728;&#x5728;&#x7684; RPC &#x8C03;&#x7528;&#xFF1A;</p>
+<pre><code class="lang-go"><span class="hljs-comment">// Attach &#x8DDF;&#x8E2A;&#x4E00;&#x4E2A;&#x6B63;&#x5728;&#x8FD0;&#x884C;&#x7684;&#x8FDB;&#x7A0B;</span>
+<span class="hljs-keyword">func</span> (c *Client) Attach(pid <span class="hljs-keyword">int</span>) ([]<span class="hljs-keyword">int</span>, error) {
+    <span class="hljs-keyword">var</span> reply AttachReply
+    err := c.c.Call(<span class="hljs-string">&quot;Debugger.Attach&quot;</span>, &amp;AttachArgs{Pid: pid}, &amp;reply)
+    <span class="hljs-keyword">return</span> reply.Tids, err
+}
+</code></pre>
+<p>&#x670D;&#x52A1;&#x7AEF;&#x7531; <code>rpc.NewServer</code> &#x7528; <code>RegisterName(&quot;Debugger&quot;, &amp;serverImpl{dbg: dbg})</code> &#x6CE8;&#x518C;&#xFF0C;<code>net/rpc</code> &#x9760;&#x53CD;&#x5C04;&#x5206;&#x6D3E;&#xFF1B;&#x65B9;&#x6CD5;&#x662F;&#x6807;&#x51C6;&#x5F62;&#x72B6;&#x2014;&#x2014;&#x4E24;&#x4E2A;&#x6307;&#x9488;&#x53C2;&#x6570;&#x3001;&#x8FD4;&#x56DE;&#x4E00;&#x4E2A; <code>error</code>&#xFF1A;</p>
+<pre><code class="lang-go"><span class="hljs-comment">// Attach &#x8DDF;&#x8E2A;&#x4E00;&#x4E2A;&#x6B63;&#x5728;&#x8FD0;&#x884C;&#x7684;&#x8FDB;&#x7A0B;</span>
+<span class="hljs-keyword">func</span> (s *serverImpl) Attach(args *AttachArgs, reply *AttachReply) error {
+    tids, err := s.dbg.Attach(args.Pid)
+    reply.Tids = tids
+    <span class="hljs-keyword">return</span> err
+}
+</code></pre>
+<p>&#x95E8;&#x9762;&#x628A;&#x8BF7;&#x6C42;&#x8F6C;&#x7ED9;&#x76EE;&#x6807;&#x5C42;&#xFF0C;&#x5E76;&#x5728;&#x6210;&#x529F;&#x540E;&#x628A; <code>proc.Target</code> &#x8BB0;&#x4E0B;&#x6765;&#xFF0C;&#x540E;&#x7EED;&#x6240;&#x6709;&#x7B26;&#x53F7;&#x7EA7;&#x547D;&#x4EE4;&#x90FD;&#x901A;&#x8FC7;&#x5B83;&#x8BBF;&#x95EE; tracee&#xFF08;<code>pkg/service/debugger/debugger.go</code>&#xFF09;&#xFF1A;</p>
+<pre><code class="lang-go"><span class="hljs-comment">// Attach &#x8DDF;&#x8E2A;&#x4E00;&#x4E2A;&#x6B63;&#x5728;&#x8FD0;&#x884C;&#x7684;&#x8FDB;&#x7A0B;&#xFF0C;&#x8FD4;&#x56DE;&#x8DDF;&#x8E2A;&#x5230;&#x7684;&#x5168;&#x90E8;&#x7EBF;&#x7A0B; id</span>
+<span class="hljs-keyword">func</span> (d *Debugger) Attach(pid <span class="hljs-keyword">int</span>) ([]<span class="hljs-keyword">int</span>, error) {
+    dbp, err := target.AttachTargetProcess(pid)
+    <span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> {
+        <span class="hljs-keyword">return</span> <span class="hljs-literal">nil</span>, err
+    }
+    d.t, err = proc.NewTarget(dbp)
+    <span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> {
+        <span class="hljs-keyword">return</span> <span class="hljs-literal">nil</span>, err
+    }
 
-...
+    tids := []<span class="hljs-keyword">int</span>{}
+    <span class="hljs-keyword">for</span> tid := <span class="hljs-keyword">range</span> dbp.Threads {
+        tids = <span class="hljs-built_in">append</span>(tids, tid)
+    }
+    sort.Ints(tids)
+    <span class="hljs-keyword">return</span> tids, <span class="hljs-literal">nil</span>
+}
+</code></pre>
+<p>&#x6CE8;&#x610F;&#x8FD9;&#x91CC;&#x7684;&#x4E24;&#x6B65;&#xFF1A;<code>AttachTargetProcess</code> &#x53EA;&#x8D1F;&#x8D23;&quot;&#x628A;&#x8FDB;&#x7A0B;&#x505C;&#x4E0B;&#x6765;&quot;&#xFF0C;<code>proc.NewTarget</code> &#x624D;&#x5EFA;&#x7ACB;&#x7B26;&#x53F7;&#x5C42;&#x3002;&#x4E24;&#x8005;&#x90FD;&#x6210;&#x529F;&#xFF0C;<code>Attach</code> &#x624D;&#x7B97;&#x6210;&#x529F;&#x2014;&#x2014;&#x8FD9;&#x6B63;&#x662F;&#x7B26;&#x53F7;&#x7EA7;&#x8C03;&#x8BD5;&#x5668;&#x4E0E;&#x6307;&#x4EE4;&#x7EA7;&#x8C03;&#x8BD5;&#x5668;&#x5BF9; attach &#x7684;&#x4E0D;&#x540C;&#x8981;&#x6C42;&#x3002;</p>
+<p>&#x4E8E;&#x662F;&#x53EF;&#x4EE5;&#x6B63;&#x9762;&#x56DE;&#x7B54;&#x90A3;&#x4E2A;&#x5BB9;&#x6613;&#x88AB;&#x5199;&#x9519;&#x7684;&#x95EE;&#x9898;&#xFF1A;<strong>attach &#x6D89;&#x53CA; RPC</strong>&#x3002;&#x672C;&#x5730;&#x6A21;&#x5F0F;&#x4E0B;&#x5B83;&#x662F; <code>net.Pipe</code> &#x4E0A;&#x7684;&#x4E00;&#x6B21; JSON-RPC &#x8C03;&#x7528;&#xFF0C;headless &#x6A21;&#x5F0F;&#x4E0B;&#x662F; TCP &#x4E0A;&#x7684;&#x4E00;&#x6B21; JSON-RPC &#x8C03;&#x7528;&#xFF0C;&#x7F16;&#x7801;&#x3001;&#x65B9;&#x6CD5;&#x540D;&#x3001;&#x6D88;&#x606F;&#x5BF9;&#x5B8C;&#x5168;&#x76F8;&#x540C;&#x3002;&#x65E9;&#x671F;&#x4E66;&#x7A3F;&quot;attach &#x4E0D;&#x6D89;&#x53CA; RPC&#x3001;&#x4E0D;&#x8981;&#x53BB; client &#x91CC;&#x627E; Attach&quot;&#x7684;&#x7ED3;&#x8BBA;&#x662F;&#x9519;&#x7684;&#xFF0C;&#x90A3;&#x53CD;&#x6620;&#x7684;&#x662F;&#x53E6;&#x4E00;&#x4E2A;&#x5B9E;&#x73B0;&#xFF08;&#x670D;&#x52A1;&#x7AEF;&#x5728;&#x542F;&#x52A8;&#x65F6;&#x6309;&#x914D;&#x7F6E; attach &#x597D;&#xFF09;&#x3002;&#x5728; <code>godbgv2</code> &#x91CC;&#xFF0C;<code>Client.Attach</code> &#x5C31;&#x662F;&#x8FD9;&#x6761;&#x94FE;&#x8DEF;&#x7684;&#x8D77;&#x70B9;&#x3002;</p>
+<h4 id="&#x76EE;&#x6807;&#x5C42;&#xFF1A;ptraceattach-&#x4E0E;&#x5FAA;&#x73AF;&#x7B49;&#x5F85;-sigstop">&#x76EE;&#x6807;&#x5C42;&#xFF1A;<code>PTRACE_ATTACH</code> &#x4E0E;&#x5FAA;&#x73AF;&#x7B49;&#x5F85; SIGSTOP</h4>
+<p>&#x76EE;&#x6807;&#x5C42;&#x5148;&#x6784;&#x9020; <code>DebuggedProcess</code>&#xFF08;<code>Kind</code> &#x8BB0;&#x4E3A; <code>ATTACH</code>&#xFF0C;&#x8FD9;&#x5F20;&quot;&#x8EAB;&#x4EFD;&#x8BC1;&quot;&#x51B3;&#x5B9A;&#x9000;&#x51FA;&#x65F6; detach &#x8FD8;&#x662F; kill&#xFF09;&#xFF0C;&#x518D;&#x4F9D;&#x6B21; attach&#x3001;&#x8BFB; <code>/proc</code>&#x3001;&#x679A;&#x4E3E;&#x7EBF;&#x7A0B;&#xFF08;<code>pkg/target/process.go</code>&#xFF09;&#xFF1A;</p>
+<pre><code class="lang-go"><span class="hljs-comment">// AttachTargetProcess attach &#x5230;&#x4E00;&#x4E2A;&#x6B63;&#x5728;&#x8FD0;&#x884C;&#x7684;&#x8FDB;&#x7A0B;&#x53CA;&#x5176;&#x5168;&#x90E8;&#x7EBF;&#x7A0B;&#x3002;</span>
+<span class="hljs-keyword">func</span> AttachTargetProcess(pid <span class="hljs-keyword">int</span>) (p *DebuggedProcess, err error) {
+    p = &amp;DebuggedProcess{<span class="hljs-comment">/* &#x7701;&#x7565;&#xFF1A;&#x6620;&#x5C04;&#x4E0E; ptrace &#x8BF7;&#x6C42;&#x901A;&#x9053;&#x7684;&#x521D;&#x59CB;&#x5316; */</span> Kind: ATTACH}
 
-<span class="hljs-keyword">func</span> attachCmd(_ *cobra.Command, args []<span class="hljs-keyword">string</span>) {
-    <span class="hljs-keyword">var</span> pid <span class="hljs-keyword">int</span>
-    <span class="hljs-keyword">if</span> <span class="hljs-built_in">len</span>(args) &gt; <span class="hljs-number">0</span> {
-        <span class="hljs-keyword">var</span> err error
-        pid, err = strconv.Atoi(args[<span class="hljs-number">0</span>])
+    <span class="hljs-keyword">if</span> p.Process, err = os.FindProcess(pid); err != <span class="hljs-literal">nil</span> {
+        <span class="hljs-keyword">return</span> <span class="hljs-literal">nil</span>, err
+    }
+    <span class="hljs-comment">// attach &#x6210;&#x529F;&#x540E;&#x8BFB; /proc/pid/{comm,cmdline}&#xFF0C;&#x518D;&#x679A;&#x4E3E;&#x5176;&#x4F59;&#x7EBF;&#x7A0B;</span>
+    <span class="hljs-keyword">if</span> err := p.attach(pid); err != <span class="hljs-literal">nil</span> {
+        <span class="hljs-keyword">return</span> <span class="hljs-literal">nil</span>, err
+    }
+    <span class="hljs-keyword">if</span> err := p.initialize(); err != <span class="hljs-literal">nil</span> {
+        <span class="hljs-keyword">return</span> <span class="hljs-literal">nil</span>, err
+    }
+    <span class="hljs-keyword">if</span> err := p.updateThreadList(); err != <span class="hljs-literal">nil</span> {
+        <span class="hljs-keyword">return</span> <span class="hljs-literal">nil</span>, err
+    }
+    p.currentThread = p.Threads[p.Process.Pid]
+    <span class="hljs-keyword">return</span> p, <span class="hljs-literal">nil</span>
+}
+</code></pre>
+<p><code>os.FindProcess</code> &#x5728; Unix &#x4E0A;&#x6C38;&#x8FDC;&#x6210;&#x529F;&#xFF0C;&#x771F;&#x6B63;&#x7684;&#x5B58;&#x5728;&#x6027;&#x6821;&#x9A8C;&#x5728; <code>attach</code> &#x91CC;&#x7528; <code>checkPid</code>&#xFF08;<code>kill -s 0</code>&#xFF09;&#x505A;&#x3002;&#x63A5;&#x7740;&#x662F;&#x672C;&#x8282;&#x6700;&#x8BE5;&#x9010;&#x884C;&#x8BFB;&#x7684;&#x51FD;&#x6570;&#xFF1A;</p>
+<pre><code class="lang-go"><span class="hljs-keyword">func</span> (p *DebuggedProcess) attach(pid <span class="hljs-keyword">int</span>) error {
+    <span class="hljs-comment">// &#x7701;&#x7565;&#xFF1A;checkPid &#x6821;&#x9A8C;&#xFF1B;PTRACE_ATTACH &#x7ECF; ExecPtrace &#x5728;&#x56FA;&#x5B9A; tracer &#x7EBF;&#x7A0B;&#x4E0A;&#x53D1;&#x51FA;</span>
+    err := p.ExecPtrace(<span class="hljs-keyword">func</span>() error { <span class="hljs-keyword">return</span> syscall.PtraceAttach(pid) })
+    <span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> {
+        <span class="hljs-keyword">return</span> fmt.Errorf(<span class="hljs-string">&quot;process %d attached error: %v&quot;</span>, pid, err)
+    }
+
+    <span class="hljs-comment">// &#x5FAA;&#x73AF; wait &#x76F4;&#x5230;&#x6536;&#x5230; attach &#x4EA7;&#x751F;&#x7684; SIGSTOP</span>
+    <span class="hljs-keyword">for</span> {
+        _, status, err := p.wait(pid, syscall.WSTOPPED)
         <span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> {
-            fmt.Fprintf(os.Stderr, <span class="hljs-string">&quot;Invalid pid: %s\n&quot;</span>, args[<span class="hljs-number">0</span>])
-            os.Exit(<span class="hljs-number">1</span>)
+            <span class="hljs-keyword">return</span> fmt.Errorf(<span class="hljs-string">&quot;process %d waited error: %v&quot;</span>, pid, err)
         }
-        args = args[<span class="hljs-number">1</span>:]
-    }
-    os.Exit(execute(pid, args, conf, <span class="hljs-string">&quot;&quot;</span>, debugger.ExecutingOther, args, buildFlags))
-}
-</code></pre>
-<p>&#x8FD9;&#x91CC; <code>attachCommand.Run()</code> -&gt; <code>attachCmd(...)</code> -&gt; <code>execute(pid, args, conf, ....)</code> &#xFF0C;&#x8C03;&#x8BD5;&#x5668;&#x524D;&#x7AEF;&#x7528;&#x4E8E;&#x524D;&#x540E;&#x7AEF;&#x901A;&#x4FE1;&#x7684;RPC client&#x5728;execute&#x4E2D;&#x8FDB;&#x884C;&#x521D;&#x59CB;&#x5316;&#xFF0C;&#x5E76;&#x5B8C;&#x6210;&#x5BF9;server&#x7684;&#x8C03;&#x7528;&#x3002;</p>
-<p>ps&#xFF1A;&#x5728;9.1 &#x67B6;&#x6784;&#x8BBE;&#x8BA1;&#x4E2D;Service&#x5C42;&#x8BBE;&#x8BA1;&#x65F6;&#xFF0C;&#x6211;&#x4EEC;&#x63D0;&#x5230;&#x8FC7;&#xFF0C;&#x5BF9;&#x4E8E;&#x672C;&#x5730;&#x8C03;&#x8BD5;&#x5176;&#x5B9E;&#x662F;&#x901A;&#x8FC7; preConnectedListener+net.Pipe &#x6765;&#x6A21;&#x62DF;&#x771F;&#x5B9E;&#x4E86;&#x7F51;&#x7EDC;&#x8FDE;&#x63A5;&#x901A;&#x4FE1;&#x8FC7;&#x7A0B;&#x3002;&#x672C;&#x8D28;&#x4E0A;&#x8FD8;&#x662F;&#x6309;&#x7167;C/S&#x67B6;&#x6784;&#x8FDB;&#x884C;&#x8BF7;&#x6C42;&#x3001;&#x5904;&#x7406;&#x7684;&#x3002;</p>
-<h4 id="attach&#x64CD;&#x4F5C;&#x524D;&#x540E;&#x7AEF;&#x626E;&#x6F14;&#x7684;&#x804C;&#x8D23;">attach&#x64CD;&#x4F5C;&#x524D;&#x540E;&#x7AEF;&#x626E;&#x6F14;&#x7684;&#x804C;&#x8D23;</h4>
-<p>&#x6267;&#x884C;&#x5230;execute&#x65B9;&#x6CD5;&#x65F6;&#xFF0C;&#x624D;&#x5F00;&#x59CB;&#x4F53;&#x73B0;&#x51FA;&#x524D;&#x540E;&#x7AEF;&#x5206;&#x79BB;&#x5F0F;&#x67B6;&#x6784;&#x4E0B;&#x524D;&#x540E;&#x7AEF;&#x7684;&#x4E0D;&#x540C;&#x804C;&#x8D23;&#x3002;&#x5BF9;&#x4E8E;&#x672C;&#x5730;&#x8C03;&#x8BD5;&#x6A21;&#x5F0F;&#xFF0C;execute&#x65B9;&#x6CD5;&#x4E2D;&#x65E2;&#x6709;&#x521D;&#x59CB;&#x5316;&#x524D;&#x7AEF;JSON-RPC client&#x3001;&#x8C03;&#x8BD5;&#x4F1A;&#x8BDD;&#x7684;&#x903B;&#x8F91;&#xFF0C;&#x4E5F;&#x6709;&#x521D;&#x59CB;&#x5316;&#x540E;&#x7AEF;&#x7F51;&#x7EDC;IO&#x548C;debugger&#x6838;&#x5FC3;&#x529F;&#x80FD;&#x7684;&#x903B;&#x8F91;&#x3002;&#x5728;&#x8FDC;&#x7A0B;&#x8C03;&#x8BD5;&#x6A21;&#x5F0F;&#x4E0B;&#xFF0C;execute&#x65B9;&#x6CD5;&#x4E3B;&#x8981;&#x662F;&#x540E;&#x7AEF;&#x7F51;&#x7EDC;IO&#x548C;debugger&#x6838;&#x5FC3;&#x529F;&#x80FD;&#x521D;&#x59CB;&#x5316;&#xFF0C;&#x524D;&#x7AEF;&#x521D;&#x59CB;&#x5316;&#x8981;&#x901A;&#x8FC7;connect&#x64CD;&#x4F5C;&#x6765;&#x5B8C;&#x6210;&#xFF0C;&#x521D;&#x59CB;&#x5316;JSON-RPC client&#x548C;&#x8C03;&#x8BD5;&#x4F1A;&#x8BDD;&#x3002;</p>
-<p>&#x8C03;&#x8BD5;&#x4F1A;&#x8BDD;&#x7684;&#x521D;&#x59CB;&#x5316;&#x4EE5;&#x53CA;&#x5DE5;&#x4F5C;&#x5DE5;&#x7A0B;&#xFF0C;&#x6211;&#x4EEC;&#x524D;&#x4E00;&#x8282;&#x4ECB;&#x7ECD;&#x8FC7;&#x4E86;&#x3002;&#x8FD9;&#x4E2A;&#x5C0F;&#x8282;&#xFF0C;&#x6211;&#x4EEC;&#x6765;&#x770B;&#x4E0B;attach&#x64CD;&#x4F5C;&#xFF0C;&#x4E0D;&#x7BA1;&#x662F;&#x672C;&#x5730;&#x8C03;&#x8BD5;&#x6A21;&#x5F0F;&#xFF0C;&#x8FD8;&#x662F;&#x8FDC;&#x7A0B;&#x8C03;&#x8BD5;&#x6A21;&#x5F0F;&#xFF0C;&#x5176;&#x5B9E;&#x5728;&#x5DF2;&#x7ECF;&#x4ECB;&#x7ECD;&#x4E86;&#x8C03;&#x8BD5;&#x4F1A;&#x8BDD;&#x7684;&#x57FA;&#x7840;&#x4E0A;&#xFF0C;&#x6211;&#x4EEC;&#x53EA;&#x9700;&#x8981;&#x5173;&#x5FC3;attach&#x64CD;&#x4F5C;&#x6D89;&#x53CA;&#x5230;&#x7684;&#x8C03;&#x8BD5;&#x5668;&#x540E;&#x7AEF;&#x7684;debugger&#x6838;&#x5FC3;&#x529F;&#x80FD;&#x521D;&#x59CB;&#x5316;&#x5373;&#x53EF;&#x3002;</p>
-<p>&#x5B9E;&#x9645;&#x4E0A;&#xFF0C;&#x5982;&#x679C;&#x662F;&#x8FDC;&#x7A0B;&#x8C03;&#x8BD5;&#x6A21;&#x5F0F;&#xFF0C;attach&#x64CD;&#x4F5C;&#x5176;&#x5B9E;&#x4E3B;&#x8981;&#x662F;&#x8C03;&#x8BD5;&#x5668;&#x540E;&#x7AEF;&#x7684;&#x64CD;&#x4F5C;&#xFF0C;&#x57FA;&#x672C;&#x6CA1;&#x524D;&#x7AEF;&#x4EC0;&#x4E48;&#x4E8B;&#xFF0C;attach&#x64CD;&#x4F5C;&#x5E76;&#x4E0D;&#x9700;&#x8981;&#x524D;&#x7AEF;&#x53D1;JSON-RPC&#x8BF7;&#x6C42;&#xFF0C;&#x53EA;&#x9700;&#x8981;&#x540E;&#x7AEF;&#x505A;&#x4E0B;&#x7F51;&#x7EDC;IO&#x521D;&#x59CB;&#x5316;&#x3001;debugger&#x521D;&#x59CB;&#x5316;&#xFF0C;&#x7136;&#x540E;&#x8BA9;debugger attach&#x5230;&#x76EE;&#x6807;&#x8FDB;&#x7A0B;&#x5C31;&#x7B97;&#x7ED3;&#x675F;&#x4E86;&#x3002;&#x5982;&#x679C;&#x662F;&#x672C;&#x5730;&#x8C03;&#x8BD5;&#x6A21;&#x5F0F;&#xFF0C;&#x5728;&#x8C03;&#x8BD5;&#x5668;&#x540E;&#x7AEF;&#x5B8C;&#x6210;&#x4E0A;&#x8FF0;&#x521D;&#x59CB;&#x5316;&#x4E4B;&#x540E;&#xFF0C;&#x8C03;&#x8BD5;&#x5668;&#x524D;&#x7AEF;&#x5EFA;&#x7ACB;&#x4E2A;&#x8C03;&#x8BD5;&#x4F1A;&#x8BDD;&#x5C31;&#x7B97;&#x51C6;&#x5907;&#x5C31;&#x7EEA;&#x4E86;&#xFF0C;&#x540E;&#x7EED;&#x4E0E;&#x540E;&#x7AEF;&#x7684;&#x901A;&#x4FE1;&#x901A;&#x8FC7;net.Pipe&#x3002;</p>
-<p>see: path-to/tinydbg/cmds/cmd_root.go</p>
-<pre><code class="lang-go"><span class="hljs-keyword">func</span> execute(attachPid <span class="hljs-keyword">int</span>, processArgs []<span class="hljs-keyword">string</span>, conf *config.Config, coreFile <span class="hljs-keyword">string</span>, kind debugger.ExecuteKind, dlvArgs []<span class="hljs-keyword">string</span>, buildFlags <span class="hljs-keyword">string</span>) <span class="hljs-keyword">int</span> {
-      ...
-
-    <span class="hljs-keyword">var</span> listener net.Listener
-    <span class="hljs-keyword">var</span> clientConn net.Conn
-    <span class="hljs-keyword">if</span> headless {
-        listener, err = netListen(addr)               <span class="hljs-comment">// remote debug mode via TCP network</span>
-    } <span class="hljs-keyword">else</span> {
-        listener, clientConn = service.ListenerPipe() <span class="hljs-comment">// local debug mode via net.Pipe</span>
-    }
-
-    ...
-
-    <span class="hljs-comment">// debugger backend: create and start a debugger server</span>
-    server := rpccommon.NewServer(&amp;service.Config{
-        Listener:       listener,
-        ProcessArgs:    processArgs,
-        AcceptMulti:    acceptMulti,
-        DisconnectChan: disconnectChan,
-        Debugger: debugger.Config{
-            AttachPid:             attachPid,
-            &#x3002;&#x3002;&#x3002;
-        },
-    })
-
-    <span class="hljs-keyword">if</span> err := server.Run(); err != <span class="hljs-literal">nil</span> {
-        &#x3002;&#x3002;&#x3002;
-    }
-      ...
-
-    <span class="hljs-comment">// debugger frontend: connect to debugger server and init debug session</span>
-    <span class="hljs-keyword">return</span> connect(listener.Addr().String(), clientConn, conf)
-}
-</code></pre>
-<h4 id="&#x8C03;&#x8BD5;&#x5668;&#x540E;&#x7AEF;&#x521D;&#x59CB;&#x5316;&#x5E76;&#x63A5;&#x53D7;&#x8BF7;&#x6C42;">&#x8C03;&#x8BD5;&#x5668;&#x540E;&#x7AEF;&#x521D;&#x59CB;&#x5316;&#x5E76;&#x63A5;&#x53D7;&#x8BF7;&#x6C42;</h4>
-<p>&#x8C03;&#x8BD5;&#x5668;&#x540E;&#x7AEF;&#x542F;&#x52A8;&#xFF0C;&#x7F51;&#x7EDC;&#x521D;&#x59CB;&#x5316;&#x65B9;&#x5F0F;&#x6709;&#x4E24;&#x79CD;&#x65B9;&#x5F0F;&#xFF1A;
-1&#x3001;&#x4E00;&#x79CD;&#x662F;&#x901A;&#x8FC7;--headless&#x6A21;&#x5F0F;&#x542F;&#x52A8;&#xFF0C;net.Listen&#x521B;&#x5EFA;&#x4E00;&#x4E2A;TCPListener or UnixListener&#xFF0C;&#x7136;&#x540E;&#x7B49;&#x5F85;&#x5165;&#x8FDE;&#x63A5;&#x8BF7;&#x6C42;&#xFF1B;
-2&#x3001;&#x4E00;&#x79CD;&#x662F;&#x672C;&#x5730;&#x6A21;&#x5F0F;&#x542F;&#x52A8;&#xFF0C;&#x901A;&#x8FC7;preConnectedListener+net.Pipe&#xFF0C;&#x6765;&#x6A21;&#x62DF;&#x7F51;&#x7EDC;&#x76D1;&#x542C;&#x3001;&#x8FDE;&#x63A5;&#x64CD;&#x4F5C;&#xFF1B;</p>
-<p>see: path-to/tinydbg/cmds/cmd_root.go</p>
-<pre><code class="lang-go"><span class="hljs-keyword">func</span> execute(attachPid <span class="hljs-keyword">int</span>, processArgs []<span class="hljs-keyword">string</span>, conf *config.Config, coreFile <span class="hljs-keyword">string</span>, kind debugger.ExecuteKind, dlvArgs []<span class="hljs-keyword">string</span>, buildFlags <span class="hljs-keyword">string</span>) <span class="hljs-keyword">int</span> {
-      ...
-    <span class="hljs-keyword">var</span> listener net.Listener
-    <span class="hljs-keyword">if</span> headless {
-        listener, err = netListen(addr)               <span class="hljs-comment">// remote debug mode via TCP network</span>
-    } <span class="hljs-keyword">else</span> {
-        listener, clientConn = service.ListenerPipe() <span class="hljs-comment">// local debug mode via net.Pipe</span>
-    }
-      ...
-
-    <span class="hljs-comment">// debugger backend: create and start a debugger server</span>
-    server := rpccommon.NewServer(&amp;service.Config{
-        Listener:       listener,
-        ProcessArgs:    processArgs,
-        AcceptMulti:    acceptMulti,
-        DisconnectChan: disconnectChan,
-        Debugger: debugger.Config{
-            AttachPid:             attachPid,
-            ...
-        },
-    })
-
-    <span class="hljs-comment">// debugger backend: run the server</span>
-    <span class="hljs-keyword">if</span> err := server.Run(); err != <span class="hljs-literal">nil</span> {
-        ...
-    }
-
-    ...
-}
-</code></pre>
-<p>&#x5728; <code>server.Run()</code> &#x4E2D;&#x5F00;&#x59CB;&#x6267;&#x884C;&#x540E;&#xFF0C;&#x4F1A;&#x521B;&#x5EFA;&#x4E00;&#x4E2A;ptracer&#x5E76;attach&#x5230;&#x76EE;&#x6807;&#x8FDB;&#x7A0B;&#xFF0C;&#x7136;&#x540E;&#x4F1A;&#x5F00;&#x59CB;&#x63A5;&#x53D7;&#x5165;&#x8FDE;&#x63A5;&#x8BF7;&#x6C42;&#x5E76;&#x5904;&#x7406;RPC&#x8BF7;&#x6C42;&#x3002;</p>
-<pre><code class="lang-go"><span class="hljs-comment">// Run starts a debugger and exposes it with an JSON-RPC server. The debugger</span>
-<span class="hljs-comment">// itself can be stopped with the `detach` API.</span>
-<span class="hljs-keyword">func</span> (s *ServerImpl) Run() error {
-    <span class="hljs-keyword">var</span> err error
-
-    <span class="hljs-comment">// Create and start the debugger</span>
-    config := s.config.Debugger
-    <span class="hljs-keyword">if</span> s.debugger, err = debugger.New(&amp;config, s.config.ProcessArgs); err != <span class="hljs-literal">nil</span> {
-        <span class="hljs-keyword">return</span> err
-    }
-
-    s.s2 = rpc2.NewServer(s.config, s.debugger)
-    s.methodMap = <span class="hljs-built_in">make</span>(<span class="hljs-keyword">map</span>[<span class="hljs-keyword">string</span>]*methodType)
-
-    <span class="hljs-comment">// register RPC methods and relevant handlers</span>
-    registerMethods(s.s2, s.methodMap)
-
-    <span class="hljs-comment">// accept incoming connections and serves the RPC requests</span>
-    <span class="hljs-keyword">go</span> <span class="hljs-keyword">func</span>() {
-        <span class="hljs-keyword">defer</span> s.listener.Close()
-        <span class="hljs-keyword">for</span> {
-            c, err := s.listener.Accept()
-      ...
-            <span class="hljs-keyword">go</span> s.serveConnection(c)
-            <span class="hljs-keyword">if</span> !s.config.AcceptMulti {
-                <span class="hljs-keyword">break</span>
-            }
+        <span class="hljs-keyword">if</span> !status.Stopped() {
+            <span class="hljs-keyword">return</span> fmt.Errorf(<span class="hljs-string">&quot;unexpected non-stopped status: %#x&quot;</span>, <span class="hljs-keyword">uint32</span>(*status))
         }
-    }()
+        sig := status.StopSignal()
+        <span class="hljs-keyword">if</span> sig == syscall.SIGSTOP {
+            <span class="hljs-keyword">break</span> <span class="hljs-comment">// &#x6536;&#x5230; attach SIGSTOP&#xFF0C;&#x5B8C;&#x6210;</span>
+        }
+        <span class="hljs-comment">// &#x6536;&#x5230;&#x5176;&#x4ED6;&#x4FE1;&#x53F7;&#xFF08;&#x5982; post-exec SIGTRAP&#xFF09;&#xFF0C;&#x7528; PTRACE_CONT(signal=0) &#x4E22;&#x5F03;</span>
+        <span class="hljs-keyword">if</span> err := p.ExecPtrace(<span class="hljs-keyword">func</span>() error {
+            <span class="hljs-keyword">return</span> syscall.PtraceCont(pid, <span class="hljs-number">0</span>)
+        }); err != <span class="hljs-literal">nil</span> {
+            <span class="hljs-keyword">return</span> fmt.Errorf(<span class="hljs-string">&quot;process %d continue after signal %v error: %v&quot;</span>, pid, sig, err)
+        }
+    }
     <span class="hljs-keyword">return</span> <span class="hljs-literal">nil</span>
 }
 </code></pre>
-<p>&#x90A3;&#x4E48;&#xFF0C;attach&#x64CD;&#x4F5C;&#x662F;&#x4EC0;&#x4E48;&#x65F6;&#x5019;&#x6267;&#x884C;&#x7684;&#x5462;&#xFF1F;&#x8C03;&#x8BD5;&#x5668;&#x524D;&#x7AEF;&#x4E0D;&#x662F;&#x5E94;&#x8BE5;&#x53D1;&#x9001;&#x4E00;&#x4E2A;attach&#x8BF7;&#x6C42;&#x7ED9;&#x8C03;&#x8BD5;&#x5668;&#x540E;&#x53F0;&#x5417;&#xFF1F;&#x7406;&#x8BBA;&#x4E0A;&#x786E;&#x5B9E;&#x53EF;&#x4EE5;&#x8FD9;&#x4E48;&#x5E72;&#xFF0C;&#x4F46;&#x662F;&#x5B9E;&#x9645;&#x4E0A;&#x6CA1;&#x5FC5;&#x8981;&#x518D;&#x591A;&#x4E00;&#x8F6E;RPC&#x4E86;&#xFF0C;&#x8BD5;&#x60F3;&#xFF1A;
-1&#x3001;&#x5982;&#x679C;&#x662F;&#x8FDC;&#x7A0B;&#x8C03;&#x8BD5;&#xFF0C;--headless&#x542F;&#x52A8;server&#x65F6;&#x6211;&#x80AF;&#x5B9A;&#x77E5;&#x9053;&#x8981;attach&#x54EA;&#x4E2A;tracee&#x4E86;&#xFF0C;&#x54EA;&#x8FD8;&#x9700;&#x8981;&#x5BA2;&#x6237;&#x7AEF;&#x663E;&#x793A;&#x53D1;RPC&#x8BF7;&#x6C42;&#xFF1B;
-2&#x3001;&#x5982;&#x679C;&#x662F;&#x672C;&#x5730;&#x8C03;&#x8BD5;&#xFF0C;pid&#x53C2;&#x6570;&#x4E5F;&#x5DF2;&#x7ECF;&#x901A;&#x8FC7;&#x547D;&#x4EE4;&#x884C;&#x9009;&#x9879;&#x4F20;&#x9012;&#x7ED9;&#x8FDB;&#x7A0B;&#x4E86;&#xFF0C;&#x672C;&#x5730;&#x8C03;&#x8BD5;&#x4E2D;&#x76F4;&#x63A5;&#x5F15;&#x7528;&#x8FD9;&#x4E2A;&#x9009;&#x9879;&#x503C;&#x5373;&#x53EF;&#xFF0C;&#x6CA1;&#x5FC5;&#x8981;&#x518D;&#x8D70;&#x4E00;&#x904D;RPC&#xFF1B;</p>
-<p>&#x786E;&#x5B9E;&#x5982;&#x6B64;&#xFF0C;&#x6240;&#x4EE5;&#x5B9E;&#x9645;&#x4E0A;&#x662F;&#x6CA1;&#x6709;&#x8FD9;&#x4E2A;&#x4E3B;&#x52A8;Attach&#x7684;RPC&#x7684;&#xFF0C;&#x4E0D;&#x4FE1;&#x4F60;&#x53EF;&#x4EE5;&#x770B;&#x770B;rpc2.Client&#x7684;&#x63A5;&#x53E3;&#x5B9A;&#x4E49;&#x3002;</p>
-<p>see: path-to/tinydbg/service/rpc2c/client.go</p>
-<h4 id="&#x8C03;&#x8BD5;&#x5668;&#x540E;&#x7AEF;attach&#x5230;&#x8FDB;&#x7A0B;">&#x8C03;&#x8BD5;&#x5668;&#x540E;&#x7AEF;attach&#x5230;&#x8FDB;&#x7A0B;</h4>
-<p>OK&#xFF0C;&#x90A3;&#x7D27;&#x63A5;&#x524D;&#x9762;&#x5185;&#x5BB9;&#xFF0C;&#x8C03;&#x8BD5;&#x5668;&#x540E;&#x7AEF;&#x9664;&#x4E86;&#x7F51;&#x7EDC;&#xFF08;listener&#x3001;accept&#x3001;serve&#xFF09;&#x76F8;&#x5173;&#x7684;&#x521D;&#x59CB;&#x5316;&#xFF0C;&#x8FD8;&#x6D89;&#x53CA;&#x5230;&#x5EFA;&#x7ACB;&#x4E00;&#x4E2A;&#x771F;&#x6B63;&#x7684;&#x8C03;&#x8BD5;&#x5668;tracer&#x6765;&#x5BF9;&#x76EE;&#x6807;&#x8FDB;&#x7A0B;tracee&#x8FDB;&#x884C;&#x63A7;&#x5236;&#x3002;&#x5176;&#x5B9E;attach&#x64CD;&#x4F5C;&#x5C31;&#x662F;&#x5728;&#x8FD9;&#x4E2A;&#x65F6;&#x5019;&#x5B8C;&#x6210;&#x7684;&#x3002;</p>
-<p>see: path-to/tinydbg/service/debugger/debugger.go</p>
-<pre><code class="lang-go"><span class="hljs-keyword">package</span> debugger
-
-<span class="hljs-comment">// New creates a new Debugger. ProcessArgs specify the commandline arguments for the</span>
-<span class="hljs-comment">// new process.</span>
-<span class="hljs-keyword">func</span> New(config *Config, processArgs []<span class="hljs-keyword">string</span>) (*Debugger, error) {
-  ...
-    d := &amp;Debugger{
-        config:      config,
-        processArgs: processArgs,
-        log:         logger,
+<p>&#x4E09;&#x70B9;&#x89E3;&#x91CA;&#xFF1A;<code>ExecPtrace</code> &#x628A;&#x6BCF;&#x4E2A; ptrace &#x8BF7;&#x6C42;&#x9001;&#x5230;&#x4E00;&#x4E2A; <code>runtime.LockOSThread</code> &#x7684;&#x534F;&#x7A0B;&#x91CC;&#x6267;&#x884C;&#xFF0C;&#x56E0;&#x4E3A; ptrace &#x8981;&#x6C42;&quot;&#x540C;&#x4E00;&#x4E2A; tracer &#x7EBF;&#x7A0B;&quot;&#xFF0C;&#x800C; goroutine &#x4F1A;&#x88AB;&#x8C03;&#x5EA6;&#x5230;&#x4E0D;&#x540C; OS &#x7EBF;&#x7A0B;&#x4E0A;&#xFF1B;<code>PTRACE_CONT(pid, 0)</code> &#x7684;&#x7B2C;&#x4E8C;&#x4E2A;&#x53C2;&#x6570;&#x662F;&quot;&#x6295;&#x9012;&#x7ED9; tracee &#x7684;&#x4FE1;&#x53F7;&quot;&#xFF0C;&#x4F20; 0 &#x8868;&#x793A;&#x4E0D;&#x6295;&#x9012;&#xFF0C;&#x8FD9;&#x6837;&#x4E22;&#x6389;&#x7684;&#x662F;&quot;&#x8FD9;&#x4E2A;&#x505C;&#x6B62;&#x4E8B;&#x4EF6;&quot;&#x800C;&#x4E0D;&#x662F;&quot;&#x8FD9;&#x4E2A;&#x4FE1;&#x53F7;&quot;&#xFF0C;tracee &#x7EE7;&#x7EED;&#x8DD1;&#x76F4;&#x5230; attach &#x7684; <code>SIGSTOP</code> &#x5230;&#x6765;&#xFF1B;&#x5FAA;&#x73AF;&#x6CA1;&#x6709;&#x8D85;&#x65F6;&#xFF0C;&#x7406;&#x8BBA;&#x4E0A;&#x5982;&#x679C; tracee &#x4E00;&#x76F4;&#x6536;&#x5230;&#x522B;&#x7684;&#x4FE1;&#x53F7;&#x8FD9;&#x91CC;&#x4F1A;&#x4E00;&#x76F4;&#x8F6C;&#xFF0C;&#x5B9E;&#x8DF5;&#x91CC; <code>SIGSTOP</code> &#x7D27;&#x8DDF; <code>PTRACE_ATTACH</code>&#xFF0C;&#x5199;&#x8C03;&#x8BD5;&#x5668;&#x65F6;&#x8BE5;&#x628A;&quot;&#x6CA1;&#x6709;&#x8D85;&#x65F6;&#x7684;&#x7B49;&#x5F85;&quot;&#x6807;&#x51FA;&#x6765;&#x3002;<code>p.wait</code> &#x4E5F;&#x503C;&#x5F97;&#x4E00;&#x63D0;&#xFF1A;&#x5F53; <code>p.Process</code> &#x5C31;&#x662F;&#x76EE;&#x6807;&#x8FDB;&#x7A0B;&#x65F6;&#xFF0C;&#x5B83;&#x7528; <code>WNOHANG</code> &#x8F6E;&#x8BE2;&#x5E76;&#x987A;&#x624B;&#x68C0;&#x67E5;&#x50F5;&#x5C38;&#x72B6;&#x6001;&#xFF0C;&#x907F;&#x514D;&quot;leader &#x5DF2;&#x9000;&#x51FA;&#x4F46;&#x7559;&#x4E0B;&#x50F5;&#x5C38;&#x5B50;&#x7EBF;&#x7A0B;&quot;&#x65F6; <code>wait4</code> &#x6C38;&#x4E45;&#x963B;&#x585E;&#xFF08;<code>pkg/target/ptrace_linux.go</code>&#xFF09;&#x3002;</p>
+<h4 id="&#x76EE;&#x6807;&#x5C42;&#xFF1A;&#x8BFB;-proc-&#x4E0E;&#x679A;&#x4E3E;&#x5168;&#x90E8;&#x7EBF;&#x7A0B;">&#x76EE;&#x6807;&#x5C42;&#xFF1A;&#x8BFB; <code>/proc</code> &#x4E0E;&#x679A;&#x4E3E;&#x5168;&#x90E8;&#x7EBF;&#x7A0B;</h4>
+<p>attach &#x662F;&#x534A;&#x8DEF;&#x63A5;&#x624B;&#xFF0C;&#x8C03;&#x8BD5;&#x5668;&#x4E0D;&#x77E5;&#x9053;&#x8FDB;&#x7A0B;&#x662F;&#x600E;&#x4E48;&#x542F;&#x52A8;&#x7684;&#xFF0C;&#x6240;&#x4EE5; <code>initialize</code> &#x628A;&#x542F;&#x52A8;&#x547D;&#x4EE4;&#x4E0E;&#x53C2;&#x6570;&#x4ECE; <code>/proc</code> &#x8BFB;&#x56DE;&#x6765;&#xFF0C;&#x586B;&#x8FDB; <code>Command</code>/<code>Args</code>&#xFF0C;&#x4E3A;&#x5C06;&#x6765;&#x7684; restart &#x7559;&#x597D;&#x6570;&#x636E;&#xFF08;<code>pkg/target/procfs.go</code>&#xFF09;&#xFF1A;<code>readProcComm</code> &#x8BFB; <code>/proc/&lt;pid&gt;/comm</code>&#xFF0C;&#x8BFB;&#x4E0D;&#x5230;&#x65F6;&#x7528; <code>/proc/&lt;pid&gt;/stat</code> &#x7684; <code>pid (comm)</code> &#x683C;&#x5F0F;&#x6B63;&#x5219;&#x515C;&#x5E95;&#xFF1B;<code>readProcCommArgs</code> &#x8BFB; <code>/proc/&lt;pid&gt;/cmdline</code>&#xFF0C;&#x6309; NUL &#x5207;&#x5206;&#x540E;&#x4E22;&#x6389;&#x7B2C; 0 &#x9879;&#xFF08;argv[0]&#xFF09;&#x3002;</p>
+<p>&#x771F;&#x6B63;&#x8BA9;&quot;&#x5168;&#x90E8;&#x7EBF;&#x7A0B;&#x505C;&#x4E0B;&#x6765;&quot;&#x7684;&#x662F; <code>updateThreadList</code>&#xFF1A;</p>
+<pre><code class="lang-go"><span class="hljs-keyword">func</span> (p *DebuggedProcess) updateThreadList() error {
+    tids, err := p.loadThreadList() <span class="hljs-comment">// filepath.Glob(&quot;/proc/&lt;pid&gt;/task/*&quot;)</span>
+    <span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> {
+        <span class="hljs-keyword">return</span> fmt.Errorf(<span class="hljs-string">&quot;load threads err: %v&quot;</span>, err)
     }
-
-    <span class="hljs-comment">// Create the process by either attaching or launching.</span>
-    <span class="hljs-keyword">switch</span> {
-    <span class="hljs-keyword">case</span> d.config.AttachPid &gt; <span class="hljs-number">0</span> || d.config.AttachWaitFor != <span class="hljs-string">&quot;&quot;</span>:
-        d.log.Infof(<span class="hljs-string">&quot;attaching to pid %d&quot;</span>, d.config.AttachPid)
-
-        path := <span class="hljs-string">&quot;&quot;</span>
-        <span class="hljs-keyword">if</span> <span class="hljs-built_in">len</span>(d.processArgs) &gt; <span class="hljs-number">0</span> {
-            path = d.processArgs[<span class="hljs-number">0</span>]
-        }
-
-        <span class="hljs-keyword">var</span> waitFor *proc.WaitFor
-        <span class="hljs-keyword">if</span> d.config.AttachWaitFor != <span class="hljs-string">&quot;&quot;</span> {
-            waitFor = &amp;proc.WaitFor{
-                Name:     d.config.AttachWaitFor,
-                Interval: time.Duration(d.config.AttachWaitForInterval * <span class="hljs-keyword">float64</span>(time.Millisecond)),
-                Duration: time.Duration(d.config.AttachWaitForDuration * <span class="hljs-keyword">float64</span>(time.Millisecond)),
-            }
-        }
-
-    <span class="hljs-comment">// attach the target tracee</span>
-        <span class="hljs-keyword">var</span> err error
-        d.target, err = d.Attach(d.config.AttachPid, path, waitFor)
+    <span class="hljs-keyword">for</span> _, tid := <span class="hljs-keyword">range</span> tids {
+        <span class="hljs-comment">// &#x4E3B;&#x7EBF;&#x7A0B;&#x5DF2;&#x88AB; attach&#xFF0C;&#x5176;&#x4F59;&#x7EBF;&#x7A0B;&#x9010;&#x4E2A; attach</span>
+        _, err := p.addThread(tid, tid != p.Process.Pid)
         <span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> {
-            err = go11DecodeErrorCheck(err)
-            err = noDebugErrorWarning(err)
-            <span class="hljs-keyword">return</span> <span class="hljs-literal">nil</span>, attachErrorMessage(d.config.AttachPid, err)
+            <span class="hljs-keyword">return</span> fmt.Errorf(<span class="hljs-string">&quot;add thread err: %v&quot;</span>, err)
         }
-
-    <span class="hljs-keyword">case</span> d.config.CoreFile != <span class="hljs-string">&quot;&quot;</span>:
-    ...
-  <span class="hljs-keyword">default</span>:
-    ...
     }
-
-    <span class="hljs-keyword">return</span> d, <span class="hljs-literal">nil</span>
-}
-
-<span class="hljs-comment">// Attach will attach to the process specified by &apos;pid&apos;.</span>
-<span class="hljs-keyword">func</span> (d *Debugger) Attach(pid <span class="hljs-keyword">int</span>, path <span class="hljs-keyword">string</span>, waitFor *proc.WaitFor) (*proc.TargetGroup, error) {
-    <span class="hljs-keyword">return</span> native.Attach(pid, waitFor)
+    <span class="hljs-keyword">return</span> <span class="hljs-literal">nil</span>
 }
 </code></pre>
-<p>&#x6211;&#x4EEC;&#x8FD9;&#x91CC;&#x7684;debugger backend&#x53EA;&#x6709;native&#x4E00;&#x79CD;&#x5B9E;&#x73B0;&#xFF0C;&#x6211;&#x4EEC;&#x53BB;&#x6389;&#x4E86;gdb&#x3001;lldb&#x3001;mozilla rr&#xFF0C;&#x4F60;&#x5E94;&#x8BE5;&#x652F;&#x6301;&#x5982;&#x679C;&#x5E0C;&#x671B;&#x6269;&#x5C55;&#x5E94;&#x8BE5;&#x5728;&#x8FD9;&#x91CC;&#x505A;&#x505A;&#x6587;&#x7AE0;&#x3002;</p>
-<pre><code class="lang-go"><span class="hljs-comment">// Attach to an existing process with the given PID. Once attached, if</span>
-<span class="hljs-comment">// the DWARF information cannot be found in the binary, Delve will look</span>
-<span class="hljs-comment">// for external debug files in the directories passed in.</span>
-<span class="hljs-comment">//</span>
-<span class="hljs-comment">// note: we remove the support of reading separate dwarfdata.</span>
-<span class="hljs-keyword">func</span> Attach(pid <span class="hljs-keyword">int</span>, waitFor *proc.WaitFor) (*proc.TargetGroup, error) {
-  <span class="hljs-comment">// &#x5982;&#x679C;&#x6307;&#x5B9A;&#x4E86;waitfor&#x7684;&#x65B9;&#x5F0F;attach&#xFF0C;&#x9700;&#x8981;&#x5148;&#x7B49;&#x8FDB;&#x7A0B;&#x8D77;&#x6765;&#x83B7;&#x53D6;&#x5230;pid</span>
-    <span class="hljs-keyword">if</span> waitFor.Valid() {
-        pid, err = WaitFor(waitFor)
-    ...
+<p><code>addThread(tid, true)</code> &#x91CC;&#x505A;&#x4E86;&#x4E09;&#x4EF6;&#x4E8B;&#xFF1A;<code>PTRACE_ATTACH</code>&#x3001;<code>waitFast</code> &#x7B49;&#x5230;&#x8BE5;&#x7EBF;&#x7A0B;&#x505C;&#x6B62;&#x3001;<code>setPtraceOptions</code> &#x88C5;&#x8DDF;&#x8E2A;&#x9009;&#x9879;&#x3002;&#x4E24;&#x4E2A;&quot;&#x5751;&quot;&#x88AB;&#x663E;&#x5F0F;&#x5BB9;&#x5FCD;&#xFF1A;<code>EPERM</code> &#x4E0D;&#x7B97;&#x9519;&#x8BEF;&#x2014;&#x2014;&#x7EBF;&#x7A0B;&#x53EF;&#x80FD;&#x5DF2;&#x88AB; <code>PTRACE_O_TRACECLONE</code> &#x81EA;&#x52A8;&#x8DDF;&#x8E2A;&#xFF0C;&#x518D; attach &#x4E00;&#x6B21;&#x4F1A;&#x8FD4;&#x56DE; <code>EPERM</code>&#xFF0C;&#x82E5;&#x771F;&#x6CA1;&#x6743;&#x9650;&#xFF0C;&#x540E;&#x9762;&#x7684; wait &#x6216;&#x8BFB;&#x5199;&#x4F1A;&#x66B4;&#x9732;&#x51FA;&#x6765;&#xFF1B;<code>setPtraceOptions</code> &#x9047;&#x5230; <code>ESRCH</code> &#x4F1A;&#x5148; <code>waitFast</code> &#x6D88;&#x8D39;&#x4E00;&#x6B21;&#x505C;&#x6B62;&#x4E8B;&#x4EF6;&#x518D;&#x91CD;&#x8BD5;&#x4E00;&#x6B21;&#x3002;&#x9009;&#x9879;&#x662F;&#x56DB;&#x4E2A; TRACE &#x4F4D;&#xFF08;<code>TRACECLONE</code>/<code>TRACEFORK</code>/<code>TRACEVFORK</code>/<code>TRACEEXEC</code>&#xFF09;&#xFF0C;&#x5FC5;&#x987B;&#x5728;&#x7EBF;&#x7A0B;&#x8FDB;&#x5165;&#x5E38;&#x89C4;&#x505C;&#x6B62;&#x72B6;&#x6001;&#x4E4B;&#x540E;&#x8BBE;&#x7F6E;&#x2014;&#x2014;&#x5BF9;&#x5904;&#x4E8E;&#x7EC4;&#x505C;&#x6B62;&#x4E2D;&#x7684;&#x65B0;&#x514B;&#x9686;&#x7EBF;&#x7A0B;&#x8BBE;&#x7F6E;&#x4F1A;&#x5931;&#x8D25;&#x3002;&#x8BBE;&#x7F6E;&#x5B8C;&#x8FD9;&#x4E9B;&#x9009;&#x9879;&#xFF0C;attach &#x4E4B;&#x540E;&#x65B0; clone &#x7684;&#x7EBF;&#x7A0B;&#x3001;fork &#x7684;&#x5B50;&#x8FDB;&#x7A0B;&#x3001;exec &#x4E8B;&#x4EF6;&#x90FD;&#x4F1A;&#x4F5C;&#x4E3A;&#x4E8B;&#x4EF6;&#x62A5;&#x7ED9; tracer&#xFF0C;&#x540E;&#x7EED; <code>continue</code> &#x624D;&#x4E0D;&#x4F1A;&quot;&#x8DDF;&#x4E22;&quot;&#x3002;</p>
+<p>&#x5230;&#x8FD9;&#x91CC;&#x76EE;&#x6807;&#x5C42;&#x7684;&#x5DE5;&#x4F5C;&#x5B8C;&#x6210;&#xFF1A;&#x4E3B;&#x7EBF;&#x7A0B;&#x4E0E;&#x5176;&#x4F59;&#x5DF2;&#x6709;&#x7EBF;&#x7A0B;&#x5168;&#x90E8;&#x505C;&#x5728; <code>SIGSTOP</code> &#x4E0A;&#xFF0C;&#x6BCF;&#x4E2A;&#x7EBF;&#x7A0B;&#x90FD;&#x88C5;&#x597D;&#x4E86;&#x8DDF;&#x8E2A;&#x9009;&#x9879;&#xFF0C;<code>currentThread</code> &#x9ED8;&#x8BA4;&#x6307;&#x5411;&#x4E3B;&#x7EBF;&#x7A0B;&#xFF1B;<code>Attach</code> &#x8FD4;&#x56DE;&#x7684; <code>tids</code> &#x5C31;&#x662F;&#x8FD9;&#x5F20;&#x8868;&#x7684;&#x952E;&#xFF0C;&#x6309;&#x5347;&#x5E8F;&#x6392;&#x597D;&#x3002;</p>
+<h4 id="&#x7B26;&#x53F7;&#x5C42;&#xFF1A;procnewtarget">&#x7B26;&#x53F7;&#x5C42;&#xFF1A;<code>proc.NewTarget</code></h4>
+<p><code>proc.Target</code> &#x662F;&quot;ptrace &#x5F15;&#x64CE; + &#x7B26;&#x53F7;&#x5C42;&quot;&#x7684;&#x7EC4;&#x5408;&#xFF08;<code>pkg/proc/target.go</code>&#xFF09;&#xFF1A;</p>
+<pre><code class="lang-go"><span class="hljs-comment">// NewTarget &#x521B;&#x5EFA;&#x7B26;&#x53F7;&#x7EA7;&#x8C03;&#x8BD5;&#x76EE;&#x6807;&#xFF1A;&#x89E3;&#x6790; /proc/&lt;pid&gt;/exe &#x7684;&#x7B26;&#x53F7;&#x4FE1;&#x606F;</span>
+<span class="hljs-keyword">func</span> NewTarget(dbp *target.DebuggedProcess) (*Target, error) {
+    bi, err := NewBinaryInfo(fmt.Sprintf(<span class="hljs-string">&quot;/proc/%d/exe&quot;</span>, dbp.Process.Pid))
+    <span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> {
+        <span class="hljs-keyword">return</span> <span class="hljs-literal">nil</span>, err
     }
-
-    dbp := newProcess(pid)
-
-  <span class="hljs-comment">// &#x6267;&#x884C;&#x5B9E;&#x9645;&#x7684;ptrace attach&#x64CD;&#x4F5C;</span>
-    <span class="hljs-keyword">var</span> err error
-    dbp.execPtraceFunc(<span class="hljs-keyword">func</span>() { err = ptraceAttach(dbp.pid) })
-  ...
-
-  <span class="hljs-comment">// &#x6267;&#x884C;wait&#x64CD;&#x4F5C;&#x83B7;&#x53D6;tracee&#x505C;&#x6B62;&#x72B6;&#x6001;</span>
-    _, _, err = dbp.wait(dbp.pid, <span class="hljs-number">0</span>)
-    ...
-
-  <span class="hljs-comment">// tracee&#x505C;&#x4E0B;&#x6765;&#x540E;&#xFF0C;&#x8FD9;&#x91CC;&#x5C1D;&#x8BD5;&#x8BFB;&#x53D6;tracee&#x7684;&#x4FE1;&#x606F;&#xFF0C;&#x5E76;&#x5B8C;&#x6210;&#x5FC5;&#x8981;&#x8BBE;&#x7F6E;</span>
-    tgt, err := dbp.initialize(findExecutable(<span class="hljs-string">&quot;&quot;</span>, dbp.pid))
-  ...
-
-    <span class="hljs-comment">// ElfUpdateSharedObjects can only be done after we initialize because it</span>
-    <span class="hljs-comment">// needs an initialized BinaryInfo object to work.</span>
-    err = linutil.ElfUpdateSharedObjects(dbp)
-    ...
-    <span class="hljs-keyword">return</span> tgt, <span class="hljs-literal">nil</span>
+    <span class="hljs-keyword">return</span> &amp;Target{dbp: dbp, bi: bi, breaklets: <span class="hljs-keyword">map</span>[<span class="hljs-keyword">uint64</span>][]*Breaklet{}}, <span class="hljs-literal">nil</span>
 }
 </code></pre>
-<p>&#x5230;&#x8FD9;&#x91CC;&#x4E3A;&#x6B62;&#xFF0C;&#x8C03;&#x8BD5;&#x5668;&#x540E;&#x7AEF;&#x5C31;&#x5DF2;&#x7ECF;&#x4E0E;tracee&#x6B63;&#x786E;&#x5EFA;&#x7ACB;&#x4E86;ptrace link&#x5173;&#x7CFB;&#x4E86;&#xFF0C;&#x540E;&#x7EED;&#x524D;&#x7AEF;&#x5C31;&#x53EF;&#x4EE5;&#x901A;&#x8FC7;debug.Session&#x53D1;&#x9001;&#x4EA4;&#x4E92;&#x5F0F;&#x8C03;&#x8BD5;&#x547D;&#x4EE4;&#xFF0C;debug.Session&#x5185;&#x90E8;&#x5C06;&#x5176;&#x8F6C;&#x6362;&#x4E3A;&#x5BF9;RPC&#x8C03;&#x7528;debug.Session.client.Call(...)&#x3002;</p>
-<p>&#x7136;&#x540E;&#x8C03;&#x8BD5;&#x5668;&#x540E;&#x7AEF;&#x5C31;&#x901A;&#x8FC7;net.Conn&#x4E0D;&#x65AD;&#x63A5;&#x53D7;&#x8BF7;&#x6C42;&#xFF0C;&#x5E76;&#x6309;&#x7167;JSON-RPC&#x8FDB;&#x884C;&#x89E3;&#x7801;&#xFF0C;&#x6839;&#x636E;&#x8BF7;&#x6C42;&#x53C2;&#x6570;&#xFF0C;&#x627E;&#x5230;&#x5BF9;&#x5E94;&#x7684;&#x670D;&#x52A1;&#x7AEF;&#x63A5;&#x53E3;&#x8FDB;&#x884C;&#x5904;&#x7406;&#xFF0C;&#x63A5;&#x53E3;&#x5185;&#x90E8;&#x53C8;&#x4F1A;&#x8C03;&#x7528;debugger native&#x4E2D;&#x7684;&#x5404;&#x79CD;&#x64CD;&#x4F5C;&#x6765;&#x5B8C;&#x6210;&#x5BF9;&#x76EE;&#x6807;&#x8FDB;&#x7A0B;&#x7684;&#x5B9E;&#x9645;&#x63A7;&#x5236;&#xFF0C;&#x5E76;&#x9010;&#x7EA7;&#x8FD4;&#x56DE;&#x7ED3;&#x679C;&#xFF0C;&#x6700;&#x7EC8;&#x7ED9;&#x5230;&#x524D;&#x7AEF;&#x5C55;&#x793A;&#x3002;</p>
-<h4 id="&#x8C03;&#x8BD5;&#x5668;&#x540E;&#x7AEF;attach&#x5230;&#x8FDB;&#x7A0B;&#x540E;&#x5E72;&#x4E86;&#x4EC0;&#x4E48;">&#x8C03;&#x8BD5;&#x5668;&#x540E;&#x7AEF;attach&#x5230;&#x8FDB;&#x7A0B;&#x540E;&#x5E72;&#x4E86;&#x4EC0;&#x4E48;</h4>
-<p>see path-to/tinydbg/pkg/proc/native/proc.go</p>
-<pre><code class="lang-go"><span class="hljs-comment">// initialize will ensure that all relevant information is loaded</span>
-<span class="hljs-comment">// so the process is ready to be debugged.</span>
-<span class="hljs-keyword">func</span> (dbp *nativeProcess) initialize(path <span class="hljs-keyword">string</span>) (*proc.TargetGroup, error) {
-    cmdline, err := dbp.initializeBasic()
+<p><code>NewBinaryInfo</code> &#x6253;&#x5F00; ELF &#x5E76;&#x6309;&#x6587;&#x4EF6;&#x7C7B;&#x578B;&#x51B3;&#x5B9A;&#x9759;&#x6001;&#x57FA;&#x5740;&#xFF1A;<code>ET_EXEC</code>&#xFF08;&#x975E; PIE&#xFF09;&#x4E3A; 0&#xFF0C;&#x6BB5;&#x6309; <code>p_vaddr</code> &#x539F;&#x6837;&#x52A0;&#x8F7D;&#xFF1B;<code>ET_DYN</code>&#xFF08;PIE/&#x5171;&#x4EAB;&#x5E93;&#xFF09;&#x53D6;&#x5047;&#x5B9A;&#x57FA;&#x5740; <code>staticBasePIE</code>&#xFF0C;&#x5176;&#x5B83;&#x7C7B;&#x578B;&#x76F4;&#x63A5;&#x62A5;&#x9519;&#xFF08;<code>pkg/proc/bininfo.go</code>&#xFF09;&#x3002;DWARF &#x662F;&#x60F0;&#x6027;&#x7684;&#xFF1A;<code>BinaryInfo.DWARF()</code> &#x6309;&#x9700;&#x89E3;&#x6790;&#xFF0C;&#x51FD;&#x6570;&#x8868;&#x3001;&#x884C;&#x53F7;&#x8868;&#x3001;<code>.debug_frame</code> &#x5404;&#x81EA;&#x7528; <code>sync.Once</code> &#x7F13;&#x5B58;&#x3002;&#x6240;&#x4EE5; attach &#x672C;&#x8EAB;&#x5F88;&#x5FEB;&#x2014;&#x2014;&#x5B83;&#x53EA;&#x6253;&#x5F00;&#x4E86; ELF&#xFF0C;&#x771F;&#x6B63;&#x7684; DWARF &#x89E3;&#x6790;&#x53D1;&#x751F;&#x5728;&#x7B2C;&#x4E00;&#x6B21; <code>threads</code>&#x3001;<code>bt</code>&#x3001;<code>print</code> &#x65F6;&#x3002;</p>
+<p><code>/proc/&lt;pid&gt;/exe</code> &#x8FD9;&#x4E2A;&#x5165;&#x53E3;&#x6709;&#x4E24;&#x4E2A;&#x73B0;&#x5B9E;&#x7EA6;&#x675F;&#xFF1A;&#x5B83;&#x8981;&#x6C42; tracer &#x5BF9; tracee &#x6709;&#x8BFB;&#x6743;&#x9650;&#xFF08;&#x540C; uid &#x6216; <code>CAP_SYS_PTRACE</code>&#xFF09;&#xFF0C;&#x5426;&#x5219; <code>elf.Open</code> &#x76F4;&#x63A5;&#x5931;&#x8D25;&#xFF1B;&#x5982;&#x679C;&#x76EE;&#x6807;&#x7A0B;&#x5E8F;&#x7684;&#x4E8C;&#x8FDB;&#x5236;&#x5728;&#x78C1;&#x76D8;&#x4E0A;&#x88AB;&#x66FF;&#x6362;&#x6216;&#x5220;&#x9664;&#xFF0C;<code>exe</code> &#x4F1A;&#x6307;&#x5411;&#x65B0;&#x6587;&#x4EF6;&#x6216;&#x5E26; <code>(deleted)</code> &#x7684;&#x8DEF;&#x5F84;&#xFF0C;&#x7B26;&#x53F7;&#x53EF;&#x80FD;&#x5BF9;&#x4E0D;&#x4E0A;&#x3002;&#x8FD9;&#x4E24;&#x70B9;&#x4E0D;&#x662F; bug&#xFF0C;&#x662F; attach &#x8FD9;&#x79CD;&#x65B9;&#x5F0F;&#x56FA;&#x6709;&#x7684;&#x4E0D;&#x786E;&#x5B9A;&#x6027;&#x3002;</p>
+<h4 id="&#x7B26;&#x53F7;&#x5C42;&#xFF1A;runtimefirstmoduledata">&#x7B26;&#x53F7;&#x5C42;&#xFF1A;<code>runtime.firstmoduledata</code></h4>
+<p>Go &#x7A0B;&#x5E8F;&#x6CA1;&#x6709; <code>.rela</code> &#x91CD;&#x5B9A;&#x4F4D;&#x8282;&#xFF08;&#x7B2C; 7.4 &#x8282;&#x8BB2;&#x8FC7;&#xFF09;&#xFF0C;&#x8FD0;&#x884C;&#x65F6;&#x9760;&#x81EA;&#x4E3E;&#x5B8C;&#x6210;&#x91CD;&#x5B9A;&#x4F4D;&#xFF0C;&#x9760;&#x7684;&#x5C31;&#x662F; <code>runtime.moduledata</code> &#x8FD9;&#x4EFD;&#x81EA;&#x63CF;&#x8FF0;&#xFF1A;&#x5B83;&#x8BB0;&#x5F55; <code>.text</code> &#x8303;&#x56F4;&#x3001;<code>pclntab</code>&#x3001;&#x7C7B;&#x578B;&#x5143;&#x6570;&#x636E;&#x533A;&#x3001;<code>itab</code> &#x8868;&#x7B49;&#x3002;&#x8C03;&#x8BD5;&#x5668;&#x8981;&#x5B9A;&#x4F4D;&quot;&#x8FD0;&#x884C;&#x65F6;&#x7684;&#x6570;&#x636E;&#x5728;&#x54EA;&#x91CC;&quot;&#xFF0C;&#x6700;&#x7A33;&#x7684;&#x5165;&#x53E3;&#x5C31;&#x662F;&#x5168;&#x5C40;&#x53D8;&#x91CF; <code>runtime.firstmoduledata</code>&#x3002;<code>Target.ModuleData()</code> &#x7684;&#x5173;&#x952E;&#x6B65;&#x9AA4;&#x662F;&#xFF08;<code>pkg/proc/moduledata.go</code>&#xFF0C;&#x5BF9;&#x91CD;&#x590D;&#x5B57;&#x6BB5;&#x4F5C;&#x7701;&#x7565;&#xFF09;&#xFF1A;</p>
+<pre><code class="lang-go"><span class="hljs-keyword">func</span> (t *Target) ModuleData() (*ModuleData, error) {
+    d, err := t.bi.DWARF()
+    <span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> {
+        <span class="hljs-keyword">return</span> <span class="hljs-literal">nil</span>, err
+    }
+    reader := dwarf.NewReader(d)
+
+    <span class="hljs-comment">// &#x2460; &#x67E5;&#x627E;&#x5168;&#x5C40;&#x53D8;&#x91CF; runtime.firstmoduledata &#x7684;&#x5730;&#x5740;</span>
+    entry, err := reader.FindGlobalVariable(<span class="hljs-string">&quot;runtime.firstmoduledata&quot;</span>)
+    <span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> {
+        <span class="hljs-keyword">return</span> <span class="hljs-literal">nil</span>, err
+    }
+    addr, err := t.variableAddress(entry) <span class="hljs-comment">// DW_AT_location &#x2192; OpContext.Eval</span>
     <span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> {
         <span class="hljs-keyword">return</span> <span class="hljs-literal">nil</span>, err
     }
 
-    stopReason := proc.StopLaunched
-    <span class="hljs-keyword">if</span> !dbp.childProcess {
-        stopReason = proc.StopAttached
-    }
-
-    procgrp := &amp;processGroup{}
-    grp, addTarget := proc.NewGroup(procgrp, proc.NewTargetGroupConfig{
-        DisableAsyncPreempt: <span class="hljs-literal">false</span>,
-        StopReason: stopReason,
-        CanDump:    <span class="hljs-literal">true</span>,
-    })
-    procgrp.addTarget = addTarget
-    tgt, err := procgrp.add(dbp, dbp.pid, dbp.memthread, path, stopReason, cmdline)
+    <span class="hljs-comment">// &#x2461; &#x89E3;&#x6790; runtime.moduledata &#x7684;&#x5B57;&#x6BB5;&#x504F;&#x79FB;&#xFF08;&#x81EA;&#x7814;&#x7C7B;&#x578B;&#x6A21;&#x578B;&#xFF09;</span>
+    modType, err := t.bi.FindType(<span class="hljs-string">&quot;runtime.moduledata&quot;</span>)
     <span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> {
         <span class="hljs-keyword">return</span> <span class="hljs-literal">nil</span>, err
     }
-    <span class="hljs-keyword">return</span> grp, <span class="hljs-literal">nil</span>
-}
+    st, ok := modType.(*dwarf.StructType)
+    <span class="hljs-keyword">if</span> !ok {
+        <span class="hljs-keyword">return</span> <span class="hljs-literal">nil</span>, fmt.Errorf(<span class="hljs-string">&quot;expect runtime.moduledata as struct, got %T&quot;</span>, modType)
+    }
+    fieldOffset := <span class="hljs-keyword">func</span>(name <span class="hljs-keyword">string</span>) (<span class="hljs-keyword">int64</span>, error) { <span class="hljs-comment">/* &#x7701;&#x7565;&#xFF1A;&#x904D;&#x5386; st.Fields &#x6309;&#x540D;&#x5B57;&#x8FD4;&#x56DE; ByteOffset */</span> }
+    offText, err := fieldOffset(<span class="hljs-string">&quot;text&quot;</span>)
+    <span class="hljs-comment">// &#x7701;&#x7565;&#xFF1A;etext&#x3001;types&#x3001;etypes &#x7528;&#x540C;&#x6837;&#x7684;&#x65B9;&#x5F0F;&#x53D6;&#x504F;&#x79FB;</span>
 
-<span class="hljs-keyword">func</span> (dbp *nativeProcess) initializeBasic() (<span class="hljs-keyword">string</span>, error) {
-    cmdline, err := initialize(dbp)
-    <span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> {
-        <span class="hljs-keyword">return</span> <span class="hljs-string">&quot;&quot;</span>, err
+    <span class="hljs-comment">// &#x2462; &#x6309;&quot;&#x5730;&#x5740;+&#x504F;&#x79FB;&quot;&#x8BFB;&#x5B57;&#x6BB5;&#x503C;</span>
+    readU64 := <span class="hljs-keyword">func</span>(off <span class="hljs-keyword">int64</span>) (<span class="hljs-keyword">uint64</span>, error) {
+        buf := <span class="hljs-built_in">make</span>([]<span class="hljs-keyword">byte</span>, <span class="hljs-number">8</span>)
+        <span class="hljs-keyword">if</span> n, err := t.dbp.ReadMemory(<span class="hljs-keyword">uintptr</span>(addr)+<span class="hljs-keyword">uintptr</span>(off), buf); err != <span class="hljs-literal">nil</span> || n != <span class="hljs-number">8</span> {
+            <span class="hljs-keyword">return</span> <span class="hljs-number">0</span>, fmt.Errorf(<span class="hljs-string">&quot;read moduledata field at %#x: %v&quot;</span>, <span class="hljs-keyword">uintptr</span>(addr)+<span class="hljs-keyword">uintptr</span>(off), err)
+        }
+        <span class="hljs-keyword">return</span> leUint64(buf), <span class="hljs-literal">nil</span>
     }
-    <span class="hljs-keyword">if</span> err := dbp.updateThreadList(); err != <span class="hljs-literal">nil</span> {
-        <span class="hljs-keyword">return</span> <span class="hljs-string">&quot;&quot;</span>, err
-    }
-    <span class="hljs-keyword">return</span> cmdline, <span class="hljs-literal">nil</span>
-}
-</code></pre>
-<p>see path-to/tinydbg/pkg/proc/native/proc_linux.go</p>
-<pre><code class="lang-go"><span class="hljs-keyword">func</span> initialize(dbp *nativeProcess) (<span class="hljs-keyword">string</span>, error) {
-    comm, err := os.ReadFile(fmt.Sprintf(<span class="hljs-string">&quot;/proc/%d/comm&quot;</span>, dbp.pid))
-    <span class="hljs-keyword">if</span> err == <span class="hljs-literal">nil</span> {
-        <span class="hljs-comment">// removes newline character</span>
-        comm = bytes.TrimSuffix(comm, []<span class="hljs-keyword">byte</span>(<span class="hljs-string">&quot;\n&quot;</span>))
-    }
+    text, err := readU64(offText)
+    <span class="hljs-comment">// &#x7701;&#x7565;&#xFF1A;etext&#x3001;types&#x3001;etypes &#x7684;&#x8BFB;&#x53D6;</span>
 
-    <span class="hljs-keyword">if</span> comm == <span class="hljs-literal">nil</span> || <span class="hljs-built_in">len</span>(comm) &lt;= <span class="hljs-number">0</span> {
-        stat, err := os.ReadFile(fmt.Sprintf(<span class="hljs-string">&quot;/proc/%d/stat&quot;</span>, dbp.pid))
-        <span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> {
-            <span class="hljs-keyword">return</span> <span class="hljs-string">&quot;&quot;</span>, fmt.Errorf(<span class="hljs-string">&quot;could not read proc stat: %v&quot;</span>, err)
-        }
-        expr := fmt.Sprintf(<span class="hljs-string">&quot;%d\\s*\\((.*)\\)&quot;</span>, dbp.pid)
-        rexp, err := regexp.Compile(expr)
-        <span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> {
-            <span class="hljs-keyword">return</span> <span class="hljs-string">&quot;&quot;</span>, fmt.Errorf(<span class="hljs-string">&quot;regexp compile error: %v&quot;</span>, err)
-        }
-        match := rexp.FindSubmatch(stat)
-        <span class="hljs-keyword">if</span> match == <span class="hljs-literal">nil</span> {
-            <span class="hljs-keyword">return</span> <span class="hljs-string">&quot;&quot;</span>, fmt.Errorf(<span class="hljs-string">&quot;no match found using regexp &apos;%s&apos; in /proc/%d/stat&quot;</span>, expr, dbp.pid)
-        }
-        comm = match[<span class="hljs-number">1</span>]
-    }
-    dbp.os.comm = strings.ReplaceAll(<span class="hljs-keyword">string</span>(comm), <span class="hljs-string">&quot;%&quot;</span>, <span class="hljs-string">&quot;%%&quot;</span>)
-
-    <span class="hljs-keyword">return</span> getCmdLine(dbp.pid), <span class="hljs-literal">nil</span>  ...
-}
-
-<span class="hljs-keyword">func</span> (dbp *nativeProcess) updateThreadList() error {
-    tids, _ := filepath.Glob(fmt.Sprintf(<span class="hljs-string">&quot;/proc/%d/task/*&quot;</span>, dbp.pid))
-    <span class="hljs-keyword">for</span> _, tidpath := <span class="hljs-keyword">range</span> tids {
-        tidstr := filepath.Base(tidpath)
-        tid, err := strconv.Atoi(tidstr)
-        <span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> {
-            <span class="hljs-keyword">return</span> err
-        }
-        <span class="hljs-keyword">if</span> _, err := dbp.addThread(tid, tid != dbp.pid); err != <span class="hljs-literal">nil</span> {
-            <span class="hljs-keyword">return</span> err
-        }
-    }
-    <span class="hljs-keyword">return</span> linutil.ElfUpdateSharedObjects(dbp)
+    <span class="hljs-keyword">return</span> &amp;ModuleData{Text: text, TextSize: etext - text, Types: types, ETypes: etypes}, <span class="hljs-literal">nil</span>
 }
 </code></pre>
-<p>&#x770B;&#x4E0A;&#x53BB;attach&#x5230;&#x76EE;&#x6807;&#x8FDB;&#x7A0B;&#x540E;&#xFF0C;&#x5C31;&#x5F00;&#x59CB;&#x8BFB;&#x53D6;&#x76EE;&#x6807;&#x8FDB;&#x7A0B;&#x7684;&#x4E00;&#x4E9B;&#x4FE1;&#x606F;&#xFF0C;&#x5305;&#x62EC;pid&#x3001;cmdline&#x3001;exec&#x3001;&#x7EBF;&#x7A0B;&#x5217;&#x8868;&#x7B49;&#x7B49;&#x3002;</p>
-<p>&#x8FD9;&#x91CC;&#x9700;&#x8981;&#x6CE8;&#x610F;&#xFF0C;&#x8FDB;&#x7A0B;&#x5185;&#x53EF;&#x80FD;&#x5DF2;&#x6709;&#x591A;&#x7EBF;&#x7A0B;&#x88AB;&#x521B;&#x5EFA;&#xFF0C;&#x4E5F;&#x53EF;&#x80FD;&#x5C06;&#x6765;&#x4F1A;&#x521B;&#x5EFA;&#x65B0;&#x7684;&#x7EBF;&#x7A0B;&#x3002;&#x5BF9;&#x4E8E;&#x66F4;&#x53CB;&#x597D;&#x5730;&#x591A;&#x7EBF;&#x7A0B;&#x8C03;&#x8BD5;&#xFF0C;&#x8FD9;&#x4E9B;&#x90FD;&#x8981;&#x88AB;&#x7BA1;&#x63A7;&#x8D77;&#x6765;&#xFF1A;</p>
-<pre><code class="lang-go"><span class="hljs-keyword">const</span> (
-    ptraceOptionsNormal     = syscall.PTRACE_O_TRACECLONE
-    ptraceOptionsFollowExec = syscall.PTRACE_O_TRACECLONE | syscall.PTRACE_O_TRACEVFORK | syscall.PTRACE_O_TRACEEXEC
-)
-
-<span class="hljs-comment">// Attach to a newly created thread, and store that thread in our list of</span>
-<span class="hljs-comment">// known threads.</span>
-<span class="hljs-keyword">func</span> (dbp *nativeProcess) addThread(tid <span class="hljs-keyword">int</span>, attach <span class="hljs-keyword">bool</span>) (*nativeThread, error) {
-    <span class="hljs-keyword">if</span> thread, ok := dbp.threads[tid]; ok {
-        <span class="hljs-keyword">return</span> thread, <span class="hljs-literal">nil</span>
+<p><strong>&#x7B2C;&#x4E00;&#x6B65;&#xFF1A;&#x627E;&#x5230;&#x5168;&#x5C40;&#x53D8;&#x91CF;&#x3002;</strong> <code>FindGlobalVariable</code> &#x662F; tag <code>ch9.2.11</code> &#x65B0;&#x589E;&#x7684;&#xFF08;<code>pkg/dwarf/reader.go</code>&#xFF09;&#xFF1A;&#x5B83;&#x904D;&#x5386;&#x5404;&#x7F16;&#x8BD1;&#x5355;&#x5143;&#xFF0C;&#x5728; CU &#x5B50;&#x6811;&#x91CC;&#x7528; <code>walkEntry</code> &#x627E;&#x540D;&#x4E3A; <code>runtime.firstmoduledata</code> &#x7684; <code>DW_TAG_variable</code>&#x3002;&#x4E0D;&#x80FD;&#x590D;&#x7528;&quot;&#x627E;&#x5C40;&#x90E8;&#x53D8;&#x91CF;&quot;&#x7684;&#x903B;&#x8F91;&#x2014;&#x2014;&#x5C40;&#x90E8;&#x53D8;&#x91CF;&#x7684; DIE &#x6302;&#x5728; <code>subprogram</code> &#x4E0B;&#x9762;&#xFF0C;&#x5168;&#x5C40;&#x53D8;&#x91CF;&#x6302;&#x5728;&#x7F16;&#x8BD1;&#x5355;&#x5143;&#x4E0B;&#x9762;&#xFF0C;&#x641C;&#x7D22;&#x8D77;&#x70B9;&#x548C;&#x5339;&#x914D;&#x8303;&#x56F4;&#x90FD;&#x4E0D;&#x4E00;&#x6837;&#x3002;</p>
+<p><strong>&#x7B2C;&#x4E8C;&#x6B65;&#xFF1A;&#x6C42;&#x5740;&#x3002;</strong> DIE &#x53EA;&#x63CF;&#x8FF0;&quot;&#x53D8;&#x91CF;&#x5728;&#x54EA;&quot;&#xFF0C;&#x5177;&#x4F53;&#x4F4D;&#x7F6E;&#x5199;&#x5728; <code>DW_AT_location</code> &#x7684;&#x4F4D;&#x7F6E;&#x8868;&#x8FBE;&#x5F0F;&#x91CC;&#x3002;&#x5168;&#x5C40;&#x53D8;&#x91CF;&#x7684;&#x8868;&#x8FBE;&#x5F0F;&#x901A;&#x5E38;&#x662F; <code>DW_OP_addr &lt;addr&gt;</code>&#xFF0C;<code>variableAddress</code> &#x7528;&#x81EA;&#x7814;&#x6808;&#x673A; <code>OpContext.Eval</code> &#x6C42;&#x51FA;&#x5730;&#x5740;&#xFF1B;&#x5BF9;&#x9ED8;&#x8BA4;&#x975E; PIE &#x76EE;&#x6807;&#xFF0C;&#x5B83;&#x5C31;&#x662F;&#x8FD0;&#x884C;&#x65F6;&#x5730;&#x5740;&#xFF0C;&#x53EF;&#x4EE5;&#x76F4;&#x63A5;&#x62FF;&#x53BB;&#x8BFB;&#x5185;&#x5B58;&#x3002;</p>
+<p><strong>&#x7B2C;&#x4E09;&#x6B65;&#xFF1A;&#x5B57;&#x6BB5;&#x504F;&#x79FB;&#x4ECE; DWARF &#x6765;&#xFF0C;&#x4E0D;&#x786C;&#x7F16;&#x7801;&#x3002;</strong> &#x62FF;&#x5230; <code>runtime.firstmoduledata</code> &#x7684;&#x5730;&#x5740;&#x4E4B;&#x540E;&#xFF0C;&#x8981;&#x8BFB;&#x7684;&#x662F; <code>runtime.moduledata</code> &#x91CC;&#x54EA;&#x51E0;&#x4E2A;&#x5B57;&#x8282;&#xFF1F;&#x7B54;&#x6848;&#x4E0D;&#x80FD;&#x5199;&#x6B7B;&#x3002;&#x7ED3;&#x6784;&#x4F53;&#x5F00;&#x5934;&#x6392;&#x7740; <code>pcHeader</code>&#x3001;<code>funcnametab</code>&#x3001;<code>cutab</code>&#x3001;<code>filetab</code>&#x3001;<code>pctab</code>&#x3001;<code>pclntable</code>&#x3001;<code>ftab</code> &#x7B49;&#x4E00;&#x957F;&#x4E32;&#x5B57;&#x6BB5;&#xFF0C;<code>text</code> &#x6839;&#x672C;&#x4E0D;&#x5728;&#x5F00;&#x5934;&#x3002;&#x7528; <code>readelf</code> &#x6216;&#x4E00;&#x6BB5;&#x53EA;&#x4F9D;&#x8D56;&#x6807;&#x51C6;&#x5E93; <code>debug/dwarf</code> &#x7684;&#x5C0F;&#x7A0B;&#x5E8F;&#x53EF;&#x4EE5;&#x590D;&#x6838;&#x672C;&#x8282;&#x6240;&#x7528; fixture &#x7684;&#x771F;&#x5B9E;&#x5E03;&#x5C40;&#xFF1A;</p>
+<table>
+<thead>
+<tr>
+<th>&#x5B57;&#x6BB5;</th>
+<th>&#x5B57;&#x8282;&#x504F;&#x79FB;</th>
+<th>&#x542B;&#x4E49;</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>text</code></td>
+<td>176</td>
+<td>&#x4EE3;&#x7801;&#x6BB5;&#x8D77;&#x59CB;</td>
+</tr>
+<tr>
+<td><code>etext</code></td>
+<td>184</td>
+<td>&#x4EE3;&#x7801;&#x6BB5;&#x7ED3;&#x675F;</td>
+</tr>
+<tr>
+<td><code>types</code></td>
+<td>296</td>
+<td>&#x7C7B;&#x578B;&#x5143;&#x6570;&#x636E;&#x533A;&#x8D77;&#x59CB;</td>
+</tr>
+<tr>
+<td><code>etypes</code></td>
+<td>304</td>
+<td>&#x7C7B;&#x578B;&#x5143;&#x6570;&#x636E;&#x533A;&#x7ED3;&#x675F;</td>
+</tr>
+<tr>
+<td><code>next</code></td>
+<td>576</td>
+<td>&#x4E0B;&#x4E00;&#x4E2A;&#x6A21;&#x5757;&#xFF08;&#x94FE;&#x8868;&#xFF09;</td>
+</tr>
+<tr>
+<td>&#xFF08;&#x7ED3;&#x6784;&#x4F53;&#xFF09;</td>
+<td>&#x5927;&#x5C0F; 584</td>
+<td>&#x2014;&#x2014;</td>
+</tr>
+</tbody>
+</table>
+<p>&#x8FD9;&#x4E9B;&#x6570;&#x5B57;&#x662F; go1.24.13 &#x7F16;&#x8BD1;&#x8FD9;&#x4E2A; fixture &#x65F6;&#x7684;&#x5E03;&#x5C40;&#xFF0C;&#x6362;&#x4E00;&#x4E2A; Go &#x7248;&#x672C;&#x5C31;&#x53EF;&#x80FD;&#x53D8;&#x3002;&#x6240;&#x4EE5;&#x4EE3;&#x7801;&#x8D70;&quot;<code>FindType(&quot;runtime.moduledata&quot;)</code> &#x2192; <code>StructType.Fields</code> &#x91CC;&#x6309;&#x540D;&#x5B57;&#x627E; <code>ByteOffset</code>&quot;&#x8FD9;&#x6761;&#x8DEF;&#xFF1B;<code>fieldOffset</code> &#x627E;&#x4E0D;&#x5230;&#x5B57;&#x6BB5;&#x65F6;&#x8FD4;&#x56DE;&#x9519;&#x8BEF;&#xFF0C;&#x800C;&#x4E0D;&#x662F;&#x6084;&#x6084;&#x7528; 0 &#x504F;&#x79FB;&#x8BFB;&#x4E00;&#x4E2A;&#x9519;&#x503C;&#x3002;</p>
+<p><strong>&#x7B2C;&#x56DB;&#x6B65;&#xFF1A;&#x8BFB;&#x5185;&#x5B58;&#x3002;</strong> <code>readU64</code> &#x7528; <code>DebuggedProcess.ReadMemory</code>&#xFF08;&#x5185;&#x90E8;&#x662F; <code>PTRACE_PEEKDATA</code> &#x6216; <code>/proc/&lt;pid&gt;/mem</code>&#xFF09;&#x6309;&quot;&#x5730;&#x5740;+&#x504F;&#x79FB;&quot;&#x8BFB; 8 &#x5B57;&#x8282;&#xFF0C;&#x5C0F;&#x7AEF;&#x62FC;&#x6210; <code>uint64</code>&#x3002;<code>ModuleData{Text, TextSize: etext - text, Types, ETypes}</code> &#x5C31;&#x662F;&#x628A;&quot;&#x4EE3;&#x7801;&#x6BB5;&#x8303;&#x56F4;&quot;&#x548C;&quot;&#x7C7B;&#x578B;&#x5143;&#x6570;&#x636E;&#x8303;&#x56F4;&quot;&#x4EA4;&#x7ED9;&#x4E0A;&#x5C42;&#x3002;</p>
+<p><strong>&#x7C7B;&#x578B;&#x73AF;&#x68C0;&#x6D4B;&#xFF1A;&#x4E3A;&#x4EC0;&#x4E48;&#x975E;&#x6709;&#x4E0D;&#x53EF;&#x3002;</strong> <code>runtime.moduledata</code> &#x7684;&#x6700;&#x540E;&#x4E00;&#x4E2A;&#x5B57;&#x6BB5;&#x662F; <code>next *moduledata</code>&#x2014;&#x2014;&#x6A21;&#x5757;&#x94FE;&#x8868;&#x7684;&#x81EA;&#x5F15;&#x7528;&#x3002;&#x89E3;&#x6790;&#x7ED3;&#x6784;&#x4F53;&#x65F6;&#x8981;&#x9010;&#x4E2A;&#x89E3;&#x6790;&#x6210;&#x5458;&#x7C7B;&#x578B;&#xFF0C;&#x800C;&#x89E3;&#x6790; <code>next</code> &#x7684;&#x7C7B;&#x578B; <code>*runtime.moduledata</code> &#x53C8;&#x56DE;&#x5230; <code>runtime.moduledata</code> &#x672C;&#x8EAB;&#xFF1A;</p>
+<pre><code class="lang-text">Typedef &quot;runtime.moduledata&quot; &#x2192; StructType &quot;runtime.moduledata&quot;
+    &#x2192; PointerType &quot;*runtime.moduledata&quot; &#x2192; Typedef &quot;runtime.moduledata&quot; &#x2026;&#xFF08;&#x73AF;&#xFF09;
+</code></pre>
+<p>&#x6CA1;&#x6709;&#x9632;&#x62A4;&#x7684;&#x9012;&#x5F52;&#x4F1A;&#x4E00;&#x76F4;&#x8F6C;&#x4E0B;&#x53BB;&#x3002;tag <code>ch9.2.11</code> &#x7ED9; <code>TypeFromDIE</code> &#x52A0;&#x4E86;&quot;&#x5F53;&#x524D;&#x89E3;&#x6790;&#x8DEF;&#x5F84;&quot;&#x7684; <code>seen</code> &#x96C6;&#x5408;&#xFF08;<code>pkg/dwarf/type.go</code>&#xFF09;&#xFF1A;</p>
+<pre><code class="lang-go"><span class="hljs-comment">// typeFromDIE &#x5E26;&#x73AF;&#x68C0;&#x6D4B;&#x7684;&#x7C7B;&#x578B;&#x89E3;&#x6790;</span>
+<span class="hljs-keyword">func</span> (r *Reader) typeFromDIE(entry *stddwarf.Entry, seen <span class="hljs-keyword">map</span>[stddwarf.Offset]<span class="hljs-keyword">bool</span>) (Type, error) {
+    <span class="hljs-keyword">if</span> seen[entry.Offset] {
+        <span class="hljs-keyword">return</span> <span class="hljs-literal">nil</span>, fmt.Errorf(<span class="hljs-string">&quot;cyclic type reference at %#x (%v)&quot;</span>, <span class="hljs-keyword">uint64</span>(entry.Offset), entry.Tag)
     }
-
-    ptraceOptions := ptraceOptionsNormal
-    <span class="hljs-keyword">if</span> dbp.followExec {
-        ptraceOptions = ptraceOptionsFollowExec
-    }
-
-    <span class="hljs-keyword">var</span> err error
-    <span class="hljs-keyword">if</span> attach {
-        dbp.execPtraceFunc(<span class="hljs-keyword">func</span>() { err = sys.PtraceAttach(tid) })
-        <span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> &amp;&amp; err != sys.EPERM {
-            <span class="hljs-comment">// Do not return err if err == EPERM,</span>
-            <span class="hljs-comment">// we may already be tracing this thread due to</span>
-            <span class="hljs-comment">// PTRACE_O_TRACECLONE. We will surely blow up later</span>
-            <span class="hljs-comment">// if we truly don&apos;t have permissions.</span>
-            <span class="hljs-keyword">return</span> <span class="hljs-literal">nil</span>, fmt.Errorf(<span class="hljs-string">&quot;could not attach to new thread %d %s&quot;</span>, tid, err)
+    <span class="hljs-comment">// &#x6807;&#x8BB0;&#x5F53;&#x524D;&#x89E3;&#x6790;&#x8DEF;&#x5F84;&#xFF08;&#x56DE;&#x6EAF;&#x65F6;&#x5220;&#x9664;&#x2014;&#x2014;&#x540C;&#x7C7B;&#x578B;&#x88AB;&#x591A;&#x4E2A;&#x5144;&#x5F1F;&#x5B57;&#x6BB5;</span>
+    <span class="hljs-comment">// &#x5F15;&#x7528;&#x662F;&#x5408;&#x6CD5;&#x7684;&#xFF0C;&#x53EA;&#x6709;&#x540C;&#x4E00;&#x8DEF;&#x5F84;&#x4E0A;&#x7684;&#x91CD;&#x590D;&#x624D;&#x662F;&#x73AF;&#xFF09;</span>
+    seen[entry.Offset] = <span class="hljs-literal">true</span>
+    <span class="hljs-keyword">defer</span> <span class="hljs-built_in">delete</span>(seen, entry.Offset)
+    ...
+</code></pre>
+<p>&quot;&#x8FDB;&#x5165;&#x65F6;&#x6807;&#x8BB0;&#x3001;&#x8FD4;&#x56DE;&#x65F6;&#x5220;&#x9664;&quot;&#x662F;&#x5173;&#x952E;&#xFF1A;&#x540C;&#x4E00;&#x4E2A;&#x7C7B;&#x578B;&#x88AB;&#x591A;&#x4E2A;&#x5144;&#x5F1F;&#x5B57;&#x6BB5;&#x5F15;&#x7528;&#x662F;&#x5408;&#x6CD5;&#x7684;&#xFF08;&#x6BD4;&#x5982;&#x4E24;&#x4E2A;&#x5B57;&#x6BB5;&#x90FD;&#x662F; <code>*runtime._type</code>&#xFF09;&#xFF0C;&#x53EA;&#x6709;&quot;&#x6CBF;&#x7740;&#x5F53;&#x524D;&#x8DEF;&#x5F84;&#x53C8;&#x8D70;&#x56DE;&#x81EA;&#x5DF1;&quot;&#x624D;&#x662F;&#x73AF;&#x3002;&#x73AF;&#x4E00;&#x65E6;&#x88AB;&#x8BC6;&#x522B;&#xFF0C;&#x7ED3;&#x6784;&#x4F53;&#x89E3;&#x6790;&#x4F1A;&#x628A;&#x90A3;&#x4E2A;&#x5B57;&#x6BB5;&#x8DF3;&#x8FC7;&#xFF08;<code>typeOfAttr</code> &#x62A5;&#x9519;&#x540E; <code>continue</code>&#xFF09;&#xFF0C;&#x5176;&#x4F59;&#x5B57;&#x6BB5;&#x7167;&#x5E38;&#x89E3;&#x6790;&#x2014;&#x2014;&#x6240;&#x4EE5; <code>runtime.moduledata</code> &#x7684; <code>Fields</code> &#x91CC;&#x6CA1;&#x6709; <code>next</code>&#xFF0C;&#x4F46; <code>text</code>/<code>types</code> &#x8FD9;&#x4E9B;&#x771F;&#x6B63;&#x9700;&#x8981;&#x7684;&#x5B57;&#x6BB5;&#x90FD;&#x5728;&#xFF0C;<code>ModuleData</code> &#x4F9D;&#x7136;&#x80FD;&#x5DE5;&#x4F5C;&#x3002;</p>
+<p>&#x540C;&#x4E00;&#x4E2A;&#x63D0;&#x4EA4;&#x8FD8;&#x4FEE;&#x4E86;&#x7ED3;&#x6784;&#x4F53;&#x5B57;&#x6BB5;&#x7684;&#x679A;&#x4E3E;&#x65B9;&#x5F0F;&#xFF1A;&#x65E7;&#x5B9E;&#x73B0;&#x7528; <code>walkEntry</code> &#x6DF1;&#x5EA6;&#x4F18;&#x5148;&#x904D;&#x5386;&#xFF0C;&#x4F1A;&#x628A;&#x5185;&#x5D4C;&#x7ED3;&#x6784;&#x4F53;&#x7684;&#x6210;&#x5458;&#x4E5F;&#x5F53;&#x6210;&#x5916;&#x5C42;&#x7ED3;&#x6784;&#x4F53;&#x7684;&#x5B57;&#x6BB5;&#xFF08;&#x504F;&#x79FB;&#x81EA;&#x7136;&#x5168;&#x9519;&#xFF09;&#xFF1B;&#x65B0;&#x5B9E;&#x73B0;&#x53EA;&#x53D6;&#x76F4;&#x63A5;&#x5B50;&#x7EA7;&#xFF0C;&#x6BCF;&#x8BFB;&#x4E00;&#x4E2A;&#x6210;&#x5458;&#x5C31; <code>SkipChildren</code>&#xFF0C;&#x6570;&#x7EC4;&#x7684; <code>DW_TAG_subrange_type</code> &#x540C;&#x7406;&#x3002;&#x8FD9;&#x4E24;&#x5904;&#x5408;&#x8D77;&#x6765;&#xFF0C;&#x624D;&#x80FD;&#x4FDD;&#x8BC1; <code>runtime.moduledata</code> &#x7684;&#x5B57;&#x6BB5;&#x540D;&#x4E0E;&#x504F;&#x79FB;&#x4E00;&#x4E00;&#x5BF9;&#x4E0A;&#x2014;&#x2014;&#x8FD9;&#x6B63;&#x662F; <code>ModuleData</code> &#x80FD;&#x5728;&#x4E0D;&#x540C; Go &#x7248;&#x672C;&#x4E0A;&#x5DE5;&#x4F5C;&#x7684;&#x539F;&#x56E0;&#x3002;</p>
+<p><strong>&#x8FD9;&#x6761;&#x80FD;&#x529B;&#x73B0;&#x5728;&#x88AB;&#x8C01;&#x7528;&#x3002;</strong> <code>ModuleData()</code> &#x76EE;&#x524D;&#x53EA;&#x6709; <code>pkg/proc/moduledata_test.go</code> &#x5728;&#x8C03;&#x7528;&#xFF0C;&#x547D;&#x4EE4;&#x884C;&#x91CC;&#x6CA1;&#x6709;&#x4E00;&#x6761;&#x547D;&#x4EE4;&#x76F4;&#x63A5;&#x6253;&#x5370;&#x5B83;&#xFF1B;&#x4F46;&#x5B83;&#x5F15;&#x5165;&#x7684;&#x4E24;&#x5757;&#x57FA;&#x7840;&#x8BBE;&#x65BD;&#x5DF2;&#x7ECF;&#x5728;&#x540E;&#x9762;&#x751F;&#x6548;&#xFF1A;<code>FindGlobalVariable</code> &#x88AB; 9.2.33 &#x7684;&#x53D8;&#x91CF;&#x6C42;&#x503C;&#xFF08;<code>pkg/proc/variables.go</code> &#x67E5;&#x5168;&#x5C40;&#x53D8;&#x91CF;&#xFF09;&#x548C; 9.2.100 &#x7684; goroutine &#x5217;&#x8868;&#xFF08;<code>runtime.allgs</code>&#xFF09;&#x590D;&#x7528;&#xFF0C;<code>TypeFromDIE</code> &#x7684;&#x73AF;&#x68C0;&#x6D4B;&#x4E0E;&#x76F4;&#x63A5;&#x5B50;&#x7EA7;&#x904D;&#x5386;&#x5219;&#x88AB;&#x6240;&#x6709;&#x7ED3;&#x6784;&#x4F53;&#x7C7B;&#x578B;&#x7684;&#x89E3;&#x6790;&#x5171;&#x7528;&#x3002;&#x672C;&#x8282;&#x628A;&#x5B83;&#x653E;&#x5728; attach &#x4E4B;&#x540E;&#x8BB2;&#xFF0C;&#x4E0D;&#x662F;&#x56E0;&#x4E3A;&#x5B83;&quot;&#x88AB; attach &#x547D;&#x4EE4;&#x8C03;&#x7528;&quot;&#xFF0C;&#x800C;&#x662F;&#x56E0;&#x4E3A; <strong>attach &#x662F;&#x7B26;&#x53F7;&#x5C42;&#x7B2C;&#x4E00;&#x4E2A;&#x5FC5;&#x987B;&#x56DE;&#x7B54;&quot;&#x7B26;&#x53F7;&#x4ECE;&#x54EA;&#x6765;&quot;&#x7684;&#x5165;&#x53E3;</strong>&#xFF0C;&#x800C; <code>runtime.firstmoduledata</code> &#x662F;&#x7B26;&#x53F7;&#x5C42;&#x91CC;&#x7B2C;&#x4E00;&#x4E2A;&#x81EA;&#x5DF1;&#x63CF;&#x8FF0;&#x81EA;&#x5DF1;&#x7684;&#x7ED3;&#x6784;&#x3002;</p>
+<h4 id="&#x4F1A;&#x8BDD;&#x4E0E;&#x9000;&#x51FA;&#xFF1A;detach-&#x8FD8;&#x662F;-kill">&#x4F1A;&#x8BDD;&#x4E0E;&#x9000;&#x51FA;&#xFF1A;detach &#x8FD8;&#x662F; kill</h4>
+<p><code>PostRun</code> &#x628A;&#x63A7;&#x5236;&#x6743;&#x4EA4;&#x7ED9; <code>cmd/session.go</code> &#x7684; <code>startDebugSession</code>&#xFF1A;<code>--headless</code> &#x65F6;&#x53EA;&#x8D77;&#x670D;&#x52A1;&#x7AEF;&#x3001;&#x4E0D;&#x8FDB;&#x4F1A;&#x8BDD;&#xFF08;attach &#x5230;&#x7684;&#x76EE;&#x6807;&#x4ECD;&#x5728;&#x670D;&#x52A1;&#x7AEF;&#x624B;&#x91CC;&#xFF0C;&#x7B49;&#x8FDC;&#x7A0B;&#x5BA2;&#x6237;&#x7AEF;&#x6765;&#x8FDE;&#xFF0C;&#x89C1; 9.2.16&#xFF09;&#xFF1B;&#x7ED9;&#x4E86; <code>--init</code> &#x65F6;&#x8FDB;&#x5165;&#x6279;&#x91CF;&#x56DE;&#x653E;&#xFF1B;&#x5426;&#x5219;&#x8FDB;&#x5165; <code>liner</code> &#x4EA4;&#x4E92;&#x5FAA;&#x73AF;&#x3002;&#x65E0;&#x8BBA;&#x54EA;&#x6761;&#xFF0C;&#x90FD;&#x4F1A;&#x5148;&#x6267;&#x884C; <code>debug.Client = Client</code>&#xFF0C;&#x518D;&#x7528; <code>debug.NewDebugSession().AtExit(debug.Cleanup)</code> &#x5EFA;&#x4F1A;&#x8BDD;&#x5E76; <code>Start()</code>&#x2014;&#x2014;<code>AtExit</code> &#x6302;&#x7684;&#x6B63;&#x662F; <code>Cleanup</code>&#xFF0C;&#x8FD9;&#x662F; attach &#x7684; tracee &#x4E0D;&#x88AB;&#x8BEF;&#x6740;&#x7684;&#x5173;&#x952E;&#x3002;</p>
+<p><code>Cleanup</code> &#x5148; <code>Client.ClearAll()</code> &#x8FD8;&#x539F;&#x5168;&#x90E8;&#x65AD;&#x70B9;&#xFF0C;&#x518D;&#x6309; <code>st.Kind</code> &#x5206;&#x652F;&#xFF08;<code>cmd/debug/exit.go</code>&#xFF09;&#xFF1A;<code>KindDebug</code>/<code>KindExec</code> &#x8D70; <code>Client.Kill()</code>&#xFF1B;<code>KindAttach</code> &#x6253;&#x5370; &quot;tracee is an attached process, leave it running&quot; &#x5E76;&#x8C03; <code>Client.Detach()</code>&#x3002;<code>Kind</code> &#x662F; <code>AttachTargetProcess</code> &#x6784;&#x9020;&#x8FDB;&#x7A0B;&#x63CF;&#x8FF0;&#x65F6;&#x5199;&#x4E0B;&#x7684; <code>ATTACH</code>&#xFF0C;&#x7ECF; <code>Debugger.State()</code> &#x539F;&#x6837;&#x9001;&#x5230;&#x547D;&#x4EE4;&#x5C42;&#x3002;attach &#x5206;&#x652F;&#x8C03; <code>Detach</code>&#xFF0C;&#x7531;&#x76EE;&#x6807;&#x5C42;&#x9010;&#x4E2A;&#x7EBF;&#x7A0B; <code>PTRACE_DETACH</code>&#xFF08;<code>pkg/target/process.go</code>&#xFF09;&#xFF1A;</p>
+<pre><code class="lang-go"><span class="hljs-keyword">func</span> (p *DebuggedProcess) Detach() error {
+    <span class="hljs-comment">// checkPid &#x6821;&#x9A8C;&#xFF1B;&#x5148;&#x5206;&#x79BB;&#x975E; leader &#x7EBF;&#x7A0B;&#xFF0C;&#x6700;&#x540E;&#x5206;&#x79BB;&#x7EBF;&#x7A0B;&#x7EC4; leader</span>
+    tids := []<span class="hljs-keyword">int</span>{}
+    <span class="hljs-keyword">for</span> tid := <span class="hljs-keyword">range</span> p.Threads {
+        <span class="hljs-keyword">if</span> tid != p.Process.Pid {
+            tids = <span class="hljs-built_in">append</span>(tids, tid)
         }
-        pid, status, err := dbp.waitFast(tid)
+    }
+    tids = <span class="hljs-built_in">append</span>(tids, p.Process.Pid)
+    <span class="hljs-keyword">for</span> _, tid := <span class="hljs-keyword">range</span> tids {
+        err := p.ExecPtrace(<span class="hljs-keyword">func</span>() error { <span class="hljs-keyword">return</span> syscall.PtraceDetach(tid) })
         <span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> {
-            <span class="hljs-keyword">return</span> <span class="hljs-literal">nil</span>, err
-        }
-        <span class="hljs-keyword">if</span> status.Exited() {
-            <span class="hljs-keyword">return</span> <span class="hljs-literal">nil</span>, fmt.Errorf(<span class="hljs-string">&quot;thread already exited %d&quot;</span>, pid)
+            <span class="hljs-keyword">return</span> fmt.Errorf(<span class="hljs-string">&quot;thread %d detached error: %v&quot;</span>, tid, err)
         }
     }
-
-    dbp.execPtraceFunc(<span class="hljs-keyword">func</span>() { err = syscall.PtraceSetOptions(tid, ptraceOptions) })
-    <span class="hljs-keyword">if</span> err == syscall.ESRCH {
-        <span class="hljs-keyword">if</span> _, _, err = dbp.waitFast(tid); err != <span class="hljs-literal">nil</span> {
-            <span class="hljs-keyword">return</span> <span class="hljs-literal">nil</span>, fmt.Errorf(<span class="hljs-string">&quot;error while waiting after adding thread: %d %s&quot;</span>, tid, err)
-        }
-        dbp.execPtraceFunc(<span class="hljs-keyword">func</span>() { err = syscall.PtraceSetOptions(tid, ptraceOptions) })
-        <span class="hljs-keyword">if</span> err == syscall.ESRCH {
-            <span class="hljs-keyword">return</span> <span class="hljs-literal">nil</span>, err
-        }
-        <span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> {
-            <span class="hljs-keyword">return</span> <span class="hljs-literal">nil</span>, fmt.Errorf(<span class="hljs-string">&quot;could not set options for new traced thread %d %s&quot;</span>, tid, err)
-        }
-    }
-
-    dbp.threads[tid] = &amp;nativeThread{
-        ID:  tid,
-        dbp: dbp,
-        os:  <span class="hljs-built_in">new</span>(osSpecificDetails),
-    }
-    <span class="hljs-keyword">if</span> dbp.memthread == <span class="hljs-literal">nil</span> {
-        dbp.memthread = dbp.threads[tid]
-    }
-    <span class="hljs-keyword">for</span> _, bp := <span class="hljs-keyword">range</span> dbp.Breakpoints().M {
-        <span class="hljs-keyword">if</span> bp.WatchType != <span class="hljs-number">0</span> {
-            err := dbp.threads[tid].writeHardwareBreakpoint(bp.Addr, bp.WatchType, bp.HWBreakIndex)
-            <span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> {
-                <span class="hljs-keyword">return</span> <span class="hljs-literal">nil</span>, err
-            }
-        }
-    }
-    <span class="hljs-keyword">return</span> dbp.threads[tid], <span class="hljs-literal">nil</span>
+    <span class="hljs-keyword">return</span> <span class="hljs-literal">nil</span>
 }
 </code></pre>
-<p>&#x8FD9;&#x6837;&#x5C31;&#x628A;&#x76EE;&#x6807;&#x8FDB;&#x7A0B;&#x4E2D;&#x5F53;&#x524D;&#x5DF2;&#x6709;&#x3001;&#x5C06;&#x6765;&#x53EF;&#x80FD;&#x4F1A;&#x6709;&#x7684;&#x6240;&#x6709;&#x7EBF;&#x7A0B;&#x5168;&#x90E8;&#x7EB3;&#x5165;&#x5230;&#x8C03;&#x8BD5;&#x5668;&#x7BA1;&#x63A7;&#x903B;&#x8F91;&#x4E2D;&#x6765;&#x4E86;&#xFF0C;&#x8C03;&#x8BD5;&#x5668;&#x53EF;&#x4EE5;&#x5C06;&#x5B83;&#x4EEC;&#x4F5C;&#x4E3A;&#x4E00;&#x4E2A;&#x7EC4;&#xFF0C;&#x63A7;&#x5236;&#x5B83;&#x4EEC;&#x5168;&#x90E8;&#x6267;&#x884C;&#x6216;&#x8005;&#x6682;&#x505C;&#x3002;</p>
-<h4 id="&#x63A5;&#x53D7;&#x5165;&#x8FDE;&#x63A5;&#x8BF7;&#x6C42;&#x5E76;&#x5904;&#x7406;&#x8BF7;&#x6C42;">&#x63A5;&#x53D7;&#x5165;&#x8FDE;&#x63A5;&#x8BF7;&#x6C42;&#x5E76;&#x5904;&#x7406;&#x8BF7;&#x6C42;</h4>
-<p>&#x8C03;&#x8BD5;&#x5668;&#x540E;&#x7AEF;&#x6536;&#x5230;&#x5165;&#x8FDE;&#x63A5;&#x8BF7;&#x6C42;&#x540E;&#xFF0C;&#x5C31;&#x5F00;&#x59CB;&#x5BF9;&#x8FDE;&#x63A5;&#x4E0A;&#x7684;&#x4EA4;&#x4E92;&#x5F0F;&#x8C03;&#x8BD5;&#x8BF7;&#x6C42;&#x8FDB;&#x884C;&#x5904;&#x7406;&#xFF1A;<code>s.serveConnection(c)</code>&#x3002;&#x8FD9;&#x90E8;&#x5206;&#x6211;&#x4EEC;&#x5728;&#x524D;&#x4E00;&#x8282;&#x8C03;&#x8BD5;&#x4F1A;&#x8BDD;&#x4E2D;&#xFF0C;&#x5DF2;&#x7ECF;&#x8BE6;&#x7EC6;&#x4ECB;&#x7ECD;&#x8FC7;&#x4E86;&#xFF0C;&#x8FD9;&#x91CC;&#x5C31;&#x4E0D;&#x518D;&#x8D58;&#x8FF0;&#x4E86;&#x3002;</p>
-<p>&#x81F3;&#x6B64;&#xFF0C;attach&#x64CD;&#x4F5C;&#x6267;&#x884C;&#x5B8C;&#x6210;&#x3002;&#x5982;&#x679C;&#x662F;&#x672C;&#x5730;&#x8C03;&#x8BD5;&#x6A21;&#x5F0F;&#x7684;&#x8BDD;&#xFF0C;&#x901A;&#x8FC7;&#x524D;&#x7AEF;&#x63D0;&#x4F9B;&#x7684;&#x8C03;&#x8BD5;&#x4F1A;&#x8BDD;&#x5C31;&#x76F4;&#x63A5;&#x53EF;&#x4EE5;&#x5F00;&#x59CB;&#x4EA4;&#x4E92;&#x5F0F;&#x7684;&#x8C03;&#x8BD5;&#x4E86;&#xFF1B;&#x5982;&#x679C;&#x662F;&#x8FDC;&#x7A0B;&#x8C03;&#x8BD5;&#x6A21;&#x5F0F;&#xFF0C;&#x5219;&#x8FD8;&#x9700;&#x8981;&#x901A;&#x8FC7;connect&#x64CD;&#x4F5C;&#x4E0E;&#x670D;&#x52A1;&#x7AEF;&#x5EFA;&#x7ACB;&#x8FDE;&#x63A5;&#x3001;&#x521B;&#x5EFA;&#x4E00;&#x4E2A;&#x8C03;&#x8BD5;&#x4F1A;&#x8BDD;&#x624D;&#x80FD;&#x5F00;&#x59CB;&#x8C03;&#x8BD5;&#x3002;</p>
-<h4 id="attach&#x64CD;&#x4F5C;&#x4E0D;&#x6D89;&#x53CA;&#x5230;rpc">attach&#x64CD;&#x4F5C;&#x4E0D;&#x6D89;&#x53CA;&#x5230;RPC</h4>
-<p>&#x5BF9;&#x4E8E;attach&#x64CD;&#x4F5C;&#xFF0C;&#x5B83;&#x662F;&#x4E0D;&#x6D89;&#x53CA;&#x5230;&#x524D;&#x540E;&#x7AEF;&#x4E4B;&#x95F4;&#x7684;JSON-RPC&#x8C03;&#x7528;&#x7684;&#xFF0C;&#x8FD9;&#x4E2A;&#x6211;&#x4EEC;&#x5DF2;&#x7ECF;&#x4ECB;&#x7ECD;&#x8FC7;&#x4E86;&#xFF0C;&#x8FD9;&#x91CC;&#x7279;&#x522B;&#x63D0;&#x4E00;&#x4E0B;&#x3002;&#x5F53;&#x4F60;&#x60F3;&#x67E5;&#x770B;attach&#x64CD;&#x4F5C;&#x7684;&#x8BE6;&#x7EC6;&#x4EE3;&#x7801;&#x65F6;&#xFF0C;&#x4F60;&#x53EF;&#x4EE5;&#x641C;&#x7D22;attachCmd&#xFF0C;&#x4F46;&#x662F;&#x4E0D;&#x8981;&#x5728;rpc2/client.go&#x4E2D;&#x641C;&#x7D22;&#x54CD;&#x5E94;&#x7684;RPC&#x65B9;&#x6CD5;&#xFF0C;&#x56E0;&#x4E3A;&#x6CA1;&#x6709;&#x5BF9;&#x5E94;&#x7684;RPC&#x65B9;&#x6CD5;&#x3002;</p>
+<p>&#x5148;&#x5206;&#x79BB;&#x666E;&#x901A;&#x7EBF;&#x7A0B;&#x3001;&#x6700;&#x540E;&#x5206;&#x79BB; leader&#xFF0C;&#x907F;&#x514D; leader &#x5148;&#x6062;&#x590D;&#x6267;&#x884C;&#x540E;&#x628A;&#x7EC4;&#x5185;&#x5176;&#x4ED6;&#x7EBF;&#x7A0B;&#x4ECE;&#x8C03;&#x8BD5;&#x5668;&#x624B;&#x91CC;&quot;&#x5E26;&#x8D70;&quot;&#x3002;<code>PTRACE_DETACH</code> &#x4F1A;&#x8BA9;&#x7EBF;&#x7A0B;&#x4ECE;&#x505C;&#x6B62;&#x72B6;&#x6001;&#x6062;&#x590D;&#xFF0C;&#x6240;&#x4EE5;&#x4F1A;&#x8BDD;&#x7ED3;&#x675F;&#x540E;&#x76EE;&#x6807;&#x8FDB;&#x7A0B;&#x7EE7;&#x7EED;&#x5B83;&#x539F;&#x6765;&#x7684;&#x5DE5;&#x4F5C;&#x3002;&#x8FD8;&#x6709;&#x4E00;&#x6761;&#x9000;&#x51FA;&#x8DEF;&#x5F84;&#xFF1A;<code>main.processSignals</code> &#x6536;&#x5230; <code>SIGTERM</code>/<code>SIGINT</code>/<code>SIGQUIT</code> &#x65F6;&#x4F1A;&#x5148;&#x8C03; <code>debug.Cleanup()</code> &#x518D; <code>os.Exit(1)</code>&#xFF08;<code>main.go</code>&#xFF09;&#xFF0C;&#x8FD9;&#x6761;&#x8DEF;&#x5F84;&#x4E0D;&#x7ECF;&#x8FC7;&#x4F1A;&#x8BDD;&#x7684; <code>AtExit</code>&#xFF0C;&#x6240;&#x4EE5;&#x5FC5;&#x987B;&#x663E;&#x5F0F;&#x6E05;&#x7406;&#x2014;&#x2014;&#x5426;&#x5219; Ctrl+C &#x4E4B;&#x540E;&#x53EF;&#x80FD;&#x628A;&#x522B;&#x4EBA;&#x7684;&#x8FDB;&#x7A0B;&#x7559;&#x5728;&#x505C;&#x6B62;&#x72B6;&#x6001;&#x3002;</p>
 <h3 id="&#x6267;&#x884C;&#x6D4B;&#x8BD5;">&#x6267;&#x884C;&#x6D4B;&#x8BD5;</h3>
-<p>TODO:</p>
-<ol>
-<li>&#x4E00;&#x5F00;&#x59CB;&#x5C31;&#x662F;&#x5355;&#x7EBF;&#x7A0B;&#x7A0B;&#x5E8F;</li>
-<li>&#x4E00;&#x5F00;&#x59CB;&#x5C31;&#x662F;&#x591A;&#x7EBF;&#x7A0B;&#x7A0B;&#x5E8F;</li>
-<li>&#x6267;&#x884C;&#x671F;&#x95F4;&#x521B;&#x5EFA;&#x51FA;&#x65B0;&#x7EBF;&#x7A0B;&#x7684;&#x7A0B;&#x5E8F;</li>
-</ol>
-<p>&#x8981;&#x89C2;&#x5BDF;&#x4ED6;&#x4EEC;&#x662F;&#x4E0D;&#x662F;&#x90FD;attach&#x4F4F;&#x4E86;&#xFF0C;&#x5176;&#x4E2D;1&#x3001;2&#x90FD;&#x53EF;&#x4EE5;&#x9A8C;&#x8BC1;&#xFF0C;3&#x4E0D;&#x884C;&#xFF0C;&#x56E0;&#x4E3A;attach&#x540E;&#x5168;&#x90E8;&#x5DF2;&#x6709;&#x7EBF;&#x7A0B;&#x90FD;&#x6682;&#x505C;&#x6267;&#x884C;&#x4E86;&#x3002;&#x4F46;&#x662F;&#x6211;&#x4EEC;&#x8FD8;&#x6CA1;&#x529E;&#x6CD5;&#x9A8C;&#x8BC1;3&#x3001;&#x8FD9;&#x70B9;&#xFF0C;&#x56E0;&#x4E3A;&#x6211;&#x4EEC;&#x8FD8;&#x6CA1;&#x6709;&#x5B9E;&#x73B0;continue&#x3001;disconnect&#x7B49;&#x64CD;&#x4F5C;&#x6765;&#x6062;&#x590D;&#x6267;&#x884C;&#x3002;</p>
+<p>&#x5148;&#x6784;&#x5EFA;&#x8C03;&#x8BD5;&#x5668;&#x4E0E;&#x76EE;&#x6807;&#xFF08;<code>make</code> &#x76EE;&#x6807;&#x89C1; <code>Makefile</code>&#xFF09;&#x3002;fixtures &#x7528; <code>-gcflags &quot;all=-N -l&quot;</code>&#xFF08;&#x5173;&#x95ED;&#x4F18;&#x5316;&#x4E0E;&#x5185;&#x8054;&#xFF09;&#x548C; <code>-ldflags=-compressdwarf=false</code>&#xFF08;&#x4E0D;&#x538B;&#x7F29; DWARF&#xFF09;&#x6784;&#x5EFA;&#xFF0C;&#x51FD;&#x6570;&#x4E0E;&#x884C;&#x53F7;&#x4FE1;&#x606F;&#x5B8C;&#x6574;&#xFF0C;&#x65B9;&#x4FBF;&#x89C2;&#x5BDF;&#xFF1A;</p>
+<pre><code class="lang-bash">$ make build          <span class="hljs-comment"># &#x4EA7;&#x51FA; ./godbg</span>
+$ make fixtures       <span class="hljs-comment"># &#x4EA7;&#x51FA; _fixtures/loop&#x3001;_fixtures/loop2 &#x7B49;&#x8C03;&#x8BD5;&#x76EE;&#x6807;</span>
+</code></pre>
+<p><code>loop2</code> &#x662F;&#x5E38;&#x9A7B;&#x7684;&#x591A;&#x7EBF;&#x7A0B;&#x76EE;&#x6807;&#xFF08;&#x4E3B;&#x534F;&#x7A0B;&#x6BCF; 3s&#x3001;&#x5B50;&#x534F;&#x7A0B;&#x6BCF; 1s &#x6253;&#x5370;&#x4E00;&#x6B21; pid&#xFF09;&#x3002;&#x653E;&#x5230;&#x540E;&#x53F0;&#x8DD1;&#x8D77;&#x6765;&#xFF0C;&#x518D; attach&#xFF1A;</p>
+<pre><code class="lang-bash">$ ./_fixtures/loop2 &amp;
+[1] 1958813
+pid: 1958813
+pid: 1958813, main: 0
+
+$ godbg attach 1958813
+process 1958813 attached, stopped by SIGSTOP
+thread 1958813 attached
+thread 1958815 attached
+thread 1958816 attached
+thread 1958817 attached
+thread 1958818 attached
+godbg&gt;
+</code></pre>
+<p>&#x4E00;&#x6B21; attach &#x6253;&#x5370;&#x4E86;&#x4E94;&#x884C; <code>thread ... attached</code>&#xFF1A;<code>loop2</code> &#x542F;&#x52A8;&#x540E; Go &#x8FD0;&#x884C;&#x65F6;&#x5DF2;&#x7ECF;&#x521B;&#x5EFA;&#x4E86;&#x540E;&#x53F0;&#x7EBF;&#x7A0B;&#xFF08;sysmon&#x3001;GC worker &#x7B49;&#xFF09;&#xFF0C;<code>updateThreadList</code> &#x628A;&#x5B83;&#x4EEC;&#x5168;&#x90E8;&#x7EB3;&#x5165;&#x7BA1;&#x63A7;&#x3002;&#x6B64;&#x65F6;&#x5728;&#x53E6;&#x4E00;&#x4E2A; shell &#x91CC;&#x770B; <code>ps -o stat -p 1958813</code>&#xFF0C;&#x72B6;&#x6001;&#x662F; <code>t</code>&#xFF08;traced/stopped&#xFF09;&#xFF0C;&#x76EE;&#x6807;&#x8FDB;&#x7A0B;&#x7684;&#x8F93;&#x51FA;&#x4E5F;&#x505C;&#x4E86;&#x3002;</p>
+<p>&#x8FDB;&#x5165;&#x4F1A;&#x8BDD;&#x540E;&#x7B26;&#x53F7;&#x5C42;&#x7ACB;&#x5373;&#x88AB;&#x7528;&#x4E0A;&#x2014;&#x2014;<code>threads</code> &#x4E0E; <code>bt</code> &#x90FD;&#x4F1A;&#x89E3;&#x6790; PC &#x5BF9;&#x5E94;&#x7684;&#x51FD;&#x6570;&#x4E0E;&#x6E90;&#x7801;&#x4F4D;&#x7F6E;&#xFF08;&#x8F93;&#x51FA;&#x91CC;&#x7684;&#x6E90;&#x7801;&#x8DEF;&#x5F84;&#x662F;&#x5DE5;&#x5177;&#x94FE;&#x6E90;&#x7801;&#xFF0C;&#x8FD9;&#x91CC;&#x7528; <code>$GOROOT</code> &#x7B80;&#x5199;&#xFF0C;&#x7EBF;&#x7A0B;&#x5217;&#x8868;&#x7701;&#x7565;&#x4E86;&#x4E2D;&#x95F4;&#x4E09;&#x884C;&#xFF09;&#xFF1A;</p>
+<pre><code class="lang-text">godbg&gt; threads
+* Thread 1958813 at 0x4788a3 runtime.futex $GOROOT/src/runtime/sys_linux_amd64.s:558
+  Thread 1958815 at 0x4788a3 runtime.futex $GOROOT/src/runtime/sys_linux_amd64.s:558
+  Thread 1958818 at 0x40acee internal/runtime/syscall.Syscall6 $GOROOT/src/internal/runtime/syscall/asm_linux_amd64.s:36
+godbg&gt; bt
+0: runtime.futex() $GOROOT/src/runtime/sys_linux_amd64.s:558 (pc: 0x4788a3)
+1: runtime.futexsleep() $GOROOT/src/runtime/os_linux.go:75 (pc: 0x43a290)
+...
+9: runtime.newproc() &lt;autogenerated&gt;:1 (pc: 0x4793bf)
+backtrace: 10 frame(s)
+godbg&gt; exit
+tracee is an attached process, leave it running
+</code></pre>
+<p><code>exit</code> &#x4E4B;&#x540E;&#x90A3;&#x884C;&#x662F; <code>Cleanup</code> &#x7684; attach &#x5206;&#x652F;&#x3002;&#x9A8C;&#x8BC1; detach &#x771F;&#x7684;&#x8BA9;&#x8FDB;&#x7A0B;&#x590D;&#x6D3B;&#xFF1A;<code>ps -o stat -p 1958813</code> &#x663E;&#x793A; <code>S</code>&#xFF08;&#x4ECE; traced/stopped &#x56DE;&#x5230;&#x53EF;&#x4F11;&#x7720;&#xFF09;&#xFF0C;&#x76EE;&#x6807;&#x8FDB;&#x7A0B;&#x4E5F;&#x7EE7;&#x7EED;&#x6253;&#x5370;&#x8F93;&#x51FA;&#x3002;</p>
+<p>attach &#x7684;&#x5BF9;&#x8C61;&#x4E0D;&#x4E00;&#x5B9A;&#x662F; Go &#x7A0B;&#x5E8F;&#x3002;&#x5BF9; <code>sleep</code> &#x8FD9;&#x79CD;&#x6CA1;&#x6709; DWARF &#x7684;&#x76EE;&#x6807;&#xFF0C;attach &#x540C;&#x6837;&#x6210;&#x529F;&#xFF0C;&#x4F46;&#x7B26;&#x53F7;&#x5C42;&#x53EA;&#x80FD;&#x7ED9;&#x51FA; PC&#xFF08;&#x4E0B;&#x9762;&#x7528; <code>&lt;pid&gt;</code> &#x5360;&#x4F4D;&#xFF09;&#xFF1A;</p>
+<pre><code class="lang-bash">$ sleep 300 &amp;
+$ godbg attach &lt;pid&gt;
+process &lt;pid&gt; attached, stopped by SIGSTOP
+thread &lt;pid&gt; attached
+godbg&gt; threads
+* Thread &lt;pid&gt; at 0x7fb8b4f08068
+godbg&gt; <span class="hljs-built_in">exit</span>
+tracee is an attached process, leave it running
+</code></pre>
+<p>&#x8FD9;&#x4E00;&#x7EC4;&#x5BF9;&#x6BD4;&#x6B63;&#x597D;&#x8BF4;&#x660E;&quot;attach &#x662F; ptrace &#x5C42;&#x7684;&#x80FD;&#x529B;&#xFF0C;&#x7B26;&#x53F7;&#x662F; ELF/DWARF &#x5C42;&#x7684;&#x80FD;&#x529B;&quot;&#xFF0C;&#x4E24;&#x8005;&#x4E0D;&#x7ED1;&#x5B9A;&#x3002;</p>
+<p><code>--waitfor</code> &#x7684;&#x4E24;&#x4E2A;&#x5206;&#x652F;&#x53EF;&#x4EE5;&#x5206;&#x522B;&#x89C2;&#x5BDF;&#x3002;&#x76EE;&#x6807;&#x8FDB;&#x7A0B;&#x5DF2;&#x5B58;&#x5728;&#x65F6;&#xFF0C;&#x5B83;&#x6253;&#x5370;&#x4E00;&#x884C;&#x7B49;&#x5F85;&#x63D0;&#x793A;&#x540E;&#x7ACB;&#x5373;&#x7EE7;&#x7EED;&#xFF1B;&#x76EE;&#x6807;&#x8FDB;&#x7A0B;&#x5C1A;&#x672A;&#x51FA;&#x73B0;&#x65F6;&#xFF0C;&#x5B83;&#x6BCF; 100ms &#x63A2;&#x6D4B;&#x4E00;&#x6B21;&#xFF0C;&#x4E00;&#x76F4;&#x7B49;&#x4E0B;&#x53BB;&#xFF08;&#x7528; <code>timeout</code> &#x89C2;&#x5BDF;&#x5B83;&#x786E;&#x5B9E;&#x505C;&#x5728;&#x7B49;&#x5F85;&#x91CC;&#xFF09;&#xFF1A;</p>
+<pre><code class="lang-bash">$ godbg attach &lt;pid&gt; --waitfor
+waiting <span class="hljs-keyword">for</span> process &lt;pid&gt; to appear...
+process &lt;pid&gt; attached, stopped by SIGSTOP
+
+$ timeout 2 godbg attach 999998 --waitfor
+waiting <span class="hljs-keyword">for</span> process 999998 to appear...
+$ <span class="hljs-built_in">echo</span> $?
+124
+</code></pre>
+<p>&#x9519;&#x8BEF;&#x8DEF;&#x5F84;&#x4E5F;&#x90FD;&#x8D70; RPC &#x56DE;&#x5230;&#x547D;&#x4EE4;&#x5C42;&#xFF0C;&#x7531; cobra &#x6253;&#x5370;&#xFF1A;</p>
+<pre><code class="lang-bash">$ godbg attach 999999
+Error: process 999999 not existed
+$ godbg attach abc
+Error: invalid pid <span class="hljs-string">&quot;abc&quot;</span>: strconv.Atoi: parsing <span class="hljs-string">&quot;abc&quot;</span>: invalid syntax
+</code></pre>
+<p>&#x7B26;&#x53F7;&#x5C42;&#x7684;&#x5355;&#x6D4B;&#x653E;&#x5728; <code>pkg/proc/moduledata_test.go</code>&#x3002;&#x5B83;&#x542F;&#x52A8; fixture&#x3001;&#x5EFA; <code>proc.Target</code>&#x3001;&#x8C03; <code>ModuleData</code>&#xFF0C;&#x5E76;&#x7528;&#x4E00;&#x6761;&quot;&#x8BED;&#x4E49;&#x771F;&#x7406;&quot;&#x505A;&#x65AD;&#x8A00;&#xFF1A;<code>main.main</code> &#x7684;&#x5165;&#x53E3;&#x5FC5;&#x987B;&#x843D;&#x5728; <code>[text, etext)</code> &#x91CC;&#xFF1A;</p>
+<pre><code class="lang-bash">$ go <span class="hljs-built_in">test</span> ./pkg/proc -run TestModuleData -v
+=== RUN   TestModuleData
+    moduledata_test.go:34: moduledata: text=0x401000 size=0xb2ab0 types=0x4b4000..0x4ea639
+--- PASS: TestModuleData (0.26s)
+PASS
+ok      github.com/hitzhangjie/godbgv2/pkg/proc    0.259s
+</code></pre>
+<p>&#x8FD9;&#x4E2A;&#x6D4B;&#x8BD5;&#x8D70;&#x7684;&#x662F; <code>NewDebuggedProcess</code>&#xFF08;exec &#x542F;&#x52A8;&#xFF09;&#xFF0C;attach &#x8DEF;&#x5F84;&#x7684;&#x7B26;&#x53F7;&#x5C42;&#x662F;&#x5426;&#x4E00;&#x6837;&#xFF1F;&#x4E00;&#x6837;&#xFF1A;attach &#x4E4B;&#x540E; <code>proc.NewTarget</code> &#x6253;&#x5F00;&#x7684;&#x662F;&#x540C;&#x4E00;&#x4E2A;&#x4E8C;&#x8FDB;&#x5236;&#x7684; <code>/proc/&lt;pid&gt;/exe</code>&#xFF0C;<code>ModuleData</code> &#x7684;&#x89E3;&#x6790;&#x4E0E; target &#x600E;&#x4E48;&#x6765;&#x7684;&#x65E0;&#x5173;&#x3002;&#x7528;&#x4E00;&#x6BB5;&#x4E34;&#x65F6;&#x7A0B;&#x5E8F;&#xFF08;<code>AttachTargetProcess</code> &#x2192; <code>proc.NewTarget</code> &#x2192; <code>ModuleData</code>&#xFF0C;&#x4E0D;&#x5165;&#x4ED3;&#x5E93;&#xFF09;&#x5BF9;&#x8FD0;&#x884C;&#x4E2D;&#x7684; fixture &#x5B9E;&#x6D4B;&#xFF0C;&#x8F93;&#x51FA;&#x4E0E;&#x4E0A;&#x8868;&#x4E00;&#x81F4;&#xFF1A;<code>attached pid=..., threads=5</code>&#x3001;<code>moduledata: text=0x401000 size=0xb2ab0 types=0x4b4000..0x4ea639</code>&#x3002;</p>
+<p>attach &#x7684;&#x591A;&#x7EBF;&#x7A0B;&#x573A;&#x666F;&#x5DF2;&#x6709;&#x5192;&#x70DF;&#x811A;&#x672C; <code>testdata/script/ch6.18.1.txt</code>&#xFF08;<code>@spawn _fixtures/loop2</code> + <code>@attach</code>&#xFF0C;&#x65AD;&#x8A00; <code>process ... attached, stopped by SIGSTOP</code> &#x4E0E; <code>thread ... attached</code>&#xFF09;&#x3002;<code>ch9.2.11</code> &#x8FD9;&#x4E00;&#x8282;&#x672C;&#x8EAB;&#x8FD8;&#x6CA1;&#x6709;&#x4E13;&#x5C5E;&#x811A;&#x672C;&#xFF0C;&#x4E0A;&#x9762;&#x7684;&#x547D;&#x4EE4;&#x5C31;&#x662F;&#x53EF;&#x590D;&#x73B0;&#x7684;&#x6700;&#x5C0F;&#x9A8C;&#x8BC1;&#x3002;</p>
 <h3 id="&#x672C;&#x8282;&#x5C0F;&#x7ED3;">&#x672C;&#x8282;&#x5C0F;&#x7ED3;</h3>
-<p>&#x672C;&#x6587;&#x8BE6;&#x7EC6;&#x4ECB;&#x7ECD;&#x4E86;tinydbg&#x7684;attach&#x547D;&#x4EE4;&#x5B9E;&#x73B0;&#xFF0C;&#x4E3B;&#x8981;&#x5305;&#x62EC;&#x4EE5;&#x4E0B;&#x51E0;&#x4E2A;&#x65B9;&#x9762;&#xFF1A;</p>
+<p>&#x8FD9;&#x4E00;&#x8282;&#x628A; <code>godbg attach &lt;pid&gt;</code> &#x4ECE;&#x547D;&#x4EE4;&#x884C;&#x8D70;&#x5230;&#x4E86;&#x7B26;&#x53F7;&#x5C42;&#xFF0C;&#x8981;&#x70B9;&#x53EF;&#x4EE5;&#x5F52;&#x7EB3;&#x4E3A;&#x56DB;&#x53E5;&#xFF1A;</p>
 <ol>
-<li><p>attach&#x547D;&#x4EE4;&#x7684;&#x9009;&#x9879;&#x8BBE;&#x8BA1;&#xFF0C;&#x5305;&#x62EC;&#x57FA;&#x672C;&#x7684;pid&#x9644;&#x52A0;&#x3001;waitfor&#x7B49;&#x5F85;&#x8FDB;&#x7A0B;&#x3001;&#x591A;&#x5BA2;&#x6237;&#x7AEF;&#x652F;&#x6301;&#x7B49;&#x9AD8;&#x7EA7;&#x7279;&#x6027;&#xFF1B;</p>
-</li>
-<li><p>attach&#x7684;&#x57FA;&#x7840;&#x539F;&#x7406;&#xFF0C;&#x901A;&#x8FC7;&#x65F6;&#x5E8F;&#x56FE;&#x5C55;&#x793A;&#x4E86;&#x4ECE;&#x7528;&#x6237;&#x8F93;&#x5165;&#x547D;&#x4EE4;&#x5230;&#x6700;&#x7EC8;&#x5B8C;&#x6210;&#x8FDB;&#x7A0B;&#x9644;&#x52A0;&#x7684;&#x6574;&#x4E2A;&#x6D41;&#x7A0B;&#xFF1B;</p>
-</li>
-<li><p>&#x4EE3;&#x7801;&#x5B9E;&#x73B0;&#x7EC6;&#x8282;&#xFF1A;</p>
-<ul>
-<li>&#x8C03;&#x8BD5;&#x5668;&#x524D;&#x7AEF;&#x5982;&#x4F55;&#x89E3;&#x6790;&#x548C;&#x5904;&#x7406;attach&#x547D;&#x4EE4;</li>
-<li>&#x8C03;&#x8BD5;&#x5668;&#x540E;&#x7AEF;&#x5982;&#x4F55;&#x5B9E;&#x73B0;&#x8FDB;&#x7A0B;&#x9644;&#x52A0;</li>
-<li>&#x5982;&#x4F55;&#x5904;&#x7406;&#x76EE;&#x6807;&#x8FDB;&#x7A0B;&#x7684;&#x591A;&#x7EBF;&#x7A0B;&#x60C5;&#x51B5;</li>
-<li>&#x5982;&#x4F55;&#x7EF4;&#x62A4;&#x7EBF;&#x7A0B;&#x72B6;&#x6001;&#x548C;&#x786C;&#x4EF6;&#x65AD;&#x70B9;</li>
-</ul>
-</li>
-<li><p>&#x6D4B;&#x8BD5;&#x573A;&#x666F;&#x8BBE;&#x8BA1;&#xFF0C;&#x5305;&#x62EC;&#x5355;&#x7EBF;&#x7A0B;&#x7A0B;&#x5E8F;&#x3001;&#x591A;&#x7EBF;&#x7A0B;&#x7A0B;&#x5E8F;&#x4EE5;&#x53CA;&#x8FD0;&#x884C;&#x65F6;&#x521B;&#x5EFA;&#x65B0;&#x7EBF;&#x7A0B;&#x7684;&#x7A0B;&#x5E8F;&#x7684;attach&#x6D4B;&#x8BD5;&#x3002;</p>
-</li>
+<li><strong>&#x547D;&#x4EE4;&#x5F62;&#x6001;&#x5F88;&#x5C0F;&#xFF0C;&#x8BED;&#x4E49;&#x5F88;&#x5F3A;&#x3002;</strong> &#x53EA;&#x6709;&#x4E00;&#x4E2A; pid &#x548C;&#x4E00;&#x4E2A; <code>--waitfor</code> &#x5F00;&#x5173;&#xFF1B;&#x4E0D;&#x7ED9;&#x7B2C;&#x4E8C;&#x4E2A;&#x4F4D;&#x7F6E;&#x53C2;&#x6570;&#xFF0C;&#x4E0D;&#x63D0;&#x4F9B;&quot;attach &#x540E;&#x7ACB;&#x5373;&#x7EE7;&#x7EED;&quot;&#x3001;&#x53EF;&#x914D;&#x7F6E;&#x7B49;&#x5F85;&#x65F6;&#x957F;/&#x95F4;&#x9694;&#x3001;&#x591A;&#x5BA2;&#x6237;&#x7AEF;&#x3002;<code>--waitfor</code> &#x7B49;&#x7684;&#x662F;&quot;&#x8FD9;&#x4E2A; pid &#x51FA;&#x73B0;&quot;&#xFF0C;&#x4E0D;&#x662F;&#x8FDB;&#x7A0B;&#x540D;&#x3002;</li>
+<li><strong>attach &#x662F;&#x4E00;&#x6B21;&#x771F;&#x6B63;&#x7684; RPC&#x3002;</strong> <code>attachCmd.RunE</code> &#x8C03; <code>Client.Attach</code>&#xFF0C;&#x7ECF; <code>rpc</code> &#x7684; <code>&quot;Debugger.Attach&quot;</code>&#x3001;<code>debugger.Debugger.Attach</code>&#xFF0C;&#x6700;&#x540E;&#x843D;&#x5230; <code>target.AttachTargetProcess</code>&#xFF1B;&#x672C;&#x5730;&#x6A21;&#x5F0F;&#x8D70; <code>WireLocal</code> &#x5EFA;&#x597D;&#x7684; <code>net.Pipe</code>&#xFF0C;headless &#x6A21;&#x5F0F;&#x8D70; TCP&#xFF0C;&#x4E24;&#x6761;&#x8DEF;&#x5F84;&#x5171;&#x7528;&#x540C;&#x4E00;&#x5957;&#x6D88;&#x606F;&#x5BF9;&#x4E0E;&#x5B9E;&#x73B0;&#x3002;&#x65E9;&#x671F;&quot;attach &#x4E0D;&#x6D89;&#x53CA; RPC&quot;&#x7684;&#x7ED3;&#x8BBA;&#x5DF2;&#x88AB;&#x8FD9;&#x4E00;&#x7248;&#x4EE3;&#x7801;&#x63A8;&#x7FFB;&#x3002;</li>
+<li><strong>&quot;&#x505C;&#x7A33;&quot;&#x548C;&quot;&#x505C;&#x5168;&quot;&#x662F;&#x76EE;&#x6807;&#x5C42;&#x7684;&#x4E24;&#x4EF6;&#x810F;&#x6D3B;&#x3002;</strong> <code>PTRACE_ATTACH</code> &#x4E4B;&#x540E;&#x5FAA;&#x73AF; <code>wait</code> &#x76F4;&#x5230; attach &#x4EA7;&#x751F;&#x7684; <code>SIGSTOP</code>&#xFF08;&#x4E2D;&#x9014;&#x4FE1;&#x53F7;&#x7528; <code>PTRACE_CONT(sig=0)</code> &#x4E22;&#x5F03;&#xFF09;&#xFF0C;&#x518D;&#x679A;&#x4E3E; <code>/proc/&lt;pid&gt;/task/*</code> &#x9010;&#x4E2A; attach&#xFF0C;&#x5E76;&#x7ED9;&#x6BCF;&#x4E2A;&#x7EBF;&#x7A0B;&#x88C5;&#x4E0A; <code>TRACECLONE</code>/<code>TRACEFORK</code>/<code>TRACEVFORK</code>/<code>TRACEEXEC</code> &#x9009;&#x9879;&#x3002;</li>
+<li><strong>attach &#x7684;&#x771F;&#x6B63;&#x589E;&#x91CF;&#x5728;&#x7B26;&#x53F7;&#x5C42;&#x3002;</strong> <code>proc.NewTarget</code> &#x4ECE; <code>/proc/&lt;pid&gt;/exe</code> &#x5EFA; ELF/DWARF&#xFF1B;<code>runtime.firstmoduledata</code> &#x7684;&#x89E3;&#x6790;&#xFF08;&#x5168;&#x5C40;&#x53D8;&#x91CF;&#x67E5;&#x627E;&#x3001;<code>DW_AT_location</code> &#x6C42;&#x5740;&#x3001;&#x5B57;&#x6BB5;&#x504F;&#x79FB;&#x53D6;&#x81EA; DWARF&#x3001;&#x7C7B;&#x578B;&#x73AF;&#x68C0;&#x6D4B;&#xFF09;&#x662F; tag <code>ch9.2.11</code> &#x63D0;&#x4EA4;&#x7684;&#x5185;&#x5BB9;&#xFF0C;&#x4E5F;&#x662F;&#x540E;&#x7EED;&#x53D8;&#x91CF;&#x6C42;&#x503C;&#x4E0E; goroutine &#x5217;&#x8868;&#x7684;&#x5730;&#x57FA;&#x3002;</li>
 </ol>
-<p>&#x901A;&#x8FC7;&#x672C;&#x6587;&#x7684;&#x5B66;&#x4E60;&#xFF0C;&#x8BFB;&#x8005;&#x5E94;&#x8BE5;&#x80FD;&#x591F;&#x7406;&#x89E3;&#x8C03;&#x8BD5;&#x5668;&#x662F;&#x5982;&#x4F55;&#x5B9E;&#x73B0;&#x8FDB;&#x7A0B;&#x9644;&#x52A0;&#x529F;&#x80FD;&#x7684;&#xFF0C;&#x4EE5;&#x53CA;&#x5728;&#x5B9E;&#x73B0;&#x8FC7;&#x7A0B;&#x4E2D;&#x9700;&#x8981;&#x8003;&#x8651;&#x7684;&#x5404;&#x79CD;&#x7EC6;&#x8282;&#x95EE;&#x9898;&#x3002;&#x540E;&#x7EED;&#x7AE0;&#x8282;&#x5C06;&#x5728;&#x6B64;&#x57FA;&#x7840;&#x4E0A;&#x7EE7;&#x7EED;&#x4ECB;&#x7ECD;&#x5176;&#x4ED6;&#x8C03;&#x8BD5;&#x529F;&#x80FD;&#x7684;&#x5B9E;&#x73B0;&#x3002;</p>
+<p>&#x9000;&#x51FA;&#x65F6; <code>Kind</code> &#x51B3;&#x5B9A;&#x5584;&#x540E;&#x65B9;&#x5F0F;&#xFF1A;exec/debug &#x7684; tracee &#x662F;&#x8C03;&#x8BD5;&#x5668;&#x521B;&#x5EFA;&#x7684;&#xFF0C;<code>kill</code>&#xFF1B;attach &#x7684; tracee &#x539F;&#x672C;&#x72EC;&#x7ACB;&#x8FD0;&#x884C;&#xFF0C;<code>detach</code> &#x8BA9;&#x5B83;&#x7EE7;&#x7EED;&#x3002;&#x8FD9;&#x6761;&#x533A;&#x522B;&#x770B;&#x4F3C;&#x53EA;&#x662F;&#x5206;&#x652F;&#x91CC;&#x7684;&#x4E00;&#x884C; <code>if</code>&#xFF0C;&#x5374;&#x662F;&quot;&#x4E34;&#x65F6;&#x63A5;&#x7BA1;&#x522B;&#x4EBA;&#x7684;&#x8FDB;&#x7A0B;&quot;&#x8FD9;&#x4EF6;&#x4E8B;&#x5728;&#x8BED;&#x4E49;&#x4E0A;&#x7684;&#x5168;&#x90E8;&#x5206;&#x91CF;&#x3002;</p>
 
                                 
                                 </section>
@@ -2942,7 +3211,7 @@ option to let the process continue or kill it.
     <script>
         var gitbook = gitbook || [];
         gitbook.push(function() {
-            gitbook.page.hasChanged({"page":{"title":"9.2.11 godbg attach","level":"1.9.2.3","depth":3,"next":{"title":"9.2.12 godbg attach+waitfor","level":"1.9.2.4","depth":3,"path":"9-develop-sym-debugger/2-核心调试逻辑/12-tinydbg_attach_waitfor.md","ref":"9-develop-sym-debugger/2-核心调试逻辑/12-tinydbg_attach_waitfor.md","articles":[]},"previous":{"title":"9.2.01 打开调试会话","level":"1.9.2.2","depth":3,"path":"9-develop-sym-debugger/2-核心调试逻辑/01-debug-session.md","ref":"9-develop-sym-debugger/2-核心调试逻辑/01-debug-session.md","articles":[]},"dir":"ltr"},"config":{"gitbook":"*","theme":"default","variables":{},"plugins":["numbered-headings","github","intopic-toc","splitter","-lunr","-search","search-pro"],"pluginsConfig":{"disqus":{"shortName":"gitbookuse"},"github":{"url":"https://github.com/hitzhangjie/golang-debugger-book"},"intopic-toc":{"isCollapsed":false,"isScrollspyActive":false,"label":"本文目录","maxDepth":6,"mode":"nested","selector":".markdown-section h1, .markdown-section h2, .markdown-section h3, .markdown-section h4, .markdown-section h5, .markdown-section h6","visible":true},"splitter":{},"search-pro":{},"fontsettings":{"theme":"white","family":"sans","size":2},"highlight":{},"numbered-headings":{},"sharing":{"facebook":true,"twitter":true,"google":false,"weibo":false,"instapaper":false,"vk":false,"all":["facebook","google","twitter","weibo","instapaper"]},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56}},"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"}},"file":{"path":"9-develop-sym-debugger/2-核心调试逻辑/11-tinydbg_attach.md","mtime":"2026-12-29T16:29:15.147Z","type":"markdown"},"gitbook":{"version":"3.2.3","time":"2026-12-29T16:29:36.169Z"},"basePath":"../..","book":{"language":""}});
+            gitbook.page.hasChanged({"page":{"title":"9.2.11 godbg attach","level":"1.9.2.3","depth":3,"next":{"title":"9.2.12 godbg attach+waitfor","level":"1.9.2.4","depth":3,"path":"9-develop-sym-debugger/2-核心调试逻辑/12-tinydbg_attach_waitfor.md","ref":"9-develop-sym-debugger/2-核心调试逻辑/12-tinydbg_attach_waitfor.md","articles":[]},"previous":{"title":"9.2.01 打开调试会话","level":"1.9.2.2","depth":3,"path":"9-develop-sym-debugger/2-核心调试逻辑/01-debug-session.md","ref":"9-develop-sym-debugger/2-核心调试逻辑/01-debug-session.md","articles":[]},"dir":"ltr"},"config":{"gitbook":"*","theme":"default","variables":{},"plugins":["numbered-headings","github","intopic-toc","splitter","-lunr","-search","search-pro"],"pluginsConfig":{"disqus":{"shortName":"gitbookuse"},"github":{"url":"https://github.com/hitzhangjie/golang-debugger-book"},"intopic-toc":{"isCollapsed":false,"isScrollspyActive":false,"label":"本文目录","maxDepth":6,"mode":"nested","selector":".markdown-section h1, .markdown-section h2, .markdown-section h3, .markdown-section h4, .markdown-section h5, .markdown-section h6","visible":true},"splitter":{},"search-pro":{},"fontsettings":{"theme":"white","family":"sans","size":2},"highlight":{},"numbered-headings":{},"sharing":{"facebook":true,"twitter":true,"google":false,"weibo":false,"instapaper":false,"vk":false,"all":["facebook","google","twitter","weibo","instapaper"]},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56}},"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"}},"file":{"path":"9-develop-sym-debugger/2-核心调试逻辑/11-tinydbg_attach.md","mtime":"2026-12-29T17:42:03.723Z","type":"markdown"},"gitbook":{"version":"3.2.3","time":"2026-12-29T17:42:23.802Z"},"basePath":"../..","book":{"language":""}});
         });
     </script>
 </div>

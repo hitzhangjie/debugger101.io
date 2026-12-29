@@ -1366,7 +1366,7 @@
                 <a href="15-tinydbg_core.html">
             
                     
-                    9.2.15 godbg core
+                    9.2.15 godbg core（文件解析）
             
                 </a>
             
@@ -1392,7 +1392,7 @@
                 <a href="17-tinydbg_trace.html">
             
                     
-                    9.2.17 godbg trace
+                    9.2.17 godbg trace（后端）
             
                 </a>
             
@@ -1517,72 +1517,7 @@
             
         </li>
     
-        <li class="chapter " data-level="1.9.2.19" data-path="27-debug_continue.html">
-            
-                <a href="27-debug_continue.html">
-            
-                    
-                    9.2.27 godbg> continue
-            
-                </a>
-            
-
-            
-        </li>
-    
-        <li class="chapter " data-level="1.9.2.20" data-path="28-debug_next.html">
-            
-                <a href="28-debug_next.html">
-            
-                    
-                    9.2.28 godbg> next
-            
-                </a>
-            
-
-            
-        </li>
-    
-        <li class="chapter " data-level="1.9.2.21" data-path="29-debug_step.html">
-            
-                <a href="29-debug_step.html">
-            
-                    
-                    9.2.29 godbg> step
-            
-                </a>
-            
-
-            
-        </li>
-    
-        <li class="chapter " data-level="1.9.2.22" data-path="30-debug_pmem.html">
-            
-                <a href="30-debug_pmem.html">
-            
-                    
-                    9.2.30 godbg> pmem
-            
-                </a>
-            
-
-            
-        </li>
-    
-        <li class="chapter " data-level="1.9.2.23" data-path="31-debug_regs.html">
-            
-                <a href="31-debug_regs.html">
-            
-                    
-                    9.2.31 godbg> regs
-            
-                </a>
-            
-
-            
-        </li>
-    
-        <li class="chapter " data-level="1.9.2.24" data-path="32-debug_funcs.html">
+        <li class="chapter " data-level="1.9.2.19" data-path="32-debug_funcs.html">
             
                 <a href="32-debug_funcs.html">
             
@@ -1595,12 +1530,12 @@
             
         </li>
     
-        <li class="chapter " data-level="1.9.2.25" data-path="33-debug_vars.html">
+        <li class="chapter " data-level="1.9.2.20" data-path="33-debug_vars.html">
             
                 <a href="33-debug_vars.html">
             
                     
-                    9.2.33 godbg> vars
+                    9.2.33 godbg> print（一）变量定位
             
                 </a>
             
@@ -1608,7 +1543,7 @@
             
         </li>
     
-        <li class="chapter " data-level="1.9.2.26" data-path="34-debug_bt.html">
+        <li class="chapter " data-level="1.9.2.21" data-path="34-debug_bt.html">
             
                 <a href="34-debug_bt.html">
             
@@ -1621,12 +1556,51 @@
             
         </li>
     
-        <li class="chapter " data-level="1.9.2.27" data-path="100-debug_goroutines.html">
+        <li class="chapter " data-level="1.9.2.22" data-path="35-debug_list.html">
+            
+                <a href="35-debug_list.html">
+            
+                    
+                    9.2.35 godbg> list
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.23" data-path="36-debug_print.html">
+            
+                <a href="36-debug_print.html">
+            
+                    
+                    9.2.36 godbg> print（二）表达式求值
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.24" data-path="37-debug_set.html">
+            
+                <a href="37-debug_set.html">
+            
+                    
+                    9.2.37 godbg> set
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.25" data-path="100-debug_goroutines.html">
             
                 <a href="100-debug_goroutines.html">
             
                     
-                    9.2.38 goroutines：列举全部 goroutine
+                    9.2.38 godbg> goroutines
             
                 </a>
             
@@ -1634,12 +1608,25 @@
             
         </li>
     
-        <li class="chapter " data-level="1.9.2.28" data-path="100-multi-threads.html">
+        <li class="chapter " data-level="1.9.2.26" data-path="39-debug_stepout.html">
+            
+                <a href="39-debug_stepout.html">
+            
+                    
+                    9.2.39 godbg> stepout
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.27" data-path="100-multi-threads.html">
             
                 <a href="100-multi-threads.html">
             
                     
-                    9.2.40 goroutine 逻辑切换与多线程调试
+                    9.2.40 godbg> goroutine 逻辑切换
             
                 </a>
             
@@ -1647,12 +1634,311 @@
             
         </li>
     
-        <li class="chapter " data-level="1.9.2.29" data-path="100-how_listfunctions_work.html">
+        <li class="chapter " data-level="1.9.2.28" data-path="41-debug_threads.html">
             
-                <a href="100-how_listfunctions_work.html">
+                <a href="41-debug_threads.html">
             
                     
-                    9.2.100 how ListFunctions work
+                    9.2.41 godbg> threads/thread
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.29" data-path="42-debug_call.html">
+            
+                <a href="42-debug_call.html">
+            
+                    
+                    9.2.42 godbg> call
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.30" data-path="43-debug_next.html">
+            
+                <a href="43-debug_next.html">
+            
+                    
+                    9.2.43 godbg> next（源码级）
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.31" data-path="44-debug_step.html">
+            
+                <a href="44-debug_step.html">
+            
+                    
+                    9.2.44 godbg> step（源码级）
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.32" data-path="45-debug_step_instruction.html">
+            
+                <a href="45-debug_step_instruction.html">
+            
+                    
+                    9.2.45 godbg> step-instruction
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.33" data-path="46-debug_next_instruction.html">
+            
+                <a href="46-debug_next_instruction.html">
+            
+                    
+                    9.2.46 godbg> next-instruction
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.34" data-path="47-debug_core_command.html">
+            
+                <a href="47-debug_core_command.html">
+            
+                    
+                    9.2.47 godbg core：命令与只读会话
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.35" data-path="48-debug_args.html">
+            
+                <a href="48-debug_args.html">
+            
+                    
+                    9.2.48 godbg> args
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.36" data-path="49-debug_locals.html">
+            
+                <a href="49-debug_locals.html">
+            
+                    
+                    9.2.49 godbg> locals
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.37" data-path="50-debug_vars.html">
+            
+                <a href="50-debug_vars.html">
+            
+                    
+                    9.2.50 godbg> vars
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.38" data-path="51-debug_whatis.html">
+            
+                <a href="51-debug_whatis.html">
+            
+                    
+                    9.2.51 godbg> whatis
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.39" data-path="52-debug_ptype.html">
+            
+                <a href="52-debug_ptype.html">
+            
+                    
+                    9.2.52 godbg> ptype
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.40" data-path="53-debug_types.html">
+            
+                <a href="53-debug_types.html">
+            
+                    
+                    9.2.53 godbg> types
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.41" data-path="54-debug_frame.html">
+            
+                <a href="54-debug_frame.html">
+            
+                    
+                    9.2.54 godbg> frame
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.42" data-path="55-debug_up.html">
+            
+                <a href="55-debug_up.html">
+            
+                    
+                    9.2.55 godbg> up
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.43" data-path="56-debug_down.html">
+            
+                <a href="56-debug_down.html">
+            
+                    
+                    9.2.56 godbg> down
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.44" data-path="57-debug_deferred.html">
+            
+                <a href="57-debug_deferred.html">
+            
+                    
+                    9.2.57 godbg> deferred
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.45" data-path="58-debug_display.html">
+            
+                <a href="58-debug_display.html">
+            
+                    
+                    9.2.58 godbg> display
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.46" data-path="59-debug_config.html">
+            
+                <a href="59-debug_config.html">
+            
+                    
+                    9.2.59 godbg> config
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.47" data-path="60-debug_dump.html">
+            
+                <a href="60-debug_dump.html">
+            
+                    
+                    9.2.60 godbg> dump
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.48" data-path="61-debug_rebuild.html">
+            
+                <a href="61-debug_rebuild.html">
+            
+                    
+                    9.2.61 godbg> rebuild
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.49" data-path="62-debug_pmem_alias.html">
+            
+                <a href="62-debug_pmem_alias.html">
+            
+                    
+                    9.2.62 godbg> examinemem / x
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.50" data-path="63-debug_regs_alias.html">
+            
+                <a href="63-debug_regs_alias.html">
+            
+                    
+                    9.2.63 godbg> regs
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.51" data-path="65-summary.html">
+            
+                <a href="65-summary.html">
+            
+                    
+                    9.2.65 9.2 能力收口
             
                 </a>
             
@@ -1815,6 +2101,19 @@
             
                     
                     9.3.110 如何实现确定性调试
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.3.12" data-path="../3-高级功能扩展/111-howto_smoke_testing.html">
+            
+                <a href="../3-高级功能扩展/111-howto_smoke_testing.html">
+            
+                    
+                    9.3.111 冒烟测试机制
             
                 </a>
             
@@ -2336,598 +2635,334 @@ body {
   counter-reset: h1 96;
 }
 </style></p>
-<h2 id="disassemble">Disassemble</h2>
-<p>&#x8FD9;&#x4E00;&#x8282;&#x6211;&#x4EEC;&#x5148;&#x4ECB;&#x7ECD;&#x8FD9;&#x4E2A;&#x547D;&#x4EE4;&#x5206;&#x7EC4;&#x4E2D;&#x7684;&#x7B2C;&#x4E00;&#x5404;&#x547D;&#x4EE4; <code>disassemble</code> &#x7684;&#x8BBE;&#x8BA1;&#x53CA;&#x5B9E;&#x73B0;&#x3002;</p>
-<pre><code class="lang-bash">(tinydbg) <span class="hljs-built_in">help</span>
-...
-Viewing <span class="hljs-built_in">source</span> and disassembly, Listing pkgs, funcs, types:
-    disassemble (<span class="hljs-built_in">alias</span>: disass)  Disassembler.
-    funcs ---------------------- Print list of functions.
-    list (<span class="hljs-built_in">alias</span>: ls | l) ------- Show <span class="hljs-built_in">source</span> code.
-    packages ------------------- Print list of packages.
-    types ---------------------- Print list of types
-...
+<h2 id="&#x4ECE;-locspec-&#x5230;&#x6E90;&#x7801;&#xFF1A;linetopc-&#x4E0E;&#x6E90;&#x7801;&#x5217;&#x8868;">&#x4ECE; locspec &#x5230;&#x6E90;&#x7801;&#xFF1A;LineToPC &#x4E0E;&#x6E90;&#x7801;&#x5217;&#x8868;</h2>
+<p>&#x672C;&#x8282;&#x7531; tag <code>ch9.2.20</code>&#xFF08;commit <code>b605fcf</code>&#xFF09;&#x8FFD;&#x6EAF;&#x3002;&#x8FD9;&#x4E2A;&#x63D0;&#x4EA4;&#x53EA;&#x52A8;&#x4E86;&#x4E24;&#x4E2A;&#x6587;&#x4EF6;&#x3001;63 &#x884C;&#xFF1A;<code>pkg/dwarf/line.go</code> &#x589E;&#x52A0; <code>LineToPC</code>&#xFF08;+12&#xFF09;&#xFF0C;<code>pkg/proc/source.go</code> &#x65B0;&#x589E;&#x884C;&#x53F7;&#x8868;&#x83B7;&#x53D6;&#x3001;<code>LineToPC</code> &#x5C01;&#x88C5;&#x4E0E;&#x6E90;&#x7801;&#x8BFB;&#x53D6;&#xFF08;+51&#xFF09;&#x3002;<strong>&#x53CD;&#x6C47;&#x7F16;&#x76F8;&#x5173;&#x4EE3;&#x7801;&#x4E00;&#x884C;&#x672A;&#x6539;</strong>&#x2014;&#x2014;<code>disass</code> &#x547D;&#x4EE4;&#x3001;<code>pkg/target/disassemble.go</code>&#x3001;<code>x86asm</code> &#x89E3;&#x7801;&#x90FD;&#x662F;&#x7B2C; 6 &#x7AE0; 6.6 &#x7684;&#x4EA4;&#x4ED8;&#x7269;&#x3002;</p>
+<p>&#x6240;&#x4EE5;&#x672C;&#x8282;&#x4E0D;&#x5199;&#x53CD;&#x6C47;&#x7F16;&#x5668;&#xFF0C;&#x800C;&#x5199;&#x5B83;&#x65C1;&#x8FB9;&#x90A3;&#x6761;&#x66F4;&#x57FA;&#x7840;&#x3001;&#x4E5F;&#x66F4;&#x5BB9;&#x6613;&#x88AB;&#x5FFD;&#x7565;&#x7684;&#x94FE;&#x8DEF;&#xFF1A;<strong>&#x6E90;&#x7801;&#x4F4D;&#x7F6E; &#x2194; &#x6307;&#x4EE4;&#x5730;&#x5740;</strong>&#x3002;&#x4E00;&#x6761;&#x662F;&#x6B63;&#x5411;&#x7684; <code>PCToLine</code>&#xFF08;&#x5730;&#x5740; &#x2192; &#x6587;&#x4EF6;:&#x884C;&#x53F7;&#xFF09;&#xFF0C;&#x7B2C; 8 &#x7AE0;&#x89E3;&#x6790;&#x884C;&#x53F7;&#x8868;&#x65F6;&#x5DF2;&#x7ECF;&#x5177;&#x5907;&#xFF1B;&#x53E6;&#x4E00;&#x6761;&#x662F;&#x672C;&#x8282;&#x65B0;&#x589E;&#x7684;&#x53CD;&#x5411; <code>LineToPC</code>&#xFF08;&#x6587;&#x4EF6;:&#x884C;&#x53F7; &#x2192; &#x5730;&#x5740;&#xFF09;&#x3002;&#x6709;&#x4E86;&#x8FD9;&#x4E00;&#x5BF9;&#xFF0C;<code>list [loc]</code> &#x624D;&#x80FD;&#x628A; <code>main.go:16</code> &#x8FD9;&#x6837;&#x7684;&#x8F93;&#x5165;&#x53D8;&#x6210;&#x4E00;&#x6761;&#x53EF;&#x4E0B;&#x65AD;&#x70B9;&#x3001;&#x53EF;&#x5C55;&#x793A;&#x7684;&#x5730;&#x5740;&#xFF0C;&#x5E76;&#x628A;&#x8BE5;&#x884C;&#x4E0A;&#x4E0B;&#x5404; 5 &#x884C;&#x6E90;&#x7801;&#x8FDE;&#x540C; <code>=&gt;</code> &#x6807;&#x6CE8;&#x4E00;&#x8D77;&#x8FD8;&#x7ED9;&#x524D;&#x7AEF;&#x3002;&#x6587;&#x4EF6;&#x540D;&#x6CBF;&#x7528; <code>20-debug_disassemble.md</code> &#x53EA;&#x662F;&#x5386;&#x53F2;&#x539F;&#x56E0;&#xFF0C;&#x4E0D;&#x968F;&#x6807;&#x9898;&#x6539;&#xFF1B;&#x65E7;&#x7A3F;&#x4EE5; tinydbg &#x7684; <code>disassemble</code> &#x4E3A;&#x4E3B;&#x89D2;&#xFF0C;&#x672C;&#x7248;&#x6309; tag &#x7684;&#x5B9E;&#x9645;&#x4EA4;&#x4ED8;&#x7269;&#x91CD;&#x65B0;&#x5B9A;&#x4E3B;&#x9898;&#x3002;</p>
+<h3 id="&#x5B9E;&#x73B0;&#x76EE;&#x6807;">&#x5B9E;&#x73B0;&#x76EE;&#x6807;</h3>
+<p><code>list</code>&#xFF08;&#x522B;&#x540D; <code>ls</code>&#x3001;<code>l</code>&#xFF09;&#x663E;&#x793A;&#x67D0;&#x4E2A;&#x4F4D;&#x7F6E;&#x9644;&#x8FD1;&#x7684;&#x6E90;&#x7801;&#xFF1A;</p>
+<table>
+<thead>
+<tr>
+<th>&#x8F93;&#x5165;</th>
+<th>&#x793A;&#x4F8B;</th>
+<th>&#x5B9A;&#x4F4D;&#x65B9;&#x5F0F;</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>&#x65E0;&#x53C2;&#x6570;</td>
+<td><code>list</code></td>
+<td>&#x5F53;&#x524D;&#x8C03;&#x8BD5;&#x4E0A;&#x4E0B;&#x6587;&#x7684; PC &#x2192; <code>PCToLine</code></td>
+</tr>
+<tr>
+<td>&#x6587;&#x4EF6;:&#x884C;&#x53F7;</td>
+<td><code>list main.go:16</code></td>
+<td><code>LineToPC</code> &#x53CD;&#x67E5;</td>
+</tr>
+<tr>
+<td>&#x76F8;&#x5BF9;&#x504F;&#x79FB;</td>
+<td><code>list +1</code> / <code>list -- -2</code></td>
+<td>&#x5F53;&#x524D;&#x884C; &#xB1; N &#x540E;&#x518D; <code>LineToPC</code></td>
+</tr>
+<tr>
+<td>&#x51FD;&#x6570;&#x540D;</td>
+<td><code>list main.main</code></td>
+<td>&#x51FD;&#x6570;&#x5165;&#x53E3;&#x5730;&#x5740;</td>
+</tr>
+<tr>
+<td>&#x7EDD;&#x5BF9;&#x5730;&#x5740;</td>
+<td><code>list *0x4b3971</code></td>
+<td>&#x539F;&#x6837;&#x4F7F;&#x7528;</td>
+</tr>
+<tr>
+<td>&#x6B63;&#x5219;</td>
+<td><code>list /main/</code></td>
+<td>&#x591A;&#x547D;&#x4E2D;&#x65F6;&#x62A5;&#x6B67;&#x4E49;</td>
+</tr>
+</tbody>
+</table>
+<p>&#x8981;&#x4EA4;&#x4ED8;&#x7684;&#x4E1C;&#x897F;&#x53EF;&#x4EE5;&#x62C6;&#x6210;&#x4E09;&#x5757;&#xFF1A;</p>
+<ol>
+<li><strong>&#x53CD;&#x67E5;</strong>&#xFF1A;&#x7ED9;&#x5B9A; <code>file:line</code>&#xFF0C;&#x5728; <code>.debug_line</code> &#x7684;&#x884C;&#x8BB0;&#x5F55;&#x91CC;&#x627E;&#x5230;&#x5730;&#x5740;&#xFF08;<code>dwarf.LineTable.LineToPC</code>&#xFF09;&#xFF1B;</li>
+<li><strong>&#x53D6;&#x503C;</strong>&#xFF1A;&#x6309;&#x884C;&#x53F7;&#x7A97;&#x53E3;&#x628A;&#x6E90;&#x7801;&#x6587;&#x4EF6;&#x5207;&#x7247;&#xFF0C;&#x8FD4;&#x56DE;&#x9996;&#x884C;&#x884C;&#x53F7;&#x4E0E;&#x884C;&#x6587;&#x672C;&#xFF08;<code>proc.Target.SourceLines</code>&#xFF09;&#xFF1B;</li>
+<li><strong>&#x4E32;&#x8054;</strong>&#xFF1A;<code>list</code> &#x547D;&#x4EE4; &#x2192; <code>api.Client.ListSource</code> &#x2192; <code>Debugger.ListSource</code>&#xFF0C;&#x628A; PC&#x3001;&#x884C;&#x53F7;&#x3001;&#x7A97;&#x53E3;&#x4E0E;&quot;&#x662F;&#x5426;&#x5F53;&#x524D;&#x884C;&quot;&#x7EC4;&#x88C5;&#x6210; <code>ListSourceResult</code>&#x3002;</li>
+</ol>
+<p>&#x6EAF;&#x6E90;&#x8865;&#x4E00;&#x53E5;&#xFF1A;tag &#x7684;&#x4EA4;&#x4ED8;&#x7269;&#x5C31;&#x662F;<strong>&#x884C;&#x53F7;&#x8868;&#x53CD;&#x67E5;</strong>&#x4E0E;<strong>&#x6E90;&#x7801;&#x5217;&#x8868;</strong>&#x3002;&#x63D0;&#x4EA4;&#x91CC;&#x8FD9;&#x4E24;&#x4E2A;&#x51FD;&#x6570;&#x5206;&#x522B;&#x53EB; <code>LineToPC</code> &#x548C; <code>SourceList(fn *Function)</code>&#xFF08;&#x6309;&#x51FD;&#x6570;&#x628A;&#x6574;&#x4E2A;&#x6E90;&#x6587;&#x4EF6;&#x8BFB;&#x6210; <code>[]string</code>&#xFF09;&#xFF0C;&#x63D0;&#x4EA4;&#x4FE1;&#x606F;&#x4E5F;&#x662F; <code>LineToPC &#x4E0E;&#x6E90;&#x7801;&#x5217;&#x8868; SourceList</code>&#xFF1B;&#x5F53;&#x524D;&#x4EE3;&#x7801;&#x91CC;&#x5B83;&#x5DF2;&#x6F14;&#x8FDB;&#x4E3A;&#x6309;&#x884C;&#x7A97;&#x53E3;&#x5207;&#x7247;&#x7684; <code>SourceLines(file, line, context)</code>&#xFF0C;<code>LineTable</code> &#x4E5F;&#x4ECE; <code>proc</code> &#x5C42;&#x76F4;&#x63A5;&#x8BFB;&#x8282;&#x6539;&#x6210;&#x4E86; <code>BinaryInfo</code> &#x7F13;&#x5B58;&#x3002;&#x4E0B;&#x6587;&#x4EE5;&#x5F53;&#x524D;&#x4EE3;&#x7801;&#x4E3A;&#x51C6;&#x3002;</p>
+<h4 id="&#x53CD;&#x6C47;&#x7F16;&#x547D;&#x4EE4;&#x5728;-66&#xFF0C;&#x672C;&#x8282;&#x4E0D;&#x91CD;&#x590D;">&#x53CD;&#x6C47;&#x7F16;&#x547D;&#x4EE4;&#x5728; 6.6&#xFF0C;&#x672C;&#x8282;&#x4E0D;&#x91CD;&#x590D;</h4>
+<p>&#x9700;&#x8981;&#x5148;&#x5212;&#x6E05;&#x754C;&#x9650;&#xFF1A;godbgv2 &#x7684; <code>disass</code> &#x662F;&#x4E00;&#x4E2A;<strong>&#x53EA;&#x8BA4;&#x5730;&#x5740;</strong>&#x7684;&#x7B80;&#x5355;&#x547D;&#x4EE4;&#xFF08;<code>cmd/debug/disass.go:11-14</code>&#xFF0C;&#x522B;&#x540D; <code>dis</code>&#x3001;<code>disassemble</code>&#xFF09;&#xFF0C;&#x5B9E;&#x8DD1;&#x7684; help &#x5982;&#x4E0B;&#xFF1A;</p>
+<pre><code class="lang-text">godbg&gt; help disass
+&#x53CD;&#x6C47;&#x7F16;&#x673A;&#x5668;&#x6307;&#x4EE4;&#xFF08;&#x7F3A;&#x7701;&#x4ECE;&#x5F53;&#x524D;&#x505C;&#x6B62;&#x4F4D;&#x7F6E;&#x5F00;&#x59CB;&#xFF09;
+
+disass [address]
+      --clearall        &#x53CD;&#x6C47;&#x7F16;&#x65F6;&#x6392;&#x9664;&#x5DF2;&#x6709;&#x65AD;&#x70B9;&#x7684;&#x5F71;&#x54CD;
+  -h, --help            help for disass
+  -n, --max uint        &#x53CD;&#x6C47;&#x7F16;&#x6307;&#x4EE4;&#x6570;&#x91CF; (default 10)
+  -s, --syntax string   &#x53CD;&#x6C47;&#x7F16;&#x6307;&#x4EE4;&#x8BED;&#x6CD5;&#xFF0C;&#x652F;&#x6301;&#xFF1A;go, gnu, intel (default &quot;gnu&quot;)
 </code></pre>
-<h3 id="&#x5B9E;&#x73B0;&#x76EE;&#x6807;-disassemble--a-start-&#xFF0C;end--l-locspec">&#x5B9E;&#x73B0;&#x76EE;&#x6807;: <code>disassemble [-a &lt;start&gt; &#xFF0C;end&gt;] [-l &lt;locspec&gt;]</code></h3>
-<pre><code class="lang-bash">(tinydbg) <span class="hljs-built_in">help</span> disass
-Disassembler.
-
-        [goroutine &lt;n&gt;] [frame &lt;m&gt;] disassemble [<span class="hljs-_">-a</span> &lt;start&gt; &lt;end&gt;] [<span class="hljs-_">-l</span> &lt;locspec&gt;]
-
-If no argument is specified the <span class="hljs-keyword">function</span> being executed <span class="hljs-keyword">in</span> the selected stack frame will be executed.
-
-        <span class="hljs-_">-a</span> &lt;start&gt; &lt;end&gt;        disassembles the specified address range
-        <span class="hljs-_">-l</span> &lt;locspec&gt;            disassembles the specified <span class="hljs-keyword">function</span>
+<p>&#x4E0E; dlv &#x7684; <code>disassemble [-a &lt;start&gt; &lt;end&gt;] [-l &lt;locspec&gt;]</code> &#x4E0D;&#x540C;&#xFF0C;godbgv2 &#x65E2;&#x6CA1;&#x6709;&#x5730;&#x5740;&#x533A;&#x95F4; <code>-a</code>&#xFF0C;&#x4E5F;&#x4E0D;&#x63A5;&#x53D7; locspec&#xFF1A;&#x65E0;&#x53C2;&#x65F6;&#x53D6; <code>Client.CurrentPC()</code>&#xFF0C;&#x6709;&#x53C2;&#x65F6;&#x7ECF; <code>disassStartAddress</code> &#x8C03; <code>parseAddress</code>&#xFF08;<code>disass.go:51-67</code>&#xFF09;&#xFF0C;&#x6240;&#x4EE5; <code>disass main.main</code> &#x7684;&#x7ED3;&#x679C;&#x662F;&#xFF1A;</p>
+<pre><code class="lang-text">godbg&gt; disass main.main
+Error: parse address err: invalid address: strconv.ParseUint: parsing &quot;main.main&quot;: invalid syntax
 </code></pre>
-<p>&#x89E3;&#x91CA;&#x4E0B;&#x8FD9;&#x91CC;&#x7684;&#x53CD;&#x6C47;&#x7F16;&#x547D;&#x4EE4;&#x9009;&#x9879;&#xFF1A;</p>
-<ul>
-<li><code>-a &lt;start&gt; &lt;end&gt;</code>&#xFF1A;&#x6307;&#x5B9A;&#x8981;&#x53CD;&#x6C47;&#x7F16;&#x7684;&#x6307;&#x4EE4;&#x5730;&#x5740;&#x8303;&#x56F4;&#xFF0C;&#x7531;&#x4E8E;x86&#x6307;&#x4EE4;&#x96C6;&#x662F;&#x53D8;&#x957F;&#x7F16;&#x7801;&#xFF0C;&#x4E0D;&#x662F;&#x56FA;&#x5B9A;&#x957F;&#x5EA6;&#x7F16;&#x7801;&#xFF0C;&#x610F;&#x5473;&#x7740;&#x6307;&#x4EE4;&#x5730;&#x5740;&#x4E0D;&#x662F;&#x67D0;&#x4E2A;&#x6570;&#x5B57;&#x7684;&#x6574;&#x6570;&#x500D;&#xFF0C;&#x8F93;&#x5165;&#x8FD9;&#x4E2A;&#x5730;&#x5740;&#x8303;&#x56F4;&#x7684;&#x65F6;&#x5019;&#x5FC5;&#x987B;&#x662F;&#x51C6;&#x786E;&#x7684;&#xFF0C;&#x5982;&#x679C;&#x9519;&#x4E86;&#x5C31;&#x53EF;&#x80FD;&#x5F97;&#x5230;&#x9519;&#x8BEF;&#x7684;&#x53CD;&#x6C47;&#x7F16;&#x6307;&#x4EE4;&#xFF0C;&#x6216;&#x8005;&#x53CD;&#x6C47;&#x7F16;&#x51FA;&#x9519;&#x3002;&#x4F46;&#x662F;&#x53EF;&#x4EE5;&#x501F;&#x52A9;DWARF&#x8C03;&#x8BD5;&#x4FE1;&#x606F;&#xFF0C;&#x6BD4;&#x5982;&#x67E5;&#x770B;&#x67D0;&#x4E2A;&#x51FD;&#x6570;&#x7684;&#x5F00;&#x59CB;&#x3001;&#x7ED3;&#x675F;&#x6307;&#x4EE4;&#x5730;&#x5740;&#x8303;&#x56F4;&#xFF0C;&#x7136;&#x540E;&#x518D;&#x6307;&#x5B9A;&#x3002;&#x5F53;&#x7136;&#x4E86;&#x6709;&#x4E86;&#x51FD;&#x6570;&#x540D;&#x540E;&#xFF0C;&#x76F4;&#x63A5;&#x7528; <code>-l &lt;locspec&gt;</code> &#x5C31;&#x53EF;&#x4EE5;&#x4E86;&#xFF0C;&#x4E5F;&#x4E0D;&#x4E00;&#x5B9A;&#x6709;&#x8FD9;&#x4E2A;&#x5FC5;&#x8981;&#x4F7F;&#x7528; <code>-a &lt;start&gt; &lt;end&gt;</code> &#x8FD9;&#x79CD;&#x5F62;&#x5F0F;&#x4E86;&#xFF1B;</li>
-<li><code>-l &lt;locspec&gt;</code>&#xFF1A;&#x8FD9;&#x4E2A;&#x662F;&#x6307;&#x5B9A;&#x4F4D;&#x7F6E;&#xFF0C;tinydbg&#x4E2D;&#x5B9A;&#x4E49;&#x4E86;&#x4E00;&#x7CFB;&#x5217;&#x7684;&#x63CF;&#x8FF0;&#x4F4D;&#x7F6E;&#x7684;&#x65B9;&#x5F0F;&#xFF0C;&#x5E38;&#x89C1;&#x7684;&#x6BD4;&#x5982;&#x51FD;&#x6570;&#x540D;&#xFF0C;&#x6587;&#x4EF6;&#x540D;:&#x884C;&#x53F7;&#xFF0C;&#x8FD9;&#x4E9B;&#x90FD;&#x662F;&#x5408;&#x6CD5;&#x7684;locspec&#xFF0C;&#x8BE6;&#x7EC6;&#x7684;&#x53D7;&#x652F;&#x6301;&#x7684;locspec&#x5217;&#x8868;&#x6211;&#x4EEC;&#x4F1A;&#x5728;&#x63A5;&#x4E0B;&#x6765;&#x4ECB;&#x7ECD;&#x3002;</li>
-</ul>
-<p>&#x7A0B;&#x5E8F;&#x5728;&#x6267;&#x884C;&#x8FC7;&#x7A0B;&#x4E2D;&#xFF0C;&#x5177;&#x4F53;&#x5230;&#x67D0;&#x4E2A;&#x7EBF;&#x7A0B;&#x3001;&#x534F;&#x7A0B;&#xFF0C;&#x5B83;&#x6267;&#x884C;&#x8FC7;&#x7A0B;&#x4E2D;&#xFF0C;&#x4E00;&#x5B9A;&#x662F;&#x6709;&#x81EA;&#x5DF1;&#x7684;&#x7CFB;&#x7EDF;&#x6808;&#x3001;&#x534F;&#x7A0B;&#x6808;&#x7684;&#xFF0C;&#x534F;&#x7A0B;&#x7684;&#x51FD;&#x6570;&#x8C03;&#x7528;&#x6808;&#xFF0C;&#x8981;&#x4E48;&#x5728;&#x8FD9;&#x4E2A;&#x534F;&#x7A0B;&#x6808;&#x4E0A;&#xFF0C;&#x8981;&#x4E48;&#x7279;&#x6B8A;&#x573A;&#x666F;&#x6D89;&#x53CA;&#x5230;&#x90E8;&#x5206;&#x7CFB;&#x7EDF;&#x6808;&#x4E0A;&#xFF0C;&#x4F46;&#x662F;&#x4E0D;&#x7BA1;&#x600E;&#x4E48;&#x6837;&#xFF0C;&#x603B;&#x662F;&#x6709;&#x4E2A;&#x8C03;&#x7528;&#x6808;&#x7684;&#x3002;&#x800C;&#x6BCF;&#x4E2A;&#x8C03;&#x7528;&#x6808;&#x90FD;&#x5BF9;&#x5E94;&#x7740;&#x4E00;&#x4E2A;&#x51FD;&#x6570;&#x8C03;&#x7528;&#xFF0C;&#x800C;&#x4E14;&#x6211;&#x4EEC;&#x6839;&#x636E;Call Frame Information&#xFF0C;&#x662F;&#x53EF;&#x4EE5;&#x62FF;&#x5230;&#x8C03;&#x7528;&#x6808;&#x4E2D;&#x4EFB;&#x610F;&#x4E00;&#x4E2A;&#x6808;&#x5E27;&#x5BF9;&#x5E94;&#x7684;&#x51FD;&#x6570;&#x4FE1;&#x606F;&#x7684;&#xFF0C;&#x5305;&#x542B;&#x51FD;&#x6570;&#x7684;&#x6307;&#x4EE4;&#x5730;&#x5740;&#x8303;&#x56F4;&#x3002;&#x8FD9;&#x6837;&#x5C31;&#x65B9;&#x4FBF;&#x4E86;&#xFF0C;&#x6211;&#x4EEC;&#x53EF;&#x4EE5;&#x76F4;&#x63A5;&#x6267;&#x884C; <code>disass</code> &#x4E0D;&#x5E26;&#x4EFB;&#x4F55;&#x53C2;&#x6570;&#xFF0C;&#x6B64;&#x65F6;&#x4F1A;&#x76F4;&#x63A5;&#x5C06;&#x5F53;&#x524D;goroutine&#x5F53;&#x524D;&#x5728;&#x6267;&#x884C;&#x51FD;&#x6570;&#x7684;&#x5F53;&#x524D;&#x8BED;&#x53E5;&#x884C;&#x8FDB;&#x884C;&#x53CD;&#x6C47;&#x7F16;&#x3002;<code>goroutine &lt;n&gt;</code>, <code>frame &lt;m&gt;</code> &#x8868;&#x793A;&#x5728;&#x8F93;&#x5165; <code>disass</code> &#x4E4B;&#x524D;&#x7684;&#x8C03;&#x8BD5;&#x6D3B;&#x52A8;&#xFF0C;&#x6211;&#x4EEC;&#x5DF2;&#x7ECF;&#x5207;&#x6362;&#x5230;&#x4E86;goroutine n&#xFF0C;&#x5E76;&#x4E14;&#x9009;&#x4E2D;&#x4E86;&#x6808;&#x5E27;frame m&#x3002;</p>
+<p>&#x53CD;&#x6C47;&#x7F16;&#x7684;&#x89E3;&#x7801;&#x3001;&#x8BED;&#x6CD5;&#x98CE;&#x683C;&#x3001;&#x65AD;&#x70B9;&#x5B57;&#x8282;&#x8FD8;&#x539F;&#x4E0E; <code>disass</code> &#x547D;&#x4EE4;&#x672C;&#x4F53;&#x90FD;&#x5728; <a href="../../6-develop-inst-debugger/6-disassemble.html">6.6 &#x53CD;&#x6C47;&#x7F16;</a>&#x3002;&#x672C;&#x8282;&#x53EA;&#x5728;&#x9700;&#x8981;&#x8BF4;&#x660E;&quot;&#x5730;&#x5740;&#x62FF;&#x53BB;&#x5E72;&#x4EC0;&#x4E48;&quot;&#x65F6;&#x63D0;&#x5230;&#x5B83;&#x3002;</p>
 <h3 id="&#x57FA;&#x7840;&#x77E5;&#x8BC6;">&#x57FA;&#x7840;&#x77E5;&#x8BC6;</h3>
-<p>&#x5728;&#x5B9E;&#x73B0;&#x6307;&#x4EE4;&#x7EA7;&#x8C03;&#x8BD5;&#x5668;&#x65F6;&#xFF0C;&#x6211;&#x4EEC;&#x4ECB;&#x7ECD;&#x4E86;&#x4E00;&#x4E9B;&#x53CD;&#x6C47;&#x7F16;&#x76F8;&#x5173;&#x7684;&#x77E5;&#x8BC6;&#x3002;&#x8FD9;&#x91CC;&#x5728;&#x7B26;&#x53F7;&#x7EA7;&#x8C03;&#x8BD5;&#x5668;&#x4E2D;&#x5B9E;&#x73B0;&#x53CD;&#x6C47;&#x7F16;&#xFF0C;&#x6240;&#x4E0D;&#x540C;&#x7684;&#x4E00;&#x4E2A;&#x662F;&#x6211;&#x4EEC;&#x53CD;&#x6C47;&#x7F16;&#x64CD;&#x4F5C;&#x6307;&#x5B9A;&#x5730;&#x5740;&#x7684;&#x65B9;&#x5F0F;&#xFF0C;&#x4E0D;&#x4EC5;&#x4EC5;&#x6709;&#x5C05;&#x76F4;&#x63A5;&#x6307;&#x5B9A;&#x5730;&#x5740;&#x8303;&#x56F4;&#x7684; <code>disass a &lt;start&gt; &lt;end&gt;</code>&#xFF0C;&#x8FD8;&#x6709; <code>disass -l &lt;locspec&gt;</code>&#x3002;&#x5728;&#x524D;&#x4E00;&#x8282;&#x6211;&#x4EEC;&#x4ECB;&#x7ECD;&#x4E86;&#x652F;&#x6301;&#x7684;locspec&#x7C7B;&#x578B;&#x4EE5;&#x53CA;&#x5B83;&#x4EEC;&#x662F;&#x5982;&#x4F55;&#x7ED3;&#x5408;&#x8FDB;&#x7A0B;&#x4E0A;&#x4E0B;&#x6587;&#x4FE1;&#x606F;&#x5C06;&#x5B57;&#x7B26;&#x4E32;&#x4F4D;&#x7F6E;&#x63CF;&#x8FF0;&#x8F6C;&#x6362;&#x4E3A;&#x5185;&#x5B58;&#x5730;&#x5740;&#x7684;&#x3002;</p>
-<p>&#x5728;&#x63A5;&#x4E0B;&#x6765;&#x7684;&#x53CD;&#x6C47;&#x7F16;&#x64CD;&#x4F5C;&#x4E2D;&#xFF0C;&#x5C11;&#x4E0D;&#x4E86;&#x8981;&#x7528;&#x5230;&#xFF0C;&#x89E3;&#x6790;locspec&#xFF0C;&#x5E76;&#x5229;&#x7528;&#x5B83;&#x6765;&#x8F6C;&#x6362;&#x4E3A;&#x5185;&#x5B58;&#x5730;&#x5740;&#x7684;&#x64CD;&#x4F5C; &#x2026;&#x2026; &#x518D;&#x7136;&#x540E;&#xFF0C;&#x624D;&#x662F;&#x4ECE;&#x6307;&#x5B9A;&#x5185;&#x5B58;&#x5730;&#x5740;&#x5904;&#x5F00;&#x59CB;&#x53CD;&#x6C47;&#x7F16;&#x7684;&#x52A8;&#x4F5C;&#x3002;</p>
+<h4 id="&#x884C;&#x53F7;&#x8868;&#xFF1A;&#x5730;&#x5740;-&#x2192;-&#x6587;&#x4EF6;&#x884C;&#x53F7;">&#x884C;&#x53F7;&#x8868;&#xFF1A;&#x5730;&#x5740; &#x2192; &#x6587;&#x4EF6;:&#x884C;&#x53F7;</h4>
+<p><code>.debug_line</code> &#x6309;&#x7F16;&#x8BD1;&#x5355;&#x5143;&#x5B58;&#x4E00;&#x7EC4;&#x884C;&#x53F7;&#x7A0B;&#x5E8F;&#xFF0C;&#x6267;&#x884C;&#x540E;&#x5F97;&#x5230;&quot;&#x5730;&#x5740; &#x2192; &#x6587;&#x4EF6;&#x3001;&#x884C;&#x53F7;&quot;&#x7684;&#x8BB0;&#x5F55;&#x3002;godbgv2 &#x628A;&#x6BCF;&#x6761;&#x8BB0;&#x5F55;&#x538B;&#x6210;&#x4E09;&#x5B57;&#x6BB5;&#xFF08;<code>pkg/dwarf/line.go:22-26</code>&#xFF09;&#xFF1A;</p>
+<pre><code class="lang-go"><span class="hljs-keyword">type</span> LineEntry <span class="hljs-keyword">struct</span> {
+    File    <span class="hljs-keyword">string</span> <span class="hljs-comment">// &#x6E90;&#x6587;&#x4EF6;</span>
+    Line    <span class="hljs-keyword">int</span>    <span class="hljs-comment">// &#x884C;&#x53F7;</span>
+    Address <span class="hljs-keyword">uint64</span> <span class="hljs-comment">// &#x5BF9;&#x5E94;&#x7684;&#x673A;&#x5668;&#x5730;&#x5740;</span>
+}
+</code></pre>
+<p>&#x89E3;&#x6790;&#x5B8C;&#x6240;&#x6709;&#x5355;&#x5143;&#x540E;&#x6309;&#x5730;&#x5740;&#x5347;&#x5E8F;&#x6392;&#x5E8F;&#xFF08;<code>line.go:124</code>&#xFF09;&#xFF0C;&#x6B63;&#x5411;&#x67E5;&#x8BE2;&#x5C31;&#x9000;&#x5316;&#x6210;&#x4E00;&#x6B21;&#x5012;&#x5E8F;&#x626B;&#x63CF;&#xFF08;<code>line.go:34-41</code>&#xFF09;&#xFF1A;</p>
+<pre><code class="lang-go"><span class="hljs-comment">// LineForPC &#x8FD4;&#x56DE;&#x5730;&#x5740; pc &#x5BF9;&#x5E94;&#x7684;&#x6E90;&#x7801;&#x4F4D;&#x7F6E;&#xFF08;&#x53D6; &lt;= pc &#x7684;&#x6700;&#x8FD1;&#x4E00;&#x884C;&#xFF09;</span>
+<span class="hljs-keyword">func</span> (lt *LineTable) LineForPC(pc <span class="hljs-keyword">uint64</span>) (file <span class="hljs-keyword">string</span>, line <span class="hljs-keyword">int</span>, err error) {
+    <span class="hljs-keyword">for</span> i := <span class="hljs-built_in">len</span>(lt.rows) - <span class="hljs-number">1</span>; i &gt;= <span class="hljs-number">0</span>; i-- {
+        <span class="hljs-keyword">if</span> lt.rows[i].Address &lt;= pc {
+            <span class="hljs-keyword">return</span> lt.rows[i].File, lt.rows[i].Line, <span class="hljs-literal">nil</span>
+        }
+    }
+    <span class="hljs-keyword">return</span> <span class="hljs-string">&quot;&quot;</span>, <span class="hljs-number">0</span>, fmt.Errorf(<span class="hljs-string">&quot;no line entry for pc %#x&quot;</span>, pc)
+}
+</code></pre>
+<p>&#x53D6;&quot;<code>&lt;= pc</code> &#x7684;&#x6700;&#x8FD1;&#x4E00;&#x884C;&quot;&#x800C;&#x4E0D;&#x662F;&quot;&#x76F8;&#x7B49;&#x7684;&#x4E00;&#x884C;&quot;&#xFF0C;&#x662F;&#x56E0;&#x4E3A;&#x4E00;&#x6761;&#x6E90;&#x7801;&#x884C;&#x901A;&#x5E38;&#x5BF9;&#x5E94;&#x591A;&#x6761;&#x6307;&#x4EE4;&#xFF0C;PC &#x505C;&#x5728;&#x5176;&#x4E2D;&#x4EFB;&#x610F;&#x4E00;&#x6761;&#x4E0A;&#x90FD;&#x5E94;&#x5F52;&#x5230;&#x540C;&#x4E00;&#x884C;&#xFF1B;&#x65AD;&#x70B9;&#x547D;&#x4E2D;&#x65F6; PC &#x8FD8;&#x4F1A;&#x6BD4;&#x65AD;&#x70B9;&#x5730;&#x5740;&#x5927; 1&#xFF08;<code>int3</code> &#x5DF2;&#x88AB;&#x6267;&#x884C;&#xFF09;&#xFF0C;&#x6B63;&#x9760;&#x8FD9;&#x4E2A;&quot;&#x6700;&#x8FD1;&#x4E14;&#x4E0D;&#x8D85;&#x8FC7;&quot;&#x7684;&#x8BED;&#x4E49;&#x624D;&#x843D;&#x56DE;&#x539F;&#x884C;&#x3002;</p>
+<p>&#x8FD9;&#x5C42;&#x6620;&#x5C04;&#x662F;<strong>&#x591A;&#x5BF9;&#x4E00;</strong>&#x7684;&#xFF1A;&#x540C;&#x4E00;&#x4E2A; <code>file:line</code> &#x53EF;&#x4EE5;&#x6709;&#x591A;&#x6761;&#x8BB0;&#x5F55;&#x3002;<code>loop/main.go</code> &#x7684;&#x884C;&#x8868;&#x91CC;&#xFF0C;&#x7B2C; 16 &#x884C;&#x5C31;&#x6709; <code>0x4b3971</code>&#x3001;<code>0x4b3977</code> &#x4E24;&#x4E2A;&#x5730;&#x5740;&#xFF08;<code>readelf --debug-dump=decodedline _fixtures/loop</code>&#xFF09;&#x3002;&#x8FD9;&#x6B63;&#x662F;&#x53CD;&#x5411;&#x67E5;&#x8BE2;&#x5FC5;&#x987B;&#x5148;&#x56DE;&#x7B54;&quot;&#x591A;&#x4E2A;&#x5730;&#x5740;&#x53D6;&#x54EA;&#x4E2A;&quot;&#x7684;&#x539F;&#x56E0;&#x3002;</p>
+<h4 id="&#x53CD;&#x67E5;&#x4E0D;&#x662F;&#x6B63;&#x5411;&#x7684;&#x9006;">&#x53CD;&#x67E5;&#x4E0D;&#x662F;&#x6B63;&#x5411;&#x7684;&#x9006;</h4>
+<p>&#x6B63;&#x5411;&#x662F;&#x51FD;&#x6570;&#xFF0C;&#x53CD;&#x5411;&#x5C31;&#x5F97;&#x5728;&#x591A;&#x503C;&#x91CC;&#x6311;&#x4E00;&#x4E2A;&#x3002;<code>LineToPC</code> &#x7684;&#x7EA6;&#x5B9A;&#x662F;<strong>&#x8FD4;&#x56DE;&#x884C;&#x8868;&#x4E2D;&#x7684;&#x7B2C;&#x4E00;&#x6761;&#x547D;&#x4E2D;</strong>&#xFF08;<code>pkg/dwarf/line.go:50-57</code>&#xFF09;&#xFF1A;</p>
+<pre><code class="lang-go"><span class="hljs-comment">// LineToPC &#x8FD4;&#x56DE;&#x6587;&#x4EF6; file &#x884C;&#x53F7; line &#x5BF9;&#x5E94;&#x7684;&#x9996;&#x4E2A;&#x5730;&#x5740;&#xFF08;ch9.2.20&#xFF09;&#x3002;</span>
+<span class="hljs-comment">// &#x6587;&#x4EF6;&#x5339;&#x914D;&#x91C7;&#x7528;&#x540E;&#x7F00;&#x5339;&#x914D;&#xFF08;&#x884C;&#x53F7;&#x8868;&#x4E2D;&#x7684;&#x8DEF;&#x5F84;&#x53EF;&#x80FD;&#x5E26;&#x7F16;&#x8BD1;&#x76EE;&#x5F55;&#x524D;&#x7F00;&#xFF09;&#x3002;</span>
+<span class="hljs-keyword">func</span> (lt *LineTable) LineToPC(file <span class="hljs-keyword">string</span>, line <span class="hljs-keyword">int</span>) (<span class="hljs-keyword">uint64</span>, error) {
+    <span class="hljs-keyword">for</span> _, row := <span class="hljs-keyword">range</span> lt.rows {
+        <span class="hljs-keyword">if</span> row.Line == line &amp;&amp; strings.HasSuffix(row.File, file) {
+            <span class="hljs-keyword">return</span> row.Address, <span class="hljs-literal">nil</span>
+        }
+    }
+    <span class="hljs-keyword">return</span> <span class="hljs-number">0</span>, fmt.Errorf(<span class="hljs-string">&quot;no address for %s:%d&quot;</span>, file, line)
+}
+</code></pre>
+<p>&#x4E09;&#x4E2A;&#x51B3;&#x5B9A;&#x90FD;&#x85CF;&#x5728;&#x8FD9; 7 &#x884C;&#x91CC;&#xFF1A;</p>
+<ul>
+<li><strong>&#x5168;&#x8868;&#x7EBF;&#x6027;&#x626B;&#x63CF;</strong>&#xFF1A;&#x6CA1;&#x6709;&#x5EFA; <code>map[file:line][]addr</code> &#x7D22;&#x5F15;&#x3002;&#x884C;&#x8BB0;&#x5F55;&#x52A8;&#x8F84;&#x6570;&#x4E07;&#x6761;&#xFF0C;&#x800C; <code>list</code>/<code>break</code> &#x662F;&#x4EA4;&#x4E92;&#x547D;&#x4EE4;&#xFF0C;&#x4E00;&#x6B21;&#x7EBF;&#x6027;&#x626B;&#x63CF;&#xFF08;&#x6BEB;&#x79D2;&#x7EA7;&#xFF09;&#x6BD4;&#x7EF4;&#x62A4;&#x7D22;&#x5F15;&#x66F4;&#x5212;&#x7B97;&#xFF0C;&#x4E5F;&#x907F;&#x514D;&#x4E86;&#x7D22;&#x5F15;&#x4E0E;&#x884C;&#x8868;&#x4E24;&#x4EFD;&#x6570;&#x636E;&#x4E0D;&#x4E00;&#x81F4;&#xFF1B;</li>
+<li><strong>&#x540E;&#x7F00;&#x5339;&#x914D;</strong>&#xFF1A;&#x884C;&#x8BB0;&#x5F55;&#x91CC;&#x7684; <code>File</code> &#x662F;&quot;&#x7F16;&#x8BD1;&#x76EE;&#x5F55; + &#x6587;&#x4EF6;&#x540D;&quot;&#xFF08;<code>emitRow</code> &#x7528; <code>directories[didx] + &quot;/&quot; + name</code> &#x62FC;&#x51FA;&#x6765;&#xFF09;&#xFF0C;&#x7528;&#x6237;&#x5F88;&#x5C11;&#x613F;&#x610F;&#x6572;&#x5168;&#x8DEF;&#x5F84;&#xFF0C;&#x4E8E;&#x662F; <code>main.go:16</code> &#x7528; <code>HasSuffix</code> &#x5339;&#x914D; <code>&#x2026;/examples/debuggee/loop/main.go</code>&#x3002;&#x4EE3;&#x4EF7;&#x662F;&#x8BEF;&#x547D;&#x4E2D;&#xFF1A;<code>list in.go:16</code> &#x540C;&#x6837;&#x6210;&#x7ACB;&#xFF0C;&#x56E0;&#x4E3A; <code>main.go</code> &#x4EE5; <code>in.go</code> &#x7ED3;&#x5C3E;&#xFF1B;</li>
+<li><strong>&#x7B2C;&#x4E00;&#x6761;&#x5373;&#x8FD4;&#x56DE;</strong>&#xFF1A;&#x7531;&#x4E8E; <code>rows</code> &#x5DF2;&#x6309;&#x5730;&#x5740;&#x5347;&#x5E8F;&#xFF0C;&#x7B2C;&#x4E00;&#x6761;&#x5C31;&#x662F;&#x8BE5;&#x884C;<strong>&#x5730;&#x5740;&#x6700;&#x4F4E;</strong>&#x7684;&#x8BB0;&#x5F55;&#xFF0C;&#x901A;&#x5E38;&#x4E5F;&#x662F;&#x8BED;&#x53E5;&#x7684;&#x8D77;&#x70B9;&#x3002;&#x5BF9; <code>break</code> &#x6765;&#x8BF4;&#x8FD9;&#x662F;&#x5BF9;&#x7684;&#xFF1B;&#x5BF9;&quot;&#x6211;&#x5DF2;&#x7ECF;&#x505C;&#x5728;&#x8FD9;&#x91CC;&quot;&#x7684;&#x8BED;&#x4E49;&#x5219;&#x4E0D;&#x591F;&#x2014;&#x2014;&#x8FD9;&#x6B63;&#x662F;&#x540E;&#x7AEF;&#x4E0D;&#x7528;&#x53CD;&#x67E5;&#x7ED3;&#x679C;&#x5224;&#x65AD;&quot;&#x5F53;&#x524D;&#x884C;&quot;&#x7684;&#x539F;&#x56E0;&#x3002;</li>
+</ul>
+<p>&#x4E8E;&#x662F;&#x4E24;&#x8005;&#x53EA;&#x6EE1;&#x8DB3;&#x4E00;&#x4E2A;&#x65B9;&#x5411;&#x7684;&#x4E0D;&#x7B49;&#x5F0F;&#xFF1A;<code>PCToLine(pc)</code> &#x5F97;&#x5230; <code>file:line</code> &#x540E;&#x518D; <code>LineToPC</code>&#xFF0C;&#x5730;&#x5740;&#x53EA;&#x4F1A; <code>&lt;= pc</code>&#xFF1B;&#x53CD;&#x8FC7;&#x6765;&#xFF0C;<code>LineToPC</code> &#x53EA;&#x7ED9;&#x51FA;&#x8BE5;&#x884C;&#x7B2C;&#x4E00;&#x4EFD;&#x526F;&#x672C;&#x7684;&#x5730;&#x5740;&#xFF0C;&#x5176;&#x4F59;&#x526F;&#x672C;&#xFF08;&#x6CDB;&#x578B;&#x5B9E;&#x4F8B;&#x5316;&#x3001;&#x5185;&#x8054;&#x5C55;&#x5F00;&#x3001;&#x540C;&#x4E00;&#x6E90;&#x6587;&#x4EF6;&#x88AB;&#x591A;&#x4E2A;&#x7F16;&#x8BD1;&#x5355;&#x5143;&#x5F15;&#x7528;&#xFF09;&#x6C38;&#x8FDC;&#x8F6E;&#x4E0D;&#x5230;&#x3002;</p>
+<h4 id="&#x53EA;&#x6709;&#x8BED;&#x53E5;&#x884C;&#xFF0C;&#x4E14;&#x4E0D;&#x5E26;-prologue-&#x4FE1;&#x606F;">&#x53EA;&#x6709;&#x8BED;&#x53E5;&#x884C;&#xFF0C;&#x4E14;&#x4E0D;&#x5E26; prologue &#x4FE1;&#x606F;</h4>
+<p>&#x884C;&#x53F7;&#x7A0B;&#x5E8F;&#x7684;&#x72B6;&#x6001;&#x673A;&#x4E3A;&#x6BCF;&#x6761;&#x6307;&#x4EE4;&#x7EF4;&#x62A4; <code>is_stmt</code>&#x3001;<code>prologue_end</code>&#x3001;<code>discriminator</code> &#x7B49;&#x5BC4;&#x5B58;&#x5668;&#xFF0C;&#x4F46; <code>emitRow</code> &#x53EA;&#x628A; <code>is_stmt</code> &#x4E3A;&#x771F;&#x7684;&#x72B6;&#x6001;&#x5199;&#x6210;&#x884C;&#x8BB0;&#x5F55;&#xFF0C;&#x7B2C;&#x4E00;&#x53E5;&#x5C31;&#x662F; <code>if !p.isStmt { return }</code>&#xFF08;<code>pkg/dwarf/line.go:629-632</code>&#xFF09;&#x3002;<code>prologueEnd</code> &#x5728; <code>DW_LNS_set_prologue_end</code> &#x65F6;&#x7F6E;&#x4F4D;&#xFF08;<code>line.go:612-613</code>&#xFF09;&#xFF0C;&#x968F;&#x540E;&#x88AB;&#x4E22;&#x5F03;&#x2014;&#x2014;<code>LineEntry</code> &#x91CC;&#x6CA1;&#x6709;&#x8FD9;&#x4E2A;&#x5B57;&#x6BB5;&#x3002;&#x5E26;&#x6765;&#x7684;&#x76F4;&#x63A5;&#x540E;&#x679C;&#xFF1A;</p>
+<ul>
+<li>&#x6CE8;&#x91CA;&#x884C;&#x3001;&#x7A7A;&#x884C;&#x3001;&#x90E8;&#x5206;&#x53F3;&#x82B1;&#x62EC;&#x53F7;&#x5728;&#x884C;&#x53F7;&#x8868;&#x91CC;&#x6CA1;&#x6709;&#x8BB0;&#x5F55;&#xFF0C;<code>LineToPC</code> &#x627E;&#x4E0D;&#x5230;&#x5730;&#x5740;&#xFF1A;<code>loop/main.go</code> &#x7684;&#x884C;&#x8868;&#x53EA;&#x6709; 13&#x2013;17 &#x884C;&#xFF0C;<code>}</code> &#x6240;&#x5728;&#x7684; 18&#x3001;19 &#x884C;&#x6CA1;&#x6709;&#x8BB0;&#x5F55;&#xFF0C;&#x6240;&#x4EE5;&#x4ECE;&#x7B2C; 16 &#x884C; <code>+2</code> &#x4F1A;&#x62A5; <code>no address for &#x2026;/main.go:18</code>&#x3002;&#x8FD9;&#x7C7B;&#x884C;&#x53EF;&#x80FD;&#x538B;&#x6839;&#x6CA1;&#x88AB;&#x884C;&#x53F7;&#x7A0B;&#x5E8F;&#x751F;&#x6210;&#xFF0C;&#x4E5F;&#x53EF;&#x80FD;&#x751F;&#x6210;&#x540E;&#x56E0; <code>is_stmt</code> &#x4E3A;&#x5047;&#x88AB; <code>emitRow</code> &#x4E22;&#x5F03;&#xFF0C;&#x4E24;&#x79CD;&#x90FD;&#x4F1A;&#x8BA9;&#x8BE5;&#x884C;&#x67E5;&#x4E0D;&#x5230;&#xFF1B;</li>
+<li>&#x6CA1;&#x6709;&quot;&#x8DF3;&#x8FC7;&#x5E8F;&#x8A00;&quot;&#x7684;&#x80FD;&#x529B;&#xFF1A;<code>break main.main</code> &#x843D;&#x5728;&#x51FD;&#x6570;&#x5165;&#x53E3; <code>0x4b3940</code>&#xFF0C;&#x5BF9;&#x5E94;&#x7B2C; 13 &#x884C;&#xFF08;<code>func main() {</code> &#x7684;&#x58F0;&#x660E;&#x884C;&#xFF09;&#xFF0C;&#x800C;&#x4E0D;&#x662F;&#x7B2C;&#x4E00;&#x6761;&#x53EF;&#x6267;&#x884C;&#x8BED;&#x53E5;&#x3002;delve &#x7528; <code>prologue_end</code> &#x628A;&#x51FD;&#x6570;&#x65AD;&#x70B9;&#x524D;&#x79FB;&#x5230;&#x5E8F;&#x8A00;&#x4E4B;&#x540E;&#xFF0C;godbgv2 &#x6CA1;&#x6709;&#x8FD9;&#x4E00;&#x6B65;&#xFF1B;Go &#x7684;&#x51FD;&#x6570;&#x5165;&#x53E3;&#x662F;&#x6808;&#x68C0;&#x67E5;&#x3001;&#x6CA1;&#x6709;&#x5E27;&#x6307;&#x9488;&#x5E8F;&#x8A00;&#xFF0C;&#x6559;&#x5B66;&#x7248;&#x505C;&#x5728;&#x8FD9;&#x91CC;&#x4ECD;&#x7136;&#x53EF;&#x7528;&#xFF0C;&#x4F46;&#x4E0E; dlv &#x7684;&#x843D;&#x70B9;&#x4E0D;&#x540C;&#x3002;</li>
+</ul>
+<p>&#x53E6;&#x5916;&#xFF0C;&#x540C;&#x4E00;&#x5730;&#x5740;&#x82E5;&#x4EA7;&#x751F;&#x591A;&#x884C;&#x8BB0;&#x5F55;&#xFF0C;<code>emitRow</code> &#x4FDD;&#x7559;&#x6700;&#x540E;&#x4E00;&#x6761;&#xFF08;<code>line.go:656-660</code>&#xFF09;&#xFF1A;&#x4E00;&#x6761;&#x6307;&#x4EE4;&#x5BF9;&#x5E94;&#x591A;&#x884C;&#x8BED;&#x53E5;&#x65F6;&#x4EE5;&#x6700;&#x540E;&#x4E00;&#x6761;&#x4E3A;&#x51C6;&#xFF0C;&#x907F;&#x514D;&#x540C;&#x4E00;&#x5730;&#x5740;&#x51FA;&#x73B0;&#x4E92;&#x76F8;&#x77DB;&#x76FE;&#x7684;&#x884C;&#x53F7;&#x3002;</p>
 <h3 id="&#x4EE3;&#x7801;&#x5B9E;&#x73B0;">&#x4EE3;&#x7801;&#x5B9E;&#x73B0;</h3>
-<h4 id="client&#x7AEF;&#x5B9E;&#x73B0;">client&#x7AEF;&#x5B9E;&#x73B0;</h4>
-<p>client&#x7AEF;&#x6838;&#x5FC3;&#x4EE3;&#x7801;&#x8DEF;&#x5F84;&#x5982;&#x4E0B;&#xFF1A;</p>
-<pre><code class="lang-bash">disassembleCmd.cmdFn
-    \--&gt; disassCommand(t *Session, ctx callContext, args string) error
-            \--&gt; parse <span class="hljs-built_in">command</span> flag `<span class="hljs-_">-a</span> &lt;start&gt; &lt;end&gt;` and `<span class="hljs-_">-l</span> &lt;locspec&gt;`
-            \--&gt; <span class="hljs-built_in">read</span> disassemble flavor **intel**, **go**, **plan9**
-            \--&gt; <span class="hljs-keyword">if</span> no flag `<span class="hljs-_">-a</span>` or `<span class="hljs-_">-l</span>` specified, <span class="hljs-keyword">then</span> disassemble **current statement**
-                    \--&gt; locs, _, _ := t.client.FindLocation(ctx.Scope, <span class="hljs-string">&quot;+0&quot;</span>, <span class="hljs-literal">true</span>, t.substitutePathRules())
-                    \--&gt; instructions, _ = t.client.DisassemblePC(ctx.Scope, locs[0].PC, flavor)
-            \--&gt; <span class="hljs-keyword">if</span> `<span class="hljs-_">-a</span> &lt;start&gt; &lt;end&gt;` specified, <span class="hljs-keyword">then</span> disassemble **range start,end**
-                    \--&gt; instructions, _ = t.client.DisassembleRange(ctx.Scope, uint64(startpc), uint64(endpc), flavor)
-            \--&gt; <span class="hljs-keyword">if</span> `<span class="hljs-_">-l</span> &lt;locspec&gt;` specified, <span class="hljs-keyword">then</span> 
-                    \--&gt; locs, _, _ := t.client.FindLocation(ctx.Scope, locspec, <span class="hljs-literal">true</span>, t.substitutePathRules())
-                    \--&gt; instructions, _ = t.client.DisassemblePC(ctx.Scope, locs[0].PC, flavor)
-            \--&gt; disasmPrint, <span class="hljs-built_in">print</span> the instructions
+<p>&#x4ECE;&#x6572;&#x4E0B; <code>list</code> &#x5230;&#x6253;&#x5370;&#x6E90;&#x7801;&#xFF0C;&#x94FE;&#x8DEF;&#x5982;&#x4E0B;&#xFF08;&#x6BCF;&#x4E00;&#x6B65;&#x540E;&#x9762;&#x662F;&#x6587;&#x4EF6;:&#x884C;&#xFF09;&#xFF1A;</p>
+<pre><code class="lang-text">godbg&gt; list main.go:16
+ &#x2514;&#x2500; cmd/debug/list.go:40                                  Client.ListSource(loc)
+     &#x2514;&#x2500; pkg/service/api/client.go:150 &#x2192; pkg/service/debugger/debugger.go:458   ListSource
+         &#x251C;&#x2500; loc==&quot;&quot;   &#x2192; d.t.Registers().PC()             debugger.go:468-473
+         &#x251C;&#x2500; loc!=&quot;&quot;   &#x2192; d.t.FindLocation(loc)            pkg/proc/location.go:19
+         &#x2502;                &#x2514;&#x2500; file:line / +N &#x2192; t.LineToPC pkg/proc/source.go:47 &#x2192; pkg/dwarf/line.go:50
+         &#x251C;&#x2500; PCToLine(pc)                                 pkg/proc/funcs.go:178 &#x2192; line.go:34
+         &#x2514;&#x2500; t.SourceLines(file, line, 5)                 pkg/proc/source.go:16
 </code></pre>
-<p>&#x4E0B;&#x9762;&#x770B;&#x4E0B;&#x5404;&#x90E8;&#x5206;&#x5B9E;&#x73B0;:</p>
-<p>&#x53CD;&#x6C47;&#x7F16;&#x547D;&#x4EE4;disass&#x5BF9;&#x5E94;&#x7684;command&#x5B9A;&#x4E49;&#xFF0C;&#x5176;&#x6267;&#x884C;&#x903B;&#x8F91;&#x5C31;&#x662F;disassCommand&#xFF1A;</p>
-<pre><code class="lang-go"><span class="hljs-keyword">var</span> disassembleCmd = <span class="hljs-keyword">func</span>(c *DebugCommands) *command {
-    <span class="hljs-keyword">return</span> &amp;command{
-        aliases: []<span class="hljs-keyword">string</span>{<span class="hljs-string">&quot;disassemble&quot;</span>, <span class="hljs-string">&quot;disass&quot;</span>},
-        cmdFn:   disassCommand,
-        group:   sourceCmds,
-        helpMsg: <span class="hljs-string">`Disassembler.
-
-    [goroutine &lt;n&gt;] [frame &lt;m&gt;] disassemble [-a &lt;start&gt; &lt;end&gt;] [-l &lt;locspec&gt;]
-
-If no argument is specified the function being executed in the selected stack frame will be executed.
-
-    -a &lt;start&gt; &lt;end&gt;    disassembles the specified address range
-    -l &lt;locspec&gt;        disassembles the specified function`</span>,
-    }
-}
-</code></pre>
-<p>&#x770B;&#x4E0B;&#x8FD9;&#x4E2A;disassCommand&#x7684;&#x6267;&#x884C;&#x903B;&#x8F91;&#xFF1A;</p>
-<pre><code class="lang-go"><span class="hljs-keyword">func</span> disassCommand(t *Session, ctx callContext, args <span class="hljs-keyword">string</span>) error {
-    <span class="hljs-comment">// cmd&#x5176;&#x5B9E;&#x5C31;&#x662F;flag `-a` or `-l`, rest&#x4E3A;flag&#x5BF9;&#x5E94;&#x7684;&#x9009;&#x9879;&#x503C;</span>
-    <span class="hljs-keyword">var</span> cmd, rest <span class="hljs-keyword">string</span>
-    <span class="hljs-keyword">if</span> args != <span class="hljs-string">&quot;&quot;</span> {
-        argv := config.Split2PartsBySpace(args)
-        cmd = argv[<span class="hljs-number">0</span>]
-        rest = argv[<span class="hljs-number">1</span>]
-    }
-
-    <span class="hljs-comment">// &#x83B7;&#x53D6;&#x53CD;&#x6C47;&#x7F16;&#x504F;&#x597D;&#xFF0C;intel, go, gnu&#x683C;&#x5F0F;&#x6C47;&#x7F16;</span>
-    flavor := t.conf.GetDisassembleFlavour()
-
-    <span class="hljs-keyword">var</span> disasm api.AsmInstructions
-    <span class="hljs-keyword">var</span> disasmErr error
-
-    <span class="hljs-comment">// &#x6839;&#x636E;&#x6307;&#x5B9A;&#x7684;&#x9009;&#x9879;&#xFF0C;&#x8FDB;&#x884C;&#x53CD;&#x6C47;&#x7F16;&#x5904;&#x7406;</span>
-    <span class="hljs-keyword">switch</span> cmd {
-    <span class="hljs-keyword">case</span> <span class="hljs-string">&quot;&quot;</span>: <span class="hljs-comment">// &#x672A;&#x6307;&#x5B9A;&#x9009;&#x9879;&#xFF0C;&#x5219;&#x53CD;&#x6C47;&#x7F16;&#x5F53;&#x524D;&#x51FD;&#x6570;&#x5F53;&#x524D;&#x8BED;&#x53E5;</span>
-        locs, _, err := t.client.FindLocation(ctx.Scope, <span class="hljs-string">&quot;+0&quot;</span>, <span class="hljs-literal">true</span>, t.substitutePathRules())
-        <span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> {
-            <span class="hljs-keyword">return</span> err
-        }
-        disasm, disasmErr = t.client.DisassemblePC(ctx.Scope, locs[<span class="hljs-number">0</span>].PC, flavor)
-    <span class="hljs-keyword">case</span> <span class="hljs-string">&quot;-a&quot;</span>: <span class="hljs-comment">// -a start end&#xFF0C;&#x53CD;&#x6C47;&#x7F16;&#x8FD9;&#x4E2A;&#x5730;&#x5740;&#x8303;&#x56F4;&#x5185;&#x7684;&#x6307;&#x4EE4;</span>
-        v := config.Split2PartsBySpace(rest)
-        <span class="hljs-keyword">if</span> <span class="hljs-built_in">len</span>(v) != <span class="hljs-number">2</span> {
-            <span class="hljs-keyword">return</span> errDisasmUsage
-        }
-        startpc, err := strconv.ParseInt(v[<span class="hljs-number">0</span>], <span class="hljs-number">0</span>, <span class="hljs-number">64</span>)
-        <span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> {
-            <span class="hljs-keyword">return</span> fmt.Errorf(<span class="hljs-string">&quot;wrong argument: %q is not a number&quot;</span>, v[<span class="hljs-number">0</span>])
-        }
-        endpc, err := strconv.ParseInt(v[<span class="hljs-number">1</span>], <span class="hljs-number">0</span>, <span class="hljs-number">64</span>)
-        <span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> {
-            <span class="hljs-keyword">return</span> fmt.Errorf(<span class="hljs-string">&quot;wrong argument: %q is not a number&quot;</span>, v[<span class="hljs-number">1</span>])
-        }
-        disasm, disasmErr = t.client.DisassembleRange(ctx.Scope, <span class="hljs-keyword">uint64</span>(startpc), <span class="hljs-keyword">uint64</span>(endpc), flavor)
-    <span class="hljs-keyword">case</span> <span class="hljs-string">&quot;-l&quot;</span>: <span class="hljs-comment">// -l locspec&#xFF0C;&#x53CD;&#x6C47;&#x7F16;&#x8FD9;&#x4E2A;&#x4F4D;&#x7F6E;&#x63CF;&#x8FF0;&#x5904;&#x7684;&#x6307;&#x4EE4;</span>
-        locs, _, err := t.client.FindLocation(ctx.Scope, rest, <span class="hljs-literal">true</span>, t.substitutePathRules())
-        <span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> {
-            <span class="hljs-keyword">return</span> err
-        }
-        <span class="hljs-keyword">if</span> <span class="hljs-built_in">len</span>(locs) != <span class="hljs-number">1</span> {
-            <span class="hljs-keyword">return</span> errors.New(<span class="hljs-string">&quot;expression specifies multiple locations&quot;</span>)
-        }
-        disasm, disasmErr = t.client.DisassemblePC(ctx.Scope, locs[<span class="hljs-number">0</span>].PC, flavor)
-    <span class="hljs-keyword">default</span>:
-        <span class="hljs-keyword">return</span> errDisasmUsage
-    }
-
-    <span class="hljs-keyword">if</span> disasmErr != <span class="hljs-literal">nil</span> {
-        <span class="hljs-keyword">return</span> disasmErr
-    }
-
-    <span class="hljs-comment">// &#x6253;&#x5370;&#x6C47;&#x7F16;&#x6307;&#x4EE4;</span>
-    disasmPrint(disasm, t.stdout, <span class="hljs-literal">true</span>)
-
-    <span class="hljs-keyword">return</span> <span class="hljs-literal">nil</span>
-}
-</code></pre>
-<p>&#x89C2;&#x5BDF;&#x4E0A;&#x9762;&#x7684;&#x51FD;&#x6570;&#x5B9E;&#x73B0;&#xFF0C;&#x4F1A;&#x53D1;&#x73B0; client&#x8981;&#x5B9E;&#x73B0;&#x53CD;&#x6C47;&#x7F16;&#xFF0C;&#x4E00;&#x6765;&#x51E0;&#x4E2A;&#x57FA;&#x7840;&#x7684;RPC&#x64CD;&#x4F5C;&#xFF1A;</p>
-<pre><code class="lang-go"><span class="hljs-comment">// FindLocation returns concrete location information described by a location expression</span>
-<span class="hljs-comment">// loc ::= &lt;filename&gt;:&lt;line&gt; | &lt;function&gt;[:&lt;line&gt;] | /&lt;regex&gt;/ | (+|-)&lt;offset&gt; | &lt;line&gt; | *&lt;address&gt;</span>
-<span class="hljs-comment">// * &lt;filename&gt; can be the full path of a file or just a suffix</span>
-<span class="hljs-comment">// * &lt;function&gt; ::= &lt;package&gt;.&lt;receiver type&gt;.&lt;name&gt; | &lt;package&gt;.(*&lt;receiver type&gt;).&lt;name&gt; | &lt;receiver type&gt;.&lt;name&gt; | &lt;package&gt;.&lt;name&gt; | (*&lt;receiver type&gt;).&lt;name&gt; | &lt;name&gt;</span>
-<span class="hljs-comment">// * &lt;function&gt; must be unambiguous</span>
-<span class="hljs-comment">// * /&lt;regex&gt;/ will return a location for each function matched by regex</span>
-<span class="hljs-comment">// * +&lt;offset&gt; returns a location for the line that is &lt;offset&gt; lines after the current line</span>
-<span class="hljs-comment">// * -&lt;offset&gt; returns a location for the line that is &lt;offset&gt; lines before the current line</span>
-<span class="hljs-comment">// * &lt;line&gt; returns a location for a line in the current file</span>
-<span class="hljs-comment">// * *&lt;address&gt; returns the location corresponding to the specified address</span>
-<span class="hljs-comment">// <span class="hljs-doctag">NOTE:</span> this function does not actually set breakpoints.</span>
-<span class="hljs-comment">// If findInstruction is true FindLocation will only return locations that correspond to instructions.</span>
-FindLocation(scope api.EvalScope, loc <span class="hljs-keyword">string</span>, findInstruction <span class="hljs-keyword">bool</span>, substitutePathRules [][<span class="hljs-number">2</span>]<span class="hljs-keyword">string</span>) ([]api.Location, <span class="hljs-keyword">string</span>, error)
-
-<span class="hljs-comment">// DisassemblePC disassemble code of the function containing PC</span>
-DisassemblePC(scope api.EvalScope, pc <span class="hljs-keyword">uint64</span>, flavour api.AssemblyFlavour) (api.AsmInstructions, error)
-
-<span class="hljs-comment">// DisassembleRange disassemble code between startPC and endPC</span>
-DisassembleRange(scope api.EvalScope, startPC, endPC <span class="hljs-keyword">uint64</span>, flavour api.AssemblyFlavour) (api.AsmInstructions, error)
-</code></pre>
-<ul>
-<li>FindLocation&#x64CD;&#x4F5C;&#x652F;&#x6301;&#x67E5;&#x627E;&#x6307;&#x5B9A;locspec&#x5BF9;&#x5E94;&#x7684;&#x6307;&#x4EE4;&#x5730;&#x5740;&#xFF0C;&#x6709;&#x53EF;&#x80FD;&#x5BF9;&#x5E94;&#x591A;&#x4E2A;&#x6307;&#x4EE4;&#x5730;&#x5740;&#xFF0C;&#x8FD9;&#x4E2A;&#x597D;&#x7406;&#x89E3;&#xFF0C;&#x6BD4;&#x5982;&#x7528;regexp&#x5339;&#x914D;&#x4E86;&#x591A;&#x4E2A;&#x51FD;&#x6570;&#xFF0C;&#x6BCF;&#x4E2A;&#x51FD;&#x6570;&#x5BF9;&#x5E94;&#x4E00;&#x4E2A;&#x5165;&#x53E3;&#x6307;&#x4EE4;&#x5730;&#x5740;&#x3002;</li>
-<li>DisassemblePC&#xFF0C;&#x5BF9;&#x5305;&#x542B;&#x6B64;PC&#x7684;&#x51FD;&#x6570;&#xFF0C;&#x8FD9;&#x4E2A;&#x8981;&#x9760;&#x8C03;&#x8BD5;&#x5668;&#x540E;&#x7AEF;&#x67E5;&#x627E;CIE&#x5217;&#x8868;&#x627E;&#x5230;CIE&#xFF0C;&#x7136;&#x540E;&#x518D;&#x5728;&#x8FD9;&#x4E2A;CIE&#x5305;&#x542B;&#x7684;FDE&#x5217;&#x8868;&#x627E;&#x5230;&#x5BF9;&#x5E94;&#x7684;FDE&#xFF0C;&#x7136;&#x540E;&#x786E;&#x5B9A;&#x5BF9;&#x5E94;&#x7684;&#x51FD;&#x6570;&#x7684;&#x8D77;&#x59CB;&#x5730;&#x5740;&#xFF0C;&#x7136;&#x540E;&#x53EF;&#x4EE5;&#x4ECE;PC&#x5230;&#x7ED3;&#x675F;&#x5730;&#x5740;&#x5904;&#x7684;&#x6307;&#x4EE4;&#x8FDB;&#x884C;&#x53CD;&#x6C47;&#x7F16;&#x3002;</li>
-<li>DisassembleRange&#xFF0C;&#x8FD9;&#x4E2A;&#x76F4;&#x63A5;&#x6307;&#x5B9A;&#x4E86;start&#xFF0C;end&#x5730;&#x5740;&#xFF0C;&#x9700;&#x8981;&#x8C03;&#x8BD5;&#x5668;&#x540E;&#x7AEF;&#x8BFB;&#x53D6;&#x8FDB;&#x7A0B;&#x5185;&#x5B58;start,end&#x4E2D;&#x7684;&#x6307;&#x4EE4;&#x6570;&#x636E;&#xFF0C;&#x7136;&#x540E;&#x8FDB;&#x884C;&#x53CD;&#x6C47;&#x7F16;&#x3002;&#x8F93;&#x5165;&#x5730;&#x5740;&#x53EF;&#x80FD;&#x5305;&#x542B;&#x65E0;&#x6548;&#x5730;&#x5740;&#xFF0C;&#x4E0D;&#x8FC7;&#x65E0;&#x6240;&#x8C13;&#xFF0C;&#x8BFB;&#x5185;&#x5B58;&#x62A5;&#x9519; or &#x53CD;&#x6C47;&#x7F16;&#x62A5;&#x9519;&#xFF0C;&#x76F4;&#x63A5;&#x8FD4;&#x56DE;&#x9519;&#x8BEF;&#x5C31;ok&#x3002;</li>
-</ul>
-<p>&#x8FD9;&#x51E0;&#x4E2A;&#x64CD;&#x4F5C;&#x7684;&#x8BE6;&#x7EC6;&#x5B9E;&#x73B0;&#xFF0C;&#x6211;&#x4EEC;&#x4F1A;&#x5728;server&#x7AEF;&#x5B9E;&#x73B0;&#x90E8;&#x5206;&#x4E88;&#x4EE5;&#x4ECB;&#x7ECD;&#x3002;</p>
-<h4 id="client&#x7AEF;rpc">client&#x7AEF;RPC</h4>
-<p>client&#x7AEF;&#x53D1;&#x8D77;RPC&#x8C03;&#x7528;&#x7684;&#x65F6;&#x5019;&#xFF0C;&#x7B2C;&#x4E00;&#x4E2A;&#x53C2;&#x6570;&#x90FD;&#x662F; <code>api.EvalScope</code>&#xFF0C;&#x8FD9;&#x4E2A;&#x5411;&#x670D;&#x52A1;&#x5668;&#x6307;&#x660E;&#x4E86;&#x63A5;&#x4E0B;&#x6765;&#x7684;&#x64CD;&#x4F5C;&#x8981;&#x5728;&#x54EA;&#x4E2A;&#x534F;&#x7A0B;&#x3001;&#x6808;&#x5E27; or defer&#x51FD;&#x6570;&#x6808;&#x5E27;&#x4E2D;&#x6267;&#x884C;&#x3002;</p>
-<p>&#x4E3E;&#x51E0;&#x4E2A;&#x4F8B;&#x5B50;&#xFF1A;</p>
-<ul>
-<li><code>args</code>&#xFF0C;&#x6253;&#x5370;&#x51FD;&#x6570;&#x53C2;&#x6570;&#xFF0C;&#x5F53;&#x7136;&#x5F97;&#x77E5;&#x9053;&#x54EA;&#x4E2A;goroutine&#x6267;&#x884C;&#x7684;&#x51FD;&#x6570;&#xFF0C;&#x4E0D;&#x540C;&#x534F;&#x7A0B;&#x6267;&#x884C;&#x8BE5;&#x51FD;&#x6570;&#x65F6;&#x3001;&#x8BE5;&#x51FD;&#x6570;&#x88AB;&#x8C03;&#x591A;&#x6B21;&#x8C03;&#x7528;&#x65F6;&#x53C2;&#x6570;&#x53EF;&#x80FD;&#x4E0D;&#x540C;&#xFF1B;</li>
-<li><code>locals</code>&#xFF0C;&#x6253;&#x5370;&#x5C40;&#x90E8;&#x53D8;&#x91CF;&#xFF0C;&#x5F53;&#x7136;&#x4E5F;&#x5F97;&#x77E5;&#x9053;&#x4E0D;&#x540C;goroutine&#x6267;&#x884C;&#x7684;&#x51FD;&#x6570;&#xFF0C;&#x800C;&#x4E14;&#x540C;&#x4E00;&#x4E2A;&#x51FD;&#x6570;&#x5C40;&#x90E8;&#x53D8;&#x91CF;&#x503C;&#x5728;&#x4E0D;&#x540C;&#x534F;&#x7A0B;&#x4E2D;&#x6267;&#x884C;&#x65F6;&#x53EF;&#x80FD;&#x4F1A;&#x4E0D;&#x540C;&#xFF1B;</li>
-<li><code>print &lt;expr&gt;</code>&#xFF0C;&#x6253;&#x5370;&#x8868;&#x8FBE;&#x5F0F;&#x7684;&#x503C;&#xFF0C;&#x8868;&#x8FBE;&#x5F0F;&#x4E2D;&#x53EF;&#x80FD;&#x5305;&#x542B;&#x53D8;&#x91CF;&#x540D;&#xFF0C;&#x76F8;&#x540C;&#x53D8;&#x91CF;&#x540D;&#x53EF;&#x80FD;&#x5728;&#x4E0D;&#x540C;&#x51FD;&#x6570;&#x4E2D;&#x3001;&#x5168;&#x5C40;&#x51FD;&#x6570;&#x4E2D;&#x5B9A;&#x4E49;&#xFF0C;&#x81EA;&#x7136;&#x9700;&#x8981;&#x77E5;&#x9053;&#x662F;&#x54EA;&#x4E2A;&#x51FD;&#x6570;&#x5B9A;&#x4E49;&#x7684;&#xFF0C;&#x9700;&#x8981;&#x8FD9;&#x4E2A;&#x4F5C;&#x7528;&#x57DF;&#x6765;&#x8FDB;&#x4E00;&#x6B65;&#x786E;&#x5B9A;&#x5B9A;&#x4E49;&#x7684;&#x4F4D;&#x7F6E;&#xFF0C;&#x8FDB;&#x800C;&#x786E;&#x5B9A;&#x53D8;&#x91CF;&#x7C7B;&#x578B;&#x3001;&#x5B58;&#x50A8;&#x4F4D;&#x7F6E;&#xFF1B;</li>
-<li>etc.</li>
-</ul>
-<p>see: tinydbg/service/api/types.go: api.EvalScope</p>
-<pre><code class="lang-go"><span class="hljs-comment">// EvalScope is the scope a command should</span>
-<span class="hljs-comment">// be evaluated in. Describes the goroutine and frame number.</span>
-<span class="hljs-keyword">type</span> EvalScope <span class="hljs-keyword">struct</span> {
-    GoroutineID  <span class="hljs-keyword">int64</span>
-    Frame        <span class="hljs-keyword">int</span>
-    DeferredCall <span class="hljs-keyword">int</span> <span class="hljs-comment">// when DeferredCall is n &gt; 0 this eval scope is relative to the n-th deferred call in the current frame</span>
-}
-</code></pre>
-<p>OK&#xFF0C;&#x4ECB;&#x7ECD;&#x6E05;&#x695A;&#x4E86;api.EvalScope&#xFF0C;&#x6211;&#x4EEC;&#x6765;&#x770B;&#x4E0B;&#x53CD;&#x6C47;&#x7F16;&#x671F;&#x95F4;&#xFF0C;client&#x7AEF;&#x4F7F;&#x7528;&#x5230;&#x7684;&#x51E0;&#x4E2A;RPC&#x8C03;&#x7528;&#x3002;&#x8FD9;&#x91CC;&#x6211;&#x4EEC;&#x4E3B;&#x8981;&#x662F;&#x4E86;&#x89E3;&#x4E0B;&#x5B83;&#x7684;&#x8BF7;&#x6C42;&#x53C2;&#x6570;&#xFF0C;&#x4E5F;&#x5C31;&#x4E86;&#x89E3;&#x4E86;&#x8FD9;&#x4E2A;RPC&#x53EF;&#x88AB;&#x8C03;&#x7528;&#x7684;&#x573A;&#x666F;&#x3002;</p>
-<p><strong>FindLocation</strong>:</p>
-<pre><code class="lang-go"><span class="hljs-keyword">type</span> FindLocationIn <span class="hljs-keyword">struct</span> {
-    Scope                     api.EvalScope
-    Loc                       <span class="hljs-keyword">string</span>
-    IncludeNonExecutableLines <span class="hljs-keyword">bool</span>
-
-    <span class="hljs-comment">// SubstitutePathRules is a slice of source code path substitution rules,</span>
-    <span class="hljs-comment">// the first entry of each pair is the path of a directory as it appears in</span>
-    <span class="hljs-comment">// the executable file (i.e. the location of a source file when the program</span>
-    <span class="hljs-comment">// was compiled), the second entry of each pair is the location of the same</span>
-    <span class="hljs-comment">// directory on the client system.</span>
-    SubstitutePathRules [][<span class="hljs-number">2</span>]<span class="hljs-keyword">string</span>
-}
-
-<span class="hljs-keyword">type</span> FindLocationOut <span class="hljs-keyword">struct</span> {
-    Locations         []api.Location
-    SubstituteLocExpr <span class="hljs-keyword">string</span> <span class="hljs-comment">// if this isn&apos;t an empty string it should be passed as the location expression for CreateBreakpoint instead of the original location expression</span>
-}
-
-<span class="hljs-comment">// Location holds program location information.</span>
-<span class="hljs-comment">// In most cases a Location object will represent a physical location, with</span>
-<span class="hljs-comment">// a single PC address held in the PC field.</span>
-<span class="hljs-comment">// FindLocations however returns logical locations that can either have</span>
-<span class="hljs-comment">// multiple PC addresses each (due to inlining) or no PC address at all.</span>
-<span class="hljs-keyword">type</span> Location <span class="hljs-keyword">struct</span> {
-    PC       <span class="hljs-keyword">uint64</span>    <span class="hljs-string">`json:&quot;pc&quot;`</span>
-    File     <span class="hljs-keyword">string</span>    <span class="hljs-string">`json:&quot;file&quot;`</span>
-    Line     <span class="hljs-keyword">int</span>       <span class="hljs-string">`json:&quot;line&quot;`</span>
-    Function *Function <span class="hljs-string">`json:&quot;function,omitempty&quot;`</span>
-    PCs      []<span class="hljs-keyword">uint64</span>  <span class="hljs-string">`json:&quot;pcs,omitempty&quot;`</span>
-    PCPids   []<span class="hljs-keyword">int</span>     <span class="hljs-string">`json:&quot;pcpids,omitempty&quot;`</span>
-}
-
-<span class="hljs-keyword">func</span> (c *RPCClient) FindLocation(scope api.EvalScope, loc <span class="hljs-keyword">string</span>, findInstructions <span class="hljs-keyword">bool</span>, substitutePathRules [][<span class="hljs-number">2</span>]<span class="hljs-keyword">string</span>) ([]api.Location, <span class="hljs-keyword">string</span>, error) {
-    <span class="hljs-keyword">var</span> out FindLocationOut
-    err := c.call(<span class="hljs-string">&quot;FindLocation&quot;</span>, FindLocationIn{scope, loc, !findInstructions, substitutePathRules}, &amp;out)
-    <span class="hljs-keyword">return</span> out.Locations, out.SubstituteLocExpr, err
-}
-</code></pre>
-<p>&#x6CE8;&#x610F;&#x8FD9;&#x4E86;&#x67E5;&#x627E;&#x6307;&#x4EE4;&#x5730;&#x5740;&#x65F6;&#xFF0C;&#x6709;&#x4E2A;&#x53C2;&#x6570; FindLocationIn.IncludeNonExecutableLines&#x4F1A;&#x88AB;&#x8BBE;&#x7F6E;&#x4E3A;false&#xFF0C;&#x76EE;&#x7684;&#x662F;&#x6392;&#x9664;&#x7A7A;&#x884C;&#x3001;&#x6CE8;&#x91CA;&#x7B49;&#x4E0D;&#x5305;&#x542B;&#x53EF;&#x6267;&#x884C;&#x6307;&#x4EE4;&#x7684;&#x6E90;&#x7801;&#x884C;&#x3002;</p>
-<p><strong>DisassemblePC</strong>:</p>
-<pre><code class="lang-go"><span class="hljs-keyword">type</span> DisassembleIn <span class="hljs-keyword">struct</span> {
-    Scope          api.EvalScope
-    StartPC, EndPC <span class="hljs-keyword">uint64</span>
-    Flavour        api.AssemblyFlavour
-}
-
-<span class="hljs-keyword">type</span> DisassembleOut <span class="hljs-keyword">struct</span> {
-    Disassemble api.AsmInstructions
-}
-
-<span class="hljs-comment">// DisassemblePC disassembles function containing pc</span>
-<span class="hljs-keyword">func</span> (c *RPCClient) DisassemblePC(scope api.EvalScope, pc <span class="hljs-keyword">uint64</span>, flavour api.AssemblyFlavour) (api.AsmInstructions, error) {
-    <span class="hljs-keyword">var</span> out DisassembleOut
-    err := c.call(<span class="hljs-string">&quot;Disassemble&quot;</span>, DisassembleIn{scope, pc, <span class="hljs-number">0</span>, flavour}, &amp;out)
-    <span class="hljs-keyword">return</span> out.Disassemble, err
-}
-</code></pre>
-<p><strong>DisassembleRange</strong>:</p>
-<pre><code class="lang-go"><span class="hljs-comment">// DisassembleRange disassembles code between startPC and endPC</span>
-<span class="hljs-keyword">func</span> (c *RPCClient) DisassembleRange(scope api.EvalScope, startPC, endPC <span class="hljs-keyword">uint64</span>, flavour api.AssemblyFlavour) (api.AsmInstructions, error) {
-    <span class="hljs-keyword">var</span> out DisassembleOut
-    err := c.call(<span class="hljs-string">&quot;Disassemble&quot;</span>, DisassembleIn{scope, startPC, endPC, flavour}, &amp;out)
-    <span class="hljs-keyword">return</span> out.Disassemble, err
-}
-</code></pre>
-<p>DisassemblePC &#x548C; DisassembleRange &#x7684;&#x533A;&#x522B;&#xFF0C;&#x5BF9;&#x5E94;&#x7684;&#x670D;&#x52A1;&#x7AEF;&#x5B9E;&#x73B0;&#x5176;&#x5B9E;&#x662F;&#x540C;&#x4E00;&#x4E2A;&#x63A5;&#x53E3; <code>(s *RPCServer) Disassemble(...)</code>&#xFF0C;&#x533A;&#x522B;&#x53EA;&#x662F;DisassembleIn.EndPC&#x662F;&#x5426;&#x4E3A;0.</p>
-<p>OK&#xFF0C;&#x5BA2;&#x6237;&#x7AEF;&#x8C03;&#x7528;&#x7684;RPC&#x6211;&#x4EEC;&#x4ECB;&#x7ECD;&#x5B8C;&#x4E86;&#xFF0C;&#x63A5;&#x4E0B;&#x6765;&#x4ECB;&#x7ECD;&#x4E0B;&#x670D;&#x52A1;&#x5668;&#x4FA7;&#x662F;&#x5982;&#x4F55;&#x5B9E;&#x73B0;&#x4E0A;&#x8FF0;RPC&#x64CD;&#x4F5C;&#x7684;&#x3002;</p>
-<h4 id="server&#x7AEF;&#x5B9E;&#x73B0;">server&#x7AEF;&#x5B9E;&#x73B0;</h4>
-<p><strong>FindLocation</strong>:</p>
-<p>server&#x7AEF;&#x7684;FindLocation&#x5B9E;&#x73B0;&#xFF0C;&#x5176;&#x5B9E;&#x5C31;&#x662F;&#x524D;&#x9762;&#x54B1;&#x4EEC;&#x4ECB;&#x7ECD;&#x8FC7;&#x7684;locspec&#x7684;&#x5185;&#x5BB9;&#xFF0C;&#x6D89;&#x53CA;&#x5230;&#x5BA2;&#x6237;&#x7AEF;&#x8F93;&#x5165;&#x7684;locspec&#x7684;&#x89E3;&#x6790;&#xFF0C;&#x89E3;&#x6790;&#x6210;&#x5177;&#x4F53;&#x7684;LocationSpec&#x5B9E;&#x73B0;&#x4E4B;&#x540E;&#xFF0C;&#x518D;&#x7528;&#x5B83;&#x6765;&#x6267;&#x884C;&#x67E5;&#x627E; <code>LocationSpec.Find(....)</code>&#xFF0C;&#x62FF;&#x5230;&#x627E;&#x5230;&#x7684;&#x6307;&#x4EE4;&#x5730;&#x5740;&#x4FE1;&#x606F;[]*api.Location&#x3002;locspec&#x5C0F;&#x8282;&#x6211;&#x4EEC;&#x4E5F;&#x4E3E;&#x4E86;&#x51E0;&#x4E2A;&#x4E0D;&#x540C;&#x7684;LocationSpec&#x5B9E;&#x73B0;&#x662F;&#x5982;&#x4F55;&#x6765;&#x67E5;&#x627E;&#x5BF9;&#x5E94;&#x7684;&#x6307;&#x4EE4;&#x5730;&#x5740;&#x7684;&#x3002;&#x8FD9;&#x90E8;&#x5206;&#x5185;&#x5BB9;&#x6211;&#x4EEC;&#x5C06;&#x5728; <a href="19-how_locspec_works.html">19-locspec&#x89E3;&#x6790;&#x4E0E;&#x5730;&#x5740;&#x8F6C;&#x6362;</a> &#x8FDB;&#x884C;&#x60F3;&#x4ECB;&#x7ECD;&#xFF0C;&#x611F;&#x5174;&#x8DA3;&#x7684;&#x8BDD;&#xFF0C;&#x4F60;&#x4E5F;&#x53EF;&#x4EE5;&#x5148;&#x7779;&#x4E3A;&#x5FEB;&#x3002;</p>
-<pre><code class="lang-go"><span class="hljs-comment">// FindLocation returns concrete location information described by a location expression.</span>
-<span class="hljs-comment">//</span>
-<span class="hljs-comment">//    loc ::= &lt;filename&gt;:&lt;line&gt; | &lt;function&gt;[:&lt;line&gt;] | /&lt;regex&gt;/ | (+|-)&lt;offset&gt; | &lt;line&gt; | *&lt;address&gt;</span>
-<span class="hljs-comment">//    * &lt;filename&gt; can be the full path of a file or just a suffix</span>
-<span class="hljs-comment">//    * &lt;function&gt; ::= &lt;package&gt;.&lt;receiver type&gt;.&lt;name&gt; | &lt;package&gt;.(*&lt;receiver type&gt;).&lt;name&gt; | &lt;receiver type&gt;.&lt;name&gt; | &lt;package&gt;.&lt;name&gt; | (*&lt;receiver type&gt;).&lt;name&gt; | &lt;name&gt;</span>
-<span class="hljs-comment">//      &lt;function&gt; must be unambiguous</span>
-<span class="hljs-comment">//    * /&lt;regex&gt;/ will return a location for each function matched by regex</span>
-<span class="hljs-comment">//    * +&lt;offset&gt; returns a location for the line that is &lt;offset&gt; lines after the current line</span>
-<span class="hljs-comment">//    * -&lt;offset&gt; returns a location for the line that is &lt;offset&gt; lines before the current line</span>
-<span class="hljs-comment">//    * &lt;line&gt; returns a location for a line in the current file</span>
-<span class="hljs-comment">//    * *&lt;address&gt; returns the location corresponding to the specified address</span>
-<span class="hljs-comment">//</span>
-<span class="hljs-comment">// <span class="hljs-doctag">NOTE:</span> this function does not actually set breakpoints.</span>
-<span class="hljs-keyword">func</span> (s *RPCServer) FindLocation(arg FindLocationIn, out *FindLocationOut) error {
-    <span class="hljs-keyword">var</span> err error
-    out.Locations, out.SubstituteLocExpr, err = s.debugger.FindLocation(
-            arg.Scope.GoroutineID, 
-            arg.Scope.Frame, 
-            arg.Scope.DeferredCall, 
-            arg.Loc, 
-            arg.IncludeNonExecutableLines, 
-            arg.SubstitutePathRules)
+<h4 id="&#x547D;&#x4EE4;&#x5C42;&#xFF1A;&#x53EA;&#x8D1F;&#x8D23;&#x6253;&#x5370;">&#x547D;&#x4EE4;&#x5C42;&#xFF1A;&#x53EA;&#x8D1F;&#x8D23;&#x6253;&#x5370;</h4>
+<p><code>cmd/debug/list.go</code> &#x4E0D;&#x89E3;&#x6790; locspec&#xFF0C;&#x4E5F;&#x4E0D;&#x8BFB;&#x6587;&#x4EF6;&#xFF0C;&#x53EA;&#x628A; <code>loc</code> &#x539F;&#x6837;&#x4EA4;&#x7ED9;&#x540E;&#x7AEF;&#xFF0C;&#x518D;&#x6309;&#x4E0B;&#x6807;&#x8FD8;&#x539F;&#x884C;&#x53F7;&#xFF08;<code>list.go:40-52</code>&#xFF09;&#xFF1A;</p>
+<pre><code class="lang-go">res, err := Client.ListSource(loc)
+<span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> {
     <span class="hljs-keyword">return</span> err
 }
-
-<span class="hljs-comment">// FindLocation will find the location specified by &apos;locStr&apos;.</span>
-<span class="hljs-keyword">func</span> (d *Debugger) FindLocation(goid <span class="hljs-keyword">int64</span>, frame, deferredCall <span class="hljs-keyword">int</span>, locStr <span class="hljs-keyword">string</span>, ...) {
-    ...
-    loc, _ := locspec.Parse(locStr)
-    <span class="hljs-keyword">return</span> d.findLocation(goid, frame, deferredCall, locStr, loc, includeNonExecutableLines, substitutePathRules)
-}
-
-<span class="hljs-keyword">func</span> (d *Debugger) findLocation(goid <span class="hljs-keyword">int64</span>, frame, deferredCall <span class="hljs-keyword">int</span>, 
-    locStr <span class="hljs-keyword">string</span>, 
-    locSpec locspec.LocationSpec, 
-    includeNonExecutableLines <span class="hljs-keyword">bool</span>, 
-    substitutePathRules [][<span class="hljs-number">2</span>]<span class="hljs-keyword">string</span>,
-) ([]api.Location, <span class="hljs-keyword">string</span>, error) {
-
-    locations := []api.Location{}
-    t := proc.ValidTargets{Group: d.target}
-    subst := <span class="hljs-string">&quot;&quot;</span>
-    <span class="hljs-keyword">for</span> t.Next() {
-        pid := t.Pid()
-        s, _ := proc.ConvertEvalScope(t.Target, goid, frame, deferredCall)
-        <span class="hljs-comment">// &#x4E0D;&#x540C;&#x7684;LocationSpec&#x6709;&#x4E0D;&#x540C;&#x7684;Find&#x5B9E;&#x73B0;</span>
-        locs, s1, _ := locSpec.Find(t.Target, d.processArgs, s, locStr, includeNonExecutableLines, substitutePathRules)
-        <span class="hljs-keyword">if</span> s1 != <span class="hljs-string">&quot;&quot;</span> {
-            subst = s1
-        }
-        <span class="hljs-keyword">for</span> i := <span class="hljs-keyword">range</span> locs {
-            <span class="hljs-keyword">if</span> locs[i].PC == <span class="hljs-number">0</span> {
-                <span class="hljs-keyword">continue</span>
-            }
-            file, line, fn := t.BinInfo().PCToLine(locs[i].PC)
-            locs[i].File = file
-            locs[i].Line = line
-            locs[i].Function = api.ConvertFunction(fn)
-            locs[i].PCPids = <span class="hljs-built_in">make</span>([]<span class="hljs-keyword">int</span>, <span class="hljs-built_in">len</span>(locs[i].PCs))
-            <span class="hljs-keyword">for</span> j := <span class="hljs-keyword">range</span> locs[i].PCs {
-                locs[i].PCPids[j] = pid
-            }
-        }
-        locations = <span class="hljs-built_in">append</span>(locations, locs...)
+fmt.Printf(<span class="hljs-string">&quot;Showing %s:%d (PC: %#x)\n&quot;</span>, res.File, res.Line, res.PC)
+<span class="hljs-keyword">for</span> i, text := <span class="hljs-keyword">range</span> res.Lines {
+    ln := res.StartLine + i
+    <span class="hljs-keyword">if</span> res.Current &amp;&amp; ln == res.Line {
+        fmt.Printf(<span class="hljs-string">&quot;=&gt; %4d:\t%s\n&quot;</span>, ln, text)
+    } <span class="hljs-keyword">else</span> {
+        fmt.Printf(<span class="hljs-string">&quot;   %4d:\t%s\n&quot;</span>, ln, text)
     }
-    <span class="hljs-keyword">return</span> locations, subst, <span class="hljs-literal">nil</span>
 }
 </code></pre>
-<p>&#x73B0;&#x5728;&#x6211;&#x4EEC;&#x62FF;&#x5230;&#x4E86;&#x8F93;&#x5165;&#x7684;&#x4F4D;&#x7F6E;&#x63CF;&#x8FF0;&#x5B57;&#x7B26;&#x4E32;locspec&#x5BF9;&#x5E94;&#x7684;&#x6307;&#x4EE4;&#x5730;&#x5740;&#x4E86;&#xFF0C;&#x7136;&#x540E;&#x54B1;&#x4EEC;&#x5C31;&#x53EF;&#x4EE5;&#x4ECE;&#x8FD9;&#x4E2A;&#x6307;&#x4EE4;&#x5730;&#x5740;&#x5904;&#x5F00;&#x59CB;&#x8BFB;&#x53D6;&#x8FDB;&#x7A0B;&#x6307;&#x4EE4;&#x6570;&#x636E;&#xFF0C;&#x7136;&#x540E;&#x6309;&#x7167;&#x6307;&#x5B9A;&#x7684;&#x6C47;&#x7F16;flavor&#x5F00;&#x59CB;&#x53CD;&#x6C47;&#x7F16;&#x4E86;&#xFF08;&#x53CD;&#x6C47;&#x7F16;&#x5230;&#x51FD;&#x6570;&#x7ED3;&#x675F;&#xFF09;&#x3002;&#x5F53;&#x7136;&#x4E86;&#xFF0C;&#x6211;&#x4EEC;&#x53EF;&#x80FD;&#x76F4;&#x63A5;&#x901A;&#x8FC7; <code>-a &lt;start&gt; &lt;end&gt;</code> &#x6307;&#x5B9A;&#x4E86;&#x5730;&#x5740;&#x8303;&#x56F4;&#xFF0C;&#x90A3;&#x54B1;&#x4EEC;&#x5C31;&#x8BFB;&#x53D6;&#x8FDB;&#x7A0B;&#x5185;&#x5B58;&#x5730;&#x5740; <code>&lt;start,end&gt;</code> &#x8303;&#x56F4;&#x5185;&#x7684;&#x6570;&#x636E;&#xFF0C;&#x7136;&#x540E;&#x5F00;&#x59CB;&#x53CD;&#x6C47;&#x7F16;&#x5C31;&#x53EF;&#x4EE5;&#x4E86;&#x3002;</p>
-<p><strong>Disassemble</strong>:</p>
-<pre><code class="lang-go"><span class="hljs-comment">// Disassemble code.</span>
-<span class="hljs-comment">//</span>
-<span class="hljs-comment">// If both StartPC and EndPC are non-zero the specified range will be disassembled, otherwise the function containing StartPC will be disassembled.</span>
-<span class="hljs-comment">//</span>
-<span class="hljs-comment">// Scope is used to mark the instruction the specified goroutine is stopped at.</span>
-<span class="hljs-comment">//</span>
-<span class="hljs-comment">// Disassemble will also try to calculate the destination address of an absolute indirect CALL if it happens to be the instruction the selected goroutine is stopped at.</span>
-<span class="hljs-keyword">func</span> (s *RPCServer) Disassemble(arg DisassembleIn, out *DisassembleOut) error {
-    insts, err := s.debugger.Disassemble(arg.Scope.GoroutineID, arg.StartPC, arg.EndPC)
-    <span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> {
-        <span class="hljs-keyword">return</span> err
-    }
-    out.Disassemble = <span class="hljs-built_in">make</span>(api.AsmInstructions, <span class="hljs-built_in">len</span>(insts))
-    <span class="hljs-keyword">for</span> i := <span class="hljs-keyword">range</span> insts {
-        out.Disassemble[i] = api.ConvertAsmInstruction(
-            insts[i], 
-            s.debugger.AsmInstructionText(&amp;insts[i], 
-            proc.AssemblyFlavour(arg.Flavour)))
-    }
-    <span class="hljs-keyword">return</span> <span class="hljs-literal">nil</span>
+<p>&#x6CE8;&#x610F; <code>ln := res.StartLine + i</code>&#xFF1A;&#x540E;&#x7AEF;&#x8FD4;&#x56DE;&#x7684;&#x662F;&#x884C;&#x6587;&#x672C;&#x6570;&#x7EC4;&#xFF0C;&#x9996;&#x884C;&#x884C;&#x53F7;&#x5355;&#x72EC;&#x7ED9;&#x51FA;&#x3002;&#x8FD9;&#x6837;&#x5207;&#x7247;&#x53EF;&#x4EE5;&#x8D8A;&#x754C;&#x94B3;&#x5236;&#xFF08;&#x4E0B;&#x6587; <code>list</code> &#x53EA;&#x663E;&#x793A; 11&#x2013;19 &#x884C;&#xFF09;&#xFF0C;&#x524D;&#x7AEF;&#x4ECD;&#x80FD;&#x6253;&#x5370;&#x771F;&#x5B9E;&#x884C;&#x53F7;&#xFF0C;&#x4E0D;&#x9700;&#x8981;&#x77E5;&#x9053;&#x6587;&#x4EF6;&#x603B;&#x884C;&#x6570;&#x3002;</p>
+<h4 id="&#x5951;&#x7EA6;&#xFF1A;listsourceresult">&#x5951;&#x7EA6;&#xFF1A;<code>ListSourceResult</code></h4>
+<p>&#x524D;&#x540E;&#x7AEF;&#x4E4B;&#x95F4;&#x53EA;&#x4F20;&#x8FD9;&#x4EFD;&#x5FEB;&#x7167;&#xFF08;<code>pkg/service/api/types.go:142-149</code>&#xFF09;&#xFF1A;</p>
+<pre><code class="lang-go"><span class="hljs-keyword">type</span> ListSourceResult <span class="hljs-keyword">struct</span> {
+    File      <span class="hljs-keyword">string</span>   <span class="hljs-comment">// &#x6E90;&#x7801;&#x6587;&#x4EF6;</span>
+    PC        <span class="hljs-keyword">uint64</span>   <span class="hljs-comment">// &#x5B9A;&#x4F4D;&#x6240;&#x7528;&#x5730;&#x5740;</span>
+    Line      <span class="hljs-keyword">int</span>      <span class="hljs-comment">// &#x76EE;&#x6807;&#x884C;&#xFF08;&#x5F53;&#x524D; PC &#x884C;&#x6216; locspec &#x89E3;&#x6790;&#x5230;&#x7684;&#x884C;&#xFF09;</span>
+    StartLine <span class="hljs-keyword">int</span>      <span class="hljs-comment">// Lines[0] &#x5BF9;&#x5E94;&#x7684;&#x884C;&#x53F7;</span>
+    Lines     []<span class="hljs-keyword">string</span> <span class="hljs-comment">// &#x6E90;&#x7801;&#x884C;&#xFF08;Line &#x4E0A;&#x4E0B;&#x5404; 5 &#x884C;&#xFF09;</span>
+    Current   <span class="hljs-keyword">bool</span>     <span class="hljs-comment">// Line &#x662F;&#x5426;&#x4E3A;&#x5F53;&#x524D;&#x8C03;&#x8BD5;&#x4F4D;&#x7F6E;</span>
 }
-
-<span class="hljs-comment">// Disassemble code between startPC and endPC.</span>
-<span class="hljs-comment">// if endPC == 0 it will find the function containing startPC and disassemble the whole function.</span>
-<span class="hljs-keyword">func</span> (d *Debugger) Disassemble(goroutineID <span class="hljs-keyword">int64</span>, addr1, addr2 <span class="hljs-keyword">uint64</span>) ([]proc.AsmInstruction, error) {
-    ...
-    <span class="hljs-keyword">if</span> addr2 == <span class="hljs-number">0</span> {
-        fn := d.target.Selected.BinInfo().PCToFunc(addr1)
-        <span class="hljs-keyword">if</span> fn == <span class="hljs-literal">nil</span> {
-            <span class="hljs-keyword">return</span> <span class="hljs-literal">nil</span>, fmt.Errorf(<span class="hljs-string">&quot;address %#x does not belong to any function&quot;</span>, addr1)
-        }
-        addr1 = fn.Entry
-        addr2 = fn.End
-    }
-
-    g, err := proc.FindGoroutine(d.target.Selected, goroutineID)
+</code></pre>
+<p>&#x516D;&#x4E2A;&#x5B57;&#x6BB5;&#x5404;&#x53F8;&#x5176;&#x804C;&#xFF1A;<code>PC</code> &#x8BA9;&#x524D;&#x7AEF;&#x80FD;&#x663E;&#x793A;&#x5730;&#x5740;&#xFF08;<code>Showing &#x2026; (PC: 0x4b3971)</code>&#xFF09;&#xFF0C;<code>StartLine</code>/<code>Lines</code> &#x8D1F;&#x8D23;&#x7A97;&#x53E3;&#xFF0C;<code>Current</code> &#x51B3;&#x5B9A;&#x662F;&#x5426;&#x52A0;&#x7BAD;&#x5934;&#x3002;<code>Current</code> &#x662F;<strong>&#x540E;&#x7AEF;</strong>&#x5224;&#x65AD;&#x7684;&#xFF0C;&#x524D;&#x7AEF;&#x4E0D;&#x770B;&quot;PC &#x662F;&#x5426;&#x7B49;&#x4E8E;&#x884C;&#x9996;&#x5730;&#x5740;&quot;&#x3002;</p>
+<h4 id="&#x95E8;&#x9762;&#xFF1A;debuggerlistsource">&#x95E8;&#x9762;&#xFF1A;<code>Debugger.ListSource</code></h4>
+<p>&#x95E8;&#x9762;&#x8D1F;&#x8D23;&#x4E09;&#x4EF6;&#x4E8B;&#xFF1A;&#x5B9A;&#x4F4D; PC&#x3001;&#x628A; PC &#x8F6C;&#x6210;&#x6587;&#x4EF6;&#x884C;&#x3001;&#x53D6;&#x7A97;&#x53E3;&#xFF08;<code>pkg/service/debugger/debugger.go:458-520</code>&#xFF09;&#x3002;&#x5B9A;&#x4F4D;&#x90E8;&#x5206;&#xFF1A;<code>loc</code> &#x4E3A;&#x7A7A;&#x65F6;&#x8BFB; <code>d.t.Registers().PC()</code> &#x5E76;&#x628A; <code>current</code> &#x7F6E;&#x771F;&#xFF1B;&#x5426;&#x5219;&#x4EA4;&#x7ED9; <code>d.t.FindLocation(loc)</code>&#xFF0C;&#x8FD4;&#x56DE;&#x591A;&#x4E2A;&#x5730;&#x5740;&#x65F6;&#x4E0D;&#x731C;&#xFF0C;&#x76F4;&#x63A5;&#x62A5;&#x6B67;&#x4E49;&#x5E76;&#x5217;&#x51FA;&#x524D; 3 &#x4E2A;&#x51FD;&#x6570;&#x540D;&#x3002;</p>
+<p>&#x65E0;&#x53C2;&#x5F62;&#x6001;&#x8BFB;&#x7684;&#x662F; <code>Target.Registers()</code>&#xFF0C;&#x5B83;&#x6309;&quot;&#x9009;&#x4E2D;&#x7EBF;&#x7A0B; &gt; &#x9009;&#x4E2D; goroutine &gt; &#x5F53;&#x524D;&#x4E8B;&#x4EF6;&#x7EBF;&#x7A0B;&quot;&#x7684;&#x987A;&#x5E8F;&#x53D6;&#x5BC4;&#x5B58;&#x5668;&#xFF08;<code>pkg/proc/goroutines.go:300</code>&#xFF09;&#x3002;&#x4E24;&#x79CD;&#x5F62;&#x6001;&#x5728;&#x62FF;&#x5230; PC &#x540E;&#x6C47;&#x5408;&#xFF1A;</p>
+<pre><code class="lang-go">file, line, err := d.t.BinaryInfo().PCToLine(pc)
+<span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> {
+    <span class="hljs-keyword">return</span> <span class="hljs-literal">nil</span>, err
+}
+<span class="hljs-keyword">if</span> file == <span class="hljs-string">&quot;&quot;</span> {
+    <span class="hljs-keyword">return</span> <span class="hljs-literal">nil</span>, fmt.Errorf(<span class="hljs-string">&quot;no source file for pc %#x&quot;</span>, pc)
+}
+<span class="hljs-comment">// &#x65E0;&#x884C;&#x53F7;&#x4FE1;&#x606F;&#xFF08;line&lt;1&#xFF09;&#xFF1A;&#x4ECE;&#x6587;&#x4EF6;&#x9996;&#x884C;&#x5C55;&#x793A;&#x4F46;&#x4E0D;&#x6807;&#x6CE8;&#x7BAD;&#x5934;</span>
+<span class="hljs-keyword">if</span> line &lt; <span class="hljs-number">1</span> {
+    line, current = <span class="hljs-number">1</span>, <span class="hljs-literal">false</span>
+}
+start, lines, err := d.t.SourceLines(file, line, listContextLines)
+</code></pre>
+<p><code>listContextLines</code> &#x5C31;&#x662F; 5&#xFF08;<code>debugger.go:524</code>&#xFF09;&#xFF0C;&#x4E0E; dlv &#x7684; <code>source-list-line-count</code> &#x9ED8;&#x8BA4;&#x503C;&#x4E00;&#x81F4;&#x3002;<code>line &lt; 1</code> &#x662F;&#x9632;&#x5FA1;&#x5206;&#x652F;&#xFF1A;<code>LineForPC</code> &#x6B63;&#x5E38;&#x81F3;&#x5C11;&#x8FD4;&#x56DE; 1&#xFF0C;&#x771F;&#x62FF;&#x5230; 0 &#x65F6;&#x4ECE;&#x7B2C; 1 &#x884C;&#x5F00;&#x59CB;&#x4E14;&#x4E0D;&#x6807;&#x7BAD;&#x5934;&#xFF0C;&#x907F;&#x514D;&#x8D1F;&#x6570;&#x4E0B;&#x6807;&#x3002;</p>
+<p><code>FindLocation</code> &#x91CC;&#x4E0E;&#x672C;&#x8282;&#x76F8;&#x5173;&#x7684;&#x53EA;&#x6709;&#x4E24;&#x4E2A;&#x5206;&#x652F;&#xFF08;<code>pkg/proc/location.go:49-70</code>&#xFF09;&#xFF1A;</p>
+<pre><code class="lang-go"><span class="hljs-keyword">case</span> ls.File != <span class="hljs-string">&quot;&quot;</span>:
+    addr, err := t.LineToPC(ls.File, ls.Line)
     <span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> {
         <span class="hljs-keyword">return</span> <span class="hljs-literal">nil</span>, err
     }
+    <span class="hljs-keyword">return</span> []<span class="hljs-keyword">uint64</span>{addr}, <span class="hljs-literal">nil</span>
 
-    curthread := d.target.Selected.CurrentThread()
-    <span class="hljs-keyword">if</span> g != <span class="hljs-literal">nil</span> &amp;&amp; g.Thread != <span class="hljs-literal">nil</span> {
-        curthread = g.Thread
-    }
-    regs, _ := curthread.Registers()
-
-    <span class="hljs-keyword">return</span> proc.Disassemble(d.target.Selected.Memory(), regs, d.target.Selected.Breakpoints(), d.target.Selected.BinInfo(), addr1, addr2)
-}
-</code></pre>
-<p>see: tinydbg/pkg/dwarf/op/regs.go &#x8FD9;&#x91CC;&#x5148;&#x770B;&#x4E0B;&#x8FD9;&#x4E2A;&#xFF0C;DwarfRegisters&#x8BB0;&#x5F55;&#x4E86;CFA&#x8BA1;&#x7B97;&#x9700;&#x8981;&#x7528;&#x5230;&#x7684;&#x4FE1;&#x606F;&#xFF0C;&#x8FD9;&#x91CC;&#x9762;&#x7684;&#x5BC4;&#x5B58;&#x5668;&#x662F;&#x4E9B;&#x4F2A;&#x5BC4;&#x5B58;&#x5668;&#xFF0C;&#x4E0D;&#x4E00;&#x5B9A;&#x5BF9;&#x5E94;&#x7740;&#x771F;&#x5B9E;&#x7269;&#x7406;&#x5BC4;&#x5B58;&#x5668;&#x3002;&#x6267;&#x884C;CFA&#x76F8;&#x5173;&#x7684;&#x8BA1;&#x7B97;&#x65F6;&#xFF0C;&#x4F60;&#x8FD8;&#x6709;&#x5370;&#x8C61;&#x5417;&#xFF1F;&#x5F53;&#x6211;&#x4EEC;&#x6709;&#x4E86;&#x8C03;&#x7528;&#x6808;&#x4FE1;&#x606F;&#x8868;&#xFF0C;&#x7ED9;&#x6211;&#x4EEC;&#x4E00;&#x4E2A;&#x6307;&#x4EE4;&#x5730;&#x5740;PC&#xFF0C;&#x6211;&#x4EEC;&#x6267;&#x884C;CIE.initial_instructions&#xFF0C;&#x7136;&#x540E;&#x6267;&#x884C;&#x627E;&#x5230;&#x5BF9;&#x5E94;&#x7684;FDE&#x5E76;&#x6267;&#x884C;FDE.instructions&#xFF0C;&#x4E00;&#x76F4;&#x6267;&#x884C;&#x5230;nextPC&gt;&#x8BE5;&#x6307;&#x4EE4;&#x5730;&#x5740;PC&#xFF0C;&#x6211;&#x4EEC;&#x7684;DwarfRegisters&#x91CC;&#x5C31;&#x5F97;&#x5230;&#x4E86;&#x5E27;&#x5730;&#x5740;&#x3001;&#x51FD;&#x6570;&#x8FD4;&#x56DE;&#x5730;&#x5740;&#x7B49;&#x4FE1;&#x606F;&#x3002;</p>
-<pre><code class="lang-go">/ DwarfRegisters holds the value of stack program registers.
-<span class="hljs-keyword">type</span> DwarfRegisters <span class="hljs-keyword">struct</span> {
-    StaticBase <span class="hljs-keyword">uint64</span>
-
-    CFA       <span class="hljs-keyword">int64</span>
-    FrameBase <span class="hljs-keyword">int64</span>
-    ObjBase   <span class="hljs-keyword">int64</span>
-    regs      []*DwarfRegister
-
-    ByteOrder  binary.ByteOrder
-    PCRegNum   <span class="hljs-keyword">uint64</span>
-    SPRegNum   <span class="hljs-keyword">uint64</span>
-    BPRegNum   <span class="hljs-keyword">uint64</span>
-    LRRegNum   <span class="hljs-keyword">uint64</span>
-    ChangeFunc RegisterChangeFunc
-
-    FloatLoadError   error <span class="hljs-comment">// error produced when loading floating point registers</span>
-    loadMoreCallback <span class="hljs-keyword">func</span>()
-}
-</code></pre>
-<p>see: tinydbg/pkg/proc/disasm.go</p>
-<pre><code class="lang-go"><span class="hljs-comment">// Disassemble disassembles target memory between startAddr and endAddr, marking</span>
-<span class="hljs-comment">// the current instruction being executed in goroutine g.</span>
-<span class="hljs-comment">// If currentGoroutine is set and thread is stopped at a CALL instruction Disassemble</span>
-<span class="hljs-comment">// will evaluate the argument of the CALL instruction using the thread&apos;s registers.</span>
-<span class="hljs-comment">// Be aware that the Bytes field of each returned instruction is a slice of a larger array of size startAddr - endAddr.</span>
-<span class="hljs-keyword">func</span> Disassemble(mem MemoryReadWriter, regs Registers, breakpoints *BreakpointMap, bi *BinaryInfo, startAddr, endAddr <span class="hljs-keyword">uint64</span>) ([]AsmInstruction, error) {
-    <span class="hljs-keyword">if</span> startAddr &gt; endAddr {
-        <span class="hljs-keyword">return</span> <span class="hljs-literal">nil</span>, fmt.Errorf(<span class="hljs-string">&quot;start address(%x) should be less than end address(%x)&quot;</span>, startAddr, endAddr)
-    }
-    <span class="hljs-keyword">return</span> disassemble(mem, regs, breakpoints, bi, startAddr, endAddr, <span class="hljs-literal">false</span>)
-}
-
-<span class="hljs-keyword">func</span> disassemble(memrw MemoryReadWriter, regs Registers, breakpoints *BreakpointMap, bi *BinaryInfo, startAddr, endAddr <span class="hljs-keyword">uint64</span>, singleInstr <span class="hljs-keyword">bool</span>) ([]AsmInstruction, error) {
-    <span class="hljs-comment">// &#x9700;&#x8981;&#x7528;&#x7269;&#x7406;&#x5BC4;&#x5B58;&#x5668;&#x503C;&#x6765;&#x521D;&#x59CB;&#x5316;&#x5B83;&#xFF0C;&#x540E;&#x9762;&#x6267;&#x884C;CFA&#x8BA1;&#x7B97;&#x903B;&#x8F91;&#x65F6;&#x4F1A;&#x7528;&#x5230;&#x5E76;&#x66F4;&#x65B0;&#x8FD9;&#x91CC;&#x7684;&#x503C;</span>
-    <span class="hljs-keyword">var</span> dregs *op.DwarfRegisters
-    <span class="hljs-keyword">if</span> regs != <span class="hljs-literal">nil</span> {
-        dregs = bi.Arch.RegistersToDwarfRegisters(<span class="hljs-number">0</span>, regs)
-    }
-
-    <span class="hljs-comment">// &#x4ECE;&#x5185;&#x5B58;&#x8BFB;&#x53D6;&#x6307;&#x4EE4;&#x6570;&#x636E;</span>
-    mem := <span class="hljs-built_in">make</span>([]<span class="hljs-keyword">byte</span>, <span class="hljs-keyword">int</span>(endAddr-startAddr))
-    _, err := memrw.ReadMemory(mem, startAddr)
+<span class="hljs-keyword">case</span> ls.Offset != <span class="hljs-number">0</span>:
+    <span class="hljs-comment">// &#x5F53;&#x524D; PC &#x2192; &#x5F53;&#x524D;&#x884C; &#x2192; &#x504F;&#x79FB;&#x884C; &#x2192; &#x5730;&#x5740;</span>
+    pc, err := t.currentPC()
     <span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> {
         <span class="hljs-keyword">return</span> <span class="hljs-literal">nil</span>, err
     }
-
-    r := <span class="hljs-built_in">make</span>([]AsmInstruction, <span class="hljs-number">0</span>, <span class="hljs-built_in">len</span>(mem)/bi.Arch.MaxInstructionLength())
-    pc := startAddr
-
-    <span class="hljs-keyword">var</span> curpc <span class="hljs-keyword">uint64</span>
-    <span class="hljs-keyword">if</span> regs != <span class="hljs-literal">nil</span> {
-        curpc = regs.PC()
-    }
-
-    <span class="hljs-keyword">for</span> <span class="hljs-built_in">len</span>(mem) &gt; <span class="hljs-number">0</span> {
-        <span class="hljs-comment">// &#x68C0;&#x67E5;&#x4E0B;&#x4E00;&#x6761;&#x5F85;decode&#x7684;&#x6307;&#x4EE4;&#x5F00;&#x5934;&#x5B57;&#x8282;&#x662F;&#x5426;&#x662F;0xCC&#xFF0C;&#x662F;&#x7684;&#x8BDD;&#x8868;&#x660E;&#x4E4B;&#x524D;&#x6DFB;&#x52A0;&#x4E86;&#x65AD;&#x70B9;&#xFF0C;&#x5148;&#x6062;&#x590D;&#x539F;&#x59CB;&#x6307;&#x4EE4;&#x6570;&#x636E;</span>
-        <span class="hljs-comment">// &#x53CD;&#x6C47;&#x7F16;&#x5B8C;&#x4E86;&#x4E4B;&#x540E;&#xFF0C;&#x518D;&#x6062;&#x590D;&#x6DFB;&#x52A0;&#x65AD;&#x70B9;</span>
-        bp, atbp := breakpoints.M[pc]
-        <span class="hljs-keyword">if</span> atbp {
-            <span class="hljs-built_in">copy</span>(mem, bp.OriginalData)
-        }
-
-        <span class="hljs-comment">// &#x6839;&#x636E;&#x6307;&#x4EE4;&#x5730;&#x5740;&#x62FF;&#x5230;&#x6E90;&#x6587;&#x4EF6;&#x4F4D;&#x7F6E;&#xFF0C;&#x8FD9;&#x4E2A;&#x8868;&#x662F;&#x6839;&#x636E;DWARF&#x884C;&#x53F7;&#x8868;&#x5EFA;&#x7ACB;&#x8D77;&#x6765;&#x7684;</span>
-        file, line, fn := bi.PCToLine(pc)
-
-        <span class="hljs-comment">// &#x53CD;&#x6C47;&#x7F16;&#x6307;&#x4EE4;</span>
-        <span class="hljs-keyword">var</span> inst AsmInstruction
-        inst.Loc = Location{PC: pc, File: file, Line: line, Fn: fn}
-        inst.Breakpoint = atbp
-        inst.AtPC = (regs != <span class="hljs-literal">nil</span>) &amp;&amp; (curpc == pc)
-        bi.Arch.asmDecode(&amp;inst, mem, dregs, memrw, bi)
-
-        r = <span class="hljs-built_in">append</span>(r, inst)
-
-        <span class="hljs-comment">// &#x4E0B;&#x4E00;&#x6761;&#x5F85;decode&#x7684;&#x6307;&#x4EE4;&#x5730;&#x5740;</span>
-        pc += <span class="hljs-keyword">uint64</span>(inst.Size)
-        mem = mem[inst.Size:]
-
-        <span class="hljs-comment">// &#x5982;&#x679C;&#x662F;decode&#x5355;&#x6761;&#x6307;&#x4EE4;&#x7684;&#x5316;&#xFF0C;&#x5C31;&#x53EF;&#x4EE5;&#x7ED3;&#x675F;&#x4E86;</span>
-        <span class="hljs-keyword">if</span> singleInstr {
-            <span class="hljs-keyword">break</span>
-        }
-    }
-    <span class="hljs-keyword">return</span> r, <span class="hljs-literal">nil</span>
-}
-</code></pre>
-<p>&#x53E6;&#x5916;&#x8FD9;&#x91CC;&#x6709;&#x4E00;&#x5C42;&#x62BD;&#x8C61;&#x8BBE;&#x8BA1;&#xFF0C;&#x4E0D;&#x540C;&#x5904;&#x7406;&#x5668;&#x67B6;&#x6784;&#x6709;&#x4E0D;&#x540C;&#x7684;&#x6307;&#x4EE4;&#x96C6;&#xFF0C;&#x8FD9;&#x91CC;&#x7684;Arch.asmDecode&#x662F;&#x4E00;&#x4E2A;&#x51FD;&#x6570;&#x5F15;&#x7528;&#xFF0C;&#x5BF9;&#x5E94;&#x7740;&#x4E0D;&#x540C;&#x5904;&#x7406;&#x5668;&#x67B6;&#x6784;&#x4E0A;&#x7684;&#x5B9E;&#x73B0;&#x3002;</p>
-<h4 id="target&#x5C42;&#x5B9E;&#x73B0;">target&#x5C42;&#x5B9E;&#x73B0;</h4>
-<p>&#x54CE;&#x5BF9;&#x4E86;&#xFF0C;&#x73B0;&#x4EE3;&#x8C03;&#x8BD5;&#x5668;&#x7684;&#x524D;&#x540E;&#x7AEF;&#x5206;&#x79BB;&#x5F0F;&#x67B6;&#x6784;&#x4E2D;&#xFF0C;&#x8C03;&#x8BD5;&#x5668;&#x540E;&#x7AEF;&#x7684;&#x670D;&#x52A1;&#x5C42;&#xFF0C;&#x7B26;&#x53F7;&#x5C42;&#xFF0C;&#x76EE;&#x6807;&#x5C42;&#xFF0C;&#x524D;&#x9762;locspec&#x4E4B;&#x7C7B;&#x67E5;&#x627E;&#x6307;&#x4EE4;&#x5730;&#x5740;&#x7684;&#x64CD;&#x4F5C;&#x5C31;&#x662F;&#x7B26;&#x53F7;&#x5C42;&#x903B;&#x8F91;&#xFF0C;&#x800C;&#x4E0E;&#x76EE;&#x6807;&#x64CD;&#x4F5C;&#x7CFB;&#x7EDF;&#x3001;&#x786C;&#x4EF6;&#x67B6;&#x6784;&#x76F8;&#x5173;&#x7684;&#x5C31;&#x5C5E;&#x4E8E;target&#x5C42;&#x4E86;&#x3002;</p>
-<p>&#x6BD4;&#x5982;&#xFF1A;</p>
-<ul>
-<li>&#x53CD;&#x6C47;&#x7F16;&#xFF0C;&#x4E0E;&#x6307;&#x4EE4;&#x96C6;&#x67B6;&#x6784;&#x76F8;&#x5173;&#xFF1B;</li>
-<li>&#x8FDB;&#x7A0B;&#x7684;&#x6267;&#x884C;&#x63A7;&#x5236;&#xFF0C;&#x4E0D;&#x540C;&#x786C;&#x4EF6;&#x3001;&#x6307;&#x4EE4;&#x96C6;&#x65AD;&#x70B9;&#x6307;&#x4EE4;&#x4E5F;&#x4E0D;&#x4E00;&#x6837;&#xFF0C;&#x6BD4;&#x5982;amd64&#x67B6;&#x6784;&#x4E0B;&#x662F;0xcc&#xFF0C;&#x6709;&#x4E9B;&#x6709;&#x786C;&#x4EF6;&#x65AD;&#x70B9;&#xFF0C;&#x6709;&#x4E9B;&#x6CA1;&#x6709;&#xFF1B;</li>
-<li>&#x8FDB;&#x7A0B;&#x7684;&#x5185;&#x5B58;&#x8BFB;&#x5199;&#xFF0C;&#x4E0D;&#x540C;&#x64CD;&#x4F5C;&#x7CFB;&#x7EDF;&#x53EF;&#x80FD;&#x7CFB;&#x7EDF;&#x8C03;&#x7528;&#x4E5F;&#x4E0D;&#x540C;&#xFF1B;</li>
-<li>...</li>
-</ul>
-<p>&#x8FD9;&#x4E9B;&#x4E0E;&#x5177;&#x4F53;&#x7684;&#x64CD;&#x4F5C;&#x7CFB;&#x7EDF;&#x3001;&#x786C;&#x4EF6;&#x67B6;&#x6784;&#x76F8;&#x5173;&#x7684;&#xFF08;GOOS/GOARCH) &#x5C31;&#x5728;&#x76EE;&#x6807;&#x5C42;&#x8FDB;&#x884C;&#x5B9E;&#x73B0;&#xFF0C;&#x6211;&#x4EEC;&#x7684;demo tinydbg&#x53EA;&#x652F;&#x6301; linux/amd64 &#x7EC4;&#x5408;&#x3002;</p>
-<p>see: tinydbg/pkg/proc/amd64_arch.go</p>
-<pre><code class="lang-go"><span class="hljs-comment">// AMD64Arch returns an initialized AMD64</span>
-<span class="hljs-comment">// struct.</span>
-<span class="hljs-keyword">func</span> AMD64Arch(goos <span class="hljs-keyword">string</span>) *Arch {
-    <span class="hljs-keyword">return</span> &amp;Arch{
-        Name:                             <span class="hljs-string">&quot;amd64&quot;</span>,
-        ptrSize:                          <span class="hljs-number">8</span>,
-        maxInstructionLength:             <span class="hljs-number">15</span>,
-        breakpointInstruction:            amd64BreakInstruction, <span class="hljs-comment">// &#x65AD;&#x70B9;&#x64CD;&#x4F5C;</span>
-        breakInstrMovesPC:                <span class="hljs-literal">true</span>,
-        derefTLS:                         goos == <span class="hljs-string">&quot;windows&quot;</span>,
-        prologues:                        prologuesAMD64,
-        fixFrameUnwindContext:            amd64FixFrameUnwindContext,
-        switchStack:                      amd64SwitchStack,
-        regSize:                          amd64RegSize,
-        RegistersToDwarfRegisters:        amd64RegistersToDwarfRegisters,
-        addrAndStackRegsToDwarfRegisters: amd64AddrAndStackRegsToDwarfRegisters,
-        DwarfRegisterToString:            amd64DwarfRegisterToString,
-        inhibitStepInto:                  <span class="hljs-keyword">func</span>(*BinaryInfo, <span class="hljs-keyword">uint64</span>) <span class="hljs-keyword">bool</span> { <span class="hljs-keyword">return</span> <span class="hljs-literal">false</span> },
-        asmDecode:                        amd64AsmDecode,       <span class="hljs-comment">// &#x53CD;&#x6C47;&#x7F16;&#x64CD;&#x4F5C;</span>
-        PCRegNum:                         regnum.AMD64_Rip,
-        SPRegNum:                         regnum.AMD64_Rsp,
-        BPRegNum:                         regnum.AMD64_Rbp,
-        ContextRegNum:                    regnum.AMD64_Rdx,
-        asmRegisters:                     amd64AsmRegisters,
-        RegisterNameToDwarf:              nameToDwarfFunc(regnum.AMD64NameToDwarf),
-        RegnumToString:                   regnum.AMD64ToName,
-        debugCallMinStackSize:            <span class="hljs-number">256</span>,
-        maxRegArgBytes:                   <span class="hljs-number">9</span>*<span class="hljs-number">8</span> + <span class="hljs-number">15</span>*<span class="hljs-number">8</span>,
-        argumentRegs:                     []<span class="hljs-keyword">int</span>{regnum.AMD64_Rax, regnum.AMD64_Rbx, regnum.AMD64_Rcx},
-    }
-}
-</code></pre>
-<p>&#x8FD9;&#x91CC;&#x6211;&#x4EEC;&#x5148;&#x6536;&#x4E00;&#x4E0B;&#xFF0C;&#x770B;&#x4E0B;&#x5B83;&#x7684;&#x53CD;&#x6C47;&#x7F16;&#x64CD;&#x4F5C;&#x662F;&#x5982;&#x4F55;&#x5B9E;&#x73B0;&#x7684;&#xFF1A;</p>
-<pre><code class="lang-go"><span class="hljs-keyword">func</span> amd64AsmDecode(asmInst *AsmInstruction, mem []<span class="hljs-keyword">byte</span>, regs *op.DwarfRegisters, memrw MemoryReadWriter, bi *BinaryInfo) error {
-    <span class="hljs-keyword">return</span> x86AsmDecode(asmInst, mem, regs, memrw, bi, <span class="hljs-number">64</span>)
-}
-
-<span class="hljs-comment">// AsmDecode decodes the assembly instruction starting at mem[0:] into asmInst.</span>
-<span class="hljs-comment">// It assumes that the Loc and AtPC fields of asmInst have already been filled.</span>
-<span class="hljs-keyword">func</span> x86AsmDecode(asmInst *AsmInstruction, mem []<span class="hljs-keyword">byte</span>, regs *op.DwarfRegisters, memrw MemoryReadWriter, bi *BinaryInfo, bit <span class="hljs-keyword">int</span>) error {
-    inst, err := x86asm.Decode(mem, bit)
+    file, line, err := t.bi.PCToLine(pc)
     <span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> {
-        asmInst.Inst = (*x86Inst)(<span class="hljs-literal">nil</span>)
-        asmInst.Size = <span class="hljs-number">1</span>
-        asmInst.Bytes = mem[:asmInst.Size]
-        <span class="hljs-keyword">return</span> err
+        <span class="hljs-keyword">return</span> <span class="hljs-literal">nil</span>, fmt.Errorf(<span class="hljs-string">&quot;cannot resolve current line: %v&quot;</span>, err)
     }
-
-    asmInst.Size = inst.Len
-    asmInst.Bytes = mem[:asmInst.Size]
-    patchPCRelX86(asmInst.Loc.PC, &amp;inst)
-    asmInst.Inst = (*x86Inst)(&amp;inst)
-    asmInst.Kind = OtherInstruction
-
-    <span class="hljs-keyword">switch</span> inst.Op {
-    <span class="hljs-keyword">case</span> x86asm.JMP, x86asm.LJMP:
-        asmInst.Kind = JmpInstruction
-    <span class="hljs-keyword">case</span> x86asm.CALL, x86asm.LCALL:
-        asmInst.Kind = CallInstruction
-    <span class="hljs-keyword">case</span> x86asm.RET, x86asm.LRET:
-        asmInst.Kind = RetInstruction
-    <span class="hljs-keyword">case</span> x86asm.INT:
-        asmInst.Kind = HardBreakInstruction
+    addr, err := t.LineToPC(file, line+ls.Offset)
+    <span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> {
+        <span class="hljs-keyword">return</span> <span class="hljs-literal">nil</span>, err
     }
-
-    asmInst.DestLoc = resolveCallArgX86(&amp;inst, asmInst.Loc.PC, asmInst.AtPC, regs, memrw, bi)
-    <span class="hljs-keyword">return</span> <span class="hljs-literal">nil</span>
-}
-
-<span class="hljs-string">`x86asm.Decode(...)`</span> &#x662F;&#x5728; <span class="hljs-string">`golang.org/x/arch/x86/x86asm/decode.go`</span> &#x4E2D;&#x5B9E;&#x73B0;&#x7684;&#xFF0C;&#x8FD9;&#x4E86;&#x6211;&#x4EEC;&#x77E5;&#x9053;&#x5C31;&#x884C;&#x3002;
+    <span class="hljs-keyword">return</span> []<span class="hljs-keyword">uint64</span>{addr}, <span class="hljs-literal">nil</span>
 </code></pre>
-<p>&#x9898;&#x5916;&#x8BDD;&#xFF0C;&#x73B0;&#x5728;&#x8981;&#x4ECE;0&#x5230;1&#x5B9E;&#x73B0;&#x4E00;&#x4E2A;&#x53CD;&#x6C47;&#x7F16;&#x5668;disassembler&#xFF0C;&#x662F;&#x4E00;&#x4E2A;&#x975E;&#x5E38;&#x5E9E;&#x5927;&#x7684;&#x5DE5;&#x7A0B;&#xFF0C;&#x4E3A;&#x4E86;&#x89E3;&#x51B3;&#x8FD9;&#x4E2A;&#x96BE;&#x9898;capstone&#x53CD;&#x6C47;&#x7F16;&#x5F15;&#x64CE;&#x8BDE;&#x751F;&#x3002;&#x611F;&#x5174;&#x8DA3;&#x7684;&#x53EF;&#x4EE5;&#x770B;&#x4E0B; <a href="https://www.capstone-engine.org/" target="_blank">capstone</a> &#x8FD9;&#x4E2A;&#x9879;&#x76EE;&#xFF0C;&#x73B0;&#x5728;&#x4E5F;&#x6709;&#x5F00;&#x53D1;&#x8005;&#x5C06;&#x5176;PORT&#x5230;&#x4E86;<a href="https://github.com/bnagy/gapstone" target="_blank">Go Gapstone</a>&#x3002;&#x6211;&#x4EEC;&#x8FD9;&#x91CC;&#x4F7F;&#x7528;&#x7684;&#x662F; <code>golang.org/x/arch/x86/x86asm</code> &#x8FD9;&#x4E2A;&#x5305;&#xFF0C;&#x5927;&#x5BB6;&#x4E86;&#x89E3;&#x5373;&#x53EF;&#xFF0C;&#x5B66;&#x4E60;&#x8FC7;&#x300A;&#x8BA1;&#x7B97;&#x673A;&#x7EC4;&#x6210;&#x539F;&#x7406;&#x300B;&#x7684;&#x5BF9;&#x53D8;&#x957F;&#x6307;&#x4EE4;&#x7F16;&#x7801;&#x3001;&#x89E3;&#x7801;&#x5E94;&#x8BE5;&#x90FD;&#x4E0D;&#x964C;&#x751F;&#x3002;&#x6211;&#x4EEC;&#x53EA;&#x662F;&#x63D0;&#x4E00;&#x4E0B;&#x5DE5;&#x7A0B;&#x4E0A;&#xFF0C;&#x8981;&#x5B9E;&#x73B0;&#x4E00;&#x4E2A;&#x53CD;&#x6C47;&#x7F16;&#x5668;&#x5E76;&#x4E0D;&#x5BB9;&#x6613;&#x3002;</p>
-<blockquote>
-<p>From <a href="https://www.grant.pizza/blog/dissecting-go-binaries/" target="_blank">Dissecting Go Binaries</a>:</p>
-<p>First of all, in order to build a disassembler we need to know what all of the binary machine code translates to in assembly instructions. To do this we must have a reference for all assembly instructions for the architecture of the compiled binary. If you&#x2019;re not familiar with this task you wouldn&#x2019;t think it&#x2019;d be so difficult. However, there are multiple micro-architectures, assembly syntaxes, sparsely-documented instructions, and encoding schemes that change over time. If you want more analysis on why this is difficult I enjoy this article.</p>
-<p>Thankfully all of the heavy lifting has been done for us by the authors and maintainers of Capstone, a disassembly framework. Capstone is widely accepted as the standard to use for writing disassembly tools. Reimplementing it would be quite a daunting, albeit educational, task so we won&#x2019;t be doing that as part of this post. Using Capstone in Go is as simple as importing its cleverly named Go bindings, gapstone.</p>
-</blockquote>
-<h4 id="&#x6700;&#x540E;&#x4E00;&#x6B65;">&#x6700;&#x540E;&#x4E00;&#x6B65;</h4>
-<p>OK&#xFF0C;&#x5F53;&#x8C03;&#x8BD5;&#x5668;&#x540E;&#x7AEF;&#xFF0C;&#x5C06;locspec&#x8F6C;&#x6362;&#x6210;&#x6307;&#x4EE4;&#x5730;&#x5740;&#xFF0C;&#x7136;&#x540E;&#x8BFB;&#x53D6;&#x51FA;&#x6307;&#x4EE4;&#x6570;&#x636E;&#xFF0C;&#x5E76;&#x6839;&#x636E;&#x7279;&#x5B9A;&#x67B6;&#x6784;&#x7684;&#x6307;&#x4EE4;&#x53CD;&#x6C47;&#x7F16;&#x51FD;&#x6570;&#x8FDB;&#x884C;&#x53CD;&#x6C47;&#x7F16;&#x4E4B;&#x540E;&#xFF0C;&#x6211;&#x4EEC;&#x5C31;&#x5F97;&#x5230;&#x4E86;&#x4E00;&#x7CFB;&#x5217;&#x7684;&#x6C47;&#x7F16;&#x6307;&#x4EE4;&#x3002;&#x8FD9;&#x4E9B;&#x6C47;&#x7F16;&#x6307;&#x4EE4;&#x5217;&#x8868;&#xFF0C;&#x5C31;&#x8FD9;&#x6837;&#x6700;&#x7EC8;&#x8FD4;&#x56DE;&#x7ED9;&#x4E86;&#x5BA2;&#x6237;&#x7AEF;&#x3002;&#x5BA2;&#x6237;&#x7AEF;&#x53EA;&#x9700;&#x8981;&#x904D;&#x5386;&#x6307;&#x4EE4;&#xFF0C;&#x7136;&#x540E;&#x6253;&#x5370;&#x51FA;&#x6765;&#x5373;&#x53EF;&#x3002;</p>
-<pre><code class="lang-go"><span class="hljs-comment">// AsmInstructions is a slice of single instructions.</span>
-<span class="hljs-keyword">type</span> AsmInstructions []AsmInstruction
-
-<span class="hljs-comment">// AsmInstruction represents one assembly instruction.</span>
-<span class="hljs-keyword">type</span> AsmInstruction <span class="hljs-keyword">struct</span> {
-    Loc        Location
-    DestLoc    *Location
-    Bytes      []<span class="hljs-keyword">byte</span>
-    Breakpoint <span class="hljs-keyword">bool</span>
-    AtPC       <span class="hljs-keyword">bool</span>
-
-    Size <span class="hljs-keyword">int</span>
-    Kind AsmInstructionKind
-
-    Inst archInst
-}
-
-<span class="hljs-keyword">func</span> disasmPrint(dv api.AsmInstructions, out io.Writer, showHeader <span class="hljs-keyword">bool</span>) {
-    bw := bufio.NewWriter(out)
-    <span class="hljs-keyword">defer</span> bw.Flush()
-    <span class="hljs-keyword">if</span> <span class="hljs-built_in">len</span>(dv) &gt; <span class="hljs-number">0</span> &amp;&amp; dv[<span class="hljs-number">0</span>].Loc.Function != <span class="hljs-literal">nil</span> &amp;&amp; showHeader {
-        fmt.Fprintf(bw, <span class="hljs-string">&quot;TEXT %s(SB) %s\n&quot;</span>, dv[<span class="hljs-number">0</span>].Loc.Function.Name(), dv[<span class="hljs-number">0</span>].Loc.File)
+<p><code>file:line</code> &#x5206;&#x652F;&#x662F;&#x7EAF;&#x53CD;&#x67E5;&#xFF1B;<code>+N/-N</code> &#x5206;&#x652F;&#x662F;&quot;&#x8BFB;&#x5F53;&#x524D; PC &#x2192; &#x6B63;&#x5411;&#x67E5;&#x884C; &#x2192; &#x884C;&#x53F7;&#x52A0;&#x504F;&#x79FB; &#x2192; &#x518D;&#x53CD;&#x67E5;&quot;&#xFF0C;&#x4E00;&#x4E2A;&#x6765;&#x56DE;&#x3002;locspec &#x7684;&#x5B57;&#x7B26;&#x4E32;&#x89E3;&#x6790;&#xFF08;<code>pkg/locspec.Parse</code>&#xFF09;&#x4E0E;&#x5176;&#x4F59;&#x5206;&#x652F;&#x89C1; <a href="19-how_locspec_works.html">9.2.19</a>&#xFF0C;&#x8FD9;&#x91CC;&#x4E0D;&#x91CD;&#x590D;&#x3002;</p>
+<p><code>Target.LineToPC</code> &#x672C;&#x8EAB;&#x53EA;&#x662F;&#x8584;&#x5C01;&#x88C5;&#xFF0C;&#x89E3;&#x6790;&#x4E0E;&#x7F13;&#x5B58;&#x90FD;&#x5728; <code>BinaryInfo</code> &#x4E0A;&#xFF08;<code>pkg/proc/source.go:42-53</code>&#xFF09;&#xFF1A;</p>
+<pre><code class="lang-go"><span class="hljs-keyword">func</span> (t *Target) LineToPC(file <span class="hljs-keyword">string</span>, line <span class="hljs-keyword">int</span>) (<span class="hljs-keyword">uint64</span>, error) {
+    lt, err := t.LineTable()
+    <span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> {
+        <span class="hljs-keyword">return</span> <span class="hljs-number">0</span>, err
     }
-    tw := tabwriter.NewWriter(bw, <span class="hljs-number">1</span>, <span class="hljs-number">8</span>, <span class="hljs-number">1</span>, <span class="hljs-string">&apos;\t&apos;</span>, <span class="hljs-number">0</span>)
-    <span class="hljs-keyword">defer</span> tw.Flush()
-    <span class="hljs-keyword">for</span> _, inst := <span class="hljs-keyword">range</span> dv {
-        atbp := <span class="hljs-string">&quot;&quot;</span>
-        <span class="hljs-keyword">if</span> inst.Breakpoint {
-            atbp = <span class="hljs-string">&quot;*&quot;</span>
-        }
-        atpc := <span class="hljs-string">&quot;&quot;</span>
-        <span class="hljs-keyword">if</span> inst.AtPC {
-            atpc = <span class="hljs-string">&quot;=&gt;&quot;</span>
-        }
-        fmt.Fprintf(tw, <span class="hljs-string">&quot;%s\t%s:%d\t%#x%s\t%x\t%s\n&quot;</span>, atpc, filepath.Base(inst.Loc.File), inst.Loc.Line, inst.Loc.PC, atbp, inst.Bytes, inst.Text)
-    }
+    <span class="hljs-keyword">return</span> lt.LineToPC(file, line)
 }
 </code></pre>
-<p>&#x6253;&#x5370;&#x64CD;&#x4F5C;&#x5C06;&#x670D;&#x52A1;&#x5668;&#x8FD4;&#x56DE;&#x7684;&#x6C47;&#x7F16;&#x6307;&#x4EE4;&#x8FDB;&#x884C;&#x6253;&#x5370;&#xFF0C;&#x64CD;&#x4F5C;&#x7801;&#x3001;&#x64CD;&#x4F5C;&#x6570;&#xFF0C;&#x5E76;&#x8FDB;&#x884C;&#x9002;&#x5F53;&#x7684;&#x7F29;&#x8FDB;&#x3001;&#x5BF9;&#x9F50;&#x64CD;&#x4F5C;&#x3002;<code>disass</code> &#x7684;&#x5B8C;&#x6574;&#x5904;&#x7406;&#x8FC7;&#x7A0B;&#x5230;&#x6B64;&#x5C31;&#x7ED3;&#x675F;&#x4E86;&#x3002;</p>
-<h3 id="&#x6267;&#x884C;&#x6D4B;&#x8BD5;">&#x6267;&#x884C;&#x6D4B;&#x8BD5;</h3>
-<p>&#x7565;&#x3002;</p>
-<h3 id="&#x672C;&#x8282;&#x5C0F;&#x7ED3;">&#x672C;&#x8282;&#x5C0F;&#x7ED3;</h3>
-<p>&#x6211;&#x4EEC;&#x8BE6;&#x7EC6;&#x4ECB;&#x7ECD;&#x4E86;tinydbg&#x4E2D;&#x7684;&#x53CD;&#x6C47;&#x7F16;&#x64CD;&#x4F5C;&#x7684;&#x5B9E;&#x73B0;&#xFF0C;&#x524D;&#x540E;&#x7AEF;&#x5206;&#x79BB;&#x5F0F;&#x67B6;&#x6784;&#x4E0B;&#x8C03;&#x8BD5;&#x5668;&#x524D;&#x540E;&#x7AEF;&#x4E4B;&#x95F4;&#x7684;&#x670D;&#x52A1;&#x5C42;&#x901A;&#x4FE1;&#xFF0C;&#x4E0D;&#x540C;&#x4F4D;&#x7F6E;&#x63CF;&#x8FF0;locspec&#x7684;&#x89E3;&#x6790;&#xFF0C;&#x8C03;&#x8BD5;&#x5668;&#x6839;&#x636E;locspec&#x5BF9;&#x5E94;&#x7684;LocationSpec&#x5B9E;&#x73B0;&#x5C06;locspec&#x8F6C;&#x6362;&#x4E3A;&#x6307;&#x4EE4;&#x5730;&#x5740;&#xFF0C;&#x7136;&#x540E;&#x8BFB;&#x53D6;&#x5185;&#x5B58;&#x6307;&#x4EE4;&#x6570;&#x636E;&#x3001;&#x53CD;&#x6C47;&#x7F16;&#xFF0C;&#x5C06;&#x53CD;&#x6C47;&#x7F16;&#x540E;&#x7684;&#x6307;&#x4EE4;&#x6570;&#x636E;&#x8FD4;&#x56DE;&#x7ED9;&#x5BA2;&#x6237;&#x7AEF;&#x3001;&#x5BA2;&#x6237;&#x7AEF;&#x6253;&#x5370;&#x663E;&#x793A;&#x51FA;&#x6765;&#x3002;&#x8FD9;&#x4E2A;&#x5B8C;&#x6574;&#x7684;&#x8FC7;&#x7A0B;&#x6211;&#x4EEC;&#x5DF2;&#x7ECF;&#x5168;&#x90E8;&#x4ECB;&#x7ECD;&#x5230;&#x4E86;&#xFF0C;&#x76F8;&#x4FE1;&#x5927;&#x5BB6;&#x5BF9;&#x8FD9;&#x5757;&#x7684;&#x7406;&#x89E3;&#x4E5F;&#x66F4;&#x6DF1;&#x5165;&#x4E86;&#x3002;</p>
-<h3 id="&#x53C2;&#x8003;&#x6587;&#x732E;">&#x53C2;&#x8003;&#x6587;&#x732E;</h3>
+<p><code>BinaryInfo.LineTable</code> &#x7528; <code>sync.Once</code> &#x7F13;&#x5B58;&#x89E3;&#x6790;&#x7ED3;&#x679C;&#xFF08;<code>pkg/proc/bininfo.go:37-41</code>&#x3001;<code>:122</code>&#xFF09;&#xFF1A;&#x8BFB; <code>.debug_line</code> &#x8282;&#x3001;<code>SHF_COMPRESSED</code> &#x65F6;&#x5148;&#x89E3;&#x538B;&#x3001;&#x518D; <code>ParseLine(data, 8)</code>&#x3002;tag &#x63D0;&#x4EA4;&#x5F53;&#x65F6;&#x7684; <code>LineTable</code> &#x76F4;&#x63A5;&#x5199;&#x5728; <code>proc</code> &#x5C42;&#x4E14;&#x6CA1;&#x6709;&#x7F13;&#x5B58;&#xFF1B;&#x73B0;&#x5728;&#x8FD9;&#x4E00;&#x6B65;&#x6536;&#x8FDB;&#x4E86; <code>BinaryInfo</code>&#xFF0C;<code>list</code>&#x3001;<code>break</code>&#x3001;<code>bt</code> &#x5171;&#x7528;&#x540C;&#x4E00;&#x4EFD;&#x884C;&#x8868;&#x3002;</p>
+<h4 id="&#x6E90;&#x7801;&#x7A97;&#x53E3;&#xFF1A;sourcelines">&#x6E90;&#x7801;&#x7A97;&#x53E3;&#xFF1A;<code>SourceLines</code></h4>
+<p>&#x62FF;&#x5230; <code>file:line</code> &#x4E4B;&#x540E;&#xFF0C;&#x53D6;&#x7A97;&#x53E3;&#x7684;&#x903B;&#x8F91;&#x53EA;&#x6709;&#x4E8C;&#x5341;&#x6765;&#x884C;&#xFF08;<code>pkg/proc/source.go:16-38</code>&#xFF0C;&#x6587;&#x6863;&#x6CE8;&#x91CA;&#x7565;&#xFF09;&#xFF1A;</p>
+<pre><code class="lang-go"><span class="hljs-keyword">func</span> (t *Target) SourceLines(file <span class="hljs-keyword">string</span>, line, context <span class="hljs-keyword">int</span>) (start <span class="hljs-keyword">int</span>, lines []<span class="hljs-keyword">string</span>, err error) {
+    data, err := os.ReadFile(file)
+    <span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> {
+        <span class="hljs-keyword">return</span> <span class="hljs-number">0</span>, <span class="hljs-literal">nil</span>, err
+    }
+    all := strings.Split(<span class="hljs-keyword">string</span>(data), <span class="hljs-string">&quot;\n&quot;</span>)
+    <span class="hljs-keyword">if</span> <span class="hljs-built_in">len</span>(all) &gt; <span class="hljs-number">0</span> &amp;&amp; all[<span class="hljs-built_in">len</span>(all)<span class="hljs-number">-1</span>] == <span class="hljs-string">&quot;&quot;</span> {
+        all = all[:<span class="hljs-built_in">len</span>(all)<span class="hljs-number">-1</span>]
+    }
+
+    start = line - context
+    <span class="hljs-keyword">if</span> start &lt; <span class="hljs-number">1</span> {
+        start = <span class="hljs-number">1</span>
+    }
+    <span class="hljs-keyword">if</span> start &gt; <span class="hljs-built_in">len</span>(all) {
+        <span class="hljs-keyword">return</span> <span class="hljs-number">0</span>, <span class="hljs-literal">nil</span>, <span class="hljs-literal">nil</span>
+    }
+    end := line + context
+    <span class="hljs-keyword">if</span> end &gt; <span class="hljs-built_in">len</span>(all) {
+        end = <span class="hljs-built_in">len</span>(all)
+    }
+    <span class="hljs-keyword">return</span> start, all[start<span class="hljs-number">-1</span> : end], <span class="hljs-literal">nil</span>
+}
+</code></pre>
+<p>&#x56DB;&#x4E2A;&#x7EC6;&#x8282;&#xFF1A;</p>
 <ol>
-<li>Capstone, <a href="https://www.capstone-engine.org/" target="_blank">https://www.capstone-engine.org/</a></li>
-<li>Gapstone, <a href="https://github.com/bnagy/gapstone" target="_blank">https://github.com/bnagy/gapstone</a></li>
-<li>Dissecting Go Binaries, <a href="https://www.grant.pizza/blog/dissecting-go-binaries/" target="_blank">https://www.grant.pizza/blog/dissecting-go-binaries/</a></li>
+<li><strong>&#x6309;&#x884C;&#x6587;&#x672C;&#x5207;&#x7247;&#xFF0C;&#x4E0D;&#x6309;&#x5B57;&#x8282;</strong>&#xFF1A;<code>strings.Split</code> &#x540E;&#x4E22;&#x5F03;&#x672B;&#x5C3E;&#x6362;&#x884C;&#x4EA7;&#x751F;&#x7684;&#x7A7A;&#x5143;&#x7D20;&#xFF0C;&#x884C;&#x53F7;&#x4E0E;&#x7F16;&#x8F91;&#x5668;&#x4E00;&#x81F4;&#xFF1B;</li>
+<li><strong>&#x7A97;&#x53E3;&#x94B3;&#x5236;</strong>&#xFF1A;<code>start</code> &#x4E0D;&#x5C0F;&#x4E8E; 1&#x3001;<code>end</code> &#x4E0D;&#x8D85;&#x8FC7;&#x603B;&#x884C;&#x6570;&#x3002;<code>list</code> &#x505C;&#x5728; 16 &#x884C;&#x65F6;&#x7A97;&#x53E3;&#x662F; 11&#x2013;19&#xFF0C;&#x4E0D;&#x662F; 11&#x2013;21&#xFF0C;&#x56E0;&#x4E3A;&#x6587;&#x4EF6;&#x53EA;&#x6709; 19 &#x884C;&#xFF1B;</li>
+<li><strong>&#x76EE;&#x6807;&#x884C;&#x8D8A;&#x754C;&#x8FD4;&#x56DE;&#x7A7A;</strong>&#xFF1A;<code>start &gt; len(all)</code> &#x65F6;&#x8FD4;&#x56DE; <code>(0, nil, nil)</code>&#xFF0C;<code>list</code> &#x53EA;&#x6253;&#x5370; <code>Showing</code> &#x5934;&#x3001;&#x6CA1;&#x6709;&#x6B63;&#x6587;&#x3002;&#x8FD9;&#x901A;&#x5E38;&#x610F;&#x5473;&#x7740;&#x4E8C;&#x8FDB;&#x5236;&#x4E0E;&#x6E90;&#x7801;&#x4E0D;&#x540C;&#x6B65;&#xFF08;&#x884C;&#x53F7;&#x8868;&#x6765;&#x81EA;&#x65E7;&#x7F16;&#x8BD1;&#xFF09;&#xFF0C;&#x800C;&#x4E0D;&#x662F;&#x6587;&#x4EF6;&#x8BFB;&#x5931;&#x8D25;&#x2014;&#x2014;&#x540E;&#x8005;&#x5728; <code>os.ReadFile</code> &#x5904;&#x62A5;&#x9519;&#xFF1B;</li>
+<li><strong>&#x6587;&#x4EF6;&#x8DEF;&#x5F84;&#x6765;&#x81EA;&#x884C;&#x53F7;&#x8868;</strong>&#xFF1A;&#x7F16;&#x8BD1;&#x671F;&#x8BB0;&#x5F55;&#x7684;&#x7EDD;&#x5BF9;&#x8DEF;&#x5F84;&#x88AB; <code>os.ReadFile</code> &#x76F4;&#x63A5;&#x4F7F;&#x7528;&#xFF0C;&#x6E90;&#x7801;&#x88AB;&#x79FB;&#x52A8;&#x6216;&#x5220;&#x9664;&#x65F6;&#x62A5; <code>no such file or directory</code>&#xFF0C;godbgv2 &#x6CA1;&#x6709; dlv &#x7684; <code>substitute-path</code> &#x6620;&#x5C04;&#x3002;</li>
 </ol>
+<p><code>SourceLines</code> &#x5411;&#x4E0A;&#x8FD4;&#x56DE; <code>start</code> &#x4E0E; <code>lines</code> &#x4E24;&#x4E2A;&#x503C;&#xFF0C;&#x800C;&#x4E0D;&#x662F;&#x628A;&#x5B83;&#x4EEC;&#x585E;&#x8FDB;&#x4E00;&#x4E2A;&#x7ED3;&#x6784;&#x4F53;&#xFF1A;<code>lines[i]</code> &#x7684;&#x884C;&#x53F7;&#x6052;&#x7B49;&#x4E8E; <code>start+i</code>&#xFF0C;&#x524D;&#x7AEF;&#x53EA;&#x9700;&#x4E00;&#x4E2A;&#x6574;&#x6570;&#x5C31;&#x80FD;&#x8865;&#x9F50;&#x6240;&#x6709;&#x884C;&#x53F7;&#x3002;</p>
+<h4 id="&#x53EA;&#x5C5E;&#x4E8E;&#x5F53;&#x524D;&#x884C;"><code>=&gt;</code> &#x53EA;&#x5C5E;&#x4E8E;&quot;&#x5F53;&#x524D;&#x884C;&quot;</h4>
+<p><code>Current</code> &#x5728;&#x4E24;&#x79CD;&#x60C5;&#x51B5;&#x4E0B;&#x4E3A;&#x5047;&#xFF1A;&#x6709;&#x53C2;&#x5B9A;&#x4F4D;&#xFF08;<code>FindLocation</code> &#x7684;&#x4EFB;&#x610F;&#x5206;&#x652F;&#xFF09;&#xFF0C;&#x4EE5;&#x53CA; <code>line &lt; 1</code> &#x7684;&#x515C;&#x5E95;&#x3002;&#x6240;&#x4EE5;&#x540C;&#x6837;&#x662F;&#x7B2C; 16 &#x884C;&#xFF0C;&#x4E24;&#x79CD;&#x95EE;&#x6CD5;&#x7ED3;&#x679C;&#x4E0D;&#x540C;&#xFF1A;</p>
+<pre><code class="lang-text">godbg&gt; list
+Showing &#x2026;/loop/main.go:16 (PC: 0x4b3972)
+=&gt;   16:            fmt.Printf(&quot;pid: %d, loop: %d\n&quot;, pid, i)
+
+godbg&gt; list main.go:16
+Showing &#x2026;/loop/main.go:16 (PC: 0x4b3971)
+     16:            fmt.Printf(&quot;pid: %d, loop: %d\n&quot;, pid, i)
+</code></pre>
+<p>&#x5730;&#x5740;&#x5DEE; 1 &#x7684;&#x539F;&#x56E0;&#x5728;&#x65AD;&#x70B9;&#xFF1A;<code>break main.go:16</code> &#x628A; <code>0x4b3971</code> &#x7684;&#x9996;&#x5B57;&#x8282;&#x6362;&#x6210; <code>int3</code>&#xFF0C;&#x547D;&#x4E2D;&#x540E; PC &#x505C;&#x5728; <code>0x4b3972</code>&#x3002;&#x65E0;&#x53C2; <code>list</code> &#x7528;&#x771F;&#x5B9E; PC &#x8D70; <code>PCToLine(0x4b3972)</code>&#xFF0C;&#x843D;&#x56DE;&#x7B2C; 16 &#x884C;&#x5E76;&#x6807;&#x7BAD;&#x5934;&#xFF1B;<code>list main.go:16</code> &#x7528;&#x53CD;&#x67E5;&#x5F97;&#x5230; <code>0x4b3971</code>&#xFF0C;&#x8BED;&#x4E49;&#x662F;&quot;&#x67E5;&#x770B;&#x8FD9;&#x4E00;&#x884C;&quot;&#xFF0C;&#x4E0D;&#x662F;&quot;&#x6211;&#x6B63;&#x5728;&#x8FD9;&#x4E00;&#x884C;&quot;&#xFF0C;&#x4E8E;&#x662F;&#x4E0D;&#x6807;&#x7BAD;&#x5934;&#x3002;&#x82E5;&#x53CD;&#x67E5;&#x7ED3;&#x679C;&#x4E5F;&#x62FF;&#x6765;&#x5224;&quot;&#x5F53;&#x524D;&#x884C;&quot;&#xFF0C;&#x65AD;&#x70B9;&#x547D;&#x4E2D;&#x65F6;&#x53CD;&#x800C;&#x4F1A;&#x5224;&#x9519;&#x3002;</p>
+<h3 id="&#x6267;&#x884C;&#x6D4B;&#x8BD5;">&#x6267;&#x884C;&#x6D4B;&#x8BD5;</h3>
+<p>&#x8C03;&#x8BD5;&#x5BF9;&#x8C61;&#x662F; <code>_fixtures/loop</code>&#xFF08;&#x6E90;&#x7801; <code>examples/debuggee/loop/main.go</code>&#xFF0C;go1.24.13 &#x6784;&#x5EFA;&#xFF0C;<code>main.main</code> &#x5165;&#x53E3; <code>0x4b3940</code>&#xFF09;&#x3002;&#x7528; <code>--init</code> &#x6279;&#x91CF;&#x56DE;&#x653E;&#xFF0C;&#x811A;&#x672C;&#x5185;&#x5BB9;&#x5982;&#x4E0B;&#xFF1A;</p>
+<pre><code class="lang-text">break main.go:16
+continue
+list
+list main.go:16
+list +1
+list -- -2
+list main.main
+list *0x4b3971
+exit
+</code></pre>
+<p>&#x542F;&#x52A8;&#x4E0E;&#x7EBF;&#x7A0B;&#x72B6;&#x6001;&#x884C;&#x3001;&#x8DEF;&#x5F84;&#x524D;&#x7F00;&#x7701;&#x7565;&#x540E;&#xFF0C;&#x8F93;&#x51FA;&#x4E3A;&#xFF1A;</p>
+<pre><code class="lang-text">godbg&gt; break main.go:16
+breakpoint 1 added at 0x4b3971 (&#x2026;/loop/main.go:16)
+godbg&gt; continue
+&gt; &#x2026;/loop/main.go:16 (pc: 0x4b3972)
+godbg&gt; list
+Showing &#x2026;/loop/main.go:16 (PC: 0x4b3972)
+     11:    )
+     12:
+     13:    func main() {
+     14:        pid := os.Getpid()
+     15:        for i := 0; ; i++ {
+=&gt;   16:            fmt.Printf(&quot;pid: %d, loop: %d\n&quot;, pid, i)
+     17:            time.Sleep(time.Second)
+     18:        }
+     19:    }
+</code></pre>
+<p>&#x5176;&#x4F59;&#x5199;&#x6CD5;&#x7684;&#x9996;&#x884C;&#x5982;&#x4E0B;&#xFF0C;&#x6B63;&#x6587;&#x4E0E;&#x4E0A;&#x4F8B;&#x540C;&#x6E90;&#x3001;&#x7A97;&#x53E3;&#x4E0D;&#x540C;&#xFF1A;</p>
+<pre><code class="lang-text">godbg&gt; list main.go:16
+Showing &#x2026;/loop/main.go:16 (PC: 0x4b3971)
+godbg&gt; list +1
+Showing &#x2026;/loop/main.go:17 (PC: 0x4b3a47)
+godbg&gt; list -- -2
+Showing &#x2026;/loop/main.go:14 (PC: 0x4b395a)
+godbg&gt; list main.main
+Showing &#x2026;/loop/main.go:13 (PC: 0x4b3940)
+godbg&gt; list *0x4b3971
+Showing &#x2026;/loop/main.go:16 (PC: 0x4b3971)
+godbg&gt; list in.go:16
+Showing &#x2026;/loop/main.go:16 (PC: 0x4b3971)
+</code></pre>
+<p>&#x8FD9;&#x4E9B;&#x5730;&#x5740;&#x90FD;&#x80FD;&#x5728;&#x884C;&#x8868;&#x91CC;&#x5BF9;&#x4E0A;&#xFF1A;&#x7B2C; 13 &#x884C; <code>0x4b3940</code>&#x3001;&#x7B2C; 14 &#x884C; <code>0x4b395a</code>&#x3001;&#x7B2C; 15 &#x884C; <code>0x4b3964</code>&#x3001;&#x7B2C; 16 &#x884C; <code>0x4b3971</code>&#x3001;&#x7B2C; 17 &#x884C; <code>0x4b3a47</code>&#x3002;<code>list in.go:16</code> &#x662F;&#x540E;&#x7F00;&#x8BEF;&#x547D;&#x4E2D;&#x7684;&#x73B0;&#x573A;&#x2014;&#x2014;&#x6587;&#x4EF6;&#x53C2;&#x6570;&#x5199;&#x7684;&#x662F; <code>in.go</code>&#xFF0C;&#x53CD;&#x67E5;&#x5374;&#x547D;&#x4E2D;&#x4E86; <code>main.go</code> &#x7684;&#x8BB0;&#x5F55;&#x3002;</p>
+<p>&#x9519;&#x8BEF;&#x7528;&#x4F8B;&#x5FC5;&#x987B;&#x4E00;&#x6761;&#x547D;&#x4EE4;&#x4E00;&#x4E2A;&#x811A;&#x672C;&#xFF1A;&#x56DE;&#x653E;&#x9047;&#x5230;&#x7B2C;&#x4E00;&#x6761;&#x62A5;&#x9519;&#x5373;&#x4E2D;&#x6B62;&#xFF0C;&#x540E;&#x7EED;&#x547D;&#x4EE4;&#x4E0D;&#x4F1A;&#x6267;&#x884C;&#x3002;&#x5B9E;&#x8DD1;&#x5F97;&#x5230;&#xFF1A;</p>
+<pre><code class="lang-text">godbg&gt; list +2
+Error: no address for &#x2026;/loop/main.go:18
+godbg&gt; list +0
+Error: function &quot;&quot; not found
+godbg&gt; list -2
+Error: unknown shorthand flag: &apos;2&apos; in -2
+godbg&gt; list main
+Error: function &quot;main&quot; not found
+godbg&gt; list /main/
+Error: location &quot;/main/&quot; is ambiguous: runtime.main, runtime.main.func2, runtime.main.func1 (and 1 more)
+</code></pre>
+<p>&#x4E94;&#x6761;&#x9519;&#x8BEF;&#x5206;&#x522B;&#x5BF9;&#x5E94;&#x4E94;&#x79CD;&#x8FB9;&#x754C;&#xFF1A;<code>+2</code> &#x843D;&#x5230;&#x6CA1;&#x6709;&#x884C;&#x8BB0;&#x5F55;&#x7684;&#x7B2C; 18 &#x884C;&#xFF1B;<code>+0</code> &#x56E0; <code>ls.Offset != 0</code> &#x4E0D;&#x6210;&#x7ACB;&#x3001;&#x6389;&#x8FDB;&#x51FD;&#x6570;&#x540D;&#x5206;&#x652F;&#xFF1B;<code>-2</code> &#x88AB; cobra &#x5F53;&#x6210; flag&#xFF08;&#x8981;&#x5199;&#x6210; <code>list -- -2</code>&#xFF09;&#xFF1B;<code>list main</code> &#x5C11;&#x4E86;&#x5305;&#x540D;&#xFF08;locspec &#x7684;&#x51FD;&#x6570;&#x540D;&#x662F;&#x5168;&#x540D; <code>main.main</code>&#xFF09;&#xFF1B;<code>/main/</code> &#x547D;&#x4E2D;&#x591A;&#x4E2A;&#x51FD;&#x6570;&#xFF0C;<code>ListSource</code> &#x62D2;&#x7EDD;&#x5728;&#x591A;&#x5730;&#x5740;&#x4E0A;&#x731C;&#x4E00;&#x4E2A;&#xFF0C;&#x5217;&#x51FA;&#x524D; 3 &#x4E2A;&#x5019;&#x9009;&#x3002;</p>
+<p>&#x884C;&#x8868;&#x672C;&#x8EAB;&#x4E5F;&#x80FD;&#x76F4;&#x63A5;&#x770B;&#xFF1A;<code>readelf --debug-dump=decodedline _fixtures/loop</code> &#x663E;&#x793A; <code>main.go</code> &#x53EA;&#x6709; 13&#x2013;17 &#x884C;&#x6709;&#x8BB0;&#x5F55;&#xFF0C;&#x7B2C; 16 &#x884C;&#x6709; <code>0x4b3971</code>&#x3001;<code>0x4b3977</code> &#x4E24;&#x4E2A;&#x5730;&#x5740;&#x3002;</p>
+<p>&#x5207;&#x7247;&#x903B;&#x8F91;&#x7684;&#x8FB9;&#x754C;&#x7531;&#x5355;&#x5143;&#x6D4B;&#x8BD5;&#x56FA;&#x5316;&#xFF08;<code>pkg/proc/source_test.go</code>&#xFF0C;&#x516D;&#x79CD;&#x7A97;&#x53E3;&#x52A0;&#x7F3A;&#x5931;&#x6587;&#x4EF6;&#xFF0C;&#x8F93;&#x51FA;&#x6709;&#x7701;&#x7565;&#xFF09;&#xFF1A;</p>
+<pre><code class="lang-text">$ go test ./pkg/proc -run TestSourceLines -v
+--- PASS: TestSourceLines (0.00s)
+    --- PASS: TestSourceLines/mid (0.00s)
+    ...
+--- PASS: TestSourceLinesMissingFile (0.00s)
+PASS
+ok      github.com/hitzhangjie/godbgv2/pkg/proc    0.003s
+</code></pre>
+<p><code>godbgv2</code> &#x6CA1;&#x6709; <code>ch9.2.20</code> &#x7684;&#x5192;&#x70DF;&#x811A;&#x672C;&#xFF08;<code>testdata/script/</code> &#x4E0B;&#x6CA1;&#x6709;&#x5BF9;&#x5E94;&#x6587;&#x4EF6;&#xFF09;&#xFF1A;&#x672C;&#x8282;&#x7684;&#x4EA4;&#x4ED8;&#x7269;&#x662F;&#x884C;&#x8868;&#x53CD;&#x67E5;&#x4E0E;&#x6E90;&#x7801;&#x5207;&#x7247;&#xFF0C;&#x7AEF;&#x5230;&#x7AEF;&#x884C;&#x4E3A;&#x5DF2;&#x7531;&#x4E0A;&#x9762;&#x7684;&#x56DE;&#x653E;&#x8986;&#x76D6;&#xFF0C;&#x7EAF;&#x5207;&#x7247;&#x903B;&#x8F91;&#x7528;&#x5355;&#x6D4B;&#x65AD;&#x8A00;&#x66F4;&#x76F4;&#x63A5;&#x3002;</p>
+<h3 id="&#x672C;&#x8282;&#x5C0F;&#x7ED3;">&#x672C;&#x8282;&#x5C0F;&#x7ED3;</h3>
+<p><code>list</code> &#x7684;&#x5B9E;&#x73B0;&#x53EF;&#x4EE5;&#x6982;&#x62EC;&#x6210;&#x4E94;&#x6B65;&#xFF1A;&#x89E3;&#x6790; locspec&#xFF1B;<code>file:line</code> &#x76F4;&#x63A5;&#x53CD;&#x67E5;&#x3001;<code>+N/-N</code> &#x5148;&#x7528;&#x5F53;&#x524D; PC &#x67E5;&#x884C;&#x518D;&#x52A0;&#x504F;&#x79FB;&#xFF1B;<code>LineToPC</code> &#x7EBF;&#x6027;&#x626B;&#x63CF;&#x6309;&#x5730;&#x5740;&#x6392;&#x5E8F;&#x7684;&#x884C;&#x8868;&#xFF0C;&#x7528;&quot;&#x884C;&#x53F7;&#x76F8;&#x7B49; + &#x6587;&#x4EF6;&#x540E;&#x7F00;&quot;&#x53D6;&#x7B2C;&#x4E00;&#x6761;&#x547D;&#x4E2D;&#xFF1B;<code>PCToLine</code> &#x628A;&#x5730;&#x5740;&#x6362;&#x56DE;&#x6587;&#x4EF6;&#x884C;&#xFF1B;<code>SourceLines</code> &#x6309; &#xB1;5 &#x884C;&#x5207;&#x7247;&#x5E76;&#x94B3;&#x5236;&#x8FB9;&#x754C;&#xFF1B;&#x6700;&#x540E; <code>ListSource</code> &#x7528; <code>Current</code> &#x544A;&#x8BC9;&#x524D;&#x7AEF;&#x8981;&#x4E0D;&#x8981;&#x753B; <code>=&gt;</code>&#x3002;</p>
+<p>&#x8FD9;&#x6761;&#x94FE;&#x8DEF;&#x91CC;&#x6700;&#x503C;&#x5F97;&#x8BB0;&#x4F4F;&#x7684;&#x662F;&#x8FD9;&#x4E9B;&#x6620;&#x5C04;&#x90FD;&#x4E0D;&#x662F;&#x53CC;&#x5C04;&#xFF1A;&#x884C;&#x53F7;&#x8868;&#x662F;&#x5730;&#x5740;&#x5230;&#x884C;&#x7684;&#x591A;&#x5BF9;&#x4E00;&#xFF0C;&#x53CD;&#x67E5;&#x53EA;&#x80FD;&#x8FD4;&#x56DE;&#x5730;&#x5740;&#x6700;&#x4F4E;&#x7684;&#x7B2C;&#x4E00;&#x6761;&#xFF1B;<code>PCToLine</code> &#x53D6;&quot;<code>&lt;= pc</code> &#x7684;&#x6700;&#x8FD1;&#x4E00;&#x884C;&quot;&#xFF0C;&#x65AD;&#x70B9;&#x547D;&#x4E2D;&#x65F6;&#x9760;&#x5B83;&#x843D;&#x56DE;&#x539F;&#x884C;&#xFF1B;<code>LineEntry</code> &#x53EA;&#x6709; <code>File</code>/<code>Line</code>/<code>Address</code>&#xFF0C;<code>is_stmt</code> &#x5728;&#x89E3;&#x6790;&#x9636;&#x6BB5;&#x5DF2;&#x88AB;&#x8FC7;&#x6EE4;&#xFF0C;<code>prologue_end</code> &#x88AB;&#x4E22;&#x5F03;&#xFF0C;&#x6240;&#x4EE5;&#x6CE8;&#x91CA;&#x884C;&#x3001;&#x7A7A;&#x884C;&#x6CA1;&#x6709;&#x5730;&#x5740;&#xFF0C;&#x51FD;&#x6570;&#x65AD;&#x70B9;&#x4E5F;&#x4E0D;&#x4F1A;&#x50CF; dlv &#x90A3;&#x6837;&#x8DF3;&#x8FC7;&#x5E8F;&#x8A00;&#x3002;</p>
+<p>&#x8FB9;&#x754C;&#x6E05;&#x5355;&#xFF08;&#x90FD;&#x662F;&#x547D;&#x4EE4;&#x884C;&#x4E0A;&#x4F1A;&#x76F4;&#x63A5;&#x649E;&#x5230;&#x7684;&#x884C;&#x4E3A;&#xFF09;&#xFF1A;<code>+0</code> &#x56E0; <code>Offset != 0</code> &#x4E0D;&#x6210;&#x7ACB;&#x800C;&#x4E0D;&#x53EF;&#x7528;&#xFF1B;<code>-N</code> &#x5FC5;&#x987B;&#x5199;&#x6210; <code>-- -N</code>&#xFF1B;<code>file</code> &#x53C2;&#x6570;&#x662F;&#x540E;&#x7F00;&#x5339;&#x914D;&#xFF0C;<code>in.go</code> &#x4F1A;&#x547D;&#x4E2D; <code>main.go</code>&#xFF1B;<code>/regexp/</code> &#x591A;&#x547D;&#x4E2D;&#x65F6; <code>list</code> &#x62A5;&#x6B67;&#x4E49;&#xFF08;<code>break</code> &#x5219;&#x4F1A;&#x4E3A;&#x6BCF;&#x4E2A;&#x5730;&#x5740;&#x5EFA;&#x65AD;&#x70B9;&#xFF09;&#xFF1B;<code>+N</code> &#x7528; <code>currentPC</code>&#xFF08;&#x5F53;&#x524D; OS &#x7EBF;&#x7A0B;&#xFF09;&#xFF0C;&#x65E0;&#x53C2; <code>list</code> &#x7528;&#x9009;&#x62E9;&#x611F;&#x77E5;&#x7684; <code>Target.Registers()</code>&#xFF0C;&#x9009;&#x4E2D; goroutine &#x65F6;&#x4E24;&#x8005;&#x53EF;&#x80FD;&#x4E0D;&#x540C;&#x6E90;&#xFF1B;&#x6E90;&#x7801;&#x8DEF;&#x5F84;&#x4E0D;&#x505A;&#x66FF;&#x6362;&#xFF0C;&#x6587;&#x4EF6;&#x79FB;&#x52A8;&#x5373;&#x62A5;&#x9519;&#x3002;</p>
+<p>&#x524D;&#x5411;&#x5173;&#x7CFB;&#xFF1A;locspec &#x7684;&#x89E3;&#x6790;&#x4E0E;&#x5730;&#x5740;&#x8F6C;&#x6362;&#x5728; <a href="19-how_locspec_works.html">9.2.19</a>&#xFF1B;&#x884C;&#x53F7;&#x8868;&#x7684;&#x89E3;&#x6790;&#xFF08;<code>ParseLine</code>&#x3001;<code>is_stmt</code>&#x3001;&#x540C;&#x5740;&#x53BB;&#x91CD;&#xFF09;&#x5728;&#x7B2C; 8 &#x7AE0; <a href="../../8-dwarf/5-other/2-lineno-table.html">&#x884C;&#x53F7;&#x8868;</a>&#xFF1B;&#x5730;&#x5740;&#x5230;&#x624B;&#x4E4B;&#x540E;&#x7684;&#x89E3;&#x7801;&#x4E0E;&#x6253;&#x5370;&#x5728; <a href="../../6-develop-inst-debugger/6-disassemble.html">6.6 &#x53CD;&#x6C47;&#x7F16;</a>&#x3002;&#x672C;&#x8282;&#x628A;&quot;&#x6E90;&#x7801;&#x4F4D;&#x7F6E;&quot;&#x4E0E;&quot;&#x6307;&#x4EE4;&#x5730;&#x5740;&quot;&#x63A5;&#x4E0A;&#xFF0C;<code>list</code> &#x548C;&#x540E;&#x7EED;&#x7684; <code>break</code> &#x624D;&#x6709;&#x5171;&#x540C;&#x7684;&#x5730;&#x57FA;&#x3002;</p>
 
                                 
                                 </section>
@@ -2971,7 +3006,7 @@ DisassembleRange(scope api.EvalScope, startPC, endPC <span class="hljs-keyword">
     <script>
         var gitbook = gitbook || [];
         gitbook.push(function() {
-            gitbook.page.hasChanged({"page":{"title":"9.2.20 godbg> disass","level":"1.9.2.12","depth":3,"next":{"title":"9.2.21 godbg> breakpoint - part1: 断点精细化管理","level":"1.9.2.13","depth":3,"path":"9-develop-sym-debugger/2-核心调试逻辑/21-debug_breakpoint_part1.md","ref":"9-develop-sym-debugger/2-核心调试逻辑/21-debug_breakpoint_part1.md","articles":[]},"previous":{"title":"9.2.19 locspec解析与地址转换","level":"1.9.2.11","depth":3,"path":"9-develop-sym-debugger/2-核心调试逻辑/19-how_locspec_works.md","ref":"9-develop-sym-debugger/2-核心调试逻辑/19-how_locspec_works.md","articles":[]},"dir":"ltr"},"config":{"gitbook":"*","theme":"default","variables":{},"plugins":["numbered-headings","github","intopic-toc","splitter","-lunr","-search","search-pro"],"pluginsConfig":{"disqus":{"shortName":"gitbookuse"},"github":{"url":"https://github.com/hitzhangjie/golang-debugger-book"},"intopic-toc":{"isCollapsed":false,"isScrollspyActive":false,"label":"本文目录","maxDepth":6,"mode":"nested","selector":".markdown-section h1, .markdown-section h2, .markdown-section h3, .markdown-section h4, .markdown-section h5, .markdown-section h6","visible":true},"splitter":{},"search-pro":{},"fontsettings":{"theme":"white","family":"sans","size":2},"highlight":{},"numbered-headings":{},"sharing":{"facebook":true,"twitter":true,"google":false,"weibo":false,"instapaper":false,"vk":false,"all":["facebook","google","twitter","weibo","instapaper"]},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56}},"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"}},"file":{"path":"9-develop-sym-debugger/2-核心调试逻辑/20-debug_disassemble.md","mtime":"2026-12-29T16:29:15.147Z","type":"markdown"},"gitbook":{"version":"3.2.3","time":"2026-12-29T16:29:36.169Z"},"basePath":"../..","book":{"language":""}});
+            gitbook.page.hasChanged({"page":{"title":"9.2.20 godbg> disass","level":"1.9.2.12","depth":3,"next":{"title":"9.2.21 godbg> breakpoint - part1: 断点精细化管理","level":"1.9.2.13","depth":3,"path":"9-develop-sym-debugger/2-核心调试逻辑/21-debug_breakpoint_part1.md","ref":"9-develop-sym-debugger/2-核心调试逻辑/21-debug_breakpoint_part1.md","articles":[]},"previous":{"title":"9.2.19 locspec解析与地址转换","level":"1.9.2.11","depth":3,"path":"9-develop-sym-debugger/2-核心调试逻辑/19-how_locspec_works.md","ref":"9-develop-sym-debugger/2-核心调试逻辑/19-how_locspec_works.md","articles":[]},"dir":"ltr"},"config":{"gitbook":"*","theme":"default","variables":{},"plugins":["numbered-headings","github","intopic-toc","splitter","-lunr","-search","search-pro"],"pluginsConfig":{"disqus":{"shortName":"gitbookuse"},"github":{"url":"https://github.com/hitzhangjie/golang-debugger-book"},"intopic-toc":{"isCollapsed":false,"isScrollspyActive":false,"label":"本文目录","maxDepth":6,"mode":"nested","selector":".markdown-section h1, .markdown-section h2, .markdown-section h3, .markdown-section h4, .markdown-section h5, .markdown-section h6","visible":true},"splitter":{},"search-pro":{},"fontsettings":{"theme":"white","family":"sans","size":2},"highlight":{},"numbered-headings":{},"sharing":{"facebook":true,"twitter":true,"google":false,"weibo":false,"instapaper":false,"vk":false,"all":["facebook","google","twitter","weibo","instapaper"]},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56}},"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"}},"file":{"path":"9-develop-sym-debugger/2-核心调试逻辑/20-debug_disassemble.md","mtime":"2026-12-29T17:42:03.723Z","type":"markdown"},"gitbook":{"version":"3.2.3","time":"2026-12-29T17:42:23.802Z"},"basePath":"../..","book":{"language":""}});
         });
     </script>
 </div>

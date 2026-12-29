@@ -1,0 +1,2914 @@
+
+<!DOCTYPE HTML>
+<html lang="" >
+    <head>
+        <meta charset="UTF-8">
+        <meta content="text/html; charset=utf-8" http-equiv="Content-Type">
+        <title>9.2.41 godbg> threads/thread · GitBook</title>
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta name="description" content="">
+        <meta name="generator" content="GitBook 3.2.3">
+        
+        
+        
+    
+    <link rel="stylesheet" href="../../gitbook/style.css">
+
+    
+            
+                
+                <link rel="stylesheet" href="../../gitbook/gitbook-plugin-intopic-toc/style.css">
+                
+            
+                
+                <link rel="stylesheet" href="../../gitbook/gitbook-plugin-splitter/splitter.css">
+                
+            
+                
+                <link rel="stylesheet" href="../../gitbook/gitbook-plugin-search-pro/search.css">
+                
+            
+                
+                <link rel="stylesheet" href="../../gitbook/gitbook-plugin-highlight/website.css">
+                
+            
+                
+                <link rel="stylesheet" href="../../gitbook/gitbook-plugin-fontsettings/website.css">
+                
+            
+        
+
+    
+
+    
+        
+    
+        
+    
+        
+    
+        
+    
+        
+    
+        
+    
+
+        
+    
+    
+    <meta name="HandheldFriendly" content="true"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+    <link rel="apple-touch-icon-precomposed" sizes="152x152" href="../../gitbook/images/apple-touch-icon-precomposed-152.png">
+    <link rel="shortcut icon" href="../../gitbook/images/favicon.ico" type="image/x-icon">
+
+    
+    <link rel="next" href="42-debug_call.html" />
+    
+    
+    <link rel="prev" href="100-multi-threads.html" />
+    
+
+    </head>
+    <body>
+        
+<div class="book">
+    <div class="book-summary">
+        
+            
+<div id="book-search-input" role="search">
+    <input type="text" placeholder="Type to search" />
+</div>
+
+            
+                <nav role="navigation">
+                
+
+
+<ul class="summary">
+    
+    
+
+    
+
+    
+        
+        
+    
+        <li class="chapter " data-level="1.1" data-path="../../">
+            
+                <a href="../../">
+            
+                    
+                    1 介绍
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.2" data-path="../../2-preface/">
+            
+                <a href="../../2-preface/">
+            
+                    
+                    2 前言
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3" data-path="../../3-terms/">
+            
+                <a href="../../3-terms/">
+            
+                    
+                    3 常用术语
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4" data-path="../../4-basics/">
+            
+                <a href="../../4-basics/">
+            
+                    
+                    4 软件调试基础
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.4.1" data-path="../../4-basics/1-purposes.html">
+            
+                <a href="../../4-basics/1-purposes.html">
+            
+                    
+                    4.1 调试目的
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.2" data-path="../../4-basics/2-dependencies.html">
+            
+                <a href="../../4-basics/2-dependencies.html">
+            
+                    
+                    4.2 调试依赖
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.3" data-path="../../4-basics/3-countertactics.html">
+            
+                <a href="../../4-basics/3-countertactics.html">
+            
+                    
+                    4.3 反调试技术
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5" data-path="../../5-debugger-skeleton/">
+            
+                <a href="../../5-debugger-skeleton/">
+            
+                    
+                    5 走进调试器开发
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.5.1" data-path="../../5-debugger-skeleton/1-debugger_skeleton.html">
+            
+                <a href="../../5-debugger-skeleton/1-debugger_skeleton.html">
+            
+                    
+                    5.1 设计一个调试器
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.2" data-path="../../5-debugger-skeleton/2-debugger_arch.html">
+            
+                <a href="../../5-debugger-skeleton/2-debugger_arch.html">
+            
+                    
+                    5.2 调试器架构设计
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.3" data-path="../../5-debugger-skeleton/3-debugger_cmds.html">
+            
+                <a href="../../5-debugger-skeleton/3-debugger_cmds.html">
+            
+                    
+                    5.3 调试器命令管理
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.4" data-path="../../5-debugger-skeleton/4-debugger_completion.html">
+            
+                <a href="../../5-debugger-skeleton/4-debugger_completion.html">
+            
+                    
+                    5.4 输入自动补全
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.5" data-path="../../5-debugger-skeleton/5-debugger_extensibility.html">
+            
+                <a href="../../5-debugger-skeleton/5-debugger_extensibility.html">
+            
+                    
+                    5.5 其他可扩展性设计
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.6" data-path="../../5-debugger-skeleton/6-debugger_implementation.html">
+            
+                <a href="../../5-debugger-skeleton/6-debugger_implementation.html">
+            
+                    
+                    5.6 具体的实施方案
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.7" data-path="../../5-debugger-skeleton/7-debugger_demos.html">
+            
+                <a href="../../5-debugger-skeleton/7-debugger_demos.html">
+            
+                    
+                    5.7 功能演示和实现效果
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6" data-path="../../6-develop-inst-debugger/">
+            
+                <a href="../../6-develop-inst-debugger/">
+            
+                    
+                    6 开发go指令级调试器
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.6.1" data-path="../../6-develop-inst-debugger/1-exec.html">
+            
+                <a href="../../6-develop-inst-debugger/1-exec.html">
+            
+                    
+                    6.1 启动并跟踪进程
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.2" data-path="../../6-develop-inst-debugger/2-attach.html">
+            
+                <a href="../../6-develop-inst-debugger/2-attach.html">
+            
+                    
+                    6.2 跟踪运行中进程
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.3" data-path="../../6-develop-inst-debugger/3-debug.html">
+            
+                <a href="../../6-develop-inst-debugger/3-debug.html">
+            
+                    
+                    6.3 构建并启动调试
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.4" data-path="../../6-develop-inst-debugger/4-cleanup.html">
+            
+                <a href="../../6-develop-inst-debugger/4-cleanup.html">
+            
+                    
+                    6.4 结束调试时进程清理
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.5" data-path="../../6-develop-inst-debugger/5-smoke.html">
+            
+                <a href="../../6-develop-inst-debugger/5-smoke.html">
+            
+                    
+                    6.5 冒烟测试机制
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.6" data-path="../../6-develop-inst-debugger/6-disassemble.html">
+            
+                <a href="../../6-develop-inst-debugger/6-disassemble.html">
+            
+                    
+                    6.6 反汇编
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.7" data-path="../../6-develop-inst-debugger/7-breakpoint.html">
+            
+                <a href="../../6-develop-inst-debugger/7-breakpoint.html">
+            
+                    
+                    6.7 添加断点
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.8" data-path="../../6-develop-inst-debugger/8-breakpoints.html">
+            
+                <a href="../../6-develop-inst-debugger/8-breakpoints.html">
+            
+                    
+                    6.8 列出断点
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.9" data-path="../../6-develop-inst-debugger/9-clear.html">
+            
+                <a href="../../6-develop-inst-debugger/9-clear.html">
+            
+                    
+                    6.9 移除断点
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.10" data-path="../../6-develop-inst-debugger/10-clearall.html">
+            
+                <a href="../../6-develop-inst-debugger/10-clearall.html">
+            
+                    
+                    6.10 清空断点
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.11" data-path="../../6-develop-inst-debugger/11-clearall-atexit.html">
+            
+                <a href="../../6-develop-inst-debugger/11-clearall-atexit.html">
+            
+                    
+                    6.11 结束调试时断点清理
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.12" data-path="../../6-develop-inst-debugger/12-step.html">
+            
+                <a href="../../6-develop-inst-debugger/12-step.html">
+            
+                    
+                    6.12 步进操作
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.13" data-path="../../6-develop-inst-debugger/13-continue.html">
+            
+                <a href="../../6-develop-inst-debugger/13-continue.html">
+            
+                    
+                    6.13 运行到断点
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.14" data-path="../../6-develop-inst-debugger/14-pmem.html">
+            
+                <a href="../../6-develop-inst-debugger/14-pmem.html">
+            
+                    
+                    6.14 查看内存数据
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.15" data-path="../../6-develop-inst-debugger/15-pregs.html">
+            
+                <a href="../../6-develop-inst-debugger/15-pregs.html">
+            
+                    
+                    6.15 查看寄存器数据
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.16" data-path="../../6-develop-inst-debugger/16-set-mem.html">
+            
+                <a href="../../6-develop-inst-debugger/16-set-mem.html">
+            
+                    
+                    6.16 修改内存数据
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.17" data-path="../../6-develop-inst-debugger/17-set-regs.html">
+            
+                <a href="../../6-develop-inst-debugger/17-set-regs.html">
+            
+                    
+                    6.17 修改寄存器数据
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.18" data-path="../../6-develop-inst-debugger/18-multithread/">
+            
+                <a href="../../6-develop-inst-debugger/18-multithread/">
+            
+                    
+                    6.18 调试多线程程序
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.6.18.1" data-path="../../6-develop-inst-debugger/18-multithread/1-trace_old_threads.html">
+            
+                <a href="../../6-develop-inst-debugger/18-multithread/1-trace_old_threads.html">
+            
+                    
+                    6.18.1 跟踪已创建线程
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.18.2" data-path="../../6-develop-inst-debugger/18-multithread/2-trace_new_threads.html">
+            
+                <a href="../../6-develop-inst-debugger/18-multithread/2-trace_new_threads.html">
+            
+                    
+                    6.18.2 跟踪新创建线程
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.18.3" data-path="../../6-develop-inst-debugger/18-multithread/3-suspend_policy.html">
+            
+                <a href="../../6-develop-inst-debugger/18-multithread/3-suspend_policy.html">
+            
+                    
+                    6.18.3 线程执行控制 - 挂起策略
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.18.4" data-path="../../6-develop-inst-debugger/18-multithread/4-continue.html">
+            
+                <a href="../../6-develop-inst-debugger/18-multithread/4-continue.html">
+            
+                    
+                    6.18.4 线程执行控制 - continue
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.18.5" data-path="../../6-develop-inst-debugger/18-multithread/5-breakpoint.html">
+            
+                <a href="../../6-develop-inst-debugger/18-multithread/5-breakpoint.html">
+            
+                    
+                    6.18.5 线程执行控制 - 断点移除
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.19" data-path="../../6-develop-inst-debugger/19-multiprocess/">
+            
+                <a href="../../6-develop-inst-debugger/19-multiprocess/">
+            
+                    
+                    6.19 调试多进程程序
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.20" data-path="../../6-develop-inst-debugger/100-more.html">
+            
+                <a href="../../6-develop-inst-debugger/100-more.html">
+            
+                    
+                    6.100 More...
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.7" data-path="../../7-headto-sym-debugger/">
+            
+                <a href="../../7-headto-sym-debugger/">
+            
+                    
+                    7 从源码到可调试进程
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.7.1" data-path="../../7-headto-sym-debugger/1-how-go-build-works.html">
+            
+                <a href="../../7-headto-sym-debugger/1-how-go-build-works.html">
+            
+                    
+                    7.1 Go构建内幕
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.7.2" data-path="../../7-headto-sym-debugger/2-elf.html">
+            
+                <a href="../../7-headto-sym-debugger/2-elf.html">
+            
+                    
+                    7.2 理解ELF文件
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.7.3" data-path="../../7-headto-sym-debugger/3-syms.html">
+            
+                <a href="../../7-headto-sym-debugger/3-syms.html">
+            
+                    
+                    7.3 符号&符号表
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.7.4" data-path="../../7-headto-sym-debugger/4-syms-resolve-reloc.html">
+            
+                <a href="../../7-headto-sym-debugger/4-syms-resolve-reloc.html">
+            
+                    
+                    7.4 符号解析&重定位
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.7.5" data-path="../../7-headto-sym-debugger/5-loading.html">
+            
+                <a href="../../7-headto-sym-debugger/5-loading.html">
+            
+                    
+                    7.5 程序加载
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.7.6" data-path="../../7-headto-sym-debugger/6-load-bias.html">
+            
+                <a href="../../7-headto-sym-debugger/6-load-bias.html">
+            
+                    
+                    7.6 文件地址、链接地址与运行时地址
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.7.7" data-path="../../7-headto-sym-debugger/6-gopkg-debug/">
+            
+                <a href="../../7-headto-sym-debugger/6-gopkg-debug/">
+            
+                    
+                    7.7 用Go标准库读取ELF与符号表
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.7.7.1" data-path="../../7-headto-sym-debugger/6-gopkg-debug/1-elf.html">
+            
+                <a href="../../7-headto-sym-debugger/6-gopkg-debug/1-elf.html">
+            
+                    
+                    7.7.1 debug/elf
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.7.7.2" data-path="../../7-headto-sym-debugger/6-gopkg-debug/2-gosym.html">
+            
+                <a href="../../7-headto-sym-debugger/6-gopkg-debug/2-gosym.html">
+            
+                    
+                    7.7.2 debug/gosym
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.7.8" data-path="../../7-headto-sym-debugger/7-summary.html">
+            
+                <a href="../../7-headto-sym-debugger/7-summary.html">
+            
+                    
+                    7.8 从二进制到DWARF
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.8" data-path="../../8-dwarf/">
+            
+                <a href="../../8-dwarf/">
+            
+                    
+                    8 调试信息标准: DWARF
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.8.1" data-path="../../8-dwarf/1-history.html">
+            
+                <a href="../../8-dwarf/1-history.html">
+            
+                    
+                    8.1 DWARF发展历史
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.8.2" data-path="../../8-dwarf/2-overview.html">
+            
+                <a href="../../8-dwarf/2-overview.html">
+            
+                    
+                    8.2 DWARF内容概览
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.8.3" data-path="../../8-dwarf/3-dwarfdata.html">
+            
+                <a href="../../8-dwarf/3-dwarfdata.html">
+            
+                    
+                    8.3 DWARF数据分类
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.8.4" data-path="../../8-dwarf/4-die/">
+            
+                <a href="../../8-dwarf/4-die/">
+            
+                    
+                    8.4 DIE详细介绍
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.8.4.1" data-path="../../8-dwarf/4-die/1-desc-data-type.html">
+            
+                <a href="../../8-dwarf/4-die/1-desc-data-type.html">
+            
+                    
+                    8.4.1 DIE描述数据和类型
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.8.4.2" data-path="../../8-dwarf/4-die/2-desc-locations.html">
+            
+                <a href="../../8-dwarf/4-die/2-desc-locations.html">
+            
+                    
+                    8.4.2 位置数据
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.8.4.3" data-path="../../8-dwarf/4-die/3-desc-code.html">
+            
+                <a href="../../8-dwarf/4-die/3-desc-code.html">
+            
+                    
+                    8.4.3 DIE描述可执行代码
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.8.4.4" data-path="../../8-dwarf/4-die/4-encoding.html">
+            
+                <a href="../../8-dwarf/4-die/4-encoding.html">
+            
+                    
+                    8.4.4 DIE数据编码
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.8.5" data-path="../../8-dwarf/5-other/">
+            
+                <a href="../../8-dwarf/5-other/">
+            
+                    
+                    8.5 其他调试数据
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.8.5.1" data-path="../../8-dwarf/5-other/1-accelerated-access.html">
+            
+                <a href="../../8-dwarf/5-other/1-accelerated-access.html">
+            
+                    
+                    8.5.1 加速访问
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.8.5.2" data-path="../../8-dwarf/5-other/2-lineno-table.html">
+            
+                <a href="../../8-dwarf/5-other/2-lineno-table.html">
+            
+                    
+                    8.5.2 行号表信息
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.8.5.3" data-path="../../8-dwarf/5-other/3-call-frame-info.html">
+            
+                <a href="../../8-dwarf/5-other/3-call-frame-info.html">
+            
+                    
+                    8.5.3 调用帧信息
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.8.5.4" data-path="../../8-dwarf/5-other/4-macro-info.html">
+            
+                <a href="../../8-dwarf/5-other/4-macro-info.html">
+            
+                    
+                    8.5.4 宏信息
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.8.5.5" data-path="../../8-dwarf/5-other/5-varlen-data.html">
+            
+                <a href="../../8-dwarf/5-other/5-varlen-data.html">
+            
+                    
+                    8.5.5 变长数据
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.8.5.6" data-path="../../8-dwarf/5-other/6-shrink-data.html">
+            
+                <a href="../../8-dwarf/5-other/6-shrink-data.html">
+            
+                    
+                    8.5.6 减少DWARF数据量
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.8.5.7" data-path="../../8-dwarf/5-other/7-debug-sections.html">
+            
+                <a href="../../8-dwarf/5-other/7-debug-sections.html">
+            
+                    
+                    8.5.7 ELF调试相关的节
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.8.6" data-path="../../8-dwarf/6-dwarf-generation/">
+            
+                <a href="../../8-dwarf/6-dwarf-generation/">
+            
+                    
+                    8.6 DWARF数据是如何生成的
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.8.6.1" data-path="../../8-dwarf/6-dwarf-generation/1-trace.html">
+            
+                <a href="../../8-dwarf/6-dwarf-generation/1-trace.html">
+            
+                    
+                    8.6.1 如何跟踪DWARF生成过程
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.8.6.2" data-path="../../8-dwarf/6-dwarf-generation/2-compiler.html">
+            
+                <a href="../../8-dwarf/6-dwarf-generation/2-compiler.html">
+            
+                    
+                    8.6.2 编译器生成DWARF数据
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.8.6.3" data-path="../../8-dwarf/6-dwarf-generation/3-linker.html">
+            
+                <a href="../../8-dwarf/6-dwarf-generation/3-linker.html">
+            
+                    
+                    8.6.3 链接器生成DWARF数据
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.8.7" data-path="../../8-dwarf/7-gopkg-dwarf.html">
+            
+                <a href="../../8-dwarf/7-gopkg-dwarf.html">
+            
+                    
+                    8.7 用Go标准库读取DWARF
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.8.8" data-path="../../8-dwarf/8-gopkg-dwarf-support.html">
+            
+                <a href="../../8-dwarf/8-gopkg-dwarf-support.html">
+            
+                    
+                    8.8 从标准库到自研：Go DWARF实现参考
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.8.9" data-path="../../8-dwarf/9-practices.html">
+            
+                <a href="../../8-dwarf/9-practices.html">
+            
+                    
+                    8.9 DWARF解析与对照实验
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.8.10" data-path="../../8-dwarf/10-summary.html">
+            
+                <a href="../../8-dwarf/10-summary.html">
+            
+                    
+                    8.10 本章总结
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9" data-path="../">
+            
+                <a href="../">
+            
+                    
+                    9 开发go符号级调试器
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.9.1" data-path="../1-架构设计/">
+            
+                <a href="../1-架构设计/">
+            
+                    
+                    9.1 架构设计
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.9.1.1" data-path="../1-架构设计/1-现代调试器架构.html">
+            
+                <a href="../1-架构设计/1-现代调试器架构.html">
+            
+                    
+                    9.1.1 现代调试器架构
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.1.2" data-path="../1-架构设计/2-前端UI层设计.html">
+            
+                <a href="../1-架构设计/2-前端UI层设计.html">
+            
+                    
+                    9.1.2 前端UI层设计
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.1.3" data-path="../1-架构设计/3-Service层设计.html">
+            
+                <a href="../1-架构设计/3-Service层设计.html">
+            
+                    
+                    9.1.3 Service层设计
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.1.4" data-path="../1-架构设计/4-后端符号层设计.html">
+            
+                <a href="../1-架构设计/4-后端符号层设计.html">
+            
+                    
+                    9.1.4 后端符号层设计
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.1.5" data-path="../1-架构设计/5-后端目标层设计.html">
+            
+                <a href="../1-架构设计/5-后端目标层设计.html">
+            
+                    
+                    9.1.5 后端目标层设计
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.1.6" data-path="../1-架构设计/6-日志系统设计.html">
+            
+                <a href="../1-架构设计/6-日志系统设计.html">
+            
+                    
+                    9.1.6 日志系统设计
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2" data-path="./">
+            
+                <a href="./">
+            
+                    
+                    9.2 核心调试逻辑
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.9.2.1" data-path="00-cmds.html">
+            
+                <a href="00-cmds.html">
+            
+                    
+                    9.2.00 核心调试命令
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.2" data-path="01-debug-session.html">
+            
+                <a href="01-debug-session.html">
+            
+                    
+                    9.2.01 打开调试会话
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.3" data-path="11-tinydbg_attach.html">
+            
+                <a href="11-tinydbg_attach.html">
+            
+                    
+                    9.2.11 godbg attach
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.4" data-path="12-tinydbg_attach_waitfor.html">
+            
+                <a href="12-tinydbg_attach_waitfor.html">
+            
+                    
+                    9.2.12 godbg attach+waitfor
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.5" data-path="13-tinydbg_exec.html">
+            
+                <a href="13-tinydbg_exec.html">
+            
+                    
+                    9.2.13 godbg exec
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.6" data-path="14-tinydbg_debug.html">
+            
+                <a href="14-tinydbg_debug.html">
+            
+                    
+                    9.2.14 godbg debug
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.7" data-path="15-tinydbg_core.html">
+            
+                <a href="15-tinydbg_core.html">
+            
+                    
+                    9.2.15 godbg core（文件解析）
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.8" data-path="16-tinydbg_connect.html">
+            
+                <a href="16-tinydbg_connect.html">
+            
+                    
+                    9.2.16 godbg connect
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.9" data-path="17-tinydbg_trace.html">
+            
+                <a href="17-tinydbg_trace.html">
+            
+                    
+                    9.2.17 godbg trace（后端）
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.10" data-path="18-how_evalexpr_works.html">
+            
+                <a href="18-how_evalexpr_works.html">
+            
+                    
+                    9.2.18 evalexpr表达式计算引擎
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.11" data-path="19-how_locspec_works.html">
+            
+                <a href="19-how_locspec_works.html">
+            
+                    
+                    9.2.19 locspec解析与地址转换
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.12" data-path="20-debug_disassemble.html">
+            
+                <a href="20-debug_disassemble.html">
+            
+                    
+                    9.2.20 godbg> disass
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.13" data-path="21-debug_breakpoint_part1.html">
+            
+                <a href="21-debug_breakpoint_part1.html">
+            
+                    
+                    9.2.21 godbg> breakpoint - part1: 断点精细化管理
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.14" data-path="22-debug_breakpoint_part2.html">
+            
+                <a href="22-debug_breakpoint_part2.html">
+            
+                    
+                    9.2.22 godbg> breakpoint - part2: 添加断点+执行到断点
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.15" data-path="23-debug_breakpoint_part3.html">
+            
+                <a href="23-debug_breakpoint_part3.html">
+            
+                    
+                    9.2.23 godbg> breakpoint - part3: 条件断点+执行到断点
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.16" data-path="24-debug_breakpoint_part4.html">
+            
+                <a href="24-debug_breakpoint_part4.html">
+            
+                    
+                    9.2.24 godbg> breakpoint - part4: 其他断点相关命令
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.17" data-path="25-debug_trace.html">
+            
+                <a href="25-debug_trace.html">
+            
+                    
+                    9.2.25 godbg> trace
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.18" data-path="26-debug_watch.html">
+            
+                <a href="26-debug_watch.html">
+            
+                    
+                    9.2.26 godbg> watch
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.19" data-path="32-debug_funcs.html">
+            
+                <a href="32-debug_funcs.html">
+            
+                    
+                    9.2.32 godbg> funcs
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.20" data-path="33-debug_vars.html">
+            
+                <a href="33-debug_vars.html">
+            
+                    
+                    9.2.33 godbg> print（一）变量定位
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.21" data-path="34-debug_bt.html">
+            
+                <a href="34-debug_bt.html">
+            
+                    
+                    9.2.34 godbg> bt
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.22" data-path="35-debug_list.html">
+            
+                <a href="35-debug_list.html">
+            
+                    
+                    9.2.35 godbg> list
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.23" data-path="36-debug_print.html">
+            
+                <a href="36-debug_print.html">
+            
+                    
+                    9.2.36 godbg> print（二）表达式求值
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.24" data-path="37-debug_set.html">
+            
+                <a href="37-debug_set.html">
+            
+                    
+                    9.2.37 godbg> set
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.25" data-path="100-debug_goroutines.html">
+            
+                <a href="100-debug_goroutines.html">
+            
+                    
+                    9.2.38 godbg> goroutines
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.26" data-path="39-debug_stepout.html">
+            
+                <a href="39-debug_stepout.html">
+            
+                    
+                    9.2.39 godbg> stepout
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.27" data-path="100-multi-threads.html">
+            
+                <a href="100-multi-threads.html">
+            
+                    
+                    9.2.40 godbg> goroutine 逻辑切换
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter active" data-level="1.9.2.28" data-path="41-debug_threads.html">
+            
+                <a href="41-debug_threads.html">
+            
+                    
+                    9.2.41 godbg> threads/thread
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.29" data-path="42-debug_call.html">
+            
+                <a href="42-debug_call.html">
+            
+                    
+                    9.2.42 godbg> call
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.30" data-path="43-debug_next.html">
+            
+                <a href="43-debug_next.html">
+            
+                    
+                    9.2.43 godbg> next（源码级）
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.31" data-path="44-debug_step.html">
+            
+                <a href="44-debug_step.html">
+            
+                    
+                    9.2.44 godbg> step（源码级）
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.32" data-path="45-debug_step_instruction.html">
+            
+                <a href="45-debug_step_instruction.html">
+            
+                    
+                    9.2.45 godbg> step-instruction
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.33" data-path="46-debug_next_instruction.html">
+            
+                <a href="46-debug_next_instruction.html">
+            
+                    
+                    9.2.46 godbg> next-instruction
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.34" data-path="47-debug_core_command.html">
+            
+                <a href="47-debug_core_command.html">
+            
+                    
+                    9.2.47 godbg core：命令与只读会话
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.35" data-path="48-debug_args.html">
+            
+                <a href="48-debug_args.html">
+            
+                    
+                    9.2.48 godbg> args
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.36" data-path="49-debug_locals.html">
+            
+                <a href="49-debug_locals.html">
+            
+                    
+                    9.2.49 godbg> locals
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.37" data-path="50-debug_vars.html">
+            
+                <a href="50-debug_vars.html">
+            
+                    
+                    9.2.50 godbg> vars
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.38" data-path="51-debug_whatis.html">
+            
+                <a href="51-debug_whatis.html">
+            
+                    
+                    9.2.51 godbg> whatis
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.39" data-path="52-debug_ptype.html">
+            
+                <a href="52-debug_ptype.html">
+            
+                    
+                    9.2.52 godbg> ptype
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.40" data-path="53-debug_types.html">
+            
+                <a href="53-debug_types.html">
+            
+                    
+                    9.2.53 godbg> types
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.41" data-path="54-debug_frame.html">
+            
+                <a href="54-debug_frame.html">
+            
+                    
+                    9.2.54 godbg> frame
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.42" data-path="55-debug_up.html">
+            
+                <a href="55-debug_up.html">
+            
+                    
+                    9.2.55 godbg> up
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.43" data-path="56-debug_down.html">
+            
+                <a href="56-debug_down.html">
+            
+                    
+                    9.2.56 godbg> down
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.44" data-path="57-debug_deferred.html">
+            
+                <a href="57-debug_deferred.html">
+            
+                    
+                    9.2.57 godbg> deferred
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.45" data-path="58-debug_display.html">
+            
+                <a href="58-debug_display.html">
+            
+                    
+                    9.2.58 godbg> display
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.46" data-path="59-debug_config.html">
+            
+                <a href="59-debug_config.html">
+            
+                    
+                    9.2.59 godbg> config
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.47" data-path="60-debug_dump.html">
+            
+                <a href="60-debug_dump.html">
+            
+                    
+                    9.2.60 godbg> dump
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.48" data-path="61-debug_rebuild.html">
+            
+                <a href="61-debug_rebuild.html">
+            
+                    
+                    9.2.61 godbg> rebuild
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.49" data-path="62-debug_pmem_alias.html">
+            
+                <a href="62-debug_pmem_alias.html">
+            
+                    
+                    9.2.62 godbg> examinemem / x
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.50" data-path="63-debug_regs_alias.html">
+            
+                <a href="63-debug_regs_alias.html">
+            
+                    
+                    9.2.63 godbg> regs
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2.51" data-path="65-summary.html">
+            
+                <a href="65-summary.html">
+            
+                    
+                    9.2.65 9.2 能力收口
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.3" data-path="../3-高级功能扩展/">
+            
+                <a href="../3-高级功能扩展/">
+            
+                    
+                    9.3 高级功能扩展
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.9.3.1" data-path="../3-高级功能扩展/100-howto_integrate_starlark.html">
+            
+                <a href="../3-高级功能扩展/100-howto_integrate_starlark.html">
+            
+                    
+                    9.3.100 集成starlark
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.3.2" data-path="../3-高级功能扩展/101-howto_tracing_via_ebpf.html">
+            
+                <a href="../3-高级功能扩展/101-howto_tracing_via_ebpf.html">
+            
+                    
+                    9.3.101 基于eBPF跟踪
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.3.3" data-path="../3-高级功能扩展/102-howto_syntax_highlight.html">
+            
+                <a href="../3-高级功能扩展/102-howto_syntax_highlight.html">
+            
+                    
+                    9.3.102 实现语法高亮
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.3.4" data-path="../3-高级功能扩展/103-howto_paging_output.html">
+            
+                <a href="../3-高级功能扩展/103-howto_paging_output.html">
+            
+                    
+                    9.3.103 实现分页输出
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.3.5" data-path="../3-高级功能扩展/104-howto_read_separate_dwarfdata.html">
+            
+                <a href="../3-高级功能扩展/104-howto_read_separate_dwarfdata.html">
+            
+                    
+                    9.3.104 读取分离存储的DWARF数据
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.3.6" data-path="../3-高级功能扩展/105-howto_guess_substitutepath.html">
+            
+                <a href="../3-高级功能扩展/105-howto_guess_substitutepath.html">
+            
+                    
+                    9.3.105 自动推测源文件路径映射
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.3.7" data-path="../3-高级功能扩展/106-howto_redirect_target_io.html">
+            
+                <a href="../3-高级功能扩展/106-howto_redirect_target_io.html">
+            
+                    
+                    9.3.106 实现目标进程IO重定向
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.3.8" data-path="../3-高级功能扩展/107-howto_customize_tinydbg.html">
+            
+                <a href="../3-高级功能扩展/107-howto_customize_tinydbg.html">
+            
+                    
+                    9.3.107 支持用户偏好配置
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.3.9" data-path="../3-高级功能扩展/108-howto_accept_multiclient.html">
+            
+                <a href="../3-高级功能扩展/108-howto_accept_multiclient.html">
+            
+                    
+                    9.3.108 支持多客户端调试模式
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.3.10" data-path="../3-高级功能扩展/109-howto_transcript_debugging.html">
+            
+                <a href="../3-高级功能扩展/109-howto_transcript_debugging.html">
+            
+                    
+                    9.3.109 支持调试活动记录本
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.3.11" data-path="../3-高级功能扩展/110-howto_debug_deterministically.html">
+            
+                <a href="../3-高级功能扩展/110-howto_debug_deterministically.html">
+            
+                    
+                    9.3.110 如何实现确定性调试
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.3.12" data-path="../3-高级功能扩展/111-howto_smoke_testing.html">
+            
+                <a href="../3-高级功能扩展/111-howto_smoke_testing.html">
+            
+                    
+                    9.3.111 冒烟测试机制
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.10" data-path="../../10-extras/">
+            
+                <a href="../../10-extras/">
+            
+                    
+                    10 主流调试技术解析
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.10.1" data-path="../../10-extras/1-development-of-debugger.html">
+            
+                <a href="../../10-extras/1-development-of-debugger.html">
+            
+                    
+                    10.1 调试器发展历程
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.10.2" data-path="../../10-extras/2-development-of-logging.html">
+            
+                <a href="../../10-extras/2-development-of-logging.html">
+            
+                    
+                    10.2 日志系统发展历程
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.10.3" data-path="../../10-extras/3-development-of-metrics.html">
+            
+                <a href="../../10-extras/3-development-of-metrics.html">
+            
+                    
+                    10.3 指标系统发展历程
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.10.4" data-path="../../10-extras/4-development-of-tracing.html">
+            
+                <a href="../../10-extras/4-development-of-tracing.html">
+            
+                    
+                    10.4 跟踪系统发展历程
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.10.5" data-path="../../10-extras/5-development-of-bisect.html">
+            
+                <a href="../../10-extras/5-development-of-bisect.html">
+            
+                    
+                    10.5 Bisect发展历程
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.10.6" data-path="../../10-extras/6-development-of-ebpf.html">
+            
+                <a href="../../10-extras/6-development-of-ebpf.html">
+            
+                    
+                    10.6 eBPF发展历程
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.10.7" data-path="../../10-extras/7-development-of-replay.html">
+            
+                <a href="../../10-extras/7-development-of-replay.html">
+            
+                    
+                    10.7 录制重放发展历程
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.10.8" data-path="../../10-extras/8-development-of-debug-dsys.html">
+            
+                <a href="../../10-extras/8-development-of-debug-dsys.html">
+            
+                    
+                    10.8 分布式调试发展历程
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.10.9" data-path="../../10-extras/9-ai-assisted-debugging.html">
+            
+                <a href="../../10-extras/9-ai-assisted-debugging.html">
+            
+                    
+                    10.9 AI助力软件调试
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.10.10" data-path="../../10-extras/10-ai-assisted-reverse-engineering.html">
+            
+                <a href="../../10-extras/10-ai-assisted-reverse-engineering.html">
+            
+                    
+                    10.10 AI助力软件逆向
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.10.11" data-path="../../10-extras/11-how-cobra-parses-dashdash.html">
+            
+                <a href="../../10-extras/11-how-cobra-parses-dashdash.html">
+            
+                    
+                    10.11 命令行参数与选项的分离：cobra 如何解析 --
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.11" data-path="../../11-thanks/">
+            
+                <a href="../../11-thanks/">
+            
+                    
+                    11 致谢
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.12" data-path="../../12-appendix/">
+            
+                <a href="../../12-appendix/">
+            
+                    
+                    12 附录
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.12.1" data-path="../../12-appendix/1-go-programme-start.html">
+            
+                <a href="../../12-appendix/1-go-programme-start.html">
+            
+                    
+                    12.1 go程序启动流程
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.12.2" data-path="../../12-appendix/2-auto-trace-cloned-threads.html">
+            
+                <a href="../../12-appendix/2-auto-trace-cloned-threads.html">
+            
+                    
+                    12.2 自动跟踪新线程
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.12.3" data-path="../../12-appendix/3-git-bisect.html">
+            
+                <a href="../../12-appendix/3-git-bisect.html">
+            
+                    
+                    12.3 git bisect
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.12.4" data-path="../../12-appendix/4-vscode-extension-bisect.html">
+            
+                <a href="../../12-appendix/4-vscode-extension-bisect.html">
+            
+                    
+                    12.4 vscode extension bisect
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.12.5" data-path="../../12-appendix/5-ptrace-attach-race.html">
+            
+                <a href="../../12-appendix/5-ptrace-attach-race.html">
+            
+                    
+                    12.5 ptrace attach的竞态问题
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.12.6" data-path="../../12-appendix/6-go-dwarf-version-matrix.html">
+            
+                <a href="../../12-appendix/6-go-dwarf-version-matrix.html">
+            
+                    
+                    12.6 Go调试信息版本矩阵
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.12.7" data-path="../../12-appendix/7-x86-real-and-protected-mode.html">
+            
+                <a href="../../12-appendix/7-x86-real-and-protected-mode.html">
+            
+                    
+                    12.7 x86 实模式与内存保护模式
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.12.8" data-path="../../12-appendix/8-aslr.html">
+            
+                <a href="../../12-appendix/8-aslr.html">
+            
+                    
+                    12.8 认识ASLR
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.12.9" data-path="../../12-appendix/9-ptrace-attach-after-exec-sigtrap.html">
+            
+                <a href="../../12-appendix/9-ptrace-attach-after-exec-sigtrap.html">
+            
+                    
+                    12.9 案例：Start后立刻Attach先等到SIGTRAP
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.12.10" data-path="../../12-appendix/80-go-tool-compile.html">
+            
+                <a href="../../12-appendix/80-go-tool-compile.html">
+            
+                    
+                    12.10 编译工具链/compile
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.12.11" data-path="../../12-appendix/81-go-tool-asm.html">
+            
+                <a href="../../12-appendix/81-go-tool-asm.html">
+            
+                    
+                    12.11 编译工具链/asm
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.12.12" data-path="../../12-appendix/82-go-tool-link.html">
+            
+                <a href="../../12-appendix/82-go-tool-link.html">
+            
+                    
+                    12.12 编译工具链/link
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.12.13" data-path="../../12-appendix/90-why-buildid-loaded.html">
+            
+                <a href="../../12-appendix/90-why-buildid-loaded.html">
+            
+                    
+                    12.13 More: GNU build-id+gobuildid
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.12.14" data-path="../../12-appendix/91-syntax-and-semantic-analysis.html">
+            
+                <a href="../../12-appendix/91-syntax-and-semantic-analysis.html">
+            
+                    
+                    12.14 More: 语法分析vs语义分析区别
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.12.15" data-path="../../12-appendix/92-why-gdb-uses-symtab.html">
+            
+                <a href="../../12-appendix/92-why-gdb-uses-symtab.html">
+            
+                    
+                    12.15 More: 为什么GDB使用符号表+DWARF
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.12.16" data-path="../../12-appendix/97-debug-info-formats.html">
+            
+                <a href="../../12-appendix/97-debug-info-formats.html">
+            
+                    
+                    12.16 More: 调试信息格式演进：从 stabs 到 DWARF
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.12.17" data-path="../../12-appendix/93-anatomy-of-elf-core-file.html">
+            
+                <a href="../../12-appendix/93-anatomy-of-elf-core-file.html">
+            
+                    
+                    12.17 More: ELF core文件格式剖析
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.12.18" data-path="../../12-appendix/94-why-pie-has-dyn-sections.html">
+            
+                <a href="../../12-appendix/94-why-pie-has-dyn-sections.html">
+            
+                    
+                    12.18 More: PIE可执行文件为什么有.interp/.dynsym/.dynamic
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.12.19" data-path="../../12-appendix/95-why-dlv-reads-tls-symbols-from-symtab.html">
+            
+                <a href="../../12-appendix/95-why-dlv-reads-tls-symbols-from-symtab.html">
+            
+                    
+                    12.19 More: dlv为什么要从.symtab读取TLS符号
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.12.20" data-path="../../12-appendix/96-elf-align-segment-vs-access.html">
+            
+                <a href="../../12-appendix/96-elf-align-segment-vs-access.html">
+            
+                    
+                    12.20 More: ELF的align到底在对齐什么
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+
+    <li class="divider"></li>
+
+    <li>
+        <a href="https://www.gitbook.com" target="blank" class="gitbook-link">
+            Published with GitBook
+        </a>
+    </li>
+</ul>
+
+
+                </nav>
+            
+        
+    </div>
+
+    <div class="book-body">
+        
+            <div class="body-inner">
+                
+                    
+
+<div class="book-header" role="navigation">
+    
+
+    <!-- Title -->
+    <h1>
+        <i class="fa fa-circle-o-notch fa-spin"></i>
+        <a href="../.." >9.2.41 godbg> threads/thread</a>
+    </h1>
+</div>
+
+
+
+
+                    <div class="page-wrapper" tabindex="-1" role="main">
+                        <div class="page-inner">
+                            
+<div id="book-search-results">
+    <div class="search-noresults">
+    
+                                <section class="normal markdown-section">
+                                
+                                <p><style>
+body {
+  counter-reset: h1 112;
+}
+</style></p>
+<h2 id="threads--thread&#xFF1A;&#x7EBF;&#x7A0B;&#x7EA7;&#x8C03;&#x8BD5;">threads / thread&#xFF1A;&#x7EBF;&#x7A0B;&#x7EA7;&#x8C03;&#x8BD5;</h2>
+<p><a href="100-multi-threads.html">9.2.40 goroutine &#x903B;&#x8F91;&#x5207;&#x6362;&#x4E0E;&#x591A;&#x7EBF;&#x7A0B;&#x8C03;&#x8BD5;</a> &#x8BB2;&#x7684;&#x662F;&quot;&#x5F53;&#x524D;&#x7EBF;&#x7A0B;&#x5728;&#x8DD1;&#x54EA;&#x4E2A; goroutine&#x3001;&#x600E;&#x6837;&#x6309; goid &#x9009;&#x4E2D;&#x5B83;&quot;&#x3002;&#x672C;&#x8282;&#x628A;&#x53E6;&#x4E00;&#x534A;&#x8865;&#x4E0A;&#xFF1A;&#x7EBF;&#x7A0B;&#x672C;&#x8EAB;&#x4E5F;&#x5E94;&#x5F53;&#x662F;&#x4E00;&#x4E2A;&#x53EF;&#x4EE5;&#x76F4;&#x63A5;&#x89C2;&#x5BDF;&#x3001;&#x76F4;&#x63A5;&#x9009;&#x4E2D;&#x7684;&#x5BF9;&#x8C61;&#x3002;<code>threads</code> &#x5217;&#x51FA;&#x8C03;&#x8BD5;&#x5668;&#x8DDF;&#x8E2A;&#x5230;&#x7684;&#x5168;&#x90E8; OS &#x7EBF;&#x7A0B;&#x53CA;&#x5404;&#x81EA;&#x7684;&#x505C;&#x6B62;&#x4F4D;&#x7F6E;&#xFF0C;<code>thread &lt;id&gt;</code> &#x628A;&#x540E;&#x7EED;&#x7684;&#x5BC4;&#x5B58;&#x5668;&#x8BFB;&#x53D6;&#x5207;&#x5230;&#x67D0;&#x4E2A;&#x7EBF;&#x7A0B;&#xFF0C;<code>thread -r</code> &#x590D;&#x4F4D;&#x3002;&#x4E24;&#x4E2A;&#x547D;&#x4EE4;&#x4E00;&#x8BFB;&#x4E00;&#x5199;&#xFF0C;&#x5408;&#x8BA1;&#x4E0D;&#x5230; 130 &#x884C;&#xFF0C;&#x4F46;&#x5B83;&#x4EEC;&#x662F;&#x89C2;&#x5BDF; goroutine &#x89C6;&#x89D2;&#x76F2;&#x533A;&#x7684;&#x552F;&#x4E00;&#x5165;&#x53E3;&#x3002;</p>
+<p>&#x7EBF;&#x7A0B;&#x7684;&#x521B;&#x5EFA;&#x3001;&#x6302;&#x8D77;&#x4E0E;&#x6062;&#x590D;&#x5728;&#x6267;&#x884C;&#x63A7;&#x5236;&#x5C42;&#x9762;&#x5DF2;&#x7ECF;&#x7531;&#x7B2C; 6 &#x7AE0; <a href="../../6-develop-inst-debugger/18-multithread/">6.18 &#x8C03;&#x8BD5;&#x591A;&#x7EBF;&#x7A0B;&#x7A0B;&#x5E8F;</a> &#x5B8C;&#x6210;&#xFF08;clone &#x4E8B;&#x4EF6;&#x7684;&#x81EA;&#x52A8;&#x8DDF;&#x8E2A;&#x89C1; <a href="../../12-appendix/2-auto-trace-cloned-threads.html">12.2 &#x81EA;&#x52A8;&#x8DDF;&#x8E2A;&#x65B0;&#x7EBF;&#x7A0B;</a>&#xFF09;&#x3002;&#x672C;&#x8282;&#x4E0D;&#x91CD;&#x590D;&#x90A3;&#x4E9B;&#x673A;&#x5236;&#xFF0C;&#x53EA;&#x8BA8;&#x8BBA;&quot;&#x770B;&#x7EBF;&#x7A0B;&quot;&#x548C;&quot;&#x9009;&#x7EBF;&#x7A0B;&quot;&#x3002;</p>
+<h3 id="&#x5B9E;&#x73B0;&#x76EE;&#x6807;">&#x5B9E;&#x73B0;&#x76EE;&#x6807;</h3>
+<pre><code class="lang-text">godbg&gt; threads
+* Thread 2155525 at 0x4b1b87 main.main &#x2026;/examples/debuggee/vars/main.go:28
+  Thread 2155531 at 0x478097 runtime.usleep &#x2026;/src/runtime/sys_linux_amd64.s:135
+  Thread 2155532 at 0x478663 runtime.futex &#x2026;/src/runtime/sys_linux_amd64.s:558
+  Thread 2155533 at 0x4b1e06 main.spinner &#x2026;/examples/debuggee/vars/main.go:47
+godbg&gt; thread 2155531
+switched to thread 2155531 at 0x478097 runtime.usleep
+godbg&gt; thread -r
+reset to goroutine view
+</code></pre>
+<p><code>threads</code> &#x7684;&#x8F93;&#x51FA;&#x6BCF;&#x884C;&#x662F;&#x4E00;&#x4E2A;&#x7EBF;&#x7A0B;&#xFF1A;<code>Thread &lt;tid&gt; at &lt;pc&gt; &lt;&#x51FD;&#x6570;&gt; &lt;&#x6587;&#x4EF6;&gt;:&lt;&#x884C;&gt;</code>&#xFF0C;&#x884C;&#x9996; <code>*</code> &#x6807;&#x8BB0;<strong>&#x5F53;&#x524D;&#x4E8B;&#x4EF6;&#x7EBF;&#x7A0B;</strong>&#xFF08;&#x6700;&#x8FD1;&#x4E00;&#x6B21;&#x505C;&#x4E0B;&#x6765;&#x3001;&#x5F15;&#x53D1;&#x672C;&#x6B21;&#x505C;&#x6B62;&#x7684;&#x90A3;&#x4E2A;&#x7EBF;&#x7A0B;&#xFF09;&#x3002;&#x5B83;&#x9664;&#x4E86;&#x6309; tid &#x5347;&#x5E8F;&#x6392;&#x5217;&#x4E4B;&#x5916;&#x4E0D;&#x505A;&#x4EFB;&#x4F55;&#x8FC7;&#x6EE4;&#x2014;&#x2014;&#x8FD0;&#x884C;&#x65F6;&#x7EBF;&#x7A0B;&#x3001;&#x7528;&#x6237;&#x7EBF;&#x7A0B;&#x3001;&#x7A7A;&#x95F2;&#x7684; M &#x5168;&#x5728;&#x5217;&#x8868;&#x91CC;&#x3002;</p>
+<p><code>thread</code>&#xFF08;&#x522B;&#x540D; <code>tr</code>&#xFF09;&#x7684;&#x53C2;&#x6570;&#x662F; Linux &#x7684;&#x7EBF;&#x7A0B; id&#xFF08;tid&#xFF09;&#xFF0C;&#x4E0D;&#x662F;&#x5217;&#x8868;&#x5E8F;&#x53F7;&#x3002;&#x4E3B;&#x7EBF;&#x7A0B;&#x7684; tid &#x7B49;&#x4E8E;&#x8FDB;&#x7A0B; pid&#xFF0C;&#x5176;&#x4F59;&#x7EBF;&#x7A0B;&#x7684; tid &#x7531;&#x5185;&#x6838;&#x5206;&#x914D;&#x3001;&#x6BCF;&#x6B21;&#x8FD0;&#x884C;&#x90FD;&#x4E0D;&#x540C;&#xFF0C;&#x6240;&#x4EE5;&#x811A;&#x672C;&#x91CC;&#x4E0D;&#x80FD;&#x5199;&#x6B7B;&#xFF0C;&#x8981;&#x50CF;&#x672C;&#x8282;&#x6D4B;&#x8BD5;&#x90A3;&#x6837;&#x5148; <code>threads</code> &#x518D;&#x53D6;&#x3002;<code>thread</code> &#x6CA1;&#x6709;&#x53C2;&#x6570;&#x8865;&#x5168;&#xFF0C;&#x4E5F;&#x6CA1;&#x6709;&#x6309;&#x540D;&#x5B57;&#x9009;&#x7EBF;&#x7A0B;&#x7684;&#x5199;&#x6CD5;&#x3002;</p>
+<p><code>thread -r</code> &#x590D;&#x4F4D;&#x7EBF;&#x7A0B;&#x9009;&#x62E9;&#xFF1A;&quot;&#x6062;&#x590D; goroutine &#x89C6;&#x89D2;&quot;&#x2014;&#x2014;&#x66F4;&#x51C6;&#x786E;&#x5730;&#x8BF4;&#xFF0C;&#x662F;&#x8BA9;&#x540E;&#x7EED;&#x8BFB;&#x53D6;&#x91CD;&#x65B0;&#x6309; <a href="100-multi-threads.html">9.2.40</a> &#x7684;&#x89C4;&#x5219;&#x8D70;&#xFF1A;<code>selGoroutine</code> &#x8FD8;&#x5728;&#x5C31;&#x7528;&#x5B83;&#xFF0C;&#x6CA1;&#x6709;&#x5C31;&#x56DE;&#x843D;&#x5230;&#x5F53;&#x524D;&#x4E8B;&#x4EF6;&#x7EBF;&#x7A0B;&#x3002;&#x590D;&#x4F4D;&#x672C;&#x8EAB;&#x5E42;&#x7B49;&#xFF0C;&#x6CA1;&#x6709;&#x9009;&#x4E2D;&#x7EBF;&#x7A0B;&#x65F6;&#x6267;&#x884C;&#x4E5F;&#x6253;&#x5370; <code>reset to goroutine view</code>&#x3002;</p>
+<p>&#x9009;&#x4E2D;&#x7EBF;&#x7A0B;&#x6539;&#x53D8;&#x7684;&#x662F;<strong>&#x8BFB;&#x53D6;&#x4E0A;&#x4E0B;&#x6587;</strong>&#xFF1A;<code>bt</code>&#x3001;&#x65E0;&#x53C2; <code>list</code>&#x3001;<code>print</code> &#x6539;&#x7528;&#x8BE5;&#x7EBF;&#x7A0B;&#x7684;&#x5BC4;&#x5B58;&#x5668;&#x4E0E;&#x6808;&#x3002;&#x5B83;&#x4E0D;&#x6539;&#x53D8;&#x6267;&#x884C;&#x63A7;&#x5236;&#x2014;&#x2014;<code>continue</code>/<code>stepout</code> &#x4ECD;&#x6062;&#x590D;&#x5168;&#x90E8;&#x7EBF;&#x7A0B;&#xFF0C;<code>step</code> &#x4ECD;&#x53EA;&#x63A8;&#x8FDB;&#x4E8B;&#x4EF6;&#x7EBF;&#x7A0B;&#xFF0C;&#x4E14;&#x90FD;&#x4EE5;&#x4E8B;&#x4EF6;&#x7EBF;&#x7A0B;&#x4E3A;&#x9ED8;&#x8BA4;&#x5BF9;&#x8C61;&#xFF1B;&#x4E5F;&#x4E0D;&#x6539;&#x53D8; <code>*</code> &#x7684;&#x542B;&#x4E49;&#x3002;&#x8FD9;&#x4E00;&#x70B9;&#x5728;&#x4EE3;&#x7801;&#x5B9E;&#x73B0;&#x91CC;&#x80FD;&#x770B;&#x5230;&#x660E;&#x786E;&#x7684;&#x5206;&#x754C;&#x3002;</p>
+<h3 id="&#x57FA;&#x7840;&#x77E5;&#x8BC6;">&#x57FA;&#x7840;&#x77E5;&#x8BC6;</h3>
+<h4 id="goroutine-&#x89C6;&#x89D2;&#x8865;&#x4E0D;&#x9F50;&#x7684;&#x4E09;&#x7C7B;&#x573A;&#x666F;">goroutine &#x89C6;&#x89D2;&#x8865;&#x4E0D;&#x9F50;&#x7684;&#x4E09;&#x7C7B;&#x573A;&#x666F;</h4>
+<p>goroutine &#x662F; Go &#x7684;&#x5E76;&#x53D1;&#x5355;&#x4F4D;&#xFF0C;&#x4F46;&#x5B83;&#x603B;&#x8981;&#x6302;&#x5728;&#x67D0;&#x4E2A; OS &#x7EBF;&#x7A0B;&#xFF08;M&#xFF09;&#x4E0A;&#x8DD1;&#x3002;<code>goroutines</code> &#x8BFB;&#x7684;&#x662F; <code>runtime.allgs</code>&#xFF0C;&#x5217;&#x51FA;&#x6765;&#x7684;&#x662F; g &#x800C;&#x4E0D;&#x662F;&#x7EBF;&#x7A0B;&#xFF1B;&#x8DD1; g0 &#x7684; M &#x6CA1;&#x6709;&#x5BF9;&#x5E94;&#x7684; g&#xFF0C;&#x56E0;&#x6B64;&#x4E0D;&#x4F1A;&#x51FA;&#x73B0;&#x5728;&#x5217;&#x8868;&#x91CC;&#x3002;&#x4E0B;&#x9762;&#x4E09;&#x7C7B;&#x6D3B;&#x52A8;&#x6CA1;&#x6709;&#x5BF9;&#x5E94;&#x7684; g&#xFF1A;</p>
+<ul>
+<li><strong>sysmon</strong>&#xFF1A;&#x8FD0;&#x884C;&#x65F6;&#x76D1;&#x63A7;&#x7EBF;&#x7A0B;&#x5728;&#x72EC;&#x7ACB;&#x7684; M &#x4E0A;&#x5FAA;&#x73AF;&#xFF0C;&#x8DD1;&#x5728; g0 &#x4E0A;&#xFF0C;<code>allgs</code> &#x91CC;&#x6CA1;&#x6709;&#x5B83;&#x7684;&#x6761;&#x76EE;&#x3002;&#x672C;&#x8282;&#x5B9E;&#x6D4B;&#x7684; 2155531 &#x505C;&#x5728; <code>runtime.usleep</code>&#xFF0C;<code>bt</code> &#x7ED9;&#x51FA; <code>usleep &#x2192; sysmon &#x2192; mstart1 &#x2192; mstart0 &#x2192; mstart &#x2192; clone</code> &#x516D;&#x5E27;&#xFF0C;&#x8FD9;&#x6761;&#x94FE;&#x5728; <code>goroutines</code> &#x5217;&#x8868;&#x91CC;&#x4E00;&#x9879;&#x90FD;&#x627E;&#x4E0D;&#x5230;&#x3002;</li>
+<li><strong>syscall &#x963B;&#x585E;&#x70B9;</strong>&#xFF1A;goroutine &#x8FDB;&#x5165;&#x7CFB;&#x7EDF;&#x8C03;&#x7528;&#x540E;&#x5904;&#x4E8E; <code>_Gsyscall</code>&#xFF0C;&#x5B83;&#x7684;&#x7528;&#x6237;&#x6808;&#x505C;&#x5728; <code>syscall.Syscall</code> &#x4E00;&#x7C7B;&#x5305;&#x88C5;&#x4E0A;&#xFF1B;&#x771F;&#x6B63;&#x5361;&#x4F4F;&#x7684;&#x5730;&#x65B9;&#xFF08;<code>futex</code>&#x3001;<code>epoll_wait</code>&#xFF09;&#x5728;&#x7EBF;&#x7A0B;&#x7684; PC &#x4E0A;&#x3002;&#x60F3;&#x77E5;&#x9053;&quot;&#x5230;&#x5E95;&#x8C01;&#x5835;&#x4F4F;&#x4E86;&quot;&#xFF0C;&#x5F97;&#x770B;&#x7EBF;&#x7A0B;&#x3002;</li>
+<li><strong>cgo &#x8C03;&#x7528;</strong>&#xFF1A;&#x6267;&#x884C;&#x671F;&#x95F4; CPU &#x5728; C &#x6808;&#x4E0A;&#xFF0C;goroutine &#x7684; Go &#x6808;&#x53EA;&#x7559;&#x4E0B;&#x8C03;&#x7528;&#x70B9;&#x3002;&#x7EBF;&#x7A0B;&#x89C6;&#x89D2;&#x81F3;&#x5C11;&#x80FD;&#x770B;&#x5230;&#x7EBF;&#x7A0B;&#x505C;&#x5728;&#x54EA;&#x6761;&#x6307;&#x4EE4;&#xFF1B;C &#x5E27;&#x80FD;&#x5426;&#x7B26;&#x53F7;&#x5316;&#x53D6;&#x51B3;&#x4E8E;&#x4E8C;&#x8FDB;&#x5236;&#x91CC;&#x6709;&#x6CA1;&#x6709;&#x5BF9;&#x5E94;&#x7684;&#x8C03;&#x8BD5;&#x4FE1;&#x606F;&#xFF0C;godbgv2 &#x4E0D;&#x989D;&#x5916;&#x627F;&#x8BFA;&#x3002;</li>
+</ul>
+<p>&#x9664;&#x6B64;&#x4E4B;&#x5916;&#xFF0C;g0/m0 &#x6808;&#x3001;&#x4FE1;&#x53F7;&#x5904;&#x7406;&#x3001;&#x8FD0;&#x884C;&#x65F6;&#x4E3A;&#x65B0; M &#x51C6;&#x5907;&#x7684; <code>mstart</code> &#x4E5F;&#x90FD;&#x5728;&#x7EBF;&#x7A0B;&#x89C6;&#x89D2;&#x4E0B;&#x624D;&#x53EF;&#x89C1;&#x3002;&#x7EBF;&#x7A0B;&#x89C6;&#x89D2;&#x4E0D;&#x662F;&quot;&#x66F4;&#x5E95;&#x5C42;&#x6240;&#x4EE5;&#x66F4;&#x597D;&quot;&#xFF1A;&#x5B83;&#x4E0D;&#x663E;&#x793A; goid&#x3001;&#x4E0D;&#x663E;&#x793A;&#x8C03;&#x5EA6;&#x72B6;&#x6001;&#xFF0C;&#x4E5F;&#x4E0D;&#x80FD;&#x6309; goroutine &#x5207;&#x6362;&#x4E0A;&#x4E0B;&#x6587;&#xFF0C;&#x4E24;&#x8005;&#x662F;&#x4E92;&#x8865;&#x5173;&#x7CFB;&#x3002;</p>
+<h4 id="&#x7EBF;&#x7A0B;&#x8868;&#x4ECE;&#x54EA;&#x91CC;&#x6765;">&#x7EBF;&#x7A0B;&#x8868;&#x4ECE;&#x54EA;&#x91CC;&#x6765;</h4>
+<p>&#x76EE;&#x6807;&#x5C42;&#x7684; <code>DebuggedProcess.Threads</code> &#x662F;&#x4E00;&#x4E2A; <code>map[int]*Thread</code>&#xFF08;<code>pkg/target/process.go:24</code>&#xFF09;&#xFF0C;&#x952E;&#x662F; tid&#xFF0C;&#x503C;&#x8BB0;&#x5F55; tid&#x3001;&#x6240;&#x5C5E;&#x8FDB;&#x7A0B;&#x548C;&#x6700;&#x8FD1;&#x4E00;&#x6B21;&#x505C;&#x6B62;&#x539F;&#x56E0;&#x3002;&#x4F1A;&#x8BDD;&#x5EFA;&#x7ACB;&#x65F6;&#x8868;&#x91CC;&#x53EA;&#x4FDD;&#x8BC1;&#x6709;&#x4E3B;&#x7EBF;&#x7A0B;&#xFF1A;exec &#x8DEF;&#x5F84;&#x7531; <code>PTRACE_O_TRACECLONE</code> &#x628A;&#x540E;&#x7EED; clone &#x51FA;&#x7684;&#x7EBF;&#x7A0B;&#x9010;&#x4E2A;&#x9001;&#x8FDB; <code>addThread</code>&#xFF1B;attach &#x8DEF;&#x5F84;&#x989D;&#x5916;&#x7528; <code>/proc/&lt;pid&gt;/task</code> &#x679A;&#x4E3E;&#x5DF2;&#x6709;&#x7EBF;&#x7A0B;&#xFF08;<code>pkg/target/thread.go</code> &#x7684; <code>updateThreadList</code>&#xFF09;&#xFF0C;&#x4E3B;&#x7EBF;&#x7A0B;&#x4E4B;&#x5916;&#x7684;&#x7EBF;&#x7A0B;&#x5148; <code>PTRACE_ATTACH</code> &#x518D;&#x7B49;&#x5B83;&#x505C;&#x4E0B;&#x3002;&#x4E24;&#x6761;&#x8DEF;&#x6700;&#x7EC8;&#x843D;&#x5230;&#x540C;&#x4E00;&#x4E2A;&#x7EBF;&#x7A0B;&#x8868;&#x3002;</p>
+<p><code>currentThread</code> &#x662F;&#x6700;&#x8FD1;&#x4E00;&#x6B21;&#x505C;&#x6B62;&#x7684;&#x7EBF;&#x7A0B;&#xFF08;<code>process.go:25</code>&#xFF09;&#xFF0C;<code>*</code> &#x5C31;&#x662F;&#x62FF;&#x5B83;&#x6BD4;&#x5BF9;&#x51FA;&#x6765;&#x7684;&#x3002;&#x8C03;&#x8BD5;&#x5668;&#x5904;&#x4E8E; all-stop&#xFF1A;&#x4EFB;&#x4F55;&#x547D;&#x4EE4;&#x6267;&#x884C;&#x65F6;&#x5168;&#x90E8;&#x7EBF;&#x7A0B;&#x90FD;&#x505C;&#x5728;&#x65AD;&#x70B9;&#x6216;&#x4FE1;&#x53F7;&#x5904;&#xFF0C;&#x56E0;&#x6B64;&#x4EFB;&#x610F;&#x7EBF;&#x7A0B;&#x7684;&#x5BC4;&#x5B58;&#x5668;&#x90FD;&#x80FD;&#x5B89;&#x5168;&#x8BFB;&#x53D6;&#x2014;&#x2014;<code>proc.Thread.Registers</code> &#x7684;&#x6CE8;&#x91CA;&#x4E13;&#x95E8;&#x4EA4;&#x4EE3;&#x4E86;&#x8FD9;&#x4E2A;&#x524D;&#x63D0;&#x3002;</p>
+<h4 id="&#x4E24;&#x4E2A;&#x9009;&#x62E9;&#x72B6;&#x6001;&#x4E0E;&#x4F18;&#x5148;&#x7EA7;">&#x4E24;&#x4E2A;&#x9009;&#x62E9;&#x72B6;&#x6001;&#x4E0E;&#x4F18;&#x5148;&#x7EA7;</h4>
+<p><code>Target</code> &#x4E0A;&#x5E76;&#x5B58;&#x4E24;&#x4E2A;&#x9009;&#x62E9;&#x72B6;&#x6001;&#xFF1A;<code>selGoroutine</code>&#xFF08;9.2.40&#xFF09;&#x4E0E; <code>selThread</code>&#xFF08;&#x672C;&#x8282;&#xFF0C;<code>pkg/proc/target.go:18</code>&#x3001;<code>:19</code>&#xFF09;&#x3002;<code>Registers()</code> &#x7684;&#x4F18;&#x5148;&#x7EA7;&#x662F;<strong>&#x7EBF;&#x7A0B; &gt; goroutine &gt; &#x5F53;&#x524D;&#x4E8B;&#x4EF6;&#x7EBF;&#x7A0B;</strong>&#xFF1A;</p>
+<ol>
+<li><code>selThread</code> &#x975E;&#x7A7A;&#xFF1A;&#x76F4;&#x63A5; <code>ReadRegister(selThread.Tid)</code>&#xFF1B;</li>
+<li>&#x5426;&#x5219; <code>selGoroutine</code> &#x975E;&#x7A7A;&#xFF1A;&#x8FD0;&#x884C;&#x4E2D;&#x7684; g &#x7ECF; <code>g.m&#x2192;m.procid</code> &#x627E;&#x7EBF;&#x7A0B;&#x8BFB;&#x771F;&#x5B9E;&#x5BC4;&#x5B58;&#x5668;&#xFF0C;&#x6302;&#x8D77;&#x7684; g &#x7528; <code>g.sched</code> &#x5408;&#x6210;&#xFF1B;</li>
+<li>&#x90FD;&#x6CA1;&#x9009;&#xFF1A;&#x8BFB;&#x5F53;&#x524D;&#x4E8B;&#x4EF6;&#x7EBF;&#x7A0B;&#x3002;</li>
+</ol>
+<p>&#x8FD9;&#x6761;&#x8BED;&#x4E49;&#x4E0E; delve &#x4E00;&#x81F4;&#xFF1A;&#x9009;&#x4E2D;&#x540E;&#x91CD;&#x5B9A;&#x5411;&#x5BC4;&#x5B58;&#x5668;&#x4E0A;&#x4E0B;&#x6587;&#xFF0C;&#x7EBF;&#x7A0B;&#x9009;&#x62E9;&#x4F18;&#x5148;&#x4E8E; goroutine &#x9009;&#x62E9;&#xFF1B;<code>godbgv2/docs/CLEANROOM.md</code> &#x7684;&quot;goroutine/thread &#x903B;&#x8F91;&#x5207;&#x6362;&quot;&#x6761;&#x76EE;&#x5DF2;&#x5F52;&#x56E0;&#x3002;&#x4E24;&#x4E2A;&#x4F7F;&#x7528;&#x4E0A;&#x7684;&#x5751;&#x968F;&#x4E4B;&#x800C;&#x6765;&#xFF1A;&#x5148; <code>thread &lt;tid&gt;</code> &#x518D; <code>goroutine &lt;id&gt;</code>&#xFF0C;<code>bt</code> &#x4ECD;&#x8D70;&#x7EBF;&#x7A0B;&#xFF08;<code>SelectGoroutine</code> &#x4E0D;&#x6E05; <code>selThread</code>&#xFF09;&#xFF1B;&#x800C; <code>thread -r</code> &#x4E4B;&#x540E; <code>selGoroutine</code> &#x8FD8;&#x5728;&#xFF0C;&#x89C6;&#x89D2;&#x56DE;&#x5230;&#x5148;&#x524D;&#x9009;&#x4E2D;&#x7684; g&#xFF0C;&#x800C;&#x4E0D;&#x662F;&#x4E8B;&#x4EF6;&#x7EBF;&#x7A0B;&#x3002;</p>
+<p>&#x8FD8;&#x6709;&#x4E00;&#x4E2A;&#x53EF;&#x89C1;&#x6027;&#x7F3A;&#x53E3;&#xFF1A;<code>*</code> &#x6807;&#x7684;&#x662F;&#x4E8B;&#x4EF6;&#x7EBF;&#x7A0B;&#xFF0C;&#x4E0D;&#x662F;&#x9009;&#x4E2D;&#x7684;&#x7EBF;&#x7A0B;&#x3002;&#x9009;&#x4E2D; 2155531 &#x4E4B;&#x540E;&#x518D;&#x6B21; <code>threads</code>&#xFF0C;<code>*</code> &#x4ECD;&#x5728; 2155525&#xFF0C;&#x5217;&#x8868;&#x91CC;&#x6CA1;&#x6709;&#x4EFB;&#x4F55;&quot;&#x5F53;&#x524D;&#x9009;&#x4E2D;&quot;&#x7684;&#x6807;&#x8BB0;&#x3002;</p>
+<h3 id="&#x4EE3;&#x7801;&#x5B9E;&#x73B0;">&#x4EE3;&#x7801;&#x5B9E;&#x73B0;</h3>
+<pre><code class="lang-text">godbg&gt; threads
+ &#x2514;&#x2500; cmd/debug/threads.go:31                             &#x547D;&#x4EE4;&#x5C42;&#xFF1A;&#x904D;&#x5386; Client.Threads()
+     &#x2514;&#x2500; pkg/service/api/client.go:51 &#x2192; pkg/service/debugger/debugger.go:611   &#x5951;&#x7EA6; &#x2192; &#x95E8;&#x9762;
+         &#x2514;&#x2500; pkg/proc/threads.go:32                        Target.Threads&#xFF1A;&#x6309; tid &#x5347;&#x5E8F;
+             &#x2514;&#x2500; pkg/proc/threads.go:27                    Thread.Registers&#xFF1A;ReadRegister
+
+godbg&gt; thread &lt;id&gt;
+ &#x2514;&#x2500; cmd/debug/thread.go:38                               &#x547D;&#x4EE4;&#x5C42;&#xFF1A;Client.SwitchThread
+     &#x2514;&#x2500; pkg/service/api/client.go:55 &#x2192; pkg/service/debugger/debugger.go:645   &#x5951;&#x7EA6; &#x2192; &#x95E8;&#x9762;
+         &#x2514;&#x2500; pkg/proc/threads.go:55                        SelectThread&#xFF1A;&#x6821;&#x9A8C; tid &#x540E;&#x5199; selThread
+
+godbg&gt; thread -r
+ &#x2514;&#x2500; cmd/debug/thread.go:39                               Client.SwitchThread(-1)
+     &#x2514;&#x2500; pkg/service/debugger/debugger.go:649              tid&lt;0&#xFF1A;ResetThread
+         &#x2514;&#x2500; pkg/proc/threads.go:65                        selThread = nil
+</code></pre>
+<h4 id="&#x547D;&#x4EE4;&#x5C42;">&#x547D;&#x4EE4;&#x5C42;</h4>
+<p><code>threads</code> &#x53EA;&#x505A;&#x683C;&#x5F0F;&#x5316;&#xFF08;<code>cmd/debug/threads.go:31</code>&#xFF0C;&#x7701;&#x7565;&#x9519;&#x8BEF;&#x5904;&#x7406;&#xFF09;&#xFF1A;</p>
+<pre><code class="lang-go">ths, err := Client.Threads()
+<span class="hljs-keyword">for</span> _, th := <span class="hljs-keyword">range</span> ths {
+    marker := <span class="hljs-string">&quot; &quot;</span>
+    <span class="hljs-keyword">if</span> th.Current {
+        marker = <span class="hljs-string">&quot;*&quot;</span>
+    }
+    <span class="hljs-keyword">if</span> th.Function != <span class="hljs-string">&quot;&quot;</span> {
+        fmt.Printf(<span class="hljs-string">&quot;%s Thread %d at %#x %s %s:%d\n&quot;</span>,
+            marker, th.Tid, th.PC, th.Function, th.File, th.Line)
+    } <span class="hljs-keyword">else</span> {
+        fmt.Printf(<span class="hljs-string">&quot;%s Thread %d at %#x\n&quot;</span>, marker, th.Tid, th.PC)
+    }
+}
+</code></pre>
+<p>&#x51FD;&#x6570;&#x540D;&#x6216;&#x6E90;&#x7801;&#x4F4D;&#x7F6E;&#x89E3;&#x6790;&#x5931;&#x8D25;&#x65F6;&#x9000;&#x5316;&#x6210;&#x53EA;&#x6253; tid &#x548C; PC&#xFF0C;&#x4E0D;&#x4F1A;&#x56E0;&#x4E3A;&#x4E00;&#x4E2A;&#x7EBF;&#x7A0B;&#x67E5;&#x4E0D;&#x5230;&#x7B26;&#x53F7;&#x5C31;&#x4E22;&#x6389;&#x6574;&#x5F20;&#x8868;&#x3002;<code>Aliases: []string{&quot;threads&quot;}</code> &#x662F;&#x81EA;&#x522B;&#x540D;&#xFF0C;&#x6CA1;&#x6709;&#x5B9E;&#x9645;&#x4F5C;&#x7528;&#xFF08;&#x5DF2;&#x77E5;&#x95EE;&#x9898;&#xFF0C;&#x89C1;&#x540E;&#x6587;&#xFF09;&#x3002;</p>
+<p><code>thread</code> &#x624B;&#x52A8;&#x89E3;&#x6790;&#x53C2;&#x6570;&#xFF08;<code>cmd/debug/thread.go:34</code> &#x8D77;&#xFF0C;&#x7701;&#x7565;&#x9519;&#x8BEF;&#x5904;&#x7406;&#xFF09;&#xFF1A;</p>
+<pre><code class="lang-go"><span class="hljs-comment">// -r &#x662F;&#x590D;&#x4F4D;&#x5B50;&#x547D;&#x4EE4;&#x5F62;&#x6001;&#x800C;&#x975E; flag&#xFF0C;&#x6545; DisableFlagParsing</span>
+<span class="hljs-keyword">if</span> <span class="hljs-built_in">len</span>(args) == <span class="hljs-number">1</span> &amp;&amp; args[<span class="hljs-number">0</span>] == <span class="hljs-string">&quot;-r&quot;</span> {
+    <span class="hljs-keyword">if</span> _, err := Client.SwitchThread(<span class="hljs-number">-1</span>); err != <span class="hljs-literal">nil</span> {
+        <span class="hljs-keyword">return</span> err
+    }
+    fmt.Println(<span class="hljs-string">&quot;reset to goroutine view&quot;</span>)
+    <span class="hljs-keyword">return</span> <span class="hljs-literal">nil</span>
+}
+<span class="hljs-keyword">if</span> <span class="hljs-built_in">len</span>(args) != <span class="hljs-number">1</span> {
+    <span class="hljs-keyword">return</span> fmt.Errorf(<span class="hljs-string">&quot;usage: thread &lt;id&gt; | thread -r&quot;</span>)
+}
+tid, err := strconv.Atoi(args[<span class="hljs-number">0</span>])
+<span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> {
+    <span class="hljs-keyword">return</span> fmt.Errorf(<span class="hljs-string">&quot;invalid thread id %q&quot;</span>, args[<span class="hljs-number">0</span>])
+}
+th, err := Client.SwitchThread(tid)
+<span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> {
+    <span class="hljs-keyword">return</span> err
+}
+fmt.Printf(<span class="hljs-string">&quot;switched to thread %d at %#x %s\n&quot;</span>, th.Tid, th.PC, th.Function)
+</code></pre>
+<p><code>DisableFlagParsing: true</code> &#x662F;&#x4E3A;&#x4E86;&#x8BA9; <code>-r</code> &#x4F5C;&#x4E3A;&#x666E;&#x901A;&#x53C2;&#x6570;&#x4F20;&#x8FDB;&#x6765;&#xFF0C;&#x800C;&#x4E0D;&#x662F;&#x88AB; pflag &#x5F53;&#x6210;&#x672A;&#x77E5; flag&#x3002;&#x4EE3;&#x4EF7;&#x662F; <code>thread -h</code> &#x4E5F;&#x4F1A;&#x8D70; <code>Atoi(&quot;-h&quot;)</code> &#x62A5;&#x9519;&#xFF0C;&#x67E5;&#x5E2E;&#x52A9;&#x8981;&#x7528; <code>help thread</code>&#x3002;</p>
+<h4 id="api-&#x5951;&#x7EA6;&#x4E0E;-debugger-&#x95E8;&#x9762;">api &#x5951;&#x7EA6;&#x4E0E; debugger &#x95E8;&#x9762;</h4>
+<p>&#x5951;&#x7EA6;&#x5728; <code>pkg/service/api/client.go:50</code>&#xFF1A;</p>
+<pre><code class="lang-go"><span class="hljs-comment">// Threads &#x8FD4;&#x56DE;&#x8DDF;&#x8E2A;&#x5230;&#x7684;&#x5168;&#x90E8;&#x7EBF;&#x7A0B;&#xFF08;tid&#x3001;&#x505C;&#x6B62;&#x4F4D;&#x7F6E;&#xFF09;&#xFF08;ch9.2.41&#xFF09;</span>
+Threads() ([]Thread, error)
+<span class="hljs-comment">// SwitchThread &#x5207;&#x6362;&#x8C03;&#x8BD5;&#x4E0A;&#x4E0B;&#x6587;&#x5230;&#x7EBF;&#x7A0B; tid&#xFF08;ch9.2.41&#xFF09;&#xFF1B;tid&lt;0 &#x590D;&#x4F4D;</span>
+SwitchThread(tid <span class="hljs-keyword">int</span>) (*Thread, error)
+</code></pre>
+<p>&#x590D;&#x4F4D;&#x6CA1;&#x6709;&#x5355;&#x72EC;&#x7684;&#x65B9;&#x6CD5;&#xFF0C;&#x7528; <code>tid &lt; 0</code> &#x7F16;&#x7801;&#xFF0C;&#x56E0;&#x4E3A;&#x547D;&#x4EE4;&#x884C;&#x53EA;&#x6709;&#x4E00;&#x4E2A; <code>thread</code> &#x547D;&#x4EE4;&#x3001;<code>-r</code> &#x662F;&#x5B83;&#x7684;&#x53C2;&#x6570;&#x5F62;&#x6001;&#xFF1B;&#x5230; RPC &#x5C42;&#x5219;&#x53D8;&#x6210; <code>Debugger.SwitchThread</code> &#x6D88;&#x606F;&#x91CC;&#x7684; <code>Tid: -1</code>&#xFF08;<code>pkg/service/rpc2/server.go:279</code>&#xFF09;&#x3002;&#x8FD4;&#x56DE;&#x7C7B;&#x578B; <code>api.Thread</code> &#x6709; <code>Tid/PC/Function/File/Line/Current</code> &#x516D;&#x4E2A;&#x5B57;&#x6BB5;&#xFF08;<code>pkg/service/api/types.go</code> &#x7684; <code>Thread</code>&#xFF09;&#x3002;</p>
+<p>&#x95E8;&#x9762; <code>Debugger.Threads</code>&#xFF08;<code>debugger.go:611</code>&#xFF09;&#x5148;&#x53D6; <code>CurrentThread</code> &#x4F5C;&#x4E3A;&#x57FA;&#x51C6;&#xFF0C;&#x518D;&#x9010;&#x4E2A;&#x8BFB;&#x5BC4;&#x5B58;&#x5668;&#xFF1A;<code>PC</code> &#x53D6; <code>regs.Rip</code>&#xFF0C;<code>Function</code> &#x7528; <code>FuncForPC(regs.Rip)</code> &#x53CD;&#x67E5;&#xFF0C;<code>File/Line</code> &#x7528; <code>PCToLine(regs.Rip)</code> &#x89E3;&#x6790;&#xFF0C;<code>Current</code> &#x7531; <code>th.Tid == cur.Tid</code> &#x5F97;&#x51FA;&#x3002;&#x6CE8;&#x610F;&#x5217;&#x8868;&#x91CC;&#x7684; PC &#x662F;<strong>&#x771F;&#x5B9E; RIP</strong>&#xFF1A;&#x65AD;&#x70B9;&#x547D;&#x4E2D;&#x65F6;&#x5B83;&#x662F;&#x65AD;&#x70B9;&#x5730;&#x5740; + 1&#xFF08;&#x672C;&#x4F8B; 0x4b1b87&#xFF09;&#xFF0C;&#x4E0D;&#x662F;&#x65AD;&#x70B9;&#x5730;&#x5740; 0x4b1b86&#xFF1B;<code>PCToLine</code> &#x5BF9; +1 &#x7684; PC &#x4ECD;&#x80FD;&#x843D;&#x56DE;&#x540C;&#x4E00;&#x884C;&#x3002;</p>
+<p><code>SwitchThread</code>&#xFF08;<code>debugger.go:645</code>&#xFF09;&#x5206;&#x4E24;&#x6BB5;&#xFF1A;<code>tid &lt; 0</code> &#x8C03; <code>ResetThread()</code> &#x5E76;&#x8FD4;&#x56DE; <code>nil</code>&#xFF1B;&#x5426;&#x5219;&#x5148; <code>SelectThread(tid)</code> &#x628A;&#x9009;&#x62E9;&#x5199;&#x8FDB; proc &#x5C42;&#xFF0C;&#x518D;&#x4ECE;&#x7EBF;&#x7A0B;&#x8868;&#x91CC;&#x627E;&#x5230;&#x8BE5; tid&#x3001;&#x8BFB;&#x5BC4;&#x5B58;&#x5668;&#x3001;&#x7EC4;&#x88C5; <code>api.Thread</code> &#x8FD4;&#x56DE;&#x3002;&#x82E5; <code>SelectThread</code> &#x6821;&#x9A8C;&#x5931;&#x8D25;&#xFF0C;&#x8FD4;&#x56DE; <code>thread &lt;tid&gt; not found</code>&#xFF1B;&#x82E5;&#x9009;&#x62E9;&#x5DF2;&#x5199;&#x5165;&#x4F46;&#x8BFB;&#x5BC4;&#x5B58;&#x5668;&#x5931;&#x8D25;&#xFF0C;&#x547D;&#x4EE4;&#x62A5;&#x9519;&#x800C;&#x9009;&#x62E9;&#x72B6;&#x6001;&#x4FDD;&#x7559;&#x2014;&#x2014;&#x8FD9;&#x662F;&#x4E00;&#x4E2A;&#x5C0F;&#x7684;&#x4E0D;&#x4E00;&#x81F4;&#xFF0C;&#x6B63;&#x5E38; all-stop &#x4E0B;&#x4E0D;&#x4F1A;&#x9047;&#x5230;&#x3002;</p>
+<p>&#x4F20;&#x8F93;&#x5C42;&#x4E0D;&#x7279;&#x6B8A;&#xFF1A;&#x672C;&#x5730;&#x4F1A;&#x8BDD;&#x4E5F;&#x8D70;&#x8FDB;&#x7A0B;&#x5185; RPC&#xFF08;9.2.16&#xFF09;&#xFF0C;&#x6240;&#x4EE5; <code>threads</code>/<code>thread</code> &#x548C;&#x522B;&#x7684;&#x547D;&#x4EE4;&#x4E00;&#x6837;&#x7ECF;&#x8FC7; <code>Debugger.Threads</code>/<code>Debugger.SwitchThread</code> &#x4E24;&#x4E2A; RPC &#x65B9;&#x6CD5;&#xFF0C;&#x800C;&#x4E0D;&#x662F;&#x547D;&#x4EE4;&#x5C42;&#x76F4;&#x63A5;&#x6478; proc &#x5C42;&#x3002;</p>
+<h4 id="proc-&#x5C42;&#xFF1A;&#x7EBF;&#x7A0B;&#x89C6;&#x56FE;&#x4E0E;&#x9009;&#x62E9;">proc &#x5C42;&#xFF1A;&#x7EBF;&#x7A0B;&#x89C6;&#x56FE;&#x4E0E;&#x9009;&#x62E9;</h4>
+<p>&#x7B26;&#x53F7;&#x5C42;&#x7684; <code>Thread</code> &#x53EA;&#x6709;&#x4E24;&#x4E2A;&#x5B57;&#x6BB5;&#xFF08;<code>pkg/proc/threads.go:18</code>&#xFF09;&#xFF1A;tid &#x548C;&#x6307;&#x5411;&#x76EE;&#x6807;&#x5C42; <code>DebuggedProcess</code> &#x7684;&#x6307;&#x9488;&#x3002;<code>Registers()</code> &#x8F6C;&#x624B;&#x8C03;&#x7528; <code>dbp.ReadRegister(tid)</code>&#xFF0C;&#x4E0D;&#x7F13;&#x5B58;&#x3002;<code>Target.Threads()</code> &#x4ECE;&#x76EE;&#x6807;&#x5C42;&#x7684; map &#x91CC;&#x53D6;&#x51FA;&#x5168;&#x90E8; tid&#xFF0C;&#x6392;&#x5E8F;&#x540E;&#x5305;&#x6210; <code>[]*Thread</code>&#xFF08;<code>threads.go:32</code>&#xFF09;&#xFF1B;<code>CurrentThread()</code> &#x53D6; <code>CurrentThreadTid()</code> &#x5305;&#x4E00;&#x4E2A; <code>Thread</code>&#xFF08;<code>:42</code>&#xFF09;&#xFF1B;<code>SelectThread</code> &#x5148;&#x67E5; <code>t.dbp.Threads[tid]</code> &#x662F;&#x5426;&#x5B58;&#x5728;&#xFF0C;&#x5B58;&#x5728;&#x624D;&#x5199; <code>selThread</code>&#xFF08;<code>:55</code>&#xFF09;&#xFF1B;<code>ResetThread</code> &#x53EA;&#x505A; <code>selThread = nil</code>&#xFF08;<code>:65</code>&#xFF09;&#x3002;</p>
+<p><code>Target.Registers()</code> &#x91CC;&#x65B0;&#x589E;&#x7684;&#x53EA;&#x6709;&#x6700;&#x524D;&#x9762;&#x4E09;&#x884C;&#xFF08;<code>pkg/proc/goroutines.go:300</code>&#xFF09;&#xFF1A;</p>
+<pre><code class="lang-go"><span class="hljs-keyword">func</span> (t *Target) Registers() (*syscall.PtraceRegs, error) {
+    <span class="hljs-keyword">if</span> t.selThread != <span class="hljs-literal">nil</span> {
+        <span class="hljs-keyword">return</span> t.dbp.ReadRegister(t.selThread.Tid)
+    }
+    <span class="hljs-comment">// &#x5176;&#x6B21;&#x662F; selGoroutine&#xFF08;9.2.40&#xFF09;&#xFF0C;&#x6700;&#x540E;&#x56DE;&#x843D;&#x5230;&#x4E8B;&#x4EF6;&#x7EBF;&#x7A0B;</span>
+</code></pre>
+<h4 id="&#x9009;&#x62E9;&#x72B6;&#x6001;&#x5F71;&#x54CD;&#x8C01;">&#x9009;&#x62E9;&#x72B6;&#x6001;&#x5F71;&#x54CD;&#x8C01;</h4>
+<p>&#x8D70; <code>Registers()</code> &#x7684;&#x547D;&#x4EE4;&#x90FD;&#x8DDF;&#x7740;&#x7EBF;&#x7A0B;&#x9009;&#x62E9;&#x8D70;&#xFF1A;<code>Backtrace</code> &#x7528;&#x5B83;&#x53D6;&#x8D77;&#x59CB; PC/RSP&#xFF08;<code>pkg/proc/backtrace.go:35</code>&#xFF09;&#xFF0C;&#x53D8;&#x91CF;&#x6C42;&#x503C;&#x7684; <code>EvalVariableAddr</code> &#x7528;&#x5B83;&#x5B9A;&#x4F4D;&#x5C40;&#x90E8;&#x53D8;&#x91CF;&#xFF08;<code>pkg/proc/variables.go:75</code>&#xFF09;&#xFF0C;<code>list</code> &#x65E0;&#x53C2;&#x65F6;&#x4E5F;&#x7528;&#x5B83;&#xFF08;<code>debugger.ListSource</code>&#xFF09;&#x3002;&#x4E0D;&#x8D70;&#x5B83;&#x7684;&#x662F;&#x4E24;&#x7C7B;&#xFF1A;<code>pregs</code> &#x56FA;&#x5B9A;&#x8BFB; <code>CurrentThread()</code> &#x518D; <code>ReadRegs(tid)</code>&#xFF08;<code>cmd/debug/pregs.go:20</code>&#xFF09;&#xFF0C;<code>step</code>/<code>continue</code> &#x7B49;&#x6267;&#x884C;&#x63A7;&#x5236;&#x4E5F;&#x6309;&#x4E8B;&#x4EF6;&#x7EBF;&#x7A0B;&#x7684; tid &#x64CD;&#x4F5C;&#x3002;&#x6240;&#x4EE5;&quot;&#x9009;&#x7EBF;&#x7A0B;&quot;&#x53EA;&#x6362;&#x89C2;&#x5BDF;&#x89C6;&#x89D2;&#xFF0C;&#x4E0D;&#x6362;&#x9A71;&#x52A8;&#x5BF9;&#x8C61;&#x2014;&#x2014;&#x8FD9;&#x4E0E; 9.2.40 &#x5BF9; goroutine &#x9009;&#x62E9;&#x7684;&#x5B9A;&#x6027;&#x662F;&#x540C;&#x4E00;&#x53E5;&#x8BDD;&#x3002;</p>
+<h3 id="&#x6267;&#x884C;&#x6D4B;&#x8BD5;">&#x6267;&#x884C;&#x6D4B;&#x8BD5;</h3>
+<p>&#x6D4B;&#x8BD5;&#x5BF9;&#x8C61;&#x662F; <code>_fixtures/vars</code>&#xFF0C;&#x65AD;&#x5728; <code>main.go:28</code>&#x3002;&#x542F;&#x52A8;&#x3001;&#x65AD;&#x70B9;&#x547D;&#x4E2D;&#x4E0E; continue &#x7684;&#x56DE;&#x663E;&#x4E0E;&#x524D;&#x51E0;&#x8282;&#x76F8;&#x540C;&#xFF0C;&#x4E0B;&#x9762;&#x4ECE; <code>threads</code> &#x5F00;&#x59CB;&#xFF1B;&#x6E90;&#x7801;&#x4E0E;&#x6A21;&#x5757;&#x8DEF;&#x5F84;&#x524D;&#x7F00;&#x7EDF;&#x4E00;&#x7528; <code>&#x2026;/</code> &#x4EE3;&#x66FF;&#xFF1A;</p>
+<pre><code class="lang-bash">godbg&gt; threads
+* Thread 2155525 at 0x4b1b87 main.main &#x2026;/examples/debuggee/vars/main.go:28
+  Thread 2155531 at 0x478097 runtime.usleep &#x2026;/src/runtime/sys_linux_amd64.s:135
+  Thread 2155532 at 0x478663 runtime.futex &#x2026;/src/runtime/sys_linux_amd64.s:558
+  Thread 2155533 at 0x4b1e06 main.spinner &#x2026;/examples/debuggee/vars/main.go:47
+godbg&gt; thread 2155531
+switched to thread 2155531 at 0x478097 runtime.usleep
+godbg&gt; bt
+0: runtime.usleep() &#x2026;/src/runtime/sys_linux_amd64.s:135 (pc: 0x478097)
+1: runtime.sysmon() &#x2026;/src/runtime/proc.go:6168 (pc: 0x44c0b7)
+2: runtime.mstart1() &#x2026;/src/runtime/proc.go:1887 (pc: 0x443bcd)
+3: runtime.mstart0() &#x2026;/src/runtime/proc.go:1843 (pc: 0x443b05)
+4: runtime.mstart() &#x2026;/src/runtime/asm_amd64.s:396 (pc: 0x474965)
+5: runtime.clone() &#x2026;/src/runtime/sys_linux_amd64.s:621 (pc: 0x47870f)
+backtrace: 6 frame(s)
+</code></pre>
+<p>&#x8FD9;&#x56DB;&#x884C; <code>threads</code> &#x6B63;&#x597D;&#x8986;&#x76D6;&#x4E09;&#x7C7B;&#x89D2;&#x8272;&#xFF1A;2155525 &#x662F;&#x4E8B;&#x4EF6;&#x7EBF;&#x7A0B;&#xFF08;&#x4E3B;&#x7EBF;&#x7A0B;&#xFF0C;&#x505C;&#x5728;&#x65AD;&#x70B9;&#xFF09;&#xFF0C;2155533 &#x8DD1;&#x7740;&#x7528;&#x6237; goroutine <code>main.spinner</code>&#xFF0C;2155531/2155532 &#x662F;&#x8FD0;&#x884C;&#x65F6;&#x7EBF;&#x7A0B;&#xFF08;sysmon &#x4E0E;&#x7A7A;&#x95F2; M&#xFF09;&#x3002;&#x9009;&#x4E2D; 2155531 &#x540E; <code>bt</code> &#x7ED9;&#x51FA;&#x5B8C;&#x6574;&#x7684; sysmon &#x8C03;&#x7528;&#x94FE;&#x2014;&#x2014;<code>goroutines</code> &#x91CC;&#x6CA1;&#x6709;&#x8FD9;&#x4E2A;&quot;goroutine&quot;&#xFF0C;&#x56E0;&#x4E3A;&#x5B83;&#x8DD1;&#x5728; g0 &#x4E0A;&#x3002;&#x8FD9;&#x5C31;&#x662F;&#x7EBF;&#x7A0B;&#x89C6;&#x89D2;&#x7684;&#x7B2C;&#x4E00;&#x4E2A;&#x7528;&#x9014;&#x3002;</p>
+<p>&#x7B2C;&#x4E8C;&#x4E2A;&#x7528;&#x9014;&#x662F;&#x901A;&#x8FC7;&#x9009;&#x62E9;&#x9A8C;&#x8BC1;&#x4F18;&#x5148;&#x7EA7;&#x3002;&#x5148;&#x5728; goroutine &#x89C6;&#x89D2;&#x9009;&#x4E2D;&#x6302;&#x8D77;&#x7684; 2 &#x53F7;&#xFF0C;&#x518D;&#x5207;&#x5230;&#x4E3B;&#x7EBF;&#x7A0B;&#xFF0C;&#x518D;&#x590D;&#x4F4D;&#xFF1A;</p>
+<pre><code class="lang-bash">godbg&gt; goroutine 2
+switched to goroutine 2 [_Gwaiting] runtime.forcegchelper()
+godbg&gt; bt
+0: runtime.gopark() &#x2026;/src/runtime/proc.go:436 (pc: 0x470b11)
+1: runtime.goparkunlock() &#x2026;/src/runtime/proc.go:442 (pc: 0x440c85)
+&#x2026;
+backtrace: 4 frame(s)
+godbg&gt; thread 2155525
+switched to thread 2155525 at 0x4b1b87 main.main
+godbg&gt; bt
+0: main.main() &#x2026;/examples/debuggee/vars/main.go:28 (pc: 0x4b1b87)
+1: runtime.main() &#x2026;/src/runtime/proc.go:293 (pc: 0x440827)
+&#x2026;
+backtrace: 3 frame(s)
+godbg&gt; thread -r
+reset to goroutine view
+godbg&gt; bt
+0: runtime.gopark() &#x2026;/src/runtime/proc.go:436 (pc: 0x470b11)
+&#x2026;
+backtrace: 4 frame(s)
+</code></pre>
+<p><code>goroutine 2</code> &#x4E4B;&#x540E; <code>bt</code> &#x8D70;&#x7684;&#x662F; <code>g.sched</code> &#x5408;&#x6210;&#x7684;&#x6808;&#xFF08;<code>gopark</code> &#x6536;&#x5C3E;&#xFF09;&#xFF1B;<code>thread 2155525</code> &#x4E4B;&#x540E;&#x5373;&#x4F7F; goroutine &#x9009;&#x4E2D;&#x6001;&#x8FD8;&#x5728;&#xFF0C;<code>bt</code> &#x4E5F;&#x5207;&#x5230;&#x4E3B;&#x7EBF;&#x7A0B;&#x7684;&#x771F;&#x5B9E;&#x5BC4;&#x5B58;&#x5668;&#x2014;&#x2014;&#x7EBF;&#x7A0B;&#x4F18;&#x5148;&#xFF1B;<code>thread -r</code> &#x6E05;&#x6389; <code>selThread</code>&#xFF0C;<code>bt</code> &#x53C8;&#x56DE;&#x5230; 2 &#x53F7; goroutine&#xFF0C;&#x8BF4;&#x660E; <code>selGoroutine</code> &#x786E;&#x5B9E;&#x88AB;&#x4FDD;&#x7559;&#x4E86;&#x3002;&#x4E09;&#x6B21; <code>bt</code> &#x7684; frame 0 &#x5206;&#x522B;&#x662F;&#x4E09;&#x4E2A;&#x4E0D;&#x540C;&#x7684;&#x4E0A;&#x4E0B;&#x6587;&#xFF0C;&#x8FD9;&#x662F;&#x9009;&#x62E9;&#x8BED;&#x4E49;&#x6700;&#x76F4;&#x63A5;&#x7684;&#x8BC1;&#x636E;&#x3002;</p>
+<p>&#x590D;&#x4F4D;&#x540E;&#x518D;&#x770B;&#x4E00;&#x6B21;&#x5217;&#x8868;&#xFF0C;<code>*</code> &#x4ECD;&#x7136;&#x53EA;&#x6807;&#x4E8B;&#x4EF6;&#x7EBF;&#x7A0B;&#xFF08;<code>* Thread 2155525 at 0x4b1b87 main.main &#x2026;</code>&#xFF09;&#xFF0C;&#x9009;&#x4E2D;&#x6001;&#x5728; <code>threads</code> &#x91CC;&#x6CA1;&#x6709;&#x53EF;&#x89C1;&#x6807;&#x8BB0;&#x3002;</p>
+<p><code>pregs</code> &#x4E5F;&#x4E0D;&#x8DDF;&#x968F;&#x9009;&#x62E9;&#xFF1A;&#x9009;&#x4E2D; 2155531 &#x540E;&#x5B83;&#x7684; <code>Rip</code> &#x4ECD;&#x662F; <code>0x4b1b87</code>&#xFF08;&#x4E8B;&#x4EF6;&#x7EBF;&#x7A0B;&#xFF09;&#xFF0C;&#x800C; <code>bt</code> &#x7684; frame 0 &#x662F; <code>0x478097</code>&#x3002;&#x8FD9;&#x4E0D;&#x662F;&#x672C;&#x8282;&#x5F15;&#x5165;&#x7684;&#x89C4;&#x5219;&#xFF0C;&#x800C;&#x662F; <code>pregs</code> &#x8D70; <code>CurrentThread + ReadRegs</code> &#x7684;&#x65E2;&#x6709;&#x5B9E;&#x73B0;&#xFF0C;&#x8BFB;&#x4EE3;&#x7801;&#x65F6;&#x522B;&#x628A;&#x4E24;&#x8005;&#x6DF7;&#x4E3A;&#x4E00;&#x8C08;&#x3002;</p>
+<p>&#x6700;&#x540E;&#x662F;&#x9519;&#x8BEF;&#x5206;&#x652F;&#xFF1A;</p>
+<pre><code class="lang-bash">godbg&gt; thread 999999
+Error: thread 999999 not found
+godbg&gt; thread abc
+Error: invalid thread id <span class="hljs-string">&quot;abc&quot;</span>
+godbg&gt; thread
+Error: usage: thread &lt;id&gt; | thread -r
+</code></pre>
+<p>&#x4E09;&#x79CD;&#x9519;&#x8BEF;&#x5206;&#x522B;&#x6765;&#x81EA; <code>SelectThread</code> &#x7684;&#x5B58;&#x5728;&#x6027;&#x6821;&#x9A8C;&#x3001;<code>strconv.Atoi</code> &#x548C;&#x53C2;&#x6570;&#x4E2A;&#x6570;&#x68C0;&#x67E5;&#xFF1B;cobra &#x968F;&#x540E;&#x8FD8;&#x4F1A;&#x6253;&#x5370;&#x4E00;&#x6BB5; Usage&#xFF0C;&#x4E0A;&#x9762;&#x7701;&#x7565;&#x3002;<code>thread 999999</code> &#x4E0D;&#x4F1A;&#x7834;&#x574F;&#x4F1A;&#x8BDD;&#xFF0C;&#x4EA4;&#x4E92;&#x6A21;&#x5F0F;&#x4E0B;&#x53EF;&#x4EE5;&#x7EE7;&#x7EED;&#x8F93;&#x5165;&#x3002;</p>
+<p>&#x8FD9;&#x5957;&#x884C;&#x4E3A;&#x7531; <code>testdata/script/ch9.2.41.txt</code> &#x56FA;&#x5316;&#xFF1A;&#x811A;&#x672C;&#x7528; <code>@capture TID</code> &#x4ECE; <code>threads</code> &#x8F93;&#x51FA;&#x91CC;&#x53D6;&#x7B2C;&#x4E00;&#x4E2A;&#x975E;&#x5F53;&#x524D;&#x7EBF;&#x7A0B;&#xFF0C;&#x5207;&#x8FC7;&#x53BB;&#x540E;&#x65AD;&#x8A00; <code>bt</code> &#x7684; frame 0&#xFF0C;&#x518D;&#x9009; <code>goroutine 1</code> &#x5E76; <code>thread -r</code>&#xFF0C;&#x65AD;&#x8A00; frame 0 &#x56DE;&#x5230; <code>main.main</code>&#x3002;</p>
+<h3 id="&#x672C;&#x8282;&#x5C0F;&#x7ED3;">&#x672C;&#x8282;&#x5C0F;&#x7ED3;</h3>
+<p>&#x7EBF;&#x7A0B;&#x7EA7;&#x8C03;&#x8BD5;&#x53EA;&#x6709;&#x4E24;&#x4E2A;&#x52A8;&#x4F5C;&#xFF1A;<strong>&#x770B;</strong>&#xFF08;<code>threads</code>&#xFF09;&#x548C;<strong>&#x9009;</strong>&#xFF08;<code>thread &lt;id&gt;</code> / <code>thread -r</code>&#xFF09;&#x3002;&#x770B;&#x7684;&#x65F6;&#x5019;&#xFF0C;&#x95E8;&#x9762;&#x9010;&#x7EBF;&#x7A0B;&#x8BFB; RIP&#x3001;&#x53CD;&#x67E5;&#x51FD;&#x6570;&#x4E0E;&#x6E90;&#x7801;&#x884C;&#xFF0C;<code>*</code> &#x6807;&#x4E8B;&#x4EF6;&#x7EBF;&#x7A0B;&#xFF1B;&#x9009;&#x7684;&#x65F6;&#x5019;&#xFF0C;proc &#x5C42;&#x628A; tid &#x5B58;&#x8FDB; <code>selThread</code>&#xFF0C;<code>Registers()</code> &#x7684;&#x6700;&#x524D;&#x9762;&#x4E09;&#x884C;&#x8BA9;&#x540E;&#x7EED; <code>bt</code>/<code>list</code>/<code>print</code> &#x6539;&#x7528;&#x8BE5;&#x7EBF;&#x7A0B;&#x7684;&#x5BC4;&#x5B58;&#x5668;&#x3002;&#x9009;&#x62E9;&#x8BED;&#x4E49;&#x662F;&#x7EBF;&#x7A0B; &gt; goroutine &gt; &#x4E8B;&#x4EF6;&#x7EBF;&#x7A0B;&#xFF0C;&#x4E0E; delve &#x4E00;&#x81F4;&#xFF08;CLEANROOM &#x5DF2;&#x5F52;&#x56E0;&#xFF09;&#x3002;</p>
+<p>&#x8FB9;&#x754C;&#x4E0E;&#x5DF2;&#x77E5;&#x95EE;&#x9898;&#xFF1A;</p>
+<ul>
+<li><strong>&#x53EA;&#x6709;&#x770B;&#x548C;&#x9009;&#xFF0C;&#x6CA1;&#x6709;&#x8FC7;&#x6EE4;&#x4E0E;&#x6279;&#x91CF;&#x64CD;&#x4F5C;</strong>&#xFF1A;<code>threads</code> &#x65E0;&#x6761;&#x4EF6;&#x5217;&#x51FA;&#x5168;&#x90E8;&#x88AB;&#x8DDF;&#x8E2A;&#x7EBF;&#x7A0B;&#xFF0C;&#x6CA1;&#x6709;&quot;&#x9690;&#x85CF;&#x8FD0;&#x884C;&#x65F6;&#x7EBF;&#x7A0B;&quot;&#x7684;&#x9009;&#x9879;&#xFF1B;&#x4E5F;&#x6CA1;&#x6709;&#x8DE8;&#x7EBF;&#x7A0B;&#x6279;&#x91CF;&#x6267;&#x884C;&#x547D;&#x4EE4;&#x3001;&#x6279;&#x91CF;&#x8BBE;&#x65AD;&#x70B9;&#x4E4B;&#x7C7B;&#x7684;&#x5199;&#x6CD5;&#x3002;&#x7EBF;&#x7A0B;&#x7EA7;&#x65AD;&#x70B9;&#x672C;&#x6765;&#x5C31;&#x4E0D;&#x662F;&#x6309;&#x7EBF;&#x7A0B;&#x751F;&#x6548;&#x7684;&#x2014;&#x2014;&#x8F6F;&#x4EF6;&#x65AD;&#x70B9;&#x6539;&#x7684;&#x662F;&#x4EE3;&#x7801;&#x6BB5;&#xFF0C;&#x4EFB;&#x4F55;&#x7EBF;&#x7A0B;&#x6267;&#x884C;&#x5230;&#x90FD;&#x4F1A;&#x547D;&#x4E2D;&#x3002;</li>
+<li><strong>tid &#x4E0D;&#x662F;&#x5E8F;&#x53F7;&#xFF0C;&#x4E14;&#x4F1A;&#x53D8;</strong>&#xFF1A;&#x4E3B;&#x7EBF;&#x7A0B; tid &#x7B49;&#x4E8E; pid&#xFF0C;&#x5176;&#x4F59;&#x7531;&#x5185;&#x6838;&#x5206;&#x914D;&#xFF1B;&#x540C;&#x4E00;&#x6B21;&#x8FD0;&#x884C;&#x91CC;&#x7A33;&#x5B9A;&#xFF0C;&#x8DE8;&#x8FD0;&#x884C;&#x4E0D;&#x53EF;&#x5047;&#x8BBE;&#x3002;&#x811A;&#x672C;&#x5E94;&#x50CF; <code>testdata/script/ch9.2.41.txt</code> &#x90A3;&#x6837;&#x7528; <code>@capture</code> &#x73B0;&#x53D6;&#x3002;</li>
+<li><strong>&#x9009;&#x4E2D;&#x4E0D;&#x6539;&#x53D8;&#x6267;&#x884C;&#x6743;</strong>&#xFF1A;<code>continue</code>/<code>stepout</code> &#x4ECD;&#x6062;&#x590D;&#x5168;&#x90E8;&#x7EBF;&#x7A0B;&#xFF0C;<code>step</code> &#x4ECD;&#x53EA;&#x63A8;&#x8FDB;&#x4E8B;&#x4EF6;&#x7EBF;&#x7A0B;&#xFF1B;&#x5B83;&#x4EEC;&#x90FD;&#x4EE5;&#x4E8B;&#x4EF6;&#x7EBF;&#x7A0B;&#x4E3A;&#x9ED8;&#x8BA4;&#x5BF9;&#x8C61;&#xFF0C;&#x9009;&#x4E2D;&#x7EBF;&#x7A0B;&#x53EA;&#x5F71;&#x54CD;&#x8BFB;&#x4E0A;&#x4E0B;&#x6587;&#x3002;<code>pregs</code> &#x662F;&#x4F8B;&#x5916;&#xFF0C;&#x5B83;&#x56FA;&#x5B9A;&#x8BFB;&#x4E8B;&#x4EF6;&#x7EBF;&#x7A0B;&#x3002;</li>
+<li><strong><code>thread -r</code> &#x53EA;&#x6E05; <code>selThread</code></strong>&#xFF1A;<code>selGoroutine</code> &#x4FDD;&#x7559;&#xFF0C;&#x6240;&#x4EE5;&#x590D;&#x4F4D;&#x540E;&#x53EF;&#x80FD;&#x56DE;&#x5230;&#x5148;&#x524D;&#x9009;&#x4E2D;&#x7684; goroutine&#xFF0C;&#x800C;&#x4E0D;&#x662F;&#x4E8B;&#x4EF6;&#x7EBF;&#x7A0B;&#xFF1B;&#x53CD;&#x5411;&#x4E0D;&#x6210;&#x7ACB;&#x2014;&#x2014;<code>goroutine &lt;id&gt;</code> &#x4E0D;&#x6E05; <code>selThread</code>&#xFF0C;&#x9009;&#x5B8C; goroutine &#x540E; <code>bt</code> &#x4ECD;&#x53EF;&#x80FD;&#x8D70;&#x7EBF;&#x7A0B;&#x3002;</li>
+<li><strong>&#x9009;&#x4E2D;&#x6001;&#x4E0D;&#x53EF;&#x89C1;</strong>&#xFF1A;<code>threads</code> &#x7684; <code>*</code> &#x53EA;&#x6807;&#x4E8B;&#x4EF6;&#x7EBF;&#x7A0B;&#xFF0C;&#x6CA1;&#x6709;&quot;&#x5F53;&#x524D;&#x9009;&#x4E2D;&quot;&#x6807;&#x8BB0;&#xFF1B;&#x552F;&#x4E00;&#x7684;&#x786E;&#x8BA4;&#x624B;&#x6BB5;&#x662F; <code>bt</code> &#x7684; frame 0 &#x6216; <code>thread</code> &#x7684;&#x56DE;&#x663E;&#x3002;</li>
+<li><strong>&#x7EBF;&#x7A0B;&#x8868;&#x662F;&#x5FEB;&#x7167;</strong>&#xFF1A;<code>Target.Threads()</code> &#x8FD4;&#x56DE;&#x7684;&#x662F;&#x76EE;&#x6807;&#x5C42;&#x7EBF;&#x7A0B;&#x8868;&#x91CC;&#x7684;&#x6761;&#x76EE;&#xFF0C;&#x5DF2;&#x9000;&#x51FA;&#x4F46;&#x5C1A;&#x672A;&#x6E05;&#x7406;&#x7684; tid &#x53EF;&#x80FD;&#x4ECD;&#x5728;&#xFF1B;&#x95E8;&#x9762;&#x8BFB;&#x5BC4;&#x5B58;&#x5668;&#x5931;&#x8D25;&#x65F6;&#x8DF3;&#x8FC7;&#x8BE5;&#x6761;&#xFF08;<code>debugger.go:624</code>&#xFF09;&#xFF0C;&#x56E0;&#x6B64;&#x5217;&#x8868;&#x6761;&#x6570;&#x4E0D;&#x4FDD;&#x8BC1;&#x7B49;&#x4E8E; <code>/proc/&lt;pid&gt;/task</code> &#x7684;&#x5B9E;&#x65F6;&#x6570;&#x76EE;&#x3002;</li>
+<li><strong>cgo &#x53EA;&#x4FDD;&#x8BC1;&#x770B;&#x5F97;&#x5230;&#x505C;&#x70B9;</strong>&#xFF1A;&#x7EBF;&#x7A0B;&#x89C6;&#x89D2;&#x80FD;&#x663E;&#x793A; CPU &#x505C;&#x5728;&#x54EA;&#x4E2A; PC&#xFF0C;&#x4F46; C &#x5E27;&#x7684;&#x7B26;&#x53F7;&#x5316;&#x4F9D;&#x8D56;&#x8C03;&#x8BD5;&#x4FE1;&#x606F;&#xFF0C;godbgv2 &#x4E0D;&#x505A;&#x989D;&#x5916;&#x4FDD;&#x8BC1;&#xFF1B;&#x8DE8; M &#x8FD0;&#x884C;&#x4E2D;&#x7684; goroutine &#x4ECD;&#x672A;&#x5B9E;&#x73B0;&#xFF0C;&#x8FD9;&#x6761;&#x8FB9;&#x754C;&#x89C1; 9.2.40&#x3002;</li>
+<li><strong>&#x4E24;&#x4E2A;&#x5DF2;&#x77E5;&#x7684;&#x5B9E;&#x73B0;&#x7455;&#x75B5;</strong>&#xFF1A;<code>threads</code> &#x7684; <code>Aliases: []string{&quot;threads&quot;}</code> &#x662F;&#x81EA;&#x522B;&#x540D;&#xFF08;<code>cmd/debug/threads.go:27</code>&#xFF09;&#xFF1B;<code>thread -r</code> &#x5728;&quot;&#x6CA1;&#x6709;&#x9009;&#x4E2D;&#x4EFB;&#x4F55; goroutine&quot;&#x65F6;&#x4E5F;&#x6253;&#x5370; <code>reset to goroutine view</code>&#xFF0C;&#x63AA;&#x8F9E;&#x6BD4;&#x5B9E;&#x9645;&#x8BED;&#x4E49;&#x5BBD;&#x2014;&#x2014;&#x6B64;&#x65F6;&#x56DE;&#x843D;&#x7684;&#x5176;&#x5B9E;&#x662F;&#x4E8B;&#x4EF6;&#x7EBF;&#x7A0B;&#x3002;</li>
+</ul>
+
+                                
+                                </section>
+                            
+    </div>
+    <div class="search-results">
+        <div class="has-results">
+            
+            <h1 class="search-results-title"><span class='search-results-count'></span> results matching "<span class='search-query'></span>"</h1>
+            <ul class="search-results-list"></ul>
+            
+        </div>
+        <div class="no-results">
+            
+            <h1 class="search-results-title">No results matching "<span class='search-query'></span>"</h1>
+            
+        </div>
+    </div>
+</div>
+
+                        </div>
+                    </div>
+                
+            </div>
+
+            
+                
+                <a href="100-multi-threads.html" class="navigation navigation-prev " aria-label="Previous page: 9.2.40 godbg> goroutine 逻辑切换">
+                    <i class="fa fa-angle-left"></i>
+                </a>
+                
+                
+                <a href="42-debug_call.html" class="navigation navigation-next " aria-label="Next page: 9.2.42 godbg> call">
+                    <i class="fa fa-angle-right"></i>
+                </a>
+                
+            
+        
+    </div>
+
+    <script>
+        var gitbook = gitbook || [];
+        gitbook.push(function() {
+            gitbook.page.hasChanged({"page":{"title":"9.2.41 godbg> threads/thread","level":"1.9.2.28","depth":3,"next":{"title":"9.2.42 godbg> call","level":"1.9.2.29","depth":3,"path":"9-develop-sym-debugger/2-核心调试逻辑/42-debug_call.md","ref":"9-develop-sym-debugger/2-核心调试逻辑/42-debug_call.md","articles":[]},"previous":{"title":"9.2.40 godbg> goroutine 逻辑切换","level":"1.9.2.27","depth":3,"path":"9-develop-sym-debugger/2-核心调试逻辑/100-multi-threads.md","ref":"9-develop-sym-debugger/2-核心调试逻辑/100-multi-threads.md","articles":[]},"dir":"ltr"},"config":{"gitbook":"*","theme":"default","variables":{},"plugins":["numbered-headings","github","intopic-toc","splitter","-lunr","-search","search-pro"],"pluginsConfig":{"disqus":{"shortName":"gitbookuse"},"github":{"url":"https://github.com/hitzhangjie/golang-debugger-book"},"intopic-toc":{"isCollapsed":false,"isScrollspyActive":false,"label":"本文目录","maxDepth":6,"mode":"nested","selector":".markdown-section h1, .markdown-section h2, .markdown-section h3, .markdown-section h4, .markdown-section h5, .markdown-section h6","visible":true},"splitter":{},"search-pro":{},"fontsettings":{"theme":"white","family":"sans","size":2},"highlight":{},"numbered-headings":{},"sharing":{"facebook":true,"twitter":true,"google":false,"weibo":false,"instapaper":false,"vk":false,"all":["facebook","google","twitter","weibo","instapaper"]},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56}},"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"}},"file":{"path":"9-develop-sym-debugger/2-核心调试逻辑/41-debug_threads.md","mtime":"2026-12-29T17:42:03.724Z","type":"markdown"},"gitbook":{"version":"3.2.3","time":"2026-12-29T17:42:23.802Z"},"basePath":"../..","book":{"language":""}});
+        });
+    </script>
+</div>
+
+        
+    <script src="../../gitbook/gitbook.js"></script>
+    <script src="../../gitbook/theme.js"></script>
+    
+        
+        <script src="../../gitbook/gitbook-plugin-github/plugin.js"></script>
+        
+    
+        
+        <script src="../../gitbook/gitbook-plugin-intopic-toc/anchor.min.js"></script>
+        
+    
+        
+        <script src="../../gitbook/gitbook-plugin-intopic-toc/gumshoe.polyfills.min.js"></script>
+        
+    
+        
+        <script src="../../gitbook/gitbook-plugin-intopic-toc/plugin.js"></script>
+        
+    
+        
+        <script src="../../gitbook/gitbook-plugin-splitter/splitter.js"></script>
+        
+    
+        
+        <script src="../../gitbook/gitbook-plugin-search-pro/jquery.mark.min.js"></script>
+        
+    
+        
+        <script src="../../gitbook/gitbook-plugin-search-pro/search.js"></script>
+        
+    
+        
+        <script src="../../gitbook/gitbook-plugin-sharing/buttons.js"></script>
+        
+    
+        
+        <script src="../../gitbook/gitbook-plugin-fontsettings/fontsettings.js"></script>
+        
+    
+
+    </body>
+</html>
+

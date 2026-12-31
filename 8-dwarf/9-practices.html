@@ -2337,19 +2337,16 @@ body {
 }
 </style></p>
 <h2 id="dwarf&#x89E3;&#x6790;&#x4E0E;&#x5BF9;&#x7167;&#x5B9E;&#x9A8C;">DWARF&#x89E3;&#x6790;&#x4E0E;&#x5BF9;&#x7167;&#x5B9E;&#x9A8C;</h2>
-<p>8.8 &#x4ECB;&#x7ECD;&#x4E86; godbgv2 &#x7684; <code>pkg/dwarf</code> &#x5982;&#x4F55;&#x5206;&#x5C42;&#xFF1A;&#x6807;&#x51C6;&#x5E93;&#x8D1F;&#x8D23;&#x8BFB;&#x53D6; ELF &#x548C; DIE &#x6D41;&#xFF0C;<code>pkg/dwarf</code> &#x8D1F;&#x8D23;&#x628A; DWARF &#x6570;&#x636E;&#x89E3;&#x91CA;&#x6210;&#x7C7B;&#x578B;&#x3001;&#x4F4D;&#x7F6E;&#x3001;&#x884C;&#x53F7;&#x8868;&#x548C; CFI &#x89C4;&#x5219;&#x3002;&#x8FD9;&#x4E00;&#x8282;&#x4E0D;&#x518D;&#x62FF;&#x7B2C;&#x4E09;&#x65B9;&#x5E93;&#x505A;&#x5B9E;&#x9A8C;&#xFF0C;&#x800C;&#x662F;&#x76F4;&#x63A5;&#x7528; godbgv2 &#x81EA;&#x5DF1;&#x7684;&#x6D4B;&#x8BD5;&#x548C; walkthrough&#xFF0C;&#x628A;&#x201C;&#x4ECE; ELF &#x5230;&#x8C03;&#x8BD5;&#x4FE1;&#x606F;&#x201D;&#x7684;&#x94FE;&#x8DEF;&#x8D70;&#x4E00;&#x904D;&#x3002;</p>
-<p>&#x672C;&#x8282;&#x6240;&#x6709;&#x4EE3;&#x7801;&#x90FD;&#x6765;&#x81EA; godbgv2 &#x7684; <code>pkg/dwarf</code> &#x6D4B;&#x8BD5;&#xFF0C;&#x5BF9;&#x5E94; tag &#x5728;&#x6B63;&#x6587;&#x4E2D;&#x6807;&#x6CE8;&#xFF1B;&#x9700;&#x8981;&#x590D;&#x73B0;&#x65F6;&#x5148;&#x6784;&#x5EFA; fixtures&#xFF1A;</p>
+<p>8.8 &#x4ECB;&#x7ECD;&#x4E86; godbgv2 &#x7684; <code>pkg/dwarf</code> &#x5982;&#x4F55;&#x5206;&#x5C42;&#xFF1A;&#x6807;&#x51C6;&#x5E93;&#x8D1F;&#x8D23;&#x8BFB;&#x53D6; ELF &#x548C; DIE &#x6D41;&#xFF0C;<code>pkg/dwarf</code> &#x8D1F;&#x8D23;&#x628A; DWARF &#x6570;&#x636E;&#x89E3;&#x91CA;&#x6210;&#x7C7B;&#x578B;&#x3001;&#x4F4D;&#x7F6E;&#x3001;&#x884C;&#x53F7;&#x8868;&#x548C; CFI &#x89C4;&#x5219;&#x3002;&#x8FD9;&#x4E00;&#x8282;&#x76F4;&#x63A5;&#x7528; godbgv2 &#x81EA;&#x5DF1;&#x7684;&#x6D4B;&#x8BD5;&#x548C; walkthrough&#xFF0C;&#x628A;&#x201C;&#x4ECE; ELF &#x5230;&#x8C03;&#x8BD5;&#x4FE1;&#x606F;&#x201D;&#x7684;&#x94FE;&#x8DEF;&#x8D70;&#x4E00;&#x904D;&#x3002;</p>
+<p>&#x672C;&#x8282;&#x6240;&#x6709;&#x4EE3;&#x7801;&#x90FD;&#x6765;&#x81EA; godbgv2 &#x5F53;&#x524D; master &#x7684; <code>pkg/dwarf</code> &#x6D4B;&#x8BD5;&#xFF1B;&#x9700;&#x8981;&#x590D;&#x73B0;&#x65F6;&#x5148;&#x6784;&#x5EFA; fixtures&#xFF1A;</p>
 <pre><code class="lang-bash"><span class="hljs-built_in">cd</span> godbgv2
 make fixtures
 go <span class="hljs-built_in">test</span> -v ./pkg/dwarf
 </code></pre>
 <p>&#x6D4B;&#x8BD5;&#x7528;&#x7684;&#x8C03;&#x8BD5;&#x76EE;&#x6807;&#x662F; <code>_fixtures/loop</code> &#x7B49;&#x793A;&#x4F8B;&#x7A0B;&#x5E8F;&#xFF0C;&#x6D4B;&#x8BD5;&#x4EE3;&#x7801;&#x76F4;&#x63A5;&#x6253;&#x5F00;&#x8FD9;&#x4E9B; ELF &#x6587;&#x4EF6;&#xFF0C;&#x8BFB;&#x53D6; <code>.debug_info</code>&#x3001;<code>.debug_line</code>&#x3001;<code>.debug_frame</code> &#x7B49;&#x8282;&#x3002;</p>
-<blockquote>
-<p>&#x6CE8;&#x610F;&#xFF1A;&#x5982;&#x679C;&#x68C0;&#x51FA; <code>ch8.5.2</code> &#x5230; <code>ch8.6</code> &#x4E4B;&#x95F4;&#x7684; tag&#xFF0C;&#x6574;&#x5305; <code>go test ./pkg/dwarf</code> &#x4F1A;&#x56E0;&#x4E3A; <code>line_test.go</code> &#x5F15;&#x7528;&#x4E86;&#x8FD9;&#x4E9B; tag &#x5C1A;&#x672A;&#x5B9E;&#x73B0;&#x7684; <code>LineToPC</code> &#x800C;&#x7F16;&#x8BD1;&#x5931;&#x8D25;&#xFF1B;&#x590D;&#x73B0;&#x8BF7;&#x4F7F;&#x7528;&#x5F53;&#x524D; <code>master</code> &#x6216; <code>ch9.2.12</code> &#x4E4B;&#x540E;&#x7684; tag&#xFF0C;&#x6216;&#x4E34;&#x65F6;&#x6392;&#x9664;&#x8BE5;&#x6D4B;&#x8BD5;/&#x65AD;&#x8A00;&#x3002;</p>
-</blockquote>
 <h3 id="&#x5B9E;&#x9A8C;&#x51C6;&#x5907;&#xFF1A;&#x6253;&#x5F00;-elf-&#x548C;-dwarf-&#x6570;&#x636E;">&#x5B9E;&#x9A8C;&#x51C6;&#x5907;&#xFF1A;&#x6253;&#x5F00; ELF &#x548C; DWARF &#x6570;&#x636E;</h3>
 <p><code>pkg/dwarf</code> &#x7684;&#x6D4B;&#x8BD5;&#x4E0D;&#x4F1A;&#x81EA;&#x5DF1;&#x89E3;&#x6790; ELF&#xFF0C;&#x800C;&#x662F;&#x590D;&#x7528;&#x6807;&#x51C6;&#x5E93; <code>debug/elf</code> &#x6253;&#x5F00;&#x6587;&#x4EF6;&#xFF0C;&#x518D;&#x7528; <code>debug/dwarf</code> &#x62FF;&#x5230; DWARF &#x6570;&#x636E;&#x3002;<code>reader_test.go</code> &#x91CC;&#x7684; <code>openLoop</code> &#x662F;&#x51E0;&#x4E2A;&#x5B9E;&#x9A8C;&#x5171;&#x7528;&#x7684;&#x5165;&#x53E3;&#xFF1A;</p>
-<pre><code class="lang-go"><span class="hljs-comment">// pkg/dwarf/reader_test.go:10-27&#xFF08;ch8.4.1&#xFF09;</span>
+<pre><code class="lang-go"><span class="hljs-comment">// pkg/dwarf/reader_test.go:10-27</span>
 <span class="hljs-keyword">func</span> openLoop(t *testing.T) (*Reader, <span class="hljs-keyword">func</span>()) {
     t.Helper()
     bin := <span class="hljs-string">&quot;../../_fixtures/loop&quot;</span>
@@ -2377,7 +2374,7 @@ go <span class="hljs-built_in">test</span> -v ./pkg/dwarf
 </ul>
 <h3 id="&#x5B9E;&#x9A8C;&#x4E00;&#xFF1A;&#x8BFB;&#x53D6;&#x7C7B;&#x578B;&#x5B9A;&#x4E49;">&#x5B9E;&#x9A8C;&#x4E00;&#xFF1A;&#x8BFB;&#x53D6;&#x7C7B;&#x578B;&#x5B9A;&#x4E49;</h3>
 <p><code>TestFindVariableAndType</code> &#x5148;&#x627E;&#x5C40;&#x90E8;&#x53D8;&#x91CF; <code>main.main</code> &#x4E2D;&#x7684; <code>i</code>&#xFF0C;&#x518D;&#x901A;&#x8FC7;&#x53D8;&#x91CF; DIE &#x7684; <code>DW_AT_type</code> &#x89E3;&#x6790;&#x5B83;&#x7684;&#x7C7B;&#x578B;&#xFF1A;</p>
-<pre><code class="lang-go"><span class="hljs-comment">// pkg/dwarf/reader_test.go:46-66&#xFF08;ch8.4.1&#xFF0C;&#x8282;&#x9009;&#xFF09;</span>
+<pre><code class="lang-go"><span class="hljs-comment">// pkg/dwarf/reader_test.go:46-66&#xFF08;&#x8282;&#x9009;&#xFF09;</span>
 v, err := r.FindVariable(<span class="hljs-string">&quot;main.main&quot;</span>, <span class="hljs-string">&quot;i&quot;</span>)
 <span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> {
     t.Fatalf(<span class="hljs-string">&quot;FindVariable error: %v&quot;</span>, err)
@@ -2394,16 +2391,16 @@ bt, ok := typ.(*BasicType)
 </code></pre>
 <p>&#x8FD9;&#x4E2A;&#x5B9E;&#x9A8C;&#x628A; 8.4.1 &#x7684;&#x51E0;&#x6761;&#x7EBF;&#x4E32;&#x8D77;&#x6765;&#x4E86;&#xFF1A;<code>FindVariable</code> &#x627E;&#x5230; <code>DW_TAG_variable</code> DIE&#xFF0C;<code>TypeOfEntry</code> &#x8BFB;&#x5B83;&#x7684; <code>DW_AT_type</code>&#xFF0C;&#x6700;&#x540E;&#x5F97;&#x5230; godbgv2 &#x81EA;&#x5DF1;&#x7684; <code>*BasicType{Name: &quot;int&quot;}</code>&#xFF0C;&#x800C;&#x4E0D;&#x662F;&#x6807;&#x51C6;&#x5E93;&#x7684;&#x7C7B;&#x578B;&#x5BF9;&#x8C61;&#x3002;</p>
 <p><code>TestFindType</code> &#x5219;&#x76F4;&#x63A5;&#x6309;&#x7C7B;&#x578B;&#x540D;&#x67E5; <code>int</code>&#xFF1A;</p>
-<pre><code class="lang-go"><span class="hljs-comment">// pkg/dwarf/reader_test.go:68-89&#xFF08;ch8.4.1&#xFF0C;&#x8282;&#x9009;&#xFF09;</span>
+<pre><code class="lang-go"><span class="hljs-comment">// pkg/dwarf/reader_test.go:68-89&#xFF08;&#x8282;&#x9009;&#xFF09;</span>
 entry, err := r.FindType(<span class="hljs-string">&quot;int&quot;</span>)
 typ, err := r.TypeFromDIE(entry)
 bt, ok := typ.(*BasicType)
 <span class="hljs-comment">// bt.Name == &quot;int&quot;, bt.ByteSize == 8</span>
 </code></pre>
-<p><code>TestStructType</code> &#x672C;&#x610F;&#x662F;&#x9A8C;&#x8BC1;&#x7ED3;&#x6784;&#x4F53;&#x5B57;&#x6BB5;&#x548C;&#x504F;&#x79FB;&#x7684;&#x89E3;&#x6790;&#xFF1B;&#x4F46; <code>loop</code> fixture &#x7684; DWARF &#x91CC;&#x6CA1;&#x6709;&#x5B83;&#x67E5;&#x627E;&#x7684; Go &#x6807;&#x51C6;&#x5E93; <code>debug/dwarf.StructField</code> &#x7C7B;&#x578B;&#xFF0C;&#x6240;&#x4EE5;&#x5F53;&#x524D;&#x5728; <code>loop</code> &#x4E0A;&#x76F4;&#x63A5; <code>Skip</code>&#x3002;&#x8FD9;&#x901A;&#x5E38;&#x4E5F;&#x8BF4;&#x660E;&#xFF1A;<strong>DWARF &#x91CC;&#x901A;&#x5E38;&#x53EA;&#x4FDD;&#x7559;&#x88AB;&#x94FE;&#x63A5;&#x8FDB;&#x7A0B;&#x5E8F;&#x7684;&#x5B58;&#x6D3B;&#x4EE3;&#x7801;&#x5F15;&#x7528;&#x5230;&#x7684;&#x7C7B;&#x578B;&#xFF0C;&#x6D4B;&#x8BD5;&#x7A0B;&#x5E8F;&#x6CA1;&#x7528;&#x5230;&#x67D0;&#x7C7B;&#x578B;&#x65F6;&#xFF0C;&#x94FE;&#x8DEF;&#x4E0D;&#x4F1A;&#x51ED;&#x7A7A;&#x7ED9;&#x51FA;&#x7ED3;&#x679C;&#x3002;</strong></p>
+<p><code>TestStructType</code> &#x7528;&#x6765;&#x9A8C;&#x8BC1;&#x7ED3;&#x6784;&#x4F53;&#x5B57;&#x6BB5;&#x548C;&#x504F;&#x79FB;&#x89E3;&#x6790;&#xFF1B;<code>loop</code> &#x793A;&#x4F8B;&#x6CA1;&#x6709;&#x5F15;&#x7528; Go &#x6807;&#x51C6;&#x5E93;&#x7684; <code>debug/dwarf.StructField</code>&#xFF0C;&#x8BE5;&#x6D4B;&#x8BD5;&#x4F1A;&#x8DF3;&#x8FC7;&#x3002;&#x8FD9;&#x4E5F;&#x8BF4;&#x660E; Go &#x94FE;&#x63A5;&#x5668;&#x901A;&#x5E38;&#x53EA;&#x4FDD;&#x7559;&#x88AB;&#x5F15;&#x7528;&#x5230;&#x7684;&#x7C7B;&#x578B;&#x8C03;&#x8BD5;&#x4FE1;&#x606F;&#x3002;</p>
 <h3 id="&#x5B9E;&#x9A8C;&#x4E8C;&#xFF1A;&#x8BFB;&#x53D6;&#x53D8;&#x91CF;&#x548C;&#x4F4D;&#x7F6E;&#x8868;&#x8FBE;&#x5F0F;">&#x5B9E;&#x9A8C;&#x4E8C;&#xFF1A;&#x8BFB;&#x53D6;&#x53D8;&#x91CF;&#x548C;&#x4F4D;&#x7F6E;&#x8868;&#x8FBE;&#x5F0F;</h3>
 <p>&#x53D8;&#x91CF;&#x7C7B;&#x578B;&#x53EA;&#x56DE;&#x7B54;&#x4E86;&#x201C;&#x5B83;&#x662F;&#x4EC0;&#x4E48;&#x201D;&#xFF0C;&#x4F4D;&#x7F6E;&#x8868;&#x8FBE;&#x5F0F;&#x56DE;&#x7B54;&#x201C;&#x5B83;&#x5728;&#x54EA;&#x201D;&#x3002;<code>op_test.go</code> &#x7528;&#x6700;&#x5C0F;&#x5B57;&#x8282;&#x5E8F;&#x5217;&#x9A8C;&#x8BC1; <code>OpContext.Eval</code> &#x7684;&#x6808;&#x673A;&#x884C;&#x4E3A;&#xFF1A;</p>
-<pre><code class="lang-go"><span class="hljs-comment">// pkg/dwarf/op_test.go:7-18&#xFF08;ch8.4.2&#xFF09;</span>
+<pre><code class="lang-go"><span class="hljs-comment">// pkg/dwarf/op_test.go:7-18</span>
 <span class="hljs-keyword">func</span> TestOpArith(t *testing.T) {
     c := &amp;OpContext{}
     v, err := c.Eval([]<span class="hljs-keyword">byte</span>{<span class="hljs-number">0x44</span>, <span class="hljs-number">0x46</span>, <span class="hljs-number">0x22</span>}) <span class="hljs-comment">// lit20 lit22 plus</span>
@@ -2416,7 +2413,7 @@ bt, ok := typ.(*BasicType)
 }
 </code></pre>
 <p><code>lit20</code> &#x628A; 20 &#x538B;&#x6808;&#xFF0C;<code>lit22</code> &#x628A; 22 &#x538B;&#x6808;&#xFF0C;<code>plus</code> &#x5F39;&#x51FA;&#x4E24;&#x6570;&#x76F8;&#x52A0;&#xFF0C;&#x6808;&#x9876;&#x5F97;&#x5230; 42&#x3002;&#x771F;&#x5B9E;&#x8C03;&#x8BD5;&#x65F6;&#xFF0C;<code>OpContext</code> &#x8FD8;&#x9700;&#x8981;&#x8FD0;&#x884C;&#x65F6;&#x4E0A;&#x4E0B;&#x6587;&#xFF1A;</p>
-<pre><code class="lang-go"><span class="hljs-comment">// pkg/dwarf/op_test.go:20-43&#xFF08;ch8.4.2&#xFF0C;&#x8282;&#x9009;&#xFF09;</span>
+<pre><code class="lang-go"><span class="hljs-comment">// pkg/dwarf/op_test.go:20-43&#xFF08;&#x8282;&#x9009;&#xFF09;</span>
 c := &amp;OpContext{Regs: <span class="hljs-keyword">map</span>[<span class="hljs-keyword">uint64</span>]<span class="hljs-keyword">uint64</span>{<span class="hljs-number">1</span>: <span class="hljs-number">0x1000</span>}}
 v, err := c.Eval([]<span class="hljs-keyword">byte</span>{<span class="hljs-number">0x71</span>, <span class="hljs-number">0x08</span>}) <span class="hljs-comment">// breg1 +8</span>
 <span class="hljs-comment">// v == 0x1008</span>
@@ -2430,7 +2427,7 @@ v, err = c.Eval([]<span class="hljs-keyword">byte</span>{<span class="hljs-numbe
 <li><code>[0x1000, 0x2000)</code>&#xFF1A;<code>lit20 lit22 plus</code>&#xFF08;&#x7ED3;&#x679C;&#x662F; 42&#xFF09;&#xFF1B;</li>
 <li><code>[0x2000, 0x3000)</code>&#xFF1A;<code>call_frame_cfa</code>&#x3002;</li>
 </ul>
-<pre><code class="lang-go"><span class="hljs-comment">// pkg/dwarf/loclist_test.go:48-59&#xFF08;ch8.4.2&#xFF0C;&#x8282;&#x9009;&#xFF09;</span>
+<pre><code class="lang-go"><span class="hljs-comment">// pkg/dwarf/loclist_test.go:48-59&#xFF08;&#x8282;&#x9009;&#xFF09;</span>
 e := l.EntryFor(<span class="hljs-number">0x1500</span>)
 <span class="hljs-comment">// e.Expr &#x662F; lit20 lit22 plus</span>
 e = l.EntryFor(<span class="hljs-number">0x2500</span>)
@@ -2442,7 +2439,7 @@ e = l.EntryFor(<span class="hljs-number">0x2500</span>)
 <p>&#x628A; <code>EntryFor(0x1500).Expr</code> &#x4EA4;&#x7ED9;&#x540C;&#x4E00;&#x4E2A; <code>OpContext.Eval</code>&#xFF0C;&#x5C31;&#x80FD;&#x5F97;&#x5230; 42&#xFF08;&#x89C1; <code>TestLoclistEval</code>&#xFF09;&#x3002;&#x771F;&#x5B9E; <code>pkg/proc/variables.go</code> &#x91CC;&#x7684;&#x94FE;&#x8DEF;&#x6B63;&#x662F;&#xFF1A;<code>ParseLoclist</code> &#x2192; &#x6309; PC &#x627E; <code>LoclistEntry</code> &#x2192; <code>OpContext.Eval</code>&#xFF0C;&#x53EA;&#x662F;&#x5BC4;&#x5B58;&#x5668;&#x503C;&#x548C;&#x5185;&#x5B58;&#x7531;&#x8C03;&#x8BD5;&#x4F1A;&#x8BDD;&#x63D0;&#x4F9B;&#x3002;</p>
 <h3 id="&#x5B9E;&#x9A8C;&#x4E09;&#xFF1A;&#x8BFB;&#x53D6;&#x51FD;&#x6570;&#x5B9A;&#x4E49;">&#x5B9E;&#x9A8C;&#x4E09;&#xFF1A;&#x8BFB;&#x53D6;&#x51FD;&#x6570;&#x5B9A;&#x4E49;</h3>
 <p><code>reader_test.go</code> &#x7528; <code>FindFunction(&quot;main.main&quot;)</code> &#x9A8C;&#x8BC1;&#x51FD;&#x6570;&#x67E5;&#x8BE2;&#xFF1A;</p>
-<pre><code class="lang-go"><span class="hljs-comment">// pkg/dwarf/reader_test.go:29-44&#xFF08;ch8.4.1&#xFF09;</span>
+<pre><code class="lang-go"><span class="hljs-comment">// pkg/dwarf/reader_test.go:29-44</span>
 fn, err := r.FindFunction(<span class="hljs-string">&quot;main.main&quot;</span>)
 <span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> {
     t.Fatalf(<span class="hljs-string">&quot;FindFunction error: %v&quot;</span>, err)
@@ -2457,7 +2454,7 @@ fn, err := r.FindFunction(<span class="hljs-string">&quot;main.main&quot;</span>
 <p><code>FindFunction</code> &#x6309; <code>DW_TAG_subprogram</code> &#x548C; <code>DW_AT_name</code> &#x904D;&#x5386; DIE &#x6811;&#xFF1B;&#x62FF;&#x5230; DIE &#x540E;&#xFF0C;<code>EntryRange</code> &#x53EF;&#x4EE5;&#x53D6;&#x51FD;&#x6570;&#x7684; <code>[low_pc, high_pc)</code>&#x3002;<code>ch8.4.3</code> &#x7684; <code>Subprograms</code>/<code>InlinedSubroutines</code> &#x5219;&#x628A;&#x8FD9;&#x6761;&#x67E5;&#x8BE2;&#x63A8;&#x5E7F;&#x4E3A;&#x201C;&#x5217;&#x51FA;&#x5168;&#x90E8;&#x51FD;&#x6570;&#x201D;&#x548C;&#x201C;&#x5217;&#x51FA;&#x67D0;&#x51FD;&#x6570;&#x5185;&#x88AB;&#x5185;&#x8054;&#x7684;&#x5B50;&#x7A0B;&#x5E8F;&#x201D;&#xFF1B;&#x7B2C;9&#x7AE0; <code>funcs</code> &#x548C;&#x6808;&#x5E27;&#x663E;&#x793A;&#x4F1A;&#x7528;&#x5230;&#x8FD9;&#x4E9B;&#x80FD;&#x529B;&#x3002;</p>
 <h3 id="&#x5B9E;&#x9A8C;&#x56DB;&#xFF1A;&#x8BFB;&#x53D6;&#x884C;&#x53F7;&#x8868;">&#x5B9E;&#x9A8C;&#x56DB;&#xFF1A;&#x8BFB;&#x53D6;&#x884C;&#x53F7;&#x8868;</h3>
 <p>&#x884C;&#x53F7;&#x8868;&#x5B9E;&#x9A8C;&#x76F4;&#x63A5;&#x8BFB; <code>.debug_line</code>&#xFF0C;&#x4E0D;&#x7ECF;&#x8FC7; <code>debug/dwarf</code> &#x7684; LineReader&#xFF0C;&#x800C;&#x662F;&#x4EA4;&#x7ED9; godbgv2 &#x7684; <code>ParseLine</code>&#xFF1A;</p>
-<pre><code class="lang-go"><span class="hljs-comment">// pkg/dwarf/line_test.go:14-63&#xFF08;ch8.5.2&#xFF0C;&#x8282;&#x9009;&#xFF09;</span>
+<pre><code class="lang-go"><span class="hljs-comment">// pkg/dwarf/line_test.go:14-63&#xFF08;&#x8282;&#x9009;&#xFF09;</span>
 data, err := f.Section(<span class="hljs-string">&quot;.debug_line&quot;</span>).Data()
 lt, err := ParseLine(data, <span class="hljs-number">8</span>)
 <span class="hljs-keyword">if</span> <span class="hljs-built_in">len</span>(lt.Rows()) == <span class="hljs-number">0</span> {
@@ -2472,11 +2469,11 @@ file, line, err := lt.LineForPC(<span class="hljs-keyword">uint64</span>(fn.Entr
 <span class="hljs-comment">//   main.main @ 0x4b3940 &#x2192; .../examples/debuggee/loop/main.go:13</span>
 </code></pre>
 <p>&#x8FD9;&#x91CC;&#x7684; <code>0x4b3940</code> &#x662F;&#x6D4B;&#x8BD5;&#x73AF;&#x5883;&#x91CC; <code>main.main</code> &#x7684;&#x5165;&#x53E3;&#x5730;&#x5740;&#xFF08;&#x53D6;&#x51B3;&#x4E8E;&#x5177;&#x4F53;&#x6784;&#x5EFA;&#x548C; Go &#x7248;&#x672C;&#xFF0C;&#x4E0D;&#x5E94;&#x5728;&#x4E66;&#x91CC;&#x5F53;&#x6210;&#x56FA;&#x5B9A;&#x5E38;&#x91CF;&#xFF09;&#xFF1B;&#x80FD;&#x770B;&#x5230;&#x884C;&#x53F7;&#x8868;&#x6709; 39157 &#x884C;&#x8BB0;&#x5F55;&#xFF0C;<code>LineForPC</code> &#x80FD;&#x628A;&#x5165;&#x53E3; PC &#x6620;&#x5C04;&#x5230; <code>loop/main.go</code> &#x7684;&#x7B2C; 13 &#x884C;&#x3002;&#x8FD9;&#x4E0E;&#x7B2C; 9 &#x7AE0;&#x7684; <code>list</code>&#x3001;&#x65AD;&#x70B9;&#x4F4D;&#x7F6E;&#x6362;&#x7B97;&#x4F7F;&#x7528;&#x7684;&#x662F;&#x540C;&#x4E00;&#x5F20;&#x8868;&#x3002;</p>
-<p>&#x9700;&#x8981;&#x8BF4;&#x660E;&#x4E00;&#x4E2A;&#x5386;&#x53F2;&#x7EC6;&#x8282;&#xFF1A;<code>LineToPC</code> &#x662F;&#x540E;&#x7EED; godbgv2 tag <code>ch9.2.12</code> &#x624D;&#x8865;&#x8FDB; <code>line.go</code> &#x7684;&#xFF1B;&#x4ECE; <code>ch8.5.2</code> &#x5230; <code>ch8.6</code> &#x7684; tag &#x5FEB;&#x7167;&#x4E2D;&#xFF0C;<code>line_test.go</code> &#x90FD;&#x5DF2;&#x5F15;&#x7528;&#x5B83;&#x800C;&#x5B9E;&#x73B0;&#x5C1A;&#x672A;&#x5E26;&#x5165;&#xFF0C;&#x56E0;&#x6B64;&#x8FD9;&#x4E9B; tag &#x7684;&#x6574;&#x5305;&#x6D4B;&#x8BD5;&#x90FD;&#x4E0D;&#x80FD;&#x72EC;&#x7ACB;&#x7F16;&#x8BD1;&#x3002;&#x590D;&#x73B0;&#x8BF7;&#x4F7F;&#x7528; <code>master</code> &#x6216; <code>ch9.2.12</code> &#x4E4B;&#x540E;&#x7684; tag&#xFF0C;&#x6216;&#x4E34;&#x65F6;&#x6392;&#x9664;&#x8BE5;&#x6D4B;&#x8BD5;/&#x65AD;&#x8A00;&#x3002;</p>
+<p><code>LineToPC</code> &#x5219;&#x5B8C;&#x6210;&#x53CD;&#x65B9;&#x5411;&#x7684;&#x67E5;&#x8BE2;&#xFF1A;&#x7ED9;&#x5B9A;&#x6587;&#x4EF6;&#x540D;&#x548C;&#x884C;&#x53F7;&#xFF0C;&#x8FD4;&#x56DE;&#x5BF9;&#x5E94;&#x7684;&#x5730;&#x5740;&#x3002;</p>
 <p><code>TestParseLineMultiUnit</code> &#x9A8C;&#x8BC1; <code>.debug_line</code> &#x91CC;&#x591A;&#x4E2A;&#x7F16;&#x8BD1;&#x5355;&#x5143;&#x7684;&#x884C;&#x53F7;&#x7A0B;&#x5E8F;&#x53EF;&#x4EE5;&#x8FDE;&#x7EED;&#x89E3;&#x6790;&#xFF1B;<code>TestParseLineV5</code> &#x8FD8;&#x7528;&#x624B;&#x5DE5;&#x6784;&#x9020;&#x7684;&#x6700;&#x5C0F; v5 &#x884C;&#x53F7;&#x8868;&#x9A8C;&#x8BC1;&#x76EE;&#x5F55;&#x8868;/&#x6587;&#x4EF6;&#x8868;&#x7684;&#x65B0;&#x683C;&#x5F0F;&#xFF0C;&#x671F;&#x671B; <code>LineForPC(0x1000)</code> &#x5F97;&#x5230; <code>/proj/hello.go:12</code>&#xFF0C;&#x5E76;&#x9A8C;&#x8BC1; <code>LineToPC(&quot;hello.go&quot;, 12)</code> &#x80FD;&#x53CD;&#x67E5;&#x5230; <code>0x1000</code>&#x3002;</p>
 <h3 id="&#x5B9E;&#x9A8C;&#x4E94;&#xFF1A;&#x8BFB;&#x53D6;-cfi-&#x6808;&#x5E27;&#x4FE1;&#x606F;">&#x5B9E;&#x9A8C;&#x4E94;&#xFF1A;&#x8BFB;&#x53D6; CFI &#x6808;&#x5E27;&#x4FE1;&#x606F;</h3>
 <p><code>frame_test.go</code> &#x8BFB;&#x53D6; <code>.debug_frame</code>&#xFF0C;&#x4EA4;&#x7ED9; <code>ParseFrame</code> &#x89E3;&#x6790;&#xFF0C;&#x518D;&#x6309; <code>main.main</code> &#x7684;&#x5165;&#x53E3;&#x5730;&#x5740;&#x67E5; CFA &#x89C4;&#x5219;&#xFF1A;</p>
-<pre><code class="lang-go"><span class="hljs-comment">// pkg/dwarf/frame_test.go:13-57&#xFF08;ch8.5.3&#xFF0C;&#x8282;&#x9009;&#xFF09;</span>
+<pre><code class="lang-go"><span class="hljs-comment">// pkg/dwarf/frame_test.go:13-57&#xFF08;&#x8282;&#x9009;&#xFF09;</span>
 data, err := f.Section(<span class="hljs-string">&quot;.debug_frame&quot;</span>).Data()
 ft, err := ParseFrame(data, <span class="hljs-number">8</span>)
 <span class="hljs-comment">// ...</span>
@@ -2489,6 +2486,7 @@ cfa, err := ft.CFAForPC(<span class="hljs-keyword">uint64</span>(fn.Entry))
 <span class="hljs-comment">//   main.main CFA: rsp+8</span>
 </code></pre>
 <p>&#x5BC4;&#x5B58;&#x5668;&#x7F16;&#x53F7; 7 &#x5728; DWARF &#x7684; x86-64 &#x5BC4;&#x5B58;&#x5668;&#x8868;&#x4E2D;&#x662F; <code>rsp</code>&#xFF0C;&#x6240;&#x4EE5;&#x8FD9;&#x91CC;&#x5F97;&#x5230; <code>CFA = rsp + 8</code>&#x3002;<code>TestFrameFDEForPC</code> &#x8FD8;&#x9A8C;&#x8BC1;&#x4E86;&#x6309; PC &#x627E;&#x5230;&#x8986;&#x76D6;&#x5B83;&#x7684; FDE&#xFF0C;&#x4EE5;&#x53CA;&#x8D8A;&#x754C; PC &#x8FD4;&#x56DE;&#x9519;&#x8BEF;&#x3002;</p>
+<p><code>CFA = rsp+8</code> &#x548C; x86-64 &#x7684;&#x8C03;&#x7528;&#x7EA6;&#x5B9A;&#x6B63;&#x597D;&#x5BF9;&#x5F97;&#x4E0A;&#xFF1A;<code>.debug_frame</code> &#x4E2D;&#x51FD;&#x6570;&#x5165;&#x53E3;&#x5BF9;&#x5E94;&#x7684; CFI &#x89C4;&#x5219;&#x63CF;&#x8FF0;&#x7684;&#x662F; <code>call</code> &#x6307;&#x4EE4;&#x6267;&#x884C;&#x5B8C;&#x4E4B;&#x540E;&#x7684;&#x5BC4;&#x5B58;&#x5668;&#x72B6;&#x6001;&#xFF0C;&#x6B64;&#x65F6; <code>rsp</code> &#x5DF2;&#x7ECF;&#x51CF; 8&#xFF0C;&#x8FD4;&#x56DE;&#x5730;&#x5740;&#x4E5F;&#x5DF2;&#x7ECF;&#x538B;&#x5165; <code>[rsp]</code>&#x3002;&#x56E0;&#x6B64;&#x8FD9;&#x91CC;&#x7684; <code>rsp</code> &#x662F; <code>main.main</code> &#x521A;&#x5165;&#x53E3;&#x65F6;&#x7684;&#x503C;&#xFF0C;<code>CFA = rsp+8</code> &#x56DE;&#x5230;&#x7684;&#x662F; caller &#x6267;&#x884C; <code>call</code> &#x4E4B;&#x524D;&#x7684; <code>rsp</code>&#xFF0C;&#x4E5F;&#x5C31;&#x662F; CFA &#x6240;&#x5B9A;&#x4E49;&#x7684;&#x4E0A;&#x4E00;&#x5E27;&#x8C03;&#x7528;&#x70B9;&#x7684;&#x6808;&#x6307;&#x9488;&#xFF1B;&#x8FD4;&#x56DE;&#x5730;&#x5740;&#x672C;&#x8EAB;&#x5728; <code>[rsp]</code>&#xFF0C;&#x5373; <code>CFA-8</code>&#x3002;&#x6240;&#x4EE5; <code>CFA = rsp+8</code> &#x662F;&#x7B26;&#x5408;&#x9884;&#x671F;&#x7684;&#xFF0C;&#x5E76;&#x4E0D;&#x662F;&#x628A;&#x8FD4;&#x56DE;&#x5730;&#x5740;&#x5F53;&#x6210;&#x4E86; CFA&#x3002;8.5.3 &#x5728;&#x4ECB;&#x7ECD; CFA &#x65F6;&#x4E5F;&#x7ED3;&#x5408; <code>call</code> &#x538B;&#x6808;&#x89E3;&#x91CA;&#x8FC7;&#x8FD9;&#x4E00;&#x70B9;&#xFF0C;&#x60F3;&#x4E86;&#x89E3;&#x66F4;&#x5B8C;&#x6574;&#x7684;&#x63A8;&#x5BFC;&#x53EF;&#x4EE5;&#x56DE;&#x770B; 8.5.3&#x3002;</p>
 <p>&#x8FD9;&#x5C31;&#x662F; 8.5.3 &#x8BB2;&#x7684; CIE/FDE &#x548C;&#x72B6;&#x6001;&#x673A;&#x5728;&#x4EE3;&#x7801;&#x91CC;&#x7684;&#x843D;&#x811A;&#x70B9;&#xFF1A;<code>ParseFrame</code> &#x8BFB;&#x5B8C;&#x6240;&#x6709; FDE &#x7684;&#x89C4;&#x5219;&#x53D8;&#x5316;&#x540E;&#xFF0C;<code>CFAForPC</code> &#x53EA;&#x9700;&#x8981;&#x627E;&#x5230;&#x8986;&#x76D6; PC &#x7684; FDE&#xFF0C;&#x518D;&#x53D6; <code>loc &lt;= PC</code> &#x7684;&#x6700;&#x8FD1;&#x4E00;&#x6761;&#x89C4;&#x5219;&#x3002;&#x7B2C; 9 &#x7AE0;&#x7684;&#x6808;&#x56DE;&#x6EAF;&#x4F1A;&#x7528;&#x8FD9;&#x4E2A; CFA &#x52A0;&#x4E0A;&#x6808;&#x5185;&#x5B58;&#x5E03;&#x5C40;&#xFF0C;&#x9010;&#x5E27;&#x627E;&#x8FD4;&#x56DE;&#x5730;&#x5740;&#x3002;</p>
 <h3 id="&#x7EFC;&#x5408;&#x8D70;&#x8BFB;&#xFF1A;&#x4ECE;-elf-&#x5230;&#x6E90;&#x7801;&#x548C;-cfa">&#x7EFC;&#x5408;&#x8D70;&#x8BFB;&#xFF1A;&#x4ECE; ELF &#x5230;&#x6E90;&#x7801;&#x548C; CFA</h3>
 <p><code>walkthrough_test.go</code> &#x7684; <code>TestDWARFWalkthrough</code> &#x628A;&#x524D;&#x9762;&#x7684;&#x80FD;&#x529B;&#x4E32;&#x6210;&#x4E00;&#x6761;&#x94FE;&#xFF1A;</p>
@@ -2508,7 +2506,7 @@ cfa, err := ft.CFAForPC(<span class="hljs-keyword">uint64</span>(fn.Entry))
 PASS
 </code></pre>
 <p>&#x8FD9;&#x91CC;&#x7684;&#x5165;&#x53E3;&#x5730;&#x5740;&#x3001;CU &#x6570;&#x548C;&#x884C;&#x53F7;&#x90FD;&#x968F; Go &#x7248;&#x672C;&#x3001;fixture &#x6784;&#x5EFA;&#x65B9;&#x5F0F;&#x53D8;&#x5316;&#xFF0C;&#x6B63;&#x6587;&#x53EA;&#x662F;&#x672C;&#x6B21;&#x8FD0;&#x884C;&#x73AF;&#x5883;&#x7684;&#x793A;&#x4F8B;&#x503C;&#x3002;</p>
-<p>&#x8FD9;&#x6BB5;&#x8D70;&#x8BFB;&#x5BF9;&#x5E94; <code>ch8.6</code> &#x7684;&#x7EFC;&#x5408;&#x5B9E;&#x8DF5; tag&#x3002;&#x5B83;&#x6CA1;&#x6709;&#x4F9D;&#x8D56; delve&#xFF1A;ELF &#x8BFB;&#x53D6;&#x3001;DIE &#x6D41;&#x7531;&#x6807;&#x51C6;&#x5E93;&#x5B8C;&#x6210;&#xFF0C;&#x7C7B;&#x578B;&#x3001;&#x884C;&#x53F7;&#x8868;&#x3001;CFI &#x548C;&#x67E5;&#x8BE2;&#x5165;&#x53E3;&#x5168;&#x90E8;&#x662F; godbgv2 &#x81EA;&#x5DF1;&#x5B9E;&#x73B0;&#x7684; <code>pkg/dwarf</code>&#x3002;</p>
+<p>&#x8FD9;&#x6BB5;&#x8D70;&#x8BFB;&#x5BF9;&#x5E94; godbgv2 &#x7684;&#x7EFC;&#x5408;&#x5B9E;&#x8DF5;&#x4EE3;&#x7801;&#x3002;ELF &#x8BFB;&#x53D6;&#x3001;DIE &#x6D41;&#x7531;&#x6807;&#x51C6;&#x5E93;&#x5B8C;&#x6210;&#xFF0C;&#x7C7B;&#x578B;&#x3001;&#x884C;&#x53F7;&#x8868;&#x3001;CFI &#x548C;&#x67E5;&#x8BE2;&#x5165;&#x53E3;&#x7531; <code>pkg/dwarf</code> &#x5B9E;&#x73B0;&#x3002;</p>
 <h3 id="&#x8FD9;&#x4E9B;&#x5B9E;&#x9A8C;&#x7684;&#x5BF9;&#x5E94;&#x5173;&#x7CFB;">&#x8FD9;&#x4E9B;&#x5B9E;&#x9A8C;&#x7684;&#x5BF9;&#x5E94;&#x5173;&#x7CFB;</h3>
 <table>
 <thead>
@@ -2516,7 +2514,6 @@ PASS
 <th>&#x5B9E;&#x9A8C;</th>
 <th>godbgv2 &#x4EE3;&#x7801;/&#x6D4B;&#x8BD5;</th>
 <th>&#x4E66;&#x7A3F;&#x5C0F;&#x8282;</th>
-<th>tag</th>
 </tr>
 </thead>
 <tbody>
@@ -2524,47 +2521,42 @@ PASS
 <td>&#x6253;&#x5F00; ELF&#x3001;&#x62FF; DWARF &#x6570;&#x636E;</td>
 <td><code>reader_test.go: openLoop</code></td>
 <td>8.8 / 8.9</td>
-<td><code>ch8.4.1</code></td>
 </tr>
 <tr>
 <td>&#x7C7B;&#x578B;&#x4E0E;&#x53D8;&#x91CF;&#x67E5;&#x8BE2;</td>
 <td><code>reader_test.go: TestFindVariableAndType</code> &#x7B49;</td>
 <td>8.4.1</td>
-<td><code>ch8.4.1</code></td>
 </tr>
 <tr>
 <td>&#x4F4D;&#x7F6E;&#x8868;&#x8FBE;&#x5F0F; / loclist</td>
 <td><code>op_test.go</code>&#x3001;<code>loclist_test.go</code></td>
 <td>8.4.2</td>
-<td><code>ch8.4.2</code></td>
 </tr>
 <tr>
 <td>Subprograms / &#x5185;&#x8054;&#x5B50;&#x7A0B;&#x5E8F;</td>
 <td><code>reader_test.go</code>&#x3001;<code>reader.go</code></td>
 <td>8.4.3</td>
-<td><code>ch8.4.3</code></td>
 </tr>
 <tr>
 <td>&#x884C;&#x53F7;&#x8868;</td>
 <td><code>line_test.go</code></td>
 <td>8.5.2</td>
-<td><code>ch8.5.2</code></td>
 </tr>
 <tr>
 <td>CFI</td>
 <td><code>frame_test.go</code></td>
 <td>8.5.3</td>
-<td><code>ch8.5.3</code></td>
 </tr>
 <tr>
 <td>&#x7EFC;&#x5408;&#x94FE;&#x8DEF;</td>
 <td><code>walkthrough_test.go</code></td>
 <td>8.9</td>
-<td><code>ch8.6</code></td>
 </tr>
 </tbody>
 </table>
-<p>&#x8FD9;&#x4E9B;&#x5B9E;&#x9A8C;&#x4E0D;&#x662F;&#x201C;&#x6F14;&#x793A;&#x7B2C;&#x4E09;&#x65B9;&#x5E93;&#x80FD;&#x5E72;&#x4EC0;&#x4E48;&#x201D;&#xFF0C;&#x800C;&#x662F;&#x7B2C;9&#x7AE0;&#x7B26;&#x53F7;&#x5C42;&#x540E;&#x9762;&#x4F1A;&#x771F;&#x6B63;&#x8C03;&#x7528;&#x7684; API &#x7684;&#x6700;&#x5C0F;&#x9A8C;&#x8BC1;&#x3002;&#x4E0B;&#x4E00;&#x7AE0;&#x4F1A;&#x5728;&#x8FD9;&#x4E2A;&#x89E3;&#x6790;&#x5C42;&#x4E4B;&#x4E0A;&#xFF0C;&#x7EE7;&#x7EED;&#x63A5;&#x5165;&#x76EE;&#x6807;&#x8FDB;&#x7A0B;&#x3001;&#x5BC4;&#x5B58;&#x5668;&#x3001;&#x5185;&#x5B58;&#x548C;&#x8C03;&#x8BD5;&#x547D;&#x4EE4;&#x3002;</p>
+<h3 id="&#x672C;&#x8282;&#x5C0F;&#x7ED3;">&#x672C;&#x8282;&#x5C0F;&#x7ED3;</h3>
+<p>&#x672C;&#x8282;&#x7528; <code>_fixtures/loop</code> &#x628A;&#x524D;&#x9762;&#x51E0;&#x8282;&#x7684;&#x89E3;&#x6790;&#x80FD;&#x529B;&#x4E32;&#x4E86;&#x4E00;&#x904D;&#xFF1A;<code>openLoop</code> &#x4ECE; ELF &#x62FF;&#x5230; <code>*dwarf.Data</code>&#xFF1B;<code>Reader</code> &#x8D1F;&#x8D23;&#x5B9A;&#x4F4D;&#x7C7B;&#x578B;&#x3001;&#x53D8;&#x91CF;&#x548C;&#x51FD;&#x6570;&#xFF1B;<code>OpContext</code> &#x548C; <code>Loclist</code> &#x5904;&#x7406;&#x4F4D;&#x7F6E;&#x8868;&#x8FBE;&#x5F0F;&#x4E0E;&#x4F4D;&#x7F6E;&#x5217;&#x8868;&#xFF1B;<code>ParseLine</code>/<code>LineForPC</code> &#x628A; PC &#x6620;&#x5C04;&#x5230;&#x6E90;&#x7801;&#x884C;&#xFF1B;<code>ParseFrame</code>/<code>CFAForPC</code> &#x628A; PC &#x6620;&#x5C04;&#x5230; CFA &#x89C4;&#x5219;&#x3002;&#x6700;&#x540E;&#x7684; <code>TestDWARFWalkthrough</code> &#x628A;&#x8FD9;&#x4E9B;&#x6B65;&#x9AA4;&#x5408;&#x6210;&#x4E00;&#x6761;&#x4ECE; ELF &#x5230; DIE&#x3001;&#x518D;&#x5230;&#x6E90;&#x7801;&#x4F4D;&#x7F6E;&#x548C; CFA &#x7684;&#x94FE;&#x8DEF;&#x3002;&#x8BFB;&#x8FD9;&#x4E9B;&#x6D4B;&#x8BD5;&#x65F6;&#xFF0C;&#x91CD;&#x70B9;&#x4E0D;&#x5728;&#x67D0;&#x4E2A;&#x5177;&#x4F53;&#x5730;&#x5740;&#x6216;&#x884C;&#x53F7;&#xFF0C;&#x800C;&#x5728;&#x6BCF;&#x4E00;&#x5C42;&#x7684;&#x8F93;&#x5165;&#x3001;&#x8F93;&#x51FA;&#xFF0C;&#x4EE5;&#x53CA;&#x6807;&#x51C6;&#x5E93;&#x548C; <code>pkg/dwarf</code> &#x7684;&#x5206;&#x5DE5;&#x3002;</p>
+<p>&#x8FD9;&#x4E9B;&#x5B9E;&#x9A8C;&#x662F;&#x7B2C;9&#x7AE0;&#x7B26;&#x53F7;&#x5C42;&#x540E;&#x7EED;&#x4F1A;&#x771F;&#x6B63;&#x8C03;&#x7528;&#x7684; API &#x7684;&#x6700;&#x5C0F;&#x9A8C;&#x8BC1;&#x3002;&#x4E0B;&#x4E00;&#x7AE0;&#x4F1A;&#x5728;&#x8FD9;&#x4E2A;&#x89E3;&#x6790;&#x5C42;&#x4E4B;&#x4E0A;&#xFF0C;&#x7EE7;&#x7EED;&#x63A5;&#x5165;&#x76EE;&#x6807;&#x8FDB;&#x7A0B;&#x3001;&#x5BC4;&#x5B58;&#x5668;&#x3001;&#x5185;&#x5B58;&#x548C;&#x8C03;&#x8BD5;&#x547D;&#x4EE4;&#x3002;</p>
 
                                 
                                 </section>
@@ -2608,7 +2600,7 @@ PASS
     <script>
         var gitbook = gitbook || [];
         gitbook.push(function() {
-            gitbook.page.hasChanged({"page":{"title":"8.9 DWARF解析与对照实验","level":"1.8.9","depth":2,"next":{"title":"8.10 本章总结","level":"1.8.10","depth":2,"path":"8-dwarf/10-summary.md","ref":"8-dwarf/10-summary.md","articles":[]},"previous":{"title":"8.8 从标准库到自研：godbgv2 的 DWARF 解析库","level":"1.8.8","depth":2,"path":"8-dwarf/8-gopkg-dwarf-support.md","ref":"8-dwarf/8-gopkg-dwarf-support.md","articles":[]},"dir":"ltr"},"config":{"gitbook":"*","theme":"default","variables":{},"plugins":["numbered-headings","github","intopic-toc","splitter","-lunr","-search","search-pro"],"pluginsConfig":{"disqus":{"shortName":"gitbookuse"},"github":{"url":"https://github.com/hitzhangjie/golang-debugger-book"},"intopic-toc":{"isCollapsed":false,"isScrollspyActive":false,"label":"本文目录","maxDepth":6,"mode":"nested","selector":".markdown-section h1, .markdown-section h2, .markdown-section h3, .markdown-section h4, .markdown-section h5, .markdown-section h6","visible":true},"splitter":{},"search-pro":{},"fontsettings":{"theme":"white","family":"sans","size":2},"highlight":{},"numbered-headings":{},"sharing":{"facebook":true,"twitter":true,"google":false,"weibo":false,"instapaper":false,"vk":false,"all":["facebook","google","twitter","weibo","instapaper"]},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56}},"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"}},"file":{"path":"8-dwarf/9-practices.md","mtime":"2026-12-31T00:18:56.294Z","type":"markdown"},"gitbook":{"version":"3.2.3","time":"2026-12-31T00:19:19.524Z"},"basePath":"..","book":{"language":""}});
+            gitbook.page.hasChanged({"page":{"title":"8.9 DWARF解析与对照实验","level":"1.8.9","depth":2,"next":{"title":"8.10 本章总结","level":"1.8.10","depth":2,"path":"8-dwarf/10-summary.md","ref":"8-dwarf/10-summary.md","articles":[]},"previous":{"title":"8.8 从标准库到自研：godbgv2 的 DWARF 解析库","level":"1.8.8","depth":2,"path":"8-dwarf/8-gopkg-dwarf-support.md","ref":"8-dwarf/8-gopkg-dwarf-support.md","articles":[]},"dir":"ltr"},"config":{"gitbook":"*","theme":"default","variables":{},"plugins":["numbered-headings","github","intopic-toc","splitter","-lunr","-search","search-pro"],"pluginsConfig":{"disqus":{"shortName":"gitbookuse"},"github":{"url":"https://github.com/hitzhangjie/golang-debugger-book"},"intopic-toc":{"isCollapsed":false,"isScrollspyActive":false,"label":"本文目录","maxDepth":6,"mode":"nested","selector":".markdown-section h1, .markdown-section h2, .markdown-section h3, .markdown-section h4, .markdown-section h5, .markdown-section h6","visible":true},"splitter":{},"search-pro":{},"fontsettings":{"theme":"white","family":"sans","size":2},"highlight":{},"numbered-headings":{},"sharing":{"facebook":true,"twitter":true,"google":false,"weibo":false,"instapaper":false,"vk":false,"all":["facebook","google","twitter","weibo","instapaper"]},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56}},"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"}},"file":{"path":"8-dwarf/9-practices.md","mtime":"2026-12-31T00:45:13.839Z","type":"markdown"},"gitbook":{"version":"3.2.3","time":"2026-12-31T00:45:39.773Z"},"basePath":"..","book":{"language":""}});
         });
     </script>
 </div>
